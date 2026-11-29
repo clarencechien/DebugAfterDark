@@ -469,6 +469,8 @@ function _render(d){
     if(L.mp4) b += openBtn(L.mp4, r.ep+" 影片版（開場 "+r.opening+"）", "看影片");
     if(L.sheet) b += openBtn(L.sheet, r.ep+" 預覽總表", "預覽總表");
     (L.thumbs||[]).forEach(function(x){ b += openBtn(x.path, r.ep+" 縮圖 "+x.v, "縮圖 "+x.v); });
+    // Short 的上架清單（標題、說明欄、上傳步驟）、影片、封面
+    if(sh){ if(sh.md) b += openBtn(sh.md, r.ep+" Short 上架清單", "Short 上架清單"); if(sh.mp4) b += openBtn(sh.mp4, r.ep+" Short", "看 Short"); if(sh.cover) b += openBtn(sh.cover, r.ep+" Short 封面", "Short 封面"); }
     if(r.videoId) b += '<a class="btn" href="https://youtu.be/'+encodeURIComponent(r.videoId)+'" target="_blank" rel="noopener">YouTube</a>';
     return '<li><div class="when">'+(t ? esc(fmtDay.format(new Date(t)))+'<br>'+esc(vtime) : "—")+'</div><div class="body"><div class="t"><span class="ep">'+esc(r.ep)+'</span> '+esc((r.title||"").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,""))+'</div>'+
       chip(r.stage, VCH[r.stage])+chip("開場 "+r.opening)+(r.kind === "錢" ? chip("錢","warn") : "")+
@@ -688,7 +690,9 @@ function loadShorts(){
         var mm = Number(m[1]), y = yr;
         if(nowM === 12 && mm === 1) y++; else if(nowM === 1 && mm === 12) y--;
         var t = md.match(/^1\.\s+\*\*(.+?)\*\*/m) || md.match(/^#\s+(.+)/m);
-        out.push({ep: "EP"+num, title: t ? t[1] : "", published: y+"-"+pad(mm)+"-"+pad(m[2])+"T"+pad(m[3])+":"+m[4]+":00+08:00", isShort: true});
+        var dir = e.path.replace(/[^\/]+$/, ""), inDir = function(re){ var f = es.filter(function(x){ return !x.isDirectory && x.path.indexOf(dir) === 0 && x.path.slice(dir.length).indexOf("/") < 0 && re.test(x.path); })[0]; return f ? f.path : null; };
+        out.push({ep: "EP"+num, title: t ? t[1] : "", published: y+"-"+pad(mm)+"-"+pad(m[2])+"T"+pad(m[3])+":"+m[4]+":00+08:00", isShort: true,
+                  md: e.path, mp4: inDir(/-short\.mp4$/), cover: inDir(/-short-cover\.(png|jpe?g)$/)});
       }).catch(function(err){ console.warn(err); }); });
     }, Promise.resolve()).then(function(){ return out; });
   });
