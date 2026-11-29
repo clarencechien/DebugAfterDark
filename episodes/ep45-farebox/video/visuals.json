@@ -1,0 +1,274 @@
+{
+ "report_label": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "台股六週跌快三成，機票飯店會變便宜嗎",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "台股六個多星期跌掉快三成",
+     "top": "台股",
+     "value": "6 週多跌掉快 3 成",
+     "label": "機票飯店該變便宜了吧？",
+     "source": "證交所"
+    },
+    {
+     "type": "number",
+     "anchor": "寫成四個可以被推翻的假設",
+     "top": "把直覺寫成",
+     "value": "4 個可以被推翻的假設",
+     "label": "1999 年以來的物價＋8 家公司月營收",
+     "source": "主計總處、公開資訊觀測站"
+    },
+    {
+     "type": "number",
+     "anchor": "到十月為止，資料沒有站在直覺這邊",
+     "top": "到 10 月為止",
+     "value": "資料不站在直覺這邊",
+     "label": "如果有東西先變鬆，會是哪裡？",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_road",
+   "chapter": "財富效應：有人量過，幅度不大",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "股票財富每多一美元",
+     "top": "美國研究：股票財富每多 1 美元",
+     "value": "一年多花約 3 美分",
+     "label": "台灣央行委託研究：有影響，幅度不大",
+     "source": "美國研究、央行委託研究"
+    },
+    {
+     "type": "number",
+     "anchor": "今晚核三件事",
+     "top": "今晚核三件事",
+     "value": "牌價・位子・借錢的人",
+     "label": "資料更新到 11 月 20 日",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_price",
+   "chapter": "十月的牌價：機票貴一成多，旅館反而跌",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "真正的跌勢是在十一月才發生",
+     "top": "股市高點在 10 月 6 日",
+     "value": "10 月底只低 6%",
+     "label": "比 9 月底；10 月的牌價還看不到這次下跌",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "主計總處十一月初公布的十月物價",
+     "image": "visuals/chart-cpi.png",
+     "caption": "只有旅館是跌的",
+     "source": "主計總處"
+    }
+   ]
+  },
+  {
+   "id": "s03_plus30",
+   "chapter": "跌了快三成，還比一年前高三成",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "居然還高出三成耶",
+     "top": "從高點掉了快 3 成",
+     "value": "還比一年前高 3 成",
+     "label": "持有滿一年、沒借錢，帳面還是多的",
+     "source": "證交所"
+    },
+    {
+     "type": "number",
+     "anchor": "也要等到二〇二七年四月",
+     "top": "指數就算停在三萬六千點",
+     "value": "2027 年 4 月",
+     "label": "年增率才會轉成負的",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "其實如果看財富效應",
+     "image": "visuals/chart-taiex.png",
+     "caption": "11 月 20 日還比一年前高 3 成",
+     "source": "證交所"
+    }
+   ]
+  },
+  {
+   "id": "s04_fare",
+   "chapter": "機票貴在稅金那一格",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "結果二〇一四到二〇二五年",
+     "top": "2014 到 2025 年",
+     "value": "機票跟股市幾乎沒關係",
+     "label": "真正影響機票的是油價",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "日本線的機票稅金",
+     "top": "日本線機票稅金（11 月旅展）",
+     "value": "兩千多 → 五千多元",
+     "label": "今年的機票，貴在稅金那一格",
+     "source": "旅行社"
+    }
+   ]
+  },
+  {
+   "id": "s05_hotel",
+   "chapter": "旅館和外食：換個切法就不見",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "股市的漲幅少二十個百分點",
+     "top": "股市漲幅少 20 個百分點",
+     "value": "房價約少 3 個百分點",
+     "label": "唯一看起來連得上的項目",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "二〇一六年下半到二〇一八年",
+     "top": "2016 下半到 2018 年",
+     "value": "股市漲，房價跌最多",
+     "label": "換個切法，關聯就不見",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s06_seats",
+   "chapter": "位子：八家公司的月營收",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "漢來美食年增兩成多",
+     "top": "9、10 月合計年增",
+     "value": "還沒降溫",
+     "label": "漢來美食兩成多、王品一成多",
+     "source": "公開資訊觀測站"
+    },
+    {
+     "type": "figure",
+     "anchor": "那放在一起比的結果呢",
+     "image": "visuals/chart-seats.png",
+     "caption": "沒有一組跟著股市一起動",
+     "source": "公開資訊觀測站"
+    }
+   ]
+  },
+  {
+   "id": "s07_leverage",
+   "chapter": "借錢買股票的人：股市裡的超賣",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "上市股票融資自備四成",
+     "top": "融資自備 4 成",
+     "value": "槓桿兩倍多",
+     "label": "跌兩成二左右就被追繳",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "五個多星期少了四分之一",
+     "top": "融資餘額（10 月中最高 → 11/19）",
+     "value": "5 週多少了四分之一",
+     "label": "11 月 6 日被追繳三千多戶",
+     "source": "證交所"
+    }
+   ]
+  },
+  {
+   "id": "s08_few",
+   "chapter": "少數人說了算：熱門吃到飽和長途團的最後幾個位子",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "融資占上市總市值的比重",
+     "top": "融資占上市總市值（今年 7 月初）",
+     "value": "不到 2000 年的十分之一",
+     "label": "整體物價不動，因為這群人占比小",
+     "source": "證交所"
+    },
+    {
+     "type": "figure",
+     "anchor": "接下來三個月，高價餐飲四次裡有三次下滑",
+     "image": "visuals/chart-lev.png",
+     "caption": "方向吻合，但還在平常的起伏裡",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s09_open",
+   "chapter": "最後一聯日期留白：12 月對答案",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "高價餐飲的營收，會往下大約四個百分點",
+     "top": "報告先寫下的預測：高價餐飲營收",
+     "value": "約少 4 個百分點",
+     "label": "牌價不會動；踩在門檻邊上",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "先去查燃油附加費有沒有調降",
+     "top": "機票要是變便宜",
+     "value": "先查燃油附加費",
+     "label": "11 月油價跌滿多的",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s10_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，大盤從高點掉了快三成",
+     "top": "breakpoint 1・從高點跌快 3 成",
+     "value": "還比去年高 3 成",
+     "label": "持有滿一年、沒借錢，帳面還是多的",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，到十月為止",
+     "top": "breakpoint 2",
+     "value": "牌價沒跟著股市走",
+     "label": "機票貴在稅金，跟著油價",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，先痛的是借錢買股票的人",
+     "top": "breakpoint 3",
+     "value": "先痛的是借錢的人",
+     "label": "可能先鬆：熱門吃到飽、長途團最後的位子",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "_note": "EP45 畫面設定（docs/video-web.md「每集的配方」）。",
+ "figures_note": "圖表用報告數字重畫成深色：video/charts.json → tools/webvideo/make_charts.py"
+}
