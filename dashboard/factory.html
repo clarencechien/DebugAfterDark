@@ -91,6 +91,8 @@ a.btn{display:inline-flex;align-items:center;font-size:13px;padding:4px 10px;min
 #viewer .md code{background:var(--chip);padding:0 4px;border-radius:4px;font-size:.92em}
 #viewer iframe{flex:1;width:100%;min-height:0;border:0;background:#fff;display:block}
 #viewer .vb.frame{padding:0;display:flex;flex-direction:column;overflow:hidden}
+#viewer .vb.media{display:flex;align-items:flex-start;justify-content:center;background:#000;padding:0}
+#viewer .vb.media video,#viewer .vb.media img{max-width:100%;max-height:100%;display:block;margin:auto}
 #viewer[hidden]{display:none}
 #vaudio{display:block;width:100%;padding:6px max(16px, env(safe-area-inset-right, 0px)) 6px max(16px, env(safe-area-inset-left, 0px));background:var(--card);border-bottom:1px solid var(--line)}
 #vaudio[hidden]{display:none}
@@ -437,7 +439,7 @@ function _render(d){
   if(rs) rl += '<div class="opens">'+openBtn(path("research/pipeline.svg"), "自動研究流程圖", "看流程圖")+'</div>';
   html += '<section id="research">'+sectionHead("自動研究線",rs,24*8)+rl+'</section>';
 
-  // ── 4. Shorts／影片版線 ──
+  // Shorts／影片版的實驗（影片版線裡列，其他實驗放「其他」）
   var exps = ((repo && repo.experiments) || []).filter(function(e){ return e.status !== "done"; });
   var sx = exps.filter(function(e){ return /short|video/i.test(e.id || "") || /Short|影片版/.test(e.name || ""); });
   var nextShort = shorts.filter(function(s){ return pubT(s) > now; }).sort(function(a,b){ return pubT(a) - pubT(b); });
@@ -445,9 +447,56 @@ function _render(d){
   var ub = usageBlocks(d.usage, now);
   if(apiBlock || ub) html += '<section id="spend"><div class="sh"><h2>花費與額度</h2></div>'+apiBlock+ub+'</section>';
 
-  html += '<section id="shorts"><div class="sh"><h2>Shorts／影片版線</h2></div><div class="sub">新的 Short 和影片版先暫停，等實驗結果再決定。'+
-    (nextShort.length ? "已排好："+nextShort.map(function(s){ var t = new Date(s.published); return s.ep+" "+fmtDay.format(t)+" "+fmtTime.format(t); }).join("、")+"。" : "")+'</div>'+
-    (sx.length ? rowsOf(sx, function(e){ var late = e.next_review && e.next_review <= today; return '<li><div class="when">'+esc(e.next_review ? e.next_review.slice(5).replace("-","/") : "—")+'</div><div class="body"><div class="t">'+esc(e.name)+'</div>'+(late ? chip("該判讀了","bad") : chip("進行中"))+'</div></li>'; }) : "")+'</section>';
+  // ── 4. 影片版線：youtube/experiments.json 的播出順序（錢、其他輪流，一天一集），每集的進度從檔案推 ──
+  //   待製作 → 製作中（有 visuals.json）→ 已錄好（有 render_log.json，或專案檔案 video/ 裡有 mp4）→ 已上傳（填了 videoId）→ 已上線
+  var vl = (repo && repo.video) || null, vloc = d.videoLocal || {};
+  var vtime = (vl && vl.time) || "12:00";
+  var vAt = function(r){ return r.date ? new Date(r.date+"T"+vtime+":00+08:00").getTime() : null; };
+  var vstage = function(r){
+    var L = vloc[r.n] || {};
+    if(r.videoId) return vAt(r) && vAt(r) <= now ? "已上線" : "已上傳";
+    if(r.rendered || L.mp4) return "已錄好";
+    if(r.visuals || L.dir) return "製作中";
+    return "待製作";
+  };
+  var vrows = ((vl && vl.order) || []).map(function(r){ r.stage = vstage(r); return r; });
+  var VCH = {"待製作": "", "製作中": "warn", "已錄好": "good", "已上傳": "good", "已上線": "good"};
+  var shortAt = {}; shorts.forEach(function(s){ var n = Number(String(s.ep||"").replace(/\D/g,"")); if(n) shortAt[n] = s; });
+  var vRow = function(r){
+    var L = vloc[r.n] || {}, t = vAt(r), sh = shortAt[r.n], b = "";
+    if(sh && t && pubT(sh) < t - DAY) sh = null;   // EP24–27 早先單獨上過的 Short 不算這次的
+
+    if(L.mp4) b += openBtn(L.mp4, r.ep+" 影片版（開場 "+r.opening+"）", "看影片");
+    if(L.sheet) b += openBtn(L.sheet, r.ep+" 預覽總表", "預覽總表");
+    (L.thumbs||[]).forEach(function(x){ b += openBtn(x.path, r.ep+" 縮圖 "+x.v, "縮圖 "+x.v); });
+    // Short 的上架清單（標題、說明欄、上傳步驟）、影片、封面
+    if(sh){ if(sh.md) b += openBtn(sh.md, r.ep+" Short 上架清單", "Short 上架清單"); if(sh.mp4) b += openBtn(sh.mp4, r.ep+" Short", "看 Short"); if(sh.cover) b += openBtn(sh.cover, r.ep+" Short 封面", "Short 封面"); }
+    if(r.videoId) b += '<a class="btn" href="https://youtu.be/'+encodeURIComponent(r.videoId)+'" target="_blank" rel="noopener">YouTube</a>';
+    return '<li><div class="when">'+(t ? esc(fmtDay.format(new Date(t)))+'<br>'+esc(vtime) : "—")+'</div><div class="body"><div class="t"><span class="ep">'+esc(r.ep)+'</span> '+esc((r.title||"").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,""))+'</div>'+
+      chip(r.stage, VCH[r.stage])+chip("開場 "+r.opening)+(r.kind === "錢" ? chip("錢","warn") : "")+
+      (sh ? chip("Short "+fmtDay.format(new Date(sh.published))+" "+fmtTime.format(new Date(sh.published))) : r.short && r.kind === "錢" && !shortAt[r.n] ? chip("Short 做好了") : "")+
+      (b ? '<div class="opens">'+b+'</div>' : "")+'</div></li>';
+  };
+  var vBy = function(st){ return vrows.filter(function(r){ return r.stage === st; }); };
+  // 庫存：錄好、還沒上線的（上傳排程的也算）；規則是隨時保持 4 集
+  var vStock = vrows.filter(function(r){ return r.stage === "已錄好" || r.stage === "已上傳"; }).length;
+  var vlast = vrows.length && vrows[vrows.length-1].date ? fmtDay.format(new Date(vrows[vrows.length-1].date+"T12:00:00+08:00")) : "";
+  var vnext = vrows.filter(function(r){ return r.stage === "待製作" || r.stage === "製作中"; }).slice(0, 2);
+  var vx = sx;
+  var vl_html = !vl ? '<p class="empty">還沒有影片版的排程（youtube/experiments.json 的 video-version-old-nonai）。</p>' : flow("vline", [
+    {label: "排程表", count: vrows.length+" 集", hint: vlast ? "到 "+vlast : "", open: true,
+     body: '<div class="sub">'+esc(vl.name || "")+'：每天 '+esc(vtime)+' 一集，錢和其他輪流，開場 A/B 在兩類裡各自照 ABBA 排；錢的題目另做 Short（當天 20:00）。'+
+       ((vl.held||[]).length ? '先不翻：'+esc(vl.held.map(epName).join("、"))+'。' : "")+'</div>'+rowsOf(vrows, vRow)},
+    {label: "待製作", count: vBy("待製作").length, hint: vnext.length ? "下一集 "+vnext.map(function(r){ return r.ep+" "+r.opening; }).join("、") : "", body: rowsOf(vBy("待製作"), vRow)},
+    {label: "製作中", count: vBy("製作中").length, body: rowsOf(vBy("製作中"), vRow)},
+    {label: "已錄好", count: vBy("已錄好").length, hint: (vStock >= 4 ? "" : "⚠ ")+"庫存 "+vStock+"／4", hot: vStock < 4, body: rowsOf(vBy("已錄好"), vRow), open: vBy("已錄好").length > 0},
+    {label: "已上傳", count: vBy("已上傳").length, hint: "排程中", body: rowsOf(vBy("已上傳"), vRow)},
+    {label: "已上線", count: vBy("已上線").length, hint: vl.next_review ? mdOf(vl.next_review)+" 第一次看" : "", body: rowsOf(vBy("已上線"), vRow)}
+  ]);
+  if(vx.length) vl_html += '<h3>實驗</h3>'+rowsOf(vx, function(e){ var late = e.next_review && e.next_review <= today; return '<li><div class="when">'+esc(e.next_review ? e.next_review.slice(5).replace("-","/") : "—")+'</div><div class="body"><div class="t">'+esc(e.name)+'</div>'+(late ? chip("該判讀了","bad") : chip({running:"進行中",planned:"準備中",paused:"暫停"}[e.status] || e.status))+'</div></li>'; });
+  // 流程圖：repo 的 docs/video-version-flow.svg，複製一份在專案檔案 factory/ 給這裡開
+  vl_html += '<div class="opens">'+openBtn(path("factory/video-version-flow.svg"), "影片版製作流程圖", "看流程圖")+'</div>';
+  html += '<section id="video">'+sectionHead("影片版線",repo,5,via)+vl_html+'</section>';
 
   // ── 5. 其他（收起來）──
   var o = "";
@@ -641,7 +690,9 @@ function loadShorts(){
         var mm = Number(m[1]), y = yr;
         if(nowM === 12 && mm === 1) y++; else if(nowM === 1 && mm === 12) y--;
         var t = md.match(/^1\.\s+\*\*(.+?)\*\*/m) || md.match(/^#\s+(.+)/m);
-        out.push({ep: "EP"+num, title: t ? t[1] : "", published: y+"-"+pad(mm)+"-"+pad(m[2])+"T"+pad(m[3])+":"+m[4]+":00+08:00", isShort: true});
+        var dir = e.path.replace(/[^\/]+$/, ""), inDir = function(re){ var f = es.filter(function(x){ return !x.isDirectory && x.path.indexOf(dir) === 0 && x.path.slice(dir.length).indexOf("/") < 0 && re.test(x.path); })[0]; return f ? f.path : null; };
+        out.push({ep: "EP"+num, title: t ? t[1] : "", published: y+"-"+pad(mm)+"-"+pad(m[2])+"T"+pad(m[3])+":"+m[4]+":00+08:00", isShort: true,
+                  md: e.path, mp4: inDir(/-short\.mp4$/), cover: inDir(/-short-cover\.(png|jpe?g)$/)});
       }).catch(function(err){ console.warn(err); }); });
     }, Promise.resolve()).then(function(){ return out; });
   });
@@ -764,6 +815,23 @@ function loadLocalEps(maxEp){
     }, Promise.resolve([]));
   });
 }
+// 影片版的成品：還沒 commit 前只在專案檔案 video/old-nonai/epNN/（新集 video/epNN/），mp4、預覽總表、兩張縮圖
+function loadVideoLocal(){
+  return listAll("video", true).then(function(es){
+    var out = {};
+    es.forEach(function(e){
+      var m = /(^|\/)video\/(?:old-nonai\/)?ep(\d+)\/([^\/]+)$/.exec(e.path); if(!m) return;
+      var n = Number(m[2]), o = out[n] = out[n] || {thumbs: []}, f = m[3];
+      o.dir = true;
+      if(e.isDirectory) return;
+      if(/\.mp4$/.test(f) && (!o.mp4 || (e.createdAt||"") > (o.mp4At||""))){ o.mp4 = e.path; o.mp4At = e.createdAt || ""; }
+      else if(f === "preview-sheet.jpg") o.sheet = e.path;
+      else { var t = /^thumbnail-([ab])\.(png|jpe?g)$/.exec(f); if(t) o.thumbs.push({v: t[1].toUpperCase(), path: e.path}); }
+    });
+    Object.keys(out).forEach(function(k){ out[k].thumbs.sort(function(a,b){ return a.v < b.v ? -1 : 1; }); });
+    return out;
+  });
+}
 function soft(p){return p.catch(function(e){ console.warn(e); return null; });}
 
 function load(){
@@ -774,13 +842,13 @@ function load(){
     files = f; return findBase();
   });
   start.then(function(){
-    return Promise.all([soft(loadRepo()), soft(loadResearch()), soft(loadShorts()), soft(loadUsage()), loadTraffic().catch(function(e){ return {error: (e && (e.code || e.message)) || String(e)}; })]);
+    return Promise.all([soft(loadRepo()), soft(loadResearch()), soft(loadShorts()), soft(loadUsage()), soft(loadVideoLocal()), loadTraffic().catch(function(e){ return {error: (e && (e.code || e.message)) || String(e)}; })]);
   }).then(function(r){
     var maxEp = ((r[0] && r[0].episodes) || []).reduce(function(m, e){ var n = Number(String(e.ep).replace(/\D/g,"")); return n > m ? n : m; }, 0);
     if(!maxEp) return r;
     return soft(loadLocalEps(maxEp)).then(function(loc){ if(loc && loc.length){ r[0].episodes = r[0].episodes.concat(loc); r[0].next = (r[0].next||[]).filter(function(x){ return !loc.some(function(l){ return l.ep === x.ep; }); }); } return r; });
   }).then(function(r){
-    render({repo: r[0], research: r[1], shorts: r[2], usage: r[3], traffic: r[4]});
+    render({repo: r[0], research: r[1], shorts: r[2], usage: r[3], videoLocal: r[4], traffic: r[5]});
   }).catch(function(e){
     var msg = e && e.code === "not_granted" ? "你沒有允許這個頁面讀專案檔案。到頁面右上角的權限設定打開，再按重新整理。" : (e && e.message) || String(e);
     app.innerHTML = '<div class="err">讀不到資料：'+esc(msg)+'</div>';
@@ -814,7 +882,7 @@ function mdToHtml(md){
 }
 var viewer = document.getElementById("viewer"), vbody = document.getElementById("vbody"), vpath = null;
 // 試聽稿的播放器：框裡的試聽稿讀不到專案檔案，mp3 由這裡讀進來播；稿子裡的時間被點時，框會送 review-seek 過來
-var vaudio = document.getElementById("vaudio"), audioUrl = null, vframe = null;
+var vaudio = document.getElementById("vaudio"), audioUrl = null, vframe = null, mediaUrl = null;
 function setAudio(mp3){
   if(audioUrl){ URL.revokeObjectURL(audioUrl); audioUrl = null; }
   vaudio.pause(); vaudio.removeAttribute("src"); vaudio.hidden = !mp3;
@@ -834,6 +902,17 @@ function openDoc(p, title, mp3){
   vbody.className = "vb"; vbody.innerHTML = '<p class="muted">讀取中…</p>'; viewer.hidden = false; vframe = null;
   setAudio(mp3 || null);
   call(function(){return files.read(p);}).then(function(r){
+    var media = /\.(mp4|png|jpe?g)$/i.exec(p);
+    if(media){   // 影片版、預覽總表、縮圖：讀進來做成 blob 給 <video>／<img>
+      var mt = {mp4: "video/mp4", png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg"}[media[1].toLowerCase()];
+      if(mediaUrl) URL.revokeObjectURL(mediaUrl);
+      mediaUrl = URL.createObjectURL(new Blob([r.bytes], {type: mt}));
+      vbody.className = "vb media"; vbody.innerHTML = "";
+      var el = document.createElement(mt === "video/mp4" ? "video" : "img");
+      if(mt === "video/mp4"){ el.controls = true; el.setAttribute("playsinline", ""); } else el.alt = title;
+      el.src = mediaUrl; vbody.appendChild(el);
+      return;
+    }
     var text = dec.decode(r.bytes);
     if(/\.(html?|svg)$/.test(p)){
       vbody.className = "vb frame"; vbody.innerHTML = "";
@@ -843,7 +922,7 @@ function openDoc(p, title, mp3){
   }).catch(function(e){ vbody.innerHTML = '<div class="err">打不開：'+esc((e && (e.code||e.message)) || e)+'</div>'; });
 }
 app.addEventListener("click",function(ev){ var j = ev.target.closest && ev.target.closest("[data-step]"); if(j){ ev.preventDefault(); var dd = document.getElementById(j.getAttribute("data-step")); if(dd){ dd.open = true; dd.scrollIntoView({behavior:"smooth", block:"start"}); } return; } var b = ev.target.closest && ev.target.closest("button.open"); if(b) openDoc(b.getAttribute("data-path"), b.getAttribute("data-title"), b.getAttribute("data-mp3")); });
-document.getElementById("vclose").addEventListener("click",function(){ viewer.hidden = true; vbody.innerHTML = ""; vframe = null; vpath = null; setAudio(null); });
+document.getElementById("vclose").addEventListener("click",function(){ viewer.hidden = true; vbody.innerHTML = ""; if(mediaUrl){ URL.revokeObjectURL(mediaUrl); mediaUrl = null; } vframe = null; vpath = null; setAudio(null); });
 document.getElementById("vdl").addEventListener("click",function(){ if(vpath && files) files.download(vpath).catch(function(){}); });
 document.addEventListener("keydown",function(e){ if(e.key === "Escape" && !viewer.hidden) document.getElementById("vclose").click(); });
 document.getElementById("reload").addEventListener("click",function(){ lastSig = null; load(); });  /* 按鈕一定重畫（狀態照樣保留） */
