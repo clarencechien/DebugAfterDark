@@ -1,0 +1,125 @@
+{
+ "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the video version's srt (subtitle_sync passed, <=0.3 s); long lines re-split, split points from make_short.py --align. Cue text = script.json s00.",
+ "label": "EP45",
+ "audio": {
+  "start": 3.6,
+  "end": 42.04
+ },
+ "endcard_s": 2.0,
+ "cue_end": 38.14,
+ "cues": [
+  [
+   0.0,
+   "台股六個多星期跌掉快三成"
+  ],
+  [
+   4.46,
+   "很多人直覺會想\n機票飯店該變便宜了吧？"
+  ],
+  [
+   8.42,
+   "那些很難訂的吃到飽\n位子會變好訂嗎？"
+  ],
+  [
+   12.18,
+   "其實這份報告把大家的直覺\n寫成四個可以被推翻的假設"
+  ],
+  [
+   18.1,
+   "然後拿主計總處\n一九九九年以來的物價"
+  ],
+  [
+   21.94,
+   "配上八家公司的月營收\n整個核對了一遍"
+  ],
+  [
+   26.5,
+   "到十月為止\n資料沒有站在直覺這邊喔"
+  ],
+  [
+   29.9,
+   "為什麼不站？"
+  ],
+  [
+   32.06,
+   "如果真的有東西會先變鬆\n到底會是哪裡？"
+  ],
+  [
+   36.3,
+   "這集最後來回答"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "台股",
+   "box": "6 週多跌掉快 3 成",
+   "label": "",
+   "source": "資料：證交所"
+  },
+  {
+   "at": 4.46,
+   "type": "number",
+   "top": "機票、飯店",
+   "box": "該變便宜了吧？",
+   "label": "很多人的直覺"
+  },
+  {
+   "at": 8.42,
+   "type": "number",
+   "top": "很難訂的吃到飽",
+   "box": "位子會變好訂嗎？",
+   "label": ""
+  },
+  {
+   "at": 12.18,
+   "type": "number",
+   "top": "把直覺寫成",
+   "box": "4 個假設",
+   "label": "每一個都可以被推翻",
+   "source": "引用：〈票價欄裡，沒有股市這一格｜核票 v0.1〉"
+  },
+  {
+   "at": 18.1,
+   "type": "number",
+   "top": "1999 年以來的物價",
+   "box": "＋8 家公司月營收",
+   "label": "整個核對一遍",
+   "source": "資料：主計總處、公開資訊觀測站"
+  },
+  {
+   "at": 26.5,
+   "type": "number",
+   "top": "到 10 月為止",
+   "box": "資料不站在直覺這邊",
+   "label": "",
+   "source": "引用：〈票價欄裡，沒有股市這一格｜核票 v0.1〉"
+  },
+  {
+   "at": 32.06,
+   "type": "number",
+   "top": "如果有東西先變鬆",
+   "box": "會是哪裡？",
+   "label": "答案在完整版"
+  }
+ ],
+ "end": {
+  "title": "答案在完整版",
+  "box": "EP45・10 分鐘",
+  "lines": [
+   "台股跌快 3 成",
+   "機票飯店會變便宜嗎？"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "2.0": "01-taiex",
+  "6.0": "02-intuition",
+  "10.0": "03-buffet",
+  "15.0": "04-hypotheses",
+  "24.0": "05-data",
+  "28.0": "06-not-intuition",
+  "34.0": "07-question"
+ }
+}
