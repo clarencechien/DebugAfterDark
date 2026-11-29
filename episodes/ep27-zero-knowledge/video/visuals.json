@@ -1,0 +1,329 @@
+{
+ "report_label": "〈我不告訴你，但你會相信：零知識證明講義〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "酒吧只想知道你滿 18 歲",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "那有沒有辦法，只證明你成年就好",
+     "top": "有沒有辦法",
+     "value": "只證明「你成年了」",
+     "label": "生日不用離開手機",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "互相不信任的國家要查核核彈頭",
+     "top": "互不信任的國家查核核彈頭",
+     "value": "確認真假，不洩漏設計",
+     "label": "跟酒吧是同一題",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "早在四十年前",
+     "top": "40 年前",
+     "value": "就寫成了數學",
+     "label": "ed25519 的 SSH 金鑰早就在用",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_door",
+   "chapter": "當著房東的面開門",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "用做得到，來取代給你看",
+     "top": "零知識證明的核心",
+     "value": "做得到，取代給你看",
+     "label": "當著房東的面把門打開",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_props",
+   "chapter": "1985 年：三位密碼學家的新想法",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "一九八五年，有三位密碼學家",
+     "top": "1985 年",
+     "value": "把證明變成一場對話",
+     "label": "Goldwasser、Micali、Rackoff",
+     "source": "Goldwasser、Micali、Rackoff（1985）"
+    },
+    {
+     "type": "number",
+     "anchor": "對方除了知道是真的，其他什麼都學不到",
+     "top": "三個條件",
+     "value": "完備・可靠・零知識",
+     "label": "第三個：除了「是真的」，什麼都學不到",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s03_cave",
+   "chapter": "阿里巴巴的洞穴",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "連續玩二十次",
+     "top": "連續 20 次都矇中",
+     "value": "約一百萬分之一",
+     "label": "Victor 沒聽到半句咒語",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_tape",
+   "chapter": "順序不能反過來",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "帶子不能當證據",
+     "top": "把整場錄影下來",
+     "value": "帶子不能當證據",
+     "label": "剪掉喊錯的片段，就能偽造",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s05_balls",
+   "chapter": "色盲和兩顆球",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "有些事情你證明不出來，但你可以一直答對",
+     "top": "色盲和兩顆球：有些事證明不出來",
+     "value": "但可以一直答對",
+     "label": "",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s06_schnorr",
+   "chapter": "Schnorr 協定",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "就是一九八九年的 Schnorr 協定",
+     "top": "1989 年",
+     "value": "Schnorr 協定",
+     "label": "只證明一句話：我知道私鑰",
+     "source": "Schnorr（1989）"
+    },
+    {
+     "type": "number",
+     "anchor": "承諾的目的只有一個",
+     "top": "承諾的目的",
+     "value": "把時間釘死",
+     "label": "承諾一定在題目之前",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "步驟跟洞穴一模一樣",
+     "image": "visuals/chart-sigma.png",
+     "caption": "順序不能換：承諾在題目之前",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_ssh",
+   "chapter": "SSH 金鑰與非互動證明",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "一九八六年，Fiat 和 Shamir",
+     "top": "1986 年・Fiat–Shamir",
+     "value": "雜湊函數當出題的人",
+     "label": "三個回合變成一串字",
+     "source": "Fiat、Shamir（1986）"
+    },
+    {
+     "type": "number",
+     "anchor": "像 ed25519 的 SSH 金鑰",
+     "top": "你的 SSH 金鑰",
+     "value": "ed25519 就是這套",
+     "label": "證明你知道金鑰，基本上免費",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s08_circuit",
+   "chapter": "電路：證明你已經成年",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "現在的做法，是把你想驗證的條件寫成電路",
+     "top": "把條件寫成",
+     "value": "電路：只吐 1 或 0",
+     "label": "迴圈攤開，if 跟 else 都要算",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "然後做出來的證明大小",
+     "image": "visuals/chart-size.png",
+     "caption": "大小決定它能不能放上區塊鏈",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s09_waste",
+   "chapter": "有毒廢料和 14 萬人的儀式",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "業界直接叫它有毒廢料",
+     "top": "可信設定冒出的隨機值",
+     "value": "有毒廢料",
+     "label": "有人偷留，就能做假證明",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "那次有超過十四萬人次參加",
+     "top": "以太坊 2023 年的儀式",
+     "value": "超過 14 萬人次",
+     "label": "只要一個人老實刪掉就安全",
+     "source": "以太坊"
+    }
+   ]
+  },
+  {
+   "id": "s10_succinct",
+   "chapter": "主戰場不是隱私：簡潔",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "代表的就是簡潔",
+     "top": "zk-SNARK 的 S",
+     "value": "簡潔",
+     "label": "主戰場其實不是隱私",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "像是以太坊 L2 跑了一萬筆交易",
+     "top": "L2 跑了 1 萬筆交易",
+     "value": "主鏈只驗一份小檔案",
+     "label": "交易內容通常全部公開",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s11_both",
+   "chapter": "讓兩個衝突的要求同時成立",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "普林斯頓團隊在二〇一四年",
+     "top": "普林斯頓團隊・2014 年《自然》",
+     "value": "查核核彈頭",
+     "label": "確認是真彈頭，不洩漏設計",
+     "source": "Nature（2014）"
+    }
+   ]
+  },
+  {
+   "id": "s12_identity",
+   "chapter": "登入：OAuth 和 OIDC",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "歐盟要求今年底前提供數位身分皮夾",
+     "top": "歐盟數位身分皮夾",
+     "value": "強制要求停在第二格",
+     "label": "數位皮夾，不等於零知識",
+     "source": "歐盟"
+    },
+    {
+     "type": "figure",
+     "anchor": "不過揭露有分程度",
+     "image": "visuals/chart-levels.png",
+     "caption": "越往右揭露越少，成本越高",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s13_fail",
+   "chapter": "它只搬運信任",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "零知識證明不創造信任，它只搬運信任",
+     "top": "會咬人的地方",
+     "value": "不創造信任，只搬運信任",
+     "label": "發證單位搞錯，就完美證明一件假事",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s14_test",
+   "chapter": "什麼時候該用：三個問題",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一個問題，你有沒有不想依賴的第三方",
+     "top": "該不該用：三個問題",
+     "value": "不想依賴的第三方？",
+     "label": "個資是負債？要便宜驗證昂貴運算？",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s15_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，零知識證明的精神",
+     "top": "breakpoint 1",
+     "value": "做得到，取代給你看",
+     "label": "證明不出來，但可以一直答對",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，它最大的用途不是隱私",
+     "top": "breakpoint 2",
+     "value": "最大的用途是簡潔",
+     "label": "最簡單的版本，早就在 ed25519 金鑰裡",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，它不創造信任",
+     "top": "breakpoint 3",
+     "value": "只搬運信任",
+     "label": "三個問題答不出來，就先別用",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "_note": "EP27 畫面設定（docs/video-web.md「每集的配方」）。",
+ "figures_note": "圖表用報告數字重畫成深色：video/charts.json → tools/webvideo/make_charts.py"
+}
