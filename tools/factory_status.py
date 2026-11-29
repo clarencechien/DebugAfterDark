@@ -47,7 +47,9 @@ TPE = dt.timezone(dt.timedelta(hours=8))
 REPO = "clarencechien/debugafterdark"
 OUT = "/mnt/project-files/factory/repo.json"
 SCHEDULE_PAST_DAYS = 8   # 也列最近 8 天已上架的（儀表板「上線 7 天內」那格用）
-PATHS = [":(glob)episodes/*/episode.json", ":(glob)episodes/*/progress.json", "docs", "youtube"]
+PATHS = [":(glob)episodes/*/episode.json", ":(glob)episodes/*/progress.json", "docs", "youtube",
+         ":(glob)episodes/*/short.json", ":(glob)episodes/*/video/visuals.json", ":(glob)episodes/*/video/render_log.json"]
+VIDEO_EXP = "video-version-old-nonai"   # 影片版線的實驗（youtube/experiments.json）：播出順序、開場 A/B、上傳後的 videoId
 
 
 def now_iso():
@@ -183,6 +185,38 @@ def remake_pool(root):
     return out
 
 
+def video_line(root, year):
+    """影片版線：照實驗的播出順序（錢、其他輪流），每集從檔案推出走到哪一步。
+    製作中＝有 video/visuals.json；已錄好＝有 video/render_log.json（還沒 commit 的，儀表板另外看專案檔案 video/ 裡的 mp4）；
+    已上傳＝實驗的 videos 有 videoId；Short＝有 short.json（只有錢的題目做）。日期＝開始日＋第幾集（一天一集）。"""
+    exp = next((x for x in load_json(root, "youtube/experiments.json", "experiments") if x.get("id") == VIDEO_EXP), None)
+    if not exp:
+        return None
+    arms = exp.get("arms") or {}
+    money, other = arms.get("money", []), arms.get("other", [])
+    order = []
+    for i in range(max(len(money), len(other))):
+        order += [(*money[i], "錢")] if i < len(money) else []
+        order += [(*other[i], "其他")] if i < len(other) else []
+    m = re.search(r"(\d{1,2})/(\d{1,2})\s*起每天\s*(\d{1,2}:\d\d)", exp.get("schedule") or "")
+    start = dt.date(year, int(m.group(1)), int(m.group(2))) if m else None
+    vids = exp.get("videos") or {}
+    rows = []
+    for i, (n, arm, kind) in enumerate(order):
+        d = next(iter(sorted(root.glob(f"episodes/ep{n:02d}-*"))), None)
+        v = d / "video" if d else None
+        try:
+            title = json.loads((d / "episode.json").read_text(encoding="utf-8")).get("title") if d else None
+        except (OSError, ValueError):
+            title = None
+        rows.append({"ep": f"EP{n:02d}", "n": n, "opening": arm, "kind": kind, "slug": d.name if d else None, "title": title,
+                     "date": (start + dt.timedelta(days=i)).isoformat() if start else None,
+                     "visuals": bool(v and (v / "visuals.json").exists()), "rendered": bool(v and (v / "render_log.json").exists()),
+                     "short": bool(d and (d / "short.json").exists()), "videoId": vids.get(str(n)) or vids.get(f"EP{n:02d}")})
+    return {"name": exp.get("name"), "status": exp.get("status"), "time": m.group(3) if m else None, "next_review": exp.get("next_review"),
+            "held": (exp.get("held") or {}).get("eps", []), "order": rows}
+
+
 def open_prs():
     """公開 repo，不用 token；抓不到就回 None（儀表板顯示「這次沒抓到」），不讓整支失敗。"""
     req = urllib.request.Request(f"https://api.github.com/repos/{REPO}/pulls?state=open&per_page=50",
@@ -214,7 +248,7 @@ def repo_section(root, source, with_prs=True):
     todo = [{k: t.get(k) for k in ("text", "owner", "due", "status", "done_on")}
             for t in load_json(root, "youtube/todo.json", "todo")]
     return {"generated": now_iso(), "source": source, "episodes": episodes(root, now), "next": next_batch(root, made),
-            "tentative": tentative(root, now.year),
+            "tentative": tentative(root, now.year), "video": video_line(root, now.year),
             "remake": remake_pool(root), "experiments": exps, "todo": todo, "prs": open_prs() if with_prs else None}
 
 

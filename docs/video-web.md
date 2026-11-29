@@ -1,7 +1,7 @@
 # 影片版：做一頁網頁，再逐格錄成影片
 
 狀態：**11/27 決定做**。非 AI 的舊集（錢＋其他）照 EP36 的做法做影片版，RSS 版改私人，開場 A/B 一起跑，12/5 起上架。
-排程和集數見下面「開場 A/B 實驗」，每集的流程圖見 [`video-version-flow.svg`](video-version-flow.svg)。
+排程和集數見下面「開場 A/B 實驗」，每集的流程圖見 [`video-version-flow.svg`](video-version-flow.svg)。 改流程圖時也複製一份到專案檔案 `factory/video-version-flow.svg`（儀表板「影片版線」的「看流程圖」開這份）。
 
 現行的影片做法見 [`video.md`](video.md)（`tools/make_video.py`），這份只寫另一條路，跟它的差別。
 比較頁（六種畫面風格示意、成本表）：<https://claude.ai/artifact/XmMBuTwUxBknyUrdPBtb6Q>。
