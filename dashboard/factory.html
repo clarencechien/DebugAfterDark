@@ -106,6 +106,10 @@ a.btn{display:inline-flex;align-items:center;font-size:13px;padding:4px 10px;min
 .wi b{font-variant-numeric:tabular-nums}
 .wi.ok{background:var(--good-bg);color:var(--good)}.wi.warn{background:var(--warn-bg);color:var(--warn)}.wi.bad{background:var(--bad-bg);color:var(--bad)}.wi.none{background:none;padding-left:0}
 #dash .sh a.btn{margin-left:auto}
+table.mt td{padding:4px 6px}table.mt td.md{white-space:nowrap;font-weight:600;font-size:13px}
+table.mt tr.wk td{border-top:2px solid var(--ink3)}table.mt tr.today td.md{color:var(--accent)}
+table.mt .wi{margin-top:1px}
+@media(max-width:600px){table.mt thead{display:none}table.mt tr{display:grid;grid-template-columns:1fr;padding:6px 0;border-top:1px solid var(--line)}table.mt td{border:0}}
 </style>
 <main>
 <header><h1>深夜 Debug 工廠</h1><span class="muted" id="loaded"></span><button id="reload" type="button">重新整理</button></header>
@@ -177,15 +181,7 @@ function showCached(){
   } catch(e) {}
 }
 var REPORT_URL = "https://claude.ai/artifact/TiWp48ojRAq9K5QRUZk1uJ";   // 成效報表（每週一更新，獨立的成品）
-// 每月排程表（podcast、影片版、Short 一天一列；一個月一份 Artifact，原始檔在專案檔案 strategy/<月份>-calendar.html）
-// 新的一個月就加一行；當月沒有就顯示下個月的
-var MONTH_URL = {"2026-12": "https://claude.ai/artifact/GrJhZBi18vB33Tvzpwbtms"};
-function monthLink(){
-  var t = new Date(Date.now() + 8*3600000), k = function(d){ return d.toISOString().slice(0,7); };
-  var cur = k(t), nxt = k(new Date(Date.UTC(t.getUTCFullYear(), t.getUTCMonth()+1, 1)));
-  var key = MONTH_URL[cur] ? cur : MONTH_URL[nxt] ? nxt : null;
-  return key ? '<a class="btn" href="'+MONTH_URL[key]+'" target="_blank" rel="noopener">看 '+Number(key.slice(5))+' 月排程</a>' : "";
-}
+
 var DAY = 86400000;
 function epName(n){ return typeof n === "number" ? "EP"+(n<10?"0":"")+n : String(n||""); }
 function openBtn(p, title, label, mp3){ return '<button type="button" class="open" data-path="'+esc(p)+'" data-title="'+esc(title)+'"'+(mp3 ? ' data-mp3="'+esc(mp3)+'"' : "")+'>'+esc(label)+'</button>'; }
@@ -427,7 +423,7 @@ function _render(d){
   var via = repo && repo._via === "github" ? '<span class="muted">GitHub 自動更新</span>' :
     repo ? '<span class="muted stale" title="'+esc(repo._why||"")+'">⚠ 讀不到 GitHub，顯示專案資料夾的備份</span>' : "";
   // 流程圖：repo 的 docs/podcast-pipeline.svg，複製一份在專案檔案 factory/ 給這裡開
-  pl += '<div class="opens">'+monthLink()+openBtn(path("factory/podcast-pipeline.svg"), "Podcast 製作流程圖", "看流程圖")+'</div>';
+  pl += '<div class="opens"><a class="btn" href="#month" data-step="month">看排程</a>'+openBtn(path("factory/podcast-pipeline.svg"), "Podcast 製作流程圖", "看流程圖")+'</div>';
   html += '<section id="podcast">'+sectionHead("Podcast 線",repo,5,via)+pl+'</section>';
 
   // ── 3. 自動研究線 ──
@@ -545,30 +541,44 @@ function _render(d){
   var risk = [];
   var vTitle = function(v){ return String(v.title || "").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,"").slice(0, 40); };
   var cell = function(cls, ep, t){ return '<div class="wi '+cls+'"><b>'+esc(ep)+'</b> '+esc(t || "")+'</div>'; };
-  var wkHtml = wk.map(function(k, i){
+  var day = function(k, i){
     var ps = podDay(k), pod = ps.map(function(r){
       var ep = r.eps ? "EP"+Number(String(r.eps[0]).replace(/\D/g,""))+(r.eps.length > 1 ? "–"+Number(String(r.eps[r.eps.length-1]).replace(/\D/g,"")) : "") : epName(r.n);
-      var cls = PK[r.kind] || "todo"; if(cls !== "ok" && i <= 3){ cls = "bad"; risk.push(mdOf(k)+" podcast "+ep+" 還沒排程"); }
+      var cls = PK[r.kind] || "todo"; if(cls !== "ok" && i >= 0 && i <= 3){ cls = "bad"; risk.push(mdOf(k)+" podcast "+ep+" 還沒排程"); }
       var tt = String(r.title || "").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,"");
       if(r.kind === "暫定") tt = tt.replace(/（[^）]*）/g, "").replace(/＋/g, "、").trim() + "（報告名，標題還沒定）";
       return cell(cls, ep, tt.slice(0, 60));
     }).join("") || (k >= "2026-12-05" ? cell("bad", "—", "沒排") : "");
     var v = vrows.filter(function(r){ return r.date === k; })[0], vid = "";
-    if(v){ var vc = v.stage === "已上傳" || v.stage === "已上線" ? "ok" : v.stage === "已錄好" ? "warn" : i <= 2 ? "bad" : "todo"; if(vc === "bad") risk.push(mdOf(k)+" 影片版 "+v.ep+" 還沒錄好"); vid = cell(vc, v.ep, vTitle(v)+"（開場 "+v.opening+"）"); }
+    if(v){ var vc = v.stage === "已上傳" || v.stage === "已上線" ? "ok" : v.stage === "已錄好" ? "warn" : i >= 0 && i <= 2 ? "bad" : "todo"; if(vc === "bad" && i >= 0) risk.push(mdOf(k)+" 影片版 "+v.ep+" 還沒錄好"); vid = cell(vc, v.ep, vTitle(v)+"（開場 "+v.opening+"）"); }
     var sh = shorts.filter(function(x){ return x.published && dayKey(new Date(x.published)) === k; })[0], sv = "";
     if(sh) sv = cell("ok", sh.ep, (v && v.ep === sh.ep ? vTitle(v) : String(sh.title || "").slice(0, 40)));
-    else if(v && v.kind === "錢") sv = cell(v.short ? "warn" : i <= 2 ? "bad" : "todo", v.ep, vTitle(v)+(v.short ? "（做好未排）" : "（還沒做）"));
+    else if(v && v.kind === "錢") sv = cell(v.short ? "warn" : i >= 0 && i <= 2 ? "bad" : "todo", v.ep, vTitle(v)+(v.short ? "（做好未排）" : "（還沒做）"));
+    var none = '<div class="wi none">—</div>';
+    return {pod: pod || none, vid: vid || none, sv: sv || none};
+  };
+  var wkHtml = wk.map(function(k, i){ var c = day(k, i);
     return '<div class="wd'+(k === todayK ? " today" : "")+'"><div class="wh">'+esc(fmtDay.format(new Date(k+"T12:00:00+08:00")))+'</div>'+
-      '<div class="wl">Podcast</div>'+(pod || '<div class="wi none">—</div>')+'<div class="wl">影片 12:00</div>'+(vid || '<div class="wi none">—</div>')+'<div class="wl">Short 20:00</div>'+(sv || '<div class="wi none">—</div>')+'</div>';
+      '<div class="wl">Podcast</div>'+c.pod+'<div class="wl">影片 12:00</div>'+c.vid+'<div class="wl">Short 20:00</div>'+c.sv+'</div>';
   }).join("");
+  // 月排程：今天到月底；這個月剩不到兩週就一路排到下個月底。資料跟上面同一份，打開就是最新的
+  var t8 = new Date(now + 8*3600000), mEnd = new Date(Date.UTC(t8.getUTCFullYear(), t8.getUTCMonth()+1, 0));
+  if((mEnd - t8) / DAY < 14) mEnd = new Date(Date.UTC(t8.getUTCFullYear(), t8.getUTCMonth()+2, 0));
+  var mDays = []; for(var mi = 0; dayKey(new Date(now + mi*DAY)) <= mEnd.toISOString().slice(0,10); mi++) mDays.push(dayKey(new Date(now + mi*DAY)));
+  var monthHtml = '<div class="scroll"><table class="mt"><thead><tr><th>日期</th><th>Podcast 20:00</th><th>影片版 12:00</th><th>Short 20:00</th></tr></thead><tbody>'+
+    mDays.map(function(k){ var c = day(k, -1), w = new Date(k+"T12:00:00+08:00").getUTCDay();
+      return '<tr class="'+(w === 1 ? "wk" : "")+(k === todayK ? " today" : "")+'"><td class="md">'+esc(fmtDay.format(new Date(k+"T12:00:00+08:00")))+'</td><td>'+c.pod+'</td><td>'+c.vid+'</td><td>'+c.sv+'</td></tr>'; }).join("")+
+    '</tbody></table></div>';
+  var mLabel = Number(mEnd.toISOString().slice(5,7))+" 月";
   var podStock = queuedShort;
-  var dash = '<section id="dash"><div class="sh"><h2>總覽</h2>'+monthLink()+'</div><div class="tiles">'+
+  var dash = '<section id="dash"><div class="sh"><h2>總覽</h2><a class="btn" href="#month" data-step="month">看排程到 '+esc(mLabel)+'底</a></div><div class="tiles">'+
     tile("Podcast 已排程", '<span class="'+(podStock < 4 ? "stale" : "")+'">'+esc(podStock)+'</span>', "門檻 4 集"+(listening.length + merging.length ? "；另有 "+(listening.length + merging.length)+" 集等試聽或合併" : ""))+
     tile("影片版庫存", '<span class="'+(vStock < 4 ? "stale" : "")+'">'+esc(vStock)+'</span>', "門檻 4 集；已上傳 "+vBy("已上傳").length)+
     tile("Short 已排程", esc(shorts.filter(function(x){ return pubT(x) > now; }).length), "錢的影片版那天 20:00")+
     tile("研究等你看", '<span class="'+(toReview.length ? "stale" : "")+'">'+esc(toReview.length)+'</span>', "排隊 "+queued.length+" 題")+'</div>'+
     (risk.length ? '<div class="err">⚠ '+esc(risk.slice(0,4).join("；"))+'</div>' : "")+
-    '<div class="week">'+wkHtml+'</div><div class="muted">綠＝已排程或已上傳，黃＝做好或做到一半，灰＝還沒做，紅＝快到了還沒好。</div></section>';
+    '<div class="week">'+wkHtml+'</div><div class="muted">綠＝已排程或已上傳，黃＝做好或做到一半，灰＝還沒做，紅＝快到了還沒好。</div>'+
+    '<details id="month"><summary>排程到 '+esc(mLabel)+'底（'+mDays.length+' 天，每天三條線）</summary>'+monthHtml+'</details></section>';
   html = dash + html;
   app.innerHTML = html;
   document.getElementById("loaded").textContent = fmtTime.format(new Date())+" 載入";
