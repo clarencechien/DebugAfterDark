@@ -571,7 +571,7 @@ function _render(d){
     '</tbody></table></div>';
   var mLabel = Number(mEnd.toISOString().slice(5,7))+" 月";
   var podStock = queuedShort;
-  var dash = '<section id="dash"><div class="sh"><h2>總覽</h2><a class="btn" href="#month" data-step="month">看排程到 '+esc(mLabel)+'底</a></div><div class="tiles">'+
+  var dash = '<section id="dash"><div class="sh"><h2>總覽</h2></div><div class="tiles">'+
     tile("Podcast 已排程", '<span class="'+(podStock < 4 ? "stale" : "")+'">'+esc(podStock)+'</span>', "門檻 4 集"+(listening.length + merging.length ? "；另有 "+(listening.length + merging.length)+" 集等試聽或合併" : ""))+
     tile("影片版庫存", '<span class="'+(vStock < 4 ? "stale" : "")+'">'+esc(vStock)+'</span>', "門檻 4 集；已上傳 "+vBy("已上傳").length)+
     tile("Short 已排程", esc(shorts.filter(function(x){ return pubT(x) > now; }).length), "錢的影片版那天 20:00")+
