@@ -1,6 +1,6 @@
 # imitator 2026 報告對照表與待製作清單
 
-更新：2026-11-30（12/5 起 podcast 一天一集，暫定排檔重排到 12/27）。共 154 份 2026 年的報告，分成推薦、可做、不做；已做和製作中的集數用 `tools/progress.py` 看。
+更新：2026-11-30（12/5 起 podcast 一天一集，暫定排檔重排到 12/30）。共 154 份 2026 年的報告，分成推薦、可做、不做；已做和製作中的集數用 `tools/progress.py` 看。
 
 這份是 podcast 唯一的選題清單：下一批做哪些報告。哪幾集做到哪一步用 `tools/progress.py` 看。YouTube 頻道上的待辦（舊片改標題、補 AI 標示、縮圖、上傳 Action）在 `youtube/todo.json`，整體順序在 [`strategy.md`](strategy.md)，這裡不重複。
 
@@ -77,7 +77,7 @@ python3 tools/progress.py --done   # 已做（依集數）
 | 16 | **錢** | [持有 VT 幾歲能退休](https://imitator.ai-apps.work/r/bysq-report-twvt)（09）＋[40 歲開始，退休金該怎麼算？](https://imitator.ai-apps.work/r/forties)（08-18） | 手上一千萬全買 VT，幾歲可以退休？ | 流行說法對上試算；兩篇都短，合成一集 | 30–40 分鐘 | 兩篇加起來約四千字；跟 EP25（退休地板）重疊，要先講清楚差在哪；錢的後備 |
 | 17 | **錢** | [熄燈的窗 · 台灣少子化與房價](https://imitator.ai-apps.work/r/birthrate-vs-housing)（08-17） | 生的人變少了，房價為什麼還在漲？ | 流行說法對上資料 | 先評估 | **少子化系列上篇**，下篇＝自動研究 Q19（學校和補教業，主軸「時間差」；尚未發佈），做集數時兩篇連續排（上篇先）。原文是用程式畫的八頁投影片，網頁文字抓不出內容（只有幾十個字），要先把每頁的數字取出來才知道夠不夠一集 |
 
-### 暫定排檔：12/2–12/27（11-25 建；11-30 改成 12/5 起一天一集，同日依自動研究新佇列更新跑的日期，R04 併入 Q41）
+### 暫定排檔：12/2–12/30（11-25 建；11-30 改成 12/5 起一天一集，同日依自動研究新佇列更新跑的日期，R04 併入 Q41）
 
 **暫定，隨時會變動**：報告可能被重寫或換成新版、自動研究可能晚上線，開工時以當下的報告為準，換掉就直接改這張表。12/4 以前一天兩集（20:00、20:01），一列兩集；**12/5 起一天一集（20:00），一列一集**，排法照五天一輪（四天 AI、一天錢），理由見 [`strategy.md`](strategy.md)「Podcast 節奏」。EP48–59 照上表預排，不在這裡重複。
 
@@ -91,36 +91,40 @@ python3 tools/progress.py --done   # 已做（依集數）
 | 12/5 | EP66 | AI | [layers-melting](https://imitator.ai-apps.work/r/layers-melting) | 🟢 一天一集的第一天 |
 | 12/6 | EP67 | **錢** | 推薦 #13 Meta 詐騙上篇 | 預排 |
 | 12/7 | EP68 | AI | [frontier-vs-ecosystem](https://imitator.ai-apps.work/r/frontier-vs-ecosystem) | 🟢 |
-| 12/8 | EP69 | AI | Q35 AI 會自己賺錢嗎 | 🟡 11/27–28 跑 |
-| 12/9 | EP70 | AI | Q36 AI 公司內部模型 | 🟡 11/27–28 跑 |
-| 12/10 | EP71 | AI | Q23 METR 27 小時（併入 Q04 METR 實驗） | 🟡 11/25–26 跑 |
+| 12/8 | EP69 | AI | [ai-earns-money-sim](https://imitator.ai-apps.work/r/ai-earns-money-sim)（Q35 AI 會自己賺錢嗎） | 🟢 自動研究 |
+| 12/9 | EP70 | AI | [ai-lab-internal-models](https://imitator.ai-apps.work/r/ai-lab-internal-models)（Q36 AI 公司內部模型） | 🟢 自動研究 |
+| 12/10 | EP71 | AI | [ai-19-percent-40-hours](https://imitator.ai-apps.work/r/ai-19-percent-40-hours)（Q23 METR 27 小時，併入 Q04） | 🟢 自動研究 |
 | 12/11 | EP72 | **錢** | 推薦 #14 Meta 詐騙下篇 | 預排 |
-| 12/12 | EP73 | AI | Q24 不會寫程式的人用 AI 做軟體 | 🟡 11/25–26 跑 |
+| 12/12 | EP73 | AI | [ai-built-it-few-users](https://imitator.ai-apps.work/r/ai-built-it-few-users)（Q24 不會寫程式的人用 AI 做軟體） | 🟢 自動研究 |
 | 12/13 | EP74 | AI | [pattern-story](https://imitator.ai-apps.work/r/pattern-story) | 🟢 緩衝，自動研究晚了可跟前後對調 |
 | 12/14 | EP75 | AI | [sdlc-seal](https://imitator.ai-apps.work/r/sdlc-seal) | 🟢 緩衝，同上 |
-| 12/15 | EP76 | AI | Q32 AI 伺服器台灣分幾成 | 🟡 11/29–30 跑 |
+| 12/15 | EP76 | AI | [ai-rack-taiwan-share](https://imitator.ai-apps.work/r/ai-rack-taiwan-share)（Q32 AI 伺服器台灣分幾成） | 🟢 自動研究 |
 | 12/16 | EP77 | **錢** | ETF 系列 1 [etf-passive-market-cap](https://imitator.ai-apps.work/r/etf-passive-market-cap)（Q13） | 🟢；006208 分割 12/18 表決可當鉤子 |
-| 12/17 | EP78 | AI | Q33 出口創新高、工廠就業反而減少（併入 Q21） | 🟡 11/29–30 跑 |
-| 12/18 | EP79 | AI | Q01 AI 讓新人變少了嗎 | 🟡 12/1–2 跑 |
-| 12/19 | EP80 | AI | Q05 AI 幻覺有變少嗎 | 🟡 12/1–2 跑 |
-| 12/20 | EP81 | AI | R01 致命三要素對帳 | 🟡 12/3 跑 |
-| 12/21 | EP82 | **錢** | ETF 系列 2 Q29 主動式 | 🟡 12/6 跑；趕不上改 [winners-on-the-list](https://imitator.ai-apps.work/r/winners-on-the-list)（🟢） |
-| 12/22 | EP83 | AI | Q41 AI 機房最缺的是插頭（台達電；R04 已併入） | 🟡 11/25 跑 |
+| 12/17 | EP78 | AI | [export-boom-jobs](https://imitator.ai-apps.work/r/export-boom-jobs)（Q33 出口創新高、工廠就業反而減少，併入 Q21） | 🟢 自動研究 |
+| 12/18 | EP79 | AI | [ai-fewer-junior-bootcamps](https://imitator.ai-apps.work/r/ai-fewer-junior-bootcamps)（Q01 AI 讓新人變少了嗎） | 🟢 自動研究 |
+| 12/19 | EP80 | AI | [quartz-ai-work](https://imitator.ai-apps.work/r/quartz-ai-work)（R06 石英錶危機） | 🟢 自動研究；11-30 從 12/27 提前 |
+| 12/20 | EP81 | AI | [loop-engineering](https://imitator.ai-apps.work/r/loop-engineering) | 🟢 後備補位（原本是 R01） |
+| 12/21 | EP82 | **錢** | ETF 系列 2 Q29 主動式 | 🟡 排第 11，約 12/10 跑；趕不上改 [winners-on-the-list](https://imitator.ai-apps.work/r/winners-on-the-list)（🟢） |
+| 12/22 | EP83 | AI | [ai-power-which-segment](https://imitator.ai-apps.work/r/ai-power-which-segment)（Q41 AI 機房最缺的是插頭；R04 已併入） | 🟢 自動研究 |
 | 12/23 | EP84 | AI | [agent-arch-5](https://imitator.ai-apps.work/r/agent-arch-5)（架構系列） | 🟢 工程師向 |
 | 12/24 | EP85 | AI | [agent-arch-6](https://imitator.ai-apps.work/r/agent-arch-6)（架構系列） | 🟢 工程師向 |
-| 12/25 | EP86 | AI | R02 Robotaxi 對帳 | 🟡 12/4–5 跑 |
+| 12/25 | EP86 | AI | Q05 AI 幻覺有變少嗎 | 🟡 排第 19，約 12/18 跑（11-30 從 12/19 往後） |
 | 12/26 | EP87 | **錢** | 推薦 #15 保險課番外 | 預排 |
-| 12/27 | EP88 | AI | R06 石英錶危機 | 🟡 12/4–5 跑 |
+| 12/27 | EP88 | AI | R01 致命三要素對帳 | 🟡 排第 20，約 12/19 跑（11-30 從 12/20 往後） |
+| 12/28 | EP89 | AI | R02 Robotaxi 對帳 | 🟡 排第 21，約 12/20 跑（11-30 從 12/25 往後） |
+| 12/29 | EP90 | AI | Q42 人退出迴圈之後，誰在把關？（延伸〈工具在手，怎麼用才算數？〉，接鏡子篇 EP53） | 🟡 排第 14，約 12/13 跑 |
+| 12/30 | EP91 | AI | Q44 AI 寫程式從聊天走到管一隊 agent | 🟡 排第 15，約 12/14 跑；可配後備 incumbents-are-coming |
 
-- **11-30 改一天一集時怎麼重排**：報告和順序都沒換，12/5 起一天放一篇，同一批報告從排到 12/16 拉長到 12/27。原本同一天的兩篇（例如 Q35＋Q36）改成連續兩天。錢日照舊每五天一次（12/6、12/11、12/16、12/21、12/26），每次一集；上下篇分在連續兩個錢日（Meta 上 12/6、下 12/11；ETF 1 12/16、2 12/21），開頭要用「上一集錢的題目」接回來。調過順序的只有錢：ETF 提前到 12/16、12/21（12/18 的 006208 分割表決夾在中間，兩集都能用），保險課番外 12/26、VT／40 歲 12/31（這兩篇已經做好報告，不怕晚）。
-- **AI 後備**（🟢）：[incumbents-are-coming](https://imitator.ai-apps.work/r/incumbents-are-coming)（11-26 讓位；跟 Q44〈AI 寫程式從聊天走到管一隊 agent〉比較像，Q44 上線後可配對）、[loop-engineering](https://imitator.ai-apps.work/r/loop-engineering)、[actor-to-durable-objects-v2](https://imitator.ai-apps.work/r/actor-to-durable-objects-v2)、[ai-economics](https://imitator.ai-apps.work/r/ai-economics)。
+- **11-30 改一天一集時怎麼重排**：報告和順序都沒換，12/5 起一天放一篇，同一批報告從排到 12/16 拉長到 12/28。原本同一天的兩篇（例如 Q35＋Q36）改成連續兩天。錢日照舊每五天一次（12/6、12/11、12/16、12/21、12/26），每次一集；上下篇分在連續兩個錢日（Meta 上 12/6、下 12/11；ETF 1 12/16、2 12/21），開頭要用「上一集錢的題目」接回來。調過順序的只有錢：ETF 提前到 12/16、12/21（12/18 的 006208 分割表決夾在中間，兩集都能用），保險課番外 12/26、VT／40 歲 12/31（這兩篇已經做好報告，不怕晚）。
+- **11-30 晚上第二次調整**：自動研究把 Q05、R01、R02 往後排到 R13 前面（約 12/18、12/19、12/20 才跑），原本 12/19、12/20 的檔期趕不上，改排到 12/25、12/27、12/28，跑完到上架都留 5 天以上給 Clarence 審和做音檔。空出來的 12/19 放已經上線的 R06（從 12/27 提前），12/20 用後備 loop-engineering。錢日不動。12/29、12/30 排上自動研究的 Q42、Q44（Clarence 11/30）；12/31 是錢日 VT／40 歲。
+- **AI 後備**（🟢）：[incumbents-are-coming](https://imitator.ai-apps.work/r/incumbents-are-coming)（11-26 讓位；跟 Q44〈AI 寫程式從聊天走到管一隊 agent〉比較像，Q44 約 12/14 跑，上線後可配對）、[actor-to-durable-objects-v2](https://imitator.ai-apps.work/r/actor-to-durable-objects-v2)、[ai-economics](https://imitator.ai-apps.work/r/ai-economics)。
 - **新報告**：[who-paid-the-entry-fee](https://imitator.ai-apps.work/r/who-paid-the-entry-fee)（11-26 v0.3）知行筆記第四篇，把《無路之路》的式子當程式碼除錯，換成台灣參數；算「比較難的題目」，不算錢日；排 12/3，配 eric-elliott-report。作者註明沒讀完全書，英文人名多（Millerd、Ibarra），Breeze 要注意。
 - **新報告**：[winners-on-the-list](https://imitator.ai-apps.work/r/winners-on-the-list)（11-22 v0.2，錢）分散筆記番外，接 EP34、EP35：當年的存股名單補登到今天，對 0050。
 - **12/31 之後的錢**（參考）：VT／40 歲（12/31，推薦 #16）→ ETF 3 Q30＋winners-on-the-list → 少子化 1＋2（Q25 [population-timetable](https://imitator.ai-apps.work/r/population-timetable)、Q26）→ 少子化 3 Q27；少子化 AI 番外 Q28 排在少子化錢日之後的第一個 AI 日。推薦 #17〈熄燈的窗〉由 Q27 重做取代。錢日 1/5、1/10……
 
 **來源還夠多久**（一天一集之後，消耗減半）：
 - 錢：五天一集，一週約 1.4 集。這張表排到 12/26，12/31 是 VT；之後 ETF 3、winners-on-the-list、少子化 1–3 可以排五個錢日，大約撐到 1 月底。
-- AI：五天四集，一週約 5.6 集，是之前的一半。這張表排到 12/27，後面還有後備 4 篇和可做的能用約 16 篇，大約撐到 1 月中，比原本估的 12/10 寬很多。12/4 檢查點改看「自動研究的上線速度跟不跟得上一天一集」。
+- AI：五天四集，一週約 5.6 集，是之前的一半。這張表排到 12/30，後面自動研究排隊中的 AI 題（Q72、Q64、Q71、Q47、Q50、Q53 等，12/2–12/17 陸續跑）可以接著排，後面還有後備 3 篇和可做的能用約 16 篇，大約撐到 1 月中，比原本估的 12/10 寬很多。12/4 檢查點改看「自動研究的上線速度跟不跟得上一天一集」。
 
 ## 製作時間怎麼估
 
