@@ -1,0 +1,142 @@
+{
+ "segment": "s06_taiwan",
+ "position": "第 7 段，共 11 段",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "我看到這",
+  "很扯",
+  "傻眼"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "f7b85d6c40fc4fa43c3f9624a519eb38220862486b3879751bf4caf9a213e576",
+ "previous_context": "所以二十多年前投的錢，現在還在等解套。保戶是全拿了，但這筆帳全記在政府名下嘛。",
+ "original": {
+  "text": "再來是台灣，這一格大家最在意。台灣負責的是保險安定基金，錢由各家保險公司按保費提撥。安定基金有一張墊付的限額表：身故和滿期的保險金墊九成，每人上限三百萬。年金墊九成，每年上限二十萬。解約金只墊兩成，上限一百萬。這張表到現在，沒有真的用在壽險保戶身上。二零零九年以來處理的四家壽險，國華、國寶、幸福、朝陽，都是找另一家公司把保單整包接走，保戶的權益照舊。安定基金付錢給接手的公司，補它吞下去的洞。國華那一案，安定基金付了八百八十多億。",
+  "lint": {
+   "chars": 216,
+   "precise_numbers": [
+    "三百萬",
+    "二十萬",
+    "一百萬",
+    "八百八十"
+   ],
+   "enumerations": [],
+   "sentences": 9,
+   "avg_sentence_len": 23.0,
+   "max_sentence_len": 50,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "看完了國外，那台灣呢？大家最關心的應該就是台灣啦。我們這邊負責的是保險安定基金。它其實有一張照比例打折的賠償表。如果公司倒了，保險金只賠九成。解約更慘，只能拿回兩成。那你覺得這張表真的有用過嗎？其實完全沒有喔。<short pause> 二零零九年以來出事的四家壽險，都是找別的保險公司整包接走。保戶的權益完全照舊，一毛都沒少。接手的公司難道是做慈善嗎？<laugh> 當然不是啊。是安定基金在背後貼錢補大洞。光是國華人壽那一筆，就貼了八百八十多億。我光是看到那個數字就倒抽一口氣。",
+   "lint": {
+    "chars": 219,
+    "precise_numbers": [
+     "八百八十"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 13.6,
+    "max_sentence_len": 28,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那鏡頭轉回台灣呢？台灣管這件事的叫做保險安定基金。其實他們有一張理賠上限的表，像身故保險金最多只賠九成。<short pause>但你知道最神奇的是什麼嗎？這張表到現在一次都沒用過啦。過去十幾年出事的四家壽險公司，都是找別家業者把保單整包接走，所有保戶的權益完全照舊喔。你可能會想，接手的人是做慈善嗎？當然不是啊。<laugh>是安定基金自己掏錢幫忙補破洞。光是處理國華人壽那一次，基金就貼了八百八十多億元。就算沒照表打折，代價也很大耶。",
+   "lint": {
+    "chars": 199,
+    "precise_numbers": [
+     "八百八十"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 17.1,
+    "max_sentence_len": 42,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "聊完國外，大家最在意的應該還是台灣吧。\n我們這邊負責善後的是保險安定基金。\n錢都是各家保險公司平常繳的。\n其實他們有一張墊付限額表。\n像身故保險金最多墊九成，上限三百萬元。\n解約金更少，只墊兩成啦。\n但你知道這張表真的用過幾次嗎？\n答案是零次。<short pause>\n到現在完全沒在壽險保戶身上用過喔。\n對，出事的四家壽險，全找別家整包接走。\n保戶的權益完全照舊。\n然後安定基金再出錢，補接手公司的洞嘛。\n光是國華那一案，就倒貼了八百多億。\n我查到數字的時候整個起雞皮疙瘩。<laugh>",
+   "lint": {
+    "chars": 213,
+    "precise_numbers": [
+     "三百萬",
+     "八百"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 14.2,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "它其實有一張照比例打折的賠償表。如果公司倒了，保險金只賠九成。解約更慘，只能拿回兩成。那你覺得這張表真的有用過嗎？其實完全沒有喔。",
+   "to": "錢由各家保險公司按保費提撥。它有一張墊付的限額表：身故和滿期的保險金墊九成，每人上限三百萬。年金墊九成，每年上限二十萬。解約金只墊兩成，上限一百萬。這張表真的有用過嗎？其實沒有用在壽險保戶身上。",
+   "reason": "照素材，墊付不是賠償"
+  },
+  {
+   "from": "保戶的權益完全照舊，一毛都沒少。接手的公司難道是做慈善嗎？<laugh> 當然不是啊。是安定基金在背後貼錢補大洞。",
+   "to": "保戶的權益照舊。接手的公司不是做慈善，是安定基金付錢，補它吞下去的洞。",
+   "reason": "拿掉笑聲"
+  },
+  {
+   "from": "光是國華人壽那一筆，就貼了八百八十多億。我光是看到那個數字就倒抽一口氣。",
+   "to": "光是國華人壽那一案，安定基金就付了八百八十多億。",
+   "reason": "拿掉個人反應；照素材"
+  }
+ ]
+}

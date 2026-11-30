@@ -1,0 +1,150 @@
+{
+ "segment": "s01_road",
+ "position": "第 2 段，共 11 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "f401ad3acc53364b2cbe36ceb7a34cc792e678c0658b91409a1919ba265863e0",
+ "previous_context": "如果要擔心，又該看哪幾個數字？這集最後回答你。",
+ "original": {
+  "text": "先說好，這集講到股市和保險公司的地方，都不是投資建議。再講清楚一件事：這是中國的事。出錢的是中國財政部，拿錢的是中國的國營銀行和保險公司，跟台灣的財政部、台灣的保險公司無關，金額都是人民幣。講到日本的地方，用的是日圓。這份報告叫保險課，是寫給沒讀過財報的人的白話稿，資料到十一月二十一號。今晚講三件事：第一，保險公司真正怕的是什麼；第二，日本當年到底誰倒了、誰買單；第三，中國現在的壓力在哪裡。",
+  "lint": {
+   "chars": 197,
+   "precise_numbers": [
+    "十一",
+    "二十一"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 31.8,
+   "max_sentence_len": 52,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "在開始之前，我們要先講清楚一件事。\n今天聊的其實是中國的事，跟台灣無關喔。\n出錢的是中國財政部。\n拿錢的是他們的國營銀行跟保險公司。\n所以等一下講到的金額，都是人民幣。\n有人把補錢講成爆炸，這差超多耶。<short pause>\n補錢只是墊子變薄了先加厚。\n爆炸是已經付不出答應過的錢。\n那日本前車之鑑到底該看什麼？\n其實真正該看的是利率跟拖延啦。\n這份報告是寫給沒讀過財報的人看的。\n今晚我們就來看看，他們真正的壓力在哪。",
+   "lint": {
+    "chars": 188,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 14.7,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "不過在開始前，有一件事要先講清楚。今天講的內容，都不是投資建議喔。而且這整件事，主角其實是中國。<short pause>出錢的是中國財政部。拿錢的是中國的國營銀行跟保險公司。所以跟台灣的保險公司，完全沒有關係啦。金額沒特別講的話都是人民幣。講到日本的部分就是日圓。那你猜我們今晚要聊什麼？重點其實有三個。<short pause>第一，保險公司真正怕的是什麼。第二，日本當年是誰倒閉、誰買單。然後再看中國現在的壓力在哪裡。這份報告寫得超白話。我看了覺得很棒，沒看過財報也聽得懂喔。",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 13.3,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "開始前要先打個預防針，這裡講的內容都不是投資建議啦。<short pause>然後有一點要先講清楚喔，這集聊的全都是中國的事。出錢的是中國財政部，拿錢的是他們的國營銀行跟保險公司，這跟台灣的保險完全沒關係。金額沒特別講都是人民幣，講到日本的地方就是日圓。這份報告是寫給沒看過財報的人看的，資料整理到十一月二十一號。<short pause>你可能會好奇，那我們今晚到底要聽什麼？其實重點就三個。第一，保險公司真正怕的是什麼；第二，日本當年到底誰倒了、誰買單；最後是中國現在的壓力在哪裡。",
+   "lint": {
+    "chars": 217,
+    "precise_numbers": [
+     "十一",
+     "二十一"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 26.1,
+    "max_sentence_len": 45,
+    "sentences_over_20": 6,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "今天講的內容，都不是投資建議喔。",
+   "to": "這集講到股市和保險公司的地方，都不是投資建議喔。",
+   "reason": "照 hooks 的但書寫法"
+  },
+  {
+   "from": "所以跟台灣的保險公司，完全沒有關係啦。",
+   "to": "跟台灣的財政部、台灣的保險公司無關。",
+   "reason": "照素材"
+  },
+  {
+   "from": "那你猜我們今晚要聊什麼？重點其實有三個。",
+   "to": "這份報告叫保險課，是寫給沒讀過財報的人的白話稿。今晚講三件事。",
+   "reason": "你猜額度；把報告介紹移到路線圖前"
+  },
+  {
+   "from": "然後再看中國現在的壓力在哪裡。這份報告寫得超白話。我看了覺得很棒，沒看過財報也聽得懂喔。",
+   "to": "第三，中國現在的壓力在哪裡。",
+   "reason": "拿掉個人反應；照素材"
+  },
+  {
+   "from": "這份報告叫保險課，是寫給沒讀過財報的人的白話稿。",
+   "to": "這份報告叫保險課，用很白的話，寫給沒讀過財報的人看的。",
+   "reason": "Clarence 試聽：「白話稿」發音怪，換說法"
+  }
+ ]
+}

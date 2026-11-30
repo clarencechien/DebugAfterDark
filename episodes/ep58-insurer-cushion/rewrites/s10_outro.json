@@ -1,0 +1,149 @@
+{
+ "segment": "s10_outro",
+ "position": "第 11 段，共 11 段（最後一段）",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "更扯的是",
+  "我看到這"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "035dc3ffb5787f8036a769b76aef976b7f3d4157545340e6cbc1b58758d4081d",
+ "previous_context": "看到這種拖延戰術，真的會覺得很可怕。日本給的提醒是，低利率配上拖延，會悄悄把十年全部吃掉。",
+ "original": {
+  "text": "今晚的 breakpoint。第一，補錢是加墊子，不是按了引爆器；保險公司怕的，是多年前答應的利息現在給不起。第二，日本當年政府真金白銀救的是銀行，倒掉的八家中型壽險，是同業和保戶買單；國營的簡保撐過一次股市，價格沒有因此回來。第三，要擔心就盯慢的數字：國債殖利率、保單利率的參考值，和本錢被吃的速度。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 187,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 25.7,
+   "max_sentence_len": 58,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [
+    "因此"
+   ],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。\n\n聽完是不是覺得跟想的不太一樣？其實真的不用自己嚇自己啦。\n\n第一，補錢是加墊子，不是按了引爆器。\n第二，日本當年救銀行，倒的是中型壽險。\n第三，叫保險資金護盤，價格不會因此回來。\n\n所以你不用看到注資就慌成一團齁。<short pause>真正要盯著的，是低利率吃掉本錢的速度。\n\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 173,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 14.7,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [
+     "因此"
+    ],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n聽完這些，我們能學到什麼？\n其實答案非常清楚。\n第一，補錢只是加厚墊子，不是按了引爆器喔。\n第二，日本當年救的是銀行，壽險是保戶買單。\n第三，叫保險去撐股市，價格不會真的回來啦。\n你覺得這離我們很遠嗎？<short pause>\n其實低利率的代價，大家都在默默承受。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 167,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 14.2,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n聊到這裡，你覺得這是連環爆的預告片嗎？\n其實完全不是醬耶。\n所以，我們帶走三個重點就好。\n第一，補錢是加墊子，保險只怕利息給不起。\n第二，日本倒了八家壽險，拿錢撐股市沒用。\n第三，別把虧損藏起來，認得越晚洞越大。\n看到日本拖了十年，我真的覺得很警惕。\n對，慢的數字才最可怕啦。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 184,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 14.3,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "第二，日本當年救的是銀行，壽險是保戶買單。",
+   "to": "第二，日本政府當年真金白銀救的是銀行，倒掉的八家中型壽險，是同業和保戶買單。",
+   "reason": "照素材"
+  },
+  {
+   "from": "第三，叫保險去撐股市，價格不會真的回來啦。你覺得這離我們很遠嗎？<short pause>其實低利率的代價，大家都在默默承受。",
+   "to": "第三，要擔心就盯慢的數字：國債殖利率，和本錢被吃掉的速度。",
+   "reason": "breakpoint 只講前面講過的；收回開頭的問題"
+  },
+  {
+   "from": "聽完這些，我們能學到什麼？其實答案非常清楚。",
+   "to": "",
+   "reason": "贅句"
+  }
+ ]
+}

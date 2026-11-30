@@ -1,0 +1,137 @@
+{
+ "segment": "s02_pawn",
+ "position": "第 3 段，共 11 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "b6db8d13fc8d908d75cc8501e19f313e48d38e9ec02a29f1450facd9f419f17c",
+ "previous_context": "這份報告寫得超白話。我看了覺得很棒，沒看過財報也聽得懂喔。",
+ "original": {
+  "text": "保險的本質是分攤：很多人各出一點錢，誰出事就從裡面賠。這只對各人各的風險有用，像生病和意外。壽險公司另外賣一種東西：保證的利息。你交保費，它答應你二三十年後還你一筆帶利息的錢。銀行怕的是擠兌，大家同時來領錢。保險公司怕的是，多年前答應你的利息，現在市場給不起。報告舉例：一九八八年有人跟你約好，三十年後照百分之六付利息給你。後來利率掉到百分之一，他還是得照六付。缺口先用他的本錢墊，墊光了，公司就撐不住。這叫利差損：答應的利息，高於現在賺得到的。",
+  "lint": {
+   "chars": 223,
+   "precise_numbers": [
+    "二三十",
+    "三十",
+    "百分之六",
+    "百分之一"
+   ],
+   "enumerations": [],
+   "sentences": 10,
+   "avg_sentence_len": 21.3,
+   "max_sentence_len": 31,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "它先從保險的本質聊起。<short pause>\n保險其實就是大家出錢分攤風險。\n有人生病或出意外，就拿這筆錢來賠。\n這招對個人的意外很有用。\n但壽險公司還賣了另一種東西。\n那就是保證利息。\n你猜保險公司最怕什麼？\n銀行是怕大家排隊擠兌領錢嘛。\n保險公司最怕的完全不一樣。\n以前答應給你的利息，現在根本賺不出來。\n這份報告舉了一個例子。\n三十年前有人跟你約好。\n每年保證給你百分之六的利息。\n後來市場利率跌到谷底。\n但他還是得照約定，硬擠出那麼多錢給你耶。\n那不夠的錢要從哪裡來？\n只能先拿自己的老本去墊。\n等老本墊光了，整間公司就撐不住。\n我看到這邊真的覺得超毛的。<sigh>\n這個狀況在財經上有個名詞，叫做利差損。\n講白了就一句話。\n答應給你的利息，高於現在賺得到的啦。",
+   "lint": {
+    "chars": 298,
+    "precise_numbers": [
+     "三十",
+     "百分之六"
+    ],
+    "enumerations": [],
+    "sentences": 22,
+    "avg_sentence_len": 12.5,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實保險的本質很簡單，就是大家湊錢分攤風險。像生病或意外，誰碰到了就從裡面賠錢。但壽險公司還賣了另一種東西，叫做保證利息。\n\n你知道保險公司最怕什麼嗎？<short pause>銀行最怕大家排隊領錢擠兌，保險公司怕的是市場給不起利息。\n\n報告裡舉了一個比喻，我看到這邊很有共鳴。三十幾年前，有人跟你約好每年給百分之六的利息。結果後來市場利率跌到谷底，他還是得照樣付給你耶。那中間的缺口要找誰補？只能先拿公司的老本去墊，老本墊光了就撐不住啦。\n\n這其實就叫利差損。講白話一點，就是答應給別人的利息，比自己現在賺到的還要多。",
+   "lint": {
+    "chars": 241,
+    "precise_numbers": [
+     "三十",
+     "百分之六"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 19.1,
+    "max_sentence_len": 28,
+    "sentences_over_20": 6,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實保險的本質很簡單。\n就是大家湊錢分攤風險。\n像生病或意外，人越多越好算。\n可是壽險公司還賣另一種東西，\n也就是保證的利息。\n利率掉下來是大家一起遇到，\n這件事人再多也攤不掉。\n銀行最怕大家擠兌，那保險公司怕什麼？\n他們怕以前答應給你的利息，\n現在市場根本給不起。<sigh>\n這份報告舉的例子，我看到直接秒懂。\n假設早年有人跟你約好，\n每年保證給你百分之六的利息。\n後來市場利率暴跌，他還是得照合約付。\n缺口誰來補？\n只能先拿自己的老本去墊。\n墊光了，這間公司就撐不住啦。\n日本當年一批壽險公司就是走上這條路，\n專業名詞叫利差損。\n講白了，就是答應給的比賺到的還多嘛。",
+   "lint": {
+    "chars": 261,
+    "precise_numbers": [
+     "百分之六"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 16.4,
+    "max_sentence_len": 26,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "這份報告舉的例子，我看到直接秒懂。假設早年有人跟你約好，每年保證給你百分之六的利息。",
+   "to": "報告舉了一個例子。假設一九八八年有人跟你約好，三十年後保證照百分之六付你利息。",
+   "reason": "拿掉個人反應；照素材"
+  },
+  {
+   "from": "後來市場利率暴跌，他還是得照合約付。",
+   "to": "後來市場利率掉到百分之一，他還是得照六付。",
+   "reason": "照素材"
+  },
+  {
+   "from": "報告舉了一個例子。",
+   "to": "這份報告舉了一個例子。",
+   "reason": "bare_report：句首「報告說」會聽成「包括說」"
+  }
+ ]
+}

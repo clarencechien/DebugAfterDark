@@ -1,0 +1,134 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 11 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "46b314abccc4284ac8173592245bc670ac34ca68e63abe539ee55418b059aa86",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "你手上可能有一張保單，繳了好幾年。如果保險公司倒了，那張保單誰來賠？日本金融廳做過一份試算：一九八八年在日本買的終身險，保額一百萬日圓，公司倒了以後，可能只剩四十二萬。可是同樣是保險公司倒了，在韓國、在台灣，保戶的保單照樣有效，權益照舊。差在哪？這份報告說，洞不會自己消失，差別只在帳單寄給誰。這集排出四個國家的四張帳單，最後回答：在台灣，如果真的倒了，你最該注意的是哪一格。",
+  "lint": {
+   "chars": 188,
+   "precise_numbers": [
+    "一百萬",
+    "四十二萬"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 25.9,
+   "max_sentence_len": 49,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "你手上的保險繳了這麼多年。\n如果保險公司突然倒閉，你覺得會怎樣？\n你可能以為大家都一樣慘，其實完全不是耶。<short pause>\n在日本，保險公司倒了保額會被大砍。\n有人原本保額是一百萬日圓，\n後來竟然被砍到只剩不到一半。\n我看到這個試算真的覺得超驚悚。\n可是很神奇的是，台灣保戶竟然權益照舊。\n為什麼差這麼多？\n其實虧掉的洞不會自己消失啦。\n重點只在於這筆帳單，最後到底寄給誰。\n所以這集我們把四個國家的帳單排開，\n看看如果台灣真的出事，你最該注意哪一格。",
+   "lint": {
+    "chars": 206,
+    "precise_numbers": [
+     "一百萬"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 36,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你有沒有想過一件事？\n要是你的保險公司倒了，保單到底找誰賠？\n你可能覺得政府一定會幫忙墊吧？\n其實還真的不一定喔。\n日本官方做過一份試算。\n如果公司倒閉，以前買的終身險，\n最後居然被砍到只剩四十二萬。<short pause>\n我看到這個數字真的嚇一跳。\n可是很扯的是，\n台灣過去倒掉的壽險公司，\n保戶手上的保單，權益全部都照舊。\n差別到底在哪？\n這份報告說，大洞不會自己消失啦。\n差別只在帳單最後寄給誰。\n這集我們把四個國家的帳單排在一起，\n看看在台灣如果真的遇到了，\n你最該注意的到底是哪一格。",
+   "lint": {
+    "chars": 220,
+    "precise_numbers": [
+     "四十二萬"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 42,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你手上的保單繳了好幾年。\n如果保險公司倒了，你猜誰來賠？\n其實日本官方做過試算喔。<short pause>\n原本一百萬的保額，最後只剩四十二萬。\n我看到這邊整個起雞皮疙瘩耶。<sigh>\n但在台灣跟韓國，保戶權益竟然照舊。\n這到底差在哪？\n報告裡說，賠錢的洞不會自己消失啦。\n重點只在，那張帳單最後是寄給誰。\n這集我們把四個國家的帳單排出來看。\n最後看看在台灣，你最該注意哪一格。",
+   "lint": {
+    "chars": 162,
+    "precise_numbers": [
+     "一百萬",
+     "四十二萬"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 13.7,
+    "max_sentence_len": 17,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "你可能以為大家都一樣慘，其實完全不是耶。",
+   "to": "你可能以為大家都一樣慘，其實不一定。",
+   "reason": "語氣"
+  },
+  {
+   "from": "有人原本保額是一百萬日圓，後來竟然被砍到只剩不到一半。我看到這個試算真的覺得超驚悚。可是很神奇的是，台灣保戶竟然權益照舊。",
+   "to": "日本金融廳做過試算，一九八八年買的終身險，保額一百萬日圓，公司倒了以後，可能只剩四十二萬。可是同樣是保險公司倒了，在韓國、在台灣，保戶的權益照舊。",
+   "reason": "拿掉個人反應；照素材；試算是金融廳的"
+  },
+  {
+   "from": "所以這集我們把四個國家的帳單排開，看看如果台灣真的出事，你最該注意哪一格。",
+   "to": "這集把四個國家的帳單排開，最後回答：如果台灣真的出事，你最該注意的是哪一格。",
+   "reason": "開迴圈"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "segment": "s06_japan_bill",
+ "position": "第 7 段，共 11 段",
+ "avoid": [
+  "重點來了",
+  "更扯的是",
+  "我看到這"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "98be6746b91924af5f6398713310d555f8ca9c1288e388151e6035ebf0bd6951",
+ "previous_context": "更扯的是，股市高點整整等了三十幾年才回去。光是想像那個慢燒十年的過程，就很可怕耶。",
+ "original": {
+  "text": "日本壽險怎麼倒的？泡沫年代搶客戶，保單的保證利率寫到百分之五點五到六點二五。之後利率一路往下，新保單跟著降，舊保單不能改。一九九七到二零零一年，七家中型壽險相繼倒下，二零零八年再加一家，總共八家。最大的日本生命、第一生命都沒倒。八家的洞加起來約兩兆七千億日圓。同業繳錢成立的保護機構出了大約三成，其餘主要靠改寫保單：原本答應百分之五以上的利息，改成一到二點七五，多數把準備金削到九成上下。保單還在，條件變了。日本政府留了一條後門，就公開資料看，備而未用。",
+  "lint": {
+   "chars": 227,
+   "precise_numbers": [
+    "百分之五點五",
+    "六點二五",
+    "七千",
+    "百分之五",
+    "二點七五"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 9,
+   "avg_sentence_len": 24.2,
+   "max_sentence_len": 63,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那保險公司到底是怎麼被燒死的？其實在泡沫年代，大家都在瘋狂搶客戶。當時很多保單給到超過百分之五的利息。結果後來市場利率一路往下掉。新保單利息跟著降，舊保單卻完全不能改。<sigh> 這個洞就越滾越大了。後來八家中型壽險相繼倒下。你猜欠下的爛帳總共有多少？加起來大約兩兆七千億日圓。這些錢最後到底是誰買單？同業成立的保護基金，大概墊了三成。剩下的缺口呢？<short pause> 居然是保戶自己吞。合約直接被改寫，利息大砍，本金也打折啦。保單雖然還在，但條件整個變了嘛。其實看公開資料，日本政府完全沒出到錢喔。",
+   "lint": {
+    "chars": 234,
+    "precise_numbers": [
+     "百分之五",
+     "七千"
+    ],
+    "enumerations": [],
+    "sentences": 16,
+    "avg_sentence_len": 13.6,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "股市跌成這樣，那保險公司呢？\n其實日本壽險當時就是這樣被拖垮的。<short pause>\n泡沫年代大家瘋狂搶客，\n保證利率居然給到百分之五點五。\n結果後來市場利率暴跌，舊保單又不能改。\n你猜後來發生什麼事？\n前後有八家中型壽險直接倒閉。\n留下來幾兆日圓的大洞，誰來補？\n同業機構幫忙出了大概三成。\n剩下的，居然是回頭找保戶改合約耶。\n原本答應的高利息直接被大砍。\n保單雖然還在，但條件全縮水了。<sigh>\n光是用想的都覺得那些保戶超無辜吧。\n其實政府根本沒掏錢，全留給民間自己吞啦。",
+   "lint": {
+    "chars": 211,
+    "precise_numbers": [
+     "百分之五點五"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 15.2,
+    "max_sentence_len": 25,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那保險公司到底是怎麼被拖垮的？<short pause> 其實就是泡沫時期為了搶客人，公司答應給保戶超高的保證利息。結果市場利率一路暴跌。你猜舊合約能改嗎？根本改不了，只能硬著頭皮一直賠。<sigh> 後來陸續有八家中型壽險倒閉，最大的那幾家倒是沒事。這八家留下來的資金缺口，高達兩兆七千億日圓。這麼大一個洞要怎麼補？政府其實沒拿錢出來救喔。除了同業湊錢幫忙墊一部分，剩下的就是直接改寫合約。原本答應的高利息直接被大砍，連準備金都跟著打折。保單雖然還在，但是條件全都縮水了，光用想的就覺得保戶超無奈耶。",
+   "lint": {
+    "chars": 230,
+    "precise_numbers": [
+     "七千"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 30,
+    "sentences_over_20": 6,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "股市跌成這樣，那保險公司呢？其實日本壽險當時就是這樣被拖垮的。",
+   "to": "那日本壽險是怎麼倒的？",
+   "reason": "照素材"
+  },
+  {
+   "from": "保證利率居然給到百分之五點五。",
+   "to": "保證利率寫到百分之五點五以上。",
+   "reason": "照素材"
+  },
+  {
+   "from": "你猜後來發生什麼事？前後有八家中型壽險直接倒閉。",
+   "to": "一九九七到二零零八年，前後有八家中型壽險倒下，最大的日本生命、第一生命都沒倒。",
+   "reason": "你猜額度；補素材"
+  },
+  {
+   "from": "留下來幾兆日圓的大洞，誰來補？",
+   "to": "八家的洞加起來約兩兆七千億日圓，誰來補？",
+   "reason": "照素材"
+  },
+  {
+   "from": "剩下的，居然是回頭找保戶改合約耶。原本答應的高利息直接被大砍。",
+   "to": "剩下的，主要靠改寫保單。原本答應百分之五以上的利息，改成一到二點七五。",
+   "reason": "照素材"
+  },
+  {
+   "from": "<sigh>光是用想的都覺得那些保戶超無辜吧。其實政府根本沒掏錢，全留給民間自己吞啦。",
+   "to": "<sigh>日本政府留了一條後門，就公開資料看，備而未用。",
+   "reason": "拿掉個人反應；照素材；照素材"
+  },
+  {
+   "from": "但條件全縮水了",
+   "to": "但條件都縮水了",
+   "reason": "兩套辨識都把「全」聽成「卻」"
+  }
+ ]
+}

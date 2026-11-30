@@ -1,0 +1,140 @@
+{
+ "segment": "s03_japan",
+ "position": "第 4 段，共 11 段",
+ "avoid": [
+  "我看到這",
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "d76ed1882e5b087fccfd8c41d7e802a49043e5891cb1e0e4cc2649710dd39915",
+ "previous_context": "再來是接手的公司，拿寬鬆規定來換。最後沒招了，就是掏納稅人的錢啦。",
+ "original": {
+  "text": "先看日本。一九九七到二零零八年，日本有八家壽險倒下，洞加起來約兩兆七千億日圓。同業繳的保護基金和後來的保護機構，一共出了大約三成，這個比例是報告作者自己照官方總表加的。千代田、協榮、東京這三家，同業沒有出錢。剩下的洞怎麼補？先用公司剩下的本錢，再削保戶的準備金、調低保單利率，再加上接手公司付的錢。這一筆不小：美國 AIG 接千代田，付了大約三千兩百億日圓，超過那個洞的一半。外資花錢買的，是現成的保戶和通路，前提是保單上的利率已經先改低了。",
+  "lint": {
+   "chars": 219,
+   "precise_numbers": [
+    "七千",
+    "千",
+    "千",
+    "三千兩百"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 26.4,
+   "max_sentence_len": 44,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "我們來看日本怎麼處理。\n那幾年日本有八家壽險公司倒閉。\n黑洞加起來超過兩兆日圓耶。\n你猜同業幫忙出了多少？\n其實只有三成左右喔。\n最誇張的是，有三家同業根本沒出錢。\n重點來了，那剩下的爛攤子找誰收？\n<sigh> 答案居然是先找保戶開刀啦。\n法院直接調低保單利率來省錢。\n然後呢，再找外資公司來接手。\n像千代田這家，AIG 掏了三千多億日圓，\n直接扛下一半以上的缺口。\n外資願意買，是看上現成的通路。\n但前提是，保單利率已經先被砍過一輪了。",
+   "lint": {
+    "chars": 199,
+    "precise_numbers": [
+     "千",
+     "三千"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 14.3,
+    "max_sentence_len": 30,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先來看日本的例子喔。日本那時候有八家壽險公司倒閉，留下來的財務大洞，加起來超過兩兆日圓。這筆爛帳到底是誰來收尾？<short pause>其實同業的保護機構只補了大約三成。重點來了，剩下的錢誰出？答案居然是保戶跟接手的外資耶。處理順序很有意思，先扣公司剩下的老本，然後調低保單利率，讓保戶少領一點。最後再找外資買單。像美國 AIG 接手千代田的時候，一口氣付了約三千兩百億日圓，直接填掉一半以上的洞。外資願意掏錢買現成的通路，但前提是，保單利息早就先被砍慘了啦。",
+   "lint": {
+    "chars": 218,
+    "precise_numbers": [
+     "千",
+     "三千兩百"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 20.8,
+    "max_sentence_len": 39,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實先看日本的例子就很清楚。<short pause>日本以前有八家壽險公司倒閉。虧損的洞加起來，有兩兆七千億日圓這麼多。結果同業的保護機構，只幫忙補了大約三成。那剩下的洞要找誰補？重點來了。他們是先削掉保戶的準備金，然後把保單上的利率直接調低喔。我讀到這個處理順序真的倒抽一口氣。<sigh>接著才輪到接手的公司出錢。像是美國的大保險公司跑來接手，出資都超過那個洞的一半耶。你猜外資為什麼願意買？其實他們買的是現成的保戶跟通路啦。但是前提很現實。保單利率必須先改低，他們才肯接。",
+   "lint": {
+    "chars": 221,
+    "precise_numbers": [
+     "七千"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "其實先看日本的例子就很清楚。<short pause>日本以前有八家壽險公司倒閉。",
+   "to": "先看日本。<short pause>一九九七到二零零八年，日本有八家壽險公司倒下。",
+   "reason": "補年份"
+  },
+  {
+   "from": "結果同業的保護機構，只幫忙補了大約三成。",
+   "to": "同業繳錢的保護機構，一共出了大約三成，這個比例是報告作者照官方總表自己算的。",
+   "reason": "歸屬"
+  },
+  {
+   "from": "那剩下的洞要找誰補？重點來了。他們是先削掉保戶的準備金，然後把保單上的利率直接調低喔。我讀到這個處理順序真的倒抽一口氣。<sigh>接著才輪到接手的公司出錢。像是美國的大保險公司跑來接手，出資都超過那個洞的一半耶。你猜外資為什麼願意買？",
+   "to": "那剩下的洞要找誰補？先用公司剩下的本錢，再削保戶的準備金、調低保單利率，再加上接手公司付的錢。<sigh>這一筆不小，像美國 AIG 接千代田，付了大約三千兩百億日圓，超過那個洞的一半。外資為什麼願意買？",
+   "reason": "拿掉個人反應；照素材；avoid 詞；你猜額度"
+  }
+ ]
+}

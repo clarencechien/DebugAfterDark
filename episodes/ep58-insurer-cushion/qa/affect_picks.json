@@ -1,0 +1,31 @@
+{
+ "agree": 1,
+ "segments_n": 4,
+ "select_takes_agree": 1,
+ "segments": {
+  "s03_news": {
+   "gemini": "s03_news.take2.wav",
+   "clarence": "s03_news.take1.wav",
+   "agree": 0,
+   "select_takes": "s03_news.take0.wav"
+  },
+  "s04_cushion": {
+   "gemini": "s04_cushion.take0.wav",
+   "clarence": "s04_cushion.take0.wav",
+   "agree": 1,
+   "select_takes": "s04_cushion.take0.wav"
+  },
+  "s06_japan_bill": {
+   "gemini": "s06_japan_bill.take1.wav",
+   "clarence": "s06_japan_bill.take2.wav",
+   "agree": 0,
+   "select_takes": "s06_japan_bill.take1.wav"
+  },
+  "s08_china_rate": {
+   "gemini": null,
+   "clarence": "s08_china_rate.take1.wav",
+   "agree": 0,
+   "select_takes": "s08_china_rate.take0.wav"
+  }
+ }
+}
