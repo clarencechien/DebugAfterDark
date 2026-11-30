@@ -194,12 +194,22 @@ def video_line(root, year):
         return None
     arms = exp.get("arms") or {}
     money, other = arms.get("money", []), arms.get("other", [])
+    # 後來加進來的集數（例如 11/30 接上的保留集）在 held.dates 寫死日期，不參加輪流
+    fixed = {int(n): d for d, n in ((exp.get("held") or {}).get("dates") or {}).items()}
+    money = [x for x in money if x[0] not in fixed]
+    other = [x for x in other if x[0] not in fixed]
     order = []
     for i in range(max(len(money), len(other))):
         order += [(*money[i], "錢")] if i < len(money) else []
         order += [(*other[i], "其他")] if i < len(other) else []
     m = re.search(r"(\d{1,2})/(\d{1,2})\s*起每天\s*(\d{1,2}:\d\d)", exp.get("schedule") or "")
     start = dt.date(year, int(m.group(1)), int(m.group(2))) if m else None
+    arm_of = {x[0]: (x[1], k) for k, xs in (("錢", arms.get("money", [])), ("其他", arms.get("other", []))) for x in xs}
+    dates = [(start + dt.timedelta(days=i)).isoformat() if start else None for i in range(len(order))]
+    for n, d in sorted(fixed.items(), key=lambda x: x[1]):
+        if n in arm_of:
+            order.append((n, *arm_of[n]))
+            dates.append(d)
     vids = exp.get("videos") or {}
     rows = []
     for i, (n, arm, kind) in enumerate(order):
@@ -210,7 +220,7 @@ def video_line(root, year):
         except (OSError, ValueError):
             title = None
         rows.append({"ep": f"EP{n:02d}", "n": n, "opening": arm, "kind": kind, "slug": d.name if d else None, "title": title,
-                     "date": (start + dt.timedelta(days=i)).isoformat() if start else None,
+                     "date": dates[i],
                      "visuals": bool(v and (v / "visuals.json").exists()), "rendered": bool(v and (v / "render_log.json").exists()),
                      "short": bool(d and (d / "short.json").exists()), "videoId": vids.get(str(n)) or vids.get(f"EP{n:02d}")})
     return {"name": exp.get("name"), "status": exp.get("status"), "time": m.group(3) if m else None, "next_review": exp.get("next_review"),
