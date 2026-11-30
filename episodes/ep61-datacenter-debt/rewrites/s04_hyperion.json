@@ -1,0 +1,147 @@
+{
+ "segment": "s04_hyperion",
+ "position": "第 5 段，共 12 段",
+ "avoid": [
+  "你猜",
+  "我看到這",
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0f0f3effa8d23a449a0e40fc02ed5594069a7c37141975e2ee8b4ffc9e16460b",
+ "previous_context": " 我算到這邊心裡真的抖了一下。雖然這不能直接當成欠債，但你看這規模有多驚人。",
+ "original": {
+  "text": "巨頭為什麼要把機房放在別人帳上？Meta 在路易斯安那州的機房，跟一家私募信貸業者的基金合資成立公司，Meta 只持股兩成，這家公司借了兩百七十三億美元，Meta 再跟它簽租約。這筆債比美國公債多付二點二五個百分點，Meta 自己的債只多付不到一個百分點。報告算了一下，為了不讓這筆債出現在自己帳上，Meta 一年多付大約三點五億美元利息。換到三樣東西：帳上不多一筆債、保住信用評等的空間、不必自己持有可能很快過時的晶片。季報也寫明，那筆保證不太可能需要支付。",
+  "lint": {
+   "chars": 225,
+   "precise_numbers": [
+    "兩百七十三",
+    "二點二五",
+    "百",
+    "百",
+    "三點五"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 36.5,
+   "max_sentence_len": 69,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那為什麼巨頭要把機房掛在別人帳上？\n其實就是想讓財報好看一點。\n像 Meta 在路易斯安那的機房，\n就找私募信貸合資成立新公司。\nMeta 自己只拿兩成股權，\n然後這家公司借了兩百七十三億美元。\nMeta 再回頭跟它把機房租下來。\n這樣大費周章圖什麼？<short pause>\n最厲害的是帳上完全看不到這筆大負債。\n但天下沒有白吃的午餐喔。\n合資公司的借錢利息，\n比 Meta 自己借貴了一個多百分點。\n這份報告算了一下，\n一年等於白白多付三億多美元的利息耶。<sigh>\n多花這筆錢值得嗎？\n其實他們是花錢消災買彈性。\n第一是保住自己的信用評等，\n然後晶片過時的風險也不用全吞。\n而且 Meta 季報也寫得很白，\n那筆保證賠償其實不太可能真的要付啦。",
+   "lint": {
+    "chars": 281,
+    "precise_numbers": [
+     "兩百七十三",
+     "百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 19.1,
+    "max_sentence_len": 31,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那科技巨頭為什麼要把機房放在別人帳上？\n其實就是為了美化報表啦。\n你看 Meta 在路易斯安那州的機房。\n他們找了私募業者合資開公司。\nMeta 自己只持股兩成。\n然後這家公司跑去借錢。\n一口氣借了兩百多億美元。\nMeta 再回頭跟它簽租約。\n這樣機房就不用列在 Meta 帳上。\n但這樣做難道沒有代價嗎？\n當然有啊。<short pause>\n合資公司借錢的利息貴很多。\n算下來，Meta 一年要多付三點五億美元。\n光利息就多付這麼多，真的超痛的耶！<laugh>\n這份報告說，多花錢是換三個好處。\n帳上不掛負債、信用評等保得住。\n還不用自己扛晶片過時的風險。\n那這筆保證真的會賠嗎？\nMeta 在季報說，其實不太可能需要付啦。",
+   "lint": {
+    "chars": 269,
+    "precise_numbers": [
+     "兩百",
+     "三點五"
+    ],
+    "enumerations": [],
+    "sentences": 19,
+    "avg_sentence_len": 13.2,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那巨頭為什麼要把機房放在別人帳上？\n其實就是花大錢買個方便啦。\n像 Meta 在路易斯安那的機房，\n就找了私募基金合資開公司。\nMeta 自己只持股兩成，\n讓這家公司去借了兩百七十三億美元。<short pause>\n然後 Meta 再用租的方式包下來。\n但這樣利息其實貴很多喔。\n合資公司的利率，\n比 Meta 自己借貴了一點多個百分點。\n等於一年要多付三億多美元利息。<sigh>\n多花這麼多錢到底圖什麼？\n這份報告說，他們是用錢換到了好處。\n第一是不讓負債出現在自己帳上，\n然後可以保住信用評等，\n也不用自己承擔晶片過時的風險。\n不過 Meta 季報裡有強調，\n這筆保證真的要賠錢的機率很低啦。",
+   "lint": {
+    "chars": 255,
+    "precise_numbers": [
+     "兩百七十三",
+     "百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 20.2,
+    "max_sentence_len": 40,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "那科技巨頭為什麼要把機房放在別人帳上？其實就是為了美化報表啦。你看 Meta 在路易斯安那州的機房。他們找了私募業者合資開公司。Meta 自己只持股兩成。然後這家公司跑去借錢。一口氣借了兩百多億美元。Meta 再回頭跟它簽租約。這樣機房就不用列在 Meta 帳上。但這樣做難道沒有代價嗎？當然有啊。<short pause>合資公司借錢的利息貴很多。算下來，Meta 一年要多付三點五億美元。光利息就多付這麼多，真的超痛的耶！<laugh>這份報告說，多花錢是換三個好處。帳上不掛負債、信用評等保得住。還不用自己扛晶片過時的風險。那這筆保證真的會賠嗎？Meta 在季報說，其實不太可能需要付啦。",
+   "to": "那巨頭為什麼要把機房放在別人的帳上？Meta 在美國路易斯安那州的機房，是跟一家私募信貸業者的基金合資成立公司。Meta 只持股兩成。這家公司借了兩百七十三億美元，Meta 再跟它簽租約。這筆債，比美國公債多付二點二五個百分點。Meta 自己的債，只多付不到一個百分點。<short pause>這份報告算了一下，為了不讓這筆債出現在自己帳上，Meta 一年多付大約三點五億美元的利息。換到的是三樣東西。帳上不多一筆債，保住信用評等的空間，還有不必自己持有可能很快過時的晶片。季報也寫明，那筆保證不太可能需要支付。",
+   "reason": "改寫加了個人反應與避用詞（你猜、重點來了、我看到這、很扯、超級大），誇大（完全看租客、根本不是），也拿掉了數字、出處與但書；逐段對照 sources 重寫、斷句縮短。英文公司名改台灣慣用中文（甲骨文、輝達、馬斯克、朗訊），CoreWeave、Meta、OpenAI 保留。"
+  },
+  {
+   "from": "那巨頭為什麼要把機房放在別人的帳上？Meta 在美國路易斯安那州的機房，是跟一家私募信貸業者的基金合資成立公司。Meta 只持股兩成。這家公司借了兩百七十三億美元，Meta 再跟它簽租約。這筆債，比美國公債多付二點二五個百分點。Meta 自己的債，只多付不到一個百分點。<short pause>這份報告算了一下，為了不讓這筆債出現在自己帳上，Meta 一年多付大約三點五億美元的利息。換到的是三樣東西。帳上不多一筆債，保住信用評等的空間，還有不必自己持有可能很快過時的晶片。季報也寫明，那筆保證不太可能需要支付。",
+   "to": "那巨頭為什麼要把機房放在別人的帳上？舉個例子。Meta 在美國路易斯安那州的一座機房，是跟一個私募基金合開一家公司來蓋的，Meta 只占兩成。由這家公司出面借了兩百多億美元，Meta 再跟它租。<short pause>結果這筆債的利息，比 Meta 自己借貴了不少。這份報告估算，Meta 一年大概多付三億多美元的利息。那它換到什麼？帳上不會多一筆債，信用評等比較好看，也不用自己扛著可能很快就過時的晶片。說穿了，就是花錢買一個帳面乾淨啦。",
+   "reason": "Clarence 試聽後說像唸稿、數字太多：每段數字減到 1–2 個並改成約略說法（細數字留說明欄），加回語助詞、問句和白話比喻，不加 Ping 的情緒反應"
+  },
+  {
+   "from": "說穿了，就是花錢買一個帳面乾淨啦。",
+   "to": "簡單講，就是多付一點利息，換一個比較乾淨的帳面啦。",
+   "reason": "語氣收斂"
+  }
+ ]
+}

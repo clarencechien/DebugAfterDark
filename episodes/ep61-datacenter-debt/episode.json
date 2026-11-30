@@ -1,0 +1,63 @@
+{
+ "id": "ep61-datacenter-debt",
+ "number": 61,
+ "type": "full",
+ "guid": "debug-after-dark:ep61",
+ "title": "EP61 蓋 AI 機房借的錢，誰在當保人？",
+ "description": "CoreWeave 今年拿同一種晶片借了三次錢：租客是投資級大公司，利息是基準利率加 2.25 個百分點；租客信用差一級、合約只有三年，加 5.5；Meta 用自己的名字借，只比美國公債多不到 1 個百分點。晶片是同一批，貸款的人看的是誰付租金、誰當保人。這集拆開蓋 AI 機房的債：借了多少、誰在作保、真的出事誰先賠，台灣又站在哪裡。\n\n00:00 同一批晶片，三種利息\n01:03 先說好不是投資建議；借錢的三層\n01:45 借了多少：6,800 億和帳外 3 兆\n02:33 Meta：現金不夠，開始借\n03:26 Meta 為什麼把機房放在別人帳上\n04:09 CoreWeave：租約才是擔保品\n04:53 第二層撐不撐得住：利息是營業利益四倍\n05:43 Nvidia 自己下來當保人\n06:28 營收有多少是自己的錢繞回來\n07:18 真的出事，誰先賠\n08:14 台灣站在出錢的那一排\n09:07 今晚的 breakpoint\n\n數字的出處與但書：\n・報告是自動研究系列 v2，用 AI 整理，查詢日 2026-11-24；Ping 只轉述報告。金額都是美元，台灣的部分是新台幣。\n・借了多少：美國聯準會《金融穩定報告》2026-11（AI 機房相關發債 2022-11 到 2026-10 累計超過 6,800 億，是下限；占美國非金融業投資級發債 2023 年不到 6%、2026 年約 31%；帳外租約與承諾超過 3 兆、未折現，不能直接跟帳上約 1.1 兆比）。\n・Meta：2026 年第三季 10-Q 與新聞稿。九個月長期負債多 222 億、庫藏股從 262.5 億變零；已簽未起租的租約加不可取消承諾約 8,100 億，是帳上長期負債約十倍（報告自己算的，其中一部分是買服務的錢，不能跟債務劃等號）。Hyperion 合資公司 273 億、公債加 2.25 個百分點，Meta 自己約加 0.9；一年多付約 3.5 億利息是報告估算（BIS Bulletin 140）。\n・CoreWeave：三筆晶片擔保貸款 SOFR 加 2.25、4.5、5.5；2026 年第三季營收、營業利益、淨利息費用出自 10-Q。倒債保險年費與債券殖利率是媒體轉述。Musk 的貼文他是競爭者，要打折看。\n・Nvidia：10-Q 與新聞稿。持有客戶與夥伴股權約 1,097 億、租約擔保上限 1,085 億、回租承諾約 360 億（到 2026-10）。「營收最多兩成是自己的錢繞回來」是上限，實際一定更低，公司沒揭露賣給被投資公司多少。Lucent 的比較出自 Tomasz Tunguz 2025-10 的整理。\n・誰先賠：芝加哥大學 Stefan Hepp 的極端情境（信用損失 600 到 1,400 億、股票市值蒸發 10 兆以上），他自己說是示意、不是預測。\n・台灣：壽險和銀行持有多少 AI 相關公司債沒有公開數字，是整份報告最弱的一環；本國銀行對美國曝險九個月多約 8,803 億元（金管會，經報導轉述）；IMF《全球金融穩定報告》2026-10。\n・原文還有 Oracle、xAI、伺服器廠收款變慢、Fed 的債務組成，節目沒有細講。\n\n原文：〈蓋 AI 機房借的錢，誰在當保人？〉https://imitator.ai-apps.work/r/ai-datacenter-debt\n\n延伸收聽：EP60 AI 省了人，年報裡對得到嗎？\n\n今晚的 breakpoint：\n1. 晶片是同一批，利息看的是誰付租金、誰當保人；租客差一級利差多 2.25，合約短再多 1 個百分點。\n2. 巨頭借得到錢，真正大的是帳外的租約和保證；Nvidia 也下來作保，營收最多兩成可能是自己的錢繞回來，實際更低。\n3. 真的出事，先倒的是沒有保人的那一層；台灣先感受到的，會是股市和匯率。\n\n提到公司股票和債券的地方不構成投資建議。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "ai-datacenter-debt",
+ "source_url": "https://imitator.ai-apps.work/r/ai-datacenter-debt",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac"
+ },
+ "report_version": "2026-11-24 v2",
+ "audio": {
+  "file": "ep61-datacenter-debt.mp3",
+  "bytes": 9467897,
+  "sha256": "7bc70546ac32a1c17979c4704f6ae21ab09fb29a84a3272fa587ae221d996238",
+  "duration_s": 591.7,
+  "duration": "9:51",
+  "lufs": -16.9
+ },
+ "youtube": {
+  "title": "蓋 AI 機房借了 6,800 億美元，誰在當保人？同一批晶片，利差從 2.25 跳到 5.5 個百分點：Meta、CoreWeave、Nvidia 的帳外保證",
+  "thumbnail": [
+   [
+    "AI 機房的債",
+    "看誰當保人"
+   ],
+   [
+    "Nvidia",
+    "自己下來作保"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "qa": {
+  "breeze_cer_mean": 0.015,
+  "gemini_cer_mean": 0.012,
+  "jitter_semitones": 0.221,
+  "gates": "第二版（Clarence 說第一版像唸稿）：Flash-Lite 全集 Batch 重錄 72 次全成功：Breeze 1.5%、Gemini 1.2%、音高跳動 0.221 通過；s04 語速 +14%（三次都快），保留",
+  "retakes": "無",
+  "manual_pick": "s02、s05 音高偏 10.5、6.3 Hz 換同段另一次",
+  "affect": "抽樣 s02、s07、s09、s11，Clarence 試聽整集後說可以，沒另外挑，用 select_takes 的選擇",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Modal",
+  "fact_check": "第一版：Gemini 改寫加了個人反應與誇大並拿掉數字、出處和但書，12 段照 sources 重寫；第二版：每段數字減到 1–2 個改約略說法（細數字在說明欄），加回語助詞、問句和白話比喻；查證時改掉「利息貴一倍多」（實為利差 2.25→5.5）、「帳外多好幾倍」（實為約 2.7 倍）",
+  "voice_drift": 0.893
+ },
+ "published": "2026-12-02T20:01:00+08:00"
+}

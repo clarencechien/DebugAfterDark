@@ -1,0 +1,63 @@
+{
+ "id": "ep60-headcount-ledger",
+ "number": 60,
+ "type": "full",
+ "guid": "debug-after-dark:ep60",
+ "title": "EP60 AI 省了人，年報裡對得到嗎？",
+ "description": "主管說「導入 AI 之後，這個缺不補了」，這種話放進上市公司的年報，對得到嗎？Klarna 說用 AI 砍掉一半員工，年報裡全職員工三年從 5,527 人降到 2,831 人，可是人少三成五的那兩年，薪資福利總額反而多了約 7%。這集把六家美國公司的 AI 省人說法，拿去對年報原檔，再看中華電信和台灣的金融業：一句 AI 省人能對出什麼，那個不補的缺又最常是誰的。\n\n00:00 主管說缺不補：放進年報對得到嗎？\n01:04 報告怎麼查；年報不寫誰被換掉\n01:52 年報有哪些欄位：讀年報的三步\n02:41 Klarna：AI 頂掉的主要是外包\n03:34 Klarna：人少了，錢去了哪裡\n04:27 Salesforce：客服少四千，沒辦法核對\n05:17 微軟：年報按部門拆開，還是分不出來\n06:09 營收那一欄：只能排除，不能證明\n06:59 整個美國：看不到取代，看得到少聘年輕人\n07:52 台灣：中華電信與金融業\n08:45 不補的缺，在年報留下三個痕跡\n09:40 今晚的 breakpoint\n\n數字的出處與但書：\n・報告是自動研究系列 v0.3，用 AI 查公開文件整理，查詢日 2026-11-23；Ping 只轉述報告。年報不會寫誰被 AI 換掉，能對的只有人數、營收、費用這些欄位。\n・Klarna：2025 年報（20-F，2026-02-26 送件）與 424B4。全職員工 5,527→2,831（2022→2025）；客服營運費用 240→207 百萬美元（2023→2025，−13.8%）；員工薪資福利（不含股票）488→520（+6.6%），加股票報酬多約 27%。「AI 處理八成文字客服、約等於 850 多名全職」是公司估算。「他們是外包的，不是員工」出自執行長對 CBS MoneyWatch（2024-03-05）。AI 頂掉的主要是外包，是報告的推論，年報沒拆。\n・Salesforce：執行長「9,000 減到約 5,000」出自 Fox Business 2025-09-03 的轉述；FY2026 10-K 全公司多 6,881 人，其中約 5,200 人來自 Informatica 併購（Informatica 2024 10-K）。\n・Microsoft：FY2025、FY2026 10-K 按功能拆的人數；「客服中心省下超過五億美元」只有媒體報導，沒有對外文件。\n・營收對人數：六家公司最近一個完整年度，營收成長都快過人數成長；這一欄只能排除、不能證明。原文另外還查了 IBM、Amazon、Block，節目只帶過。\n・整體就業：Challenger, Gray & Christmas 2025 年終報告與 2026 年 10 月報告（雇主自己說的理由）；耶魯預算實驗室 2026-05-07；Oxford Economics 2026-01-07；Stanford 數位經濟實驗室 2026-08-12 修訂版（ADP 薪資資料，22–25 歲高曝險職業就業落後約 19%，作者說是描述性的早期指標）。\n・台灣：中華電信 2023、2025 年 20-F；金管會 115 年金融業應用人工智慧調查（聯合報、工商時報 2026-10-15 轉述），本國銀行導入率 87%；調查沒有問實際少了多少人。台灣上市櫃公司要揭露平均員工薪資與福利費用（《證券發行人財務報告編製準則》）。\n\n原文：〈AI 省了人，年報裡對得到嗎？〉https://imitator.ai-apps.work/r/ai-headcount-ledger\n\n延伸收聽：EP08 無限的是 token，有限的是驗收\n\n今晚的 breakpoint：\n1. 沒有一份年報會寫誰被 AI 換掉；一句 AI 省人能不能核對，要看那家公司有沒有開那一欄。\n2. Klarna 省下的人頭費，有一部分變成了留下來的人的薪水和股票；AI 頂掉的主要是外包。\n3. 整體就業還看不出 AI 取代人，看得到的是少聘年輕人；不補的那個缺，最常是給新人的。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "ai-headcount-ledger",
+ "source_url": "https://imitator.ai-apps.work/r/ai-headcount-ledger",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac"
+ },
+ "report_version": "2026-11-23 v0.3",
+ "audio": {
+  "file": "ep60-headcount-ledger.mp3",
+  "bytes": 9990761,
+  "sha256": "ba2a834f777f9bc88ef9f78614fdd747334ef6db1f97e20c02fc6fb7fb177185",
+  "duration_s": 624.4,
+  "duration": "10:24",
+  "lufs": -16.7
+ },
+ "youtube": {
+  "title": "Klarna 說 AI 砍掉一半員工，年報對得到嗎？人少 35%、薪資反多 7%：六家公司加中華電信的帳本｜AI 省人",
+  "thumbnail": [
+   [
+    "AI 省人",
+    "年報不寫誰"
+   ],
+   [
+    "不補的缺",
+    "是新人的"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "qa": {
+  "breeze_cer_mean": 0.019,
+  "gemini_cer_mean": 0.009,
+  "jitter_semitones": 0.221,
+  "gates": "第二版（Clarence 說第一版像唸稿）：Flash-Lite 全集 Batch 重錄 72 次全成功：Breeze 1.9%、Gemini 0.9%、音高跳動 0.221 通過；s11 音高 +6.7 Hz 略超，保留",
+  "retakes": "s10「剛好」兩套辨識都聽成「很好」，改「正好」補錄",
+  "manual_pick": "無",
+  "affect": "抽樣 s00、s01、s02、s06，Clarence 試聽整集後說可以，沒另外挑，用 select_takes 的選擇",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Modal",
+  "fact_check": "第一版：Gemini 改寫加了個人反應、避用詞與誇大並拿掉數字和但書，12 段照 sources 重寫；第二版：Clarence 說像唸稿、數字太多，每段數字減到 1–2 個改約略說法，加回語助詞、問句和白話解釋",
+  "voice_drift": 0.902
+ },
+ "published": "2026-12-02T20:00:00+08:00"
+}

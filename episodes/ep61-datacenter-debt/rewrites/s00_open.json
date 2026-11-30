@@ -1,0 +1,142 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 12 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "25a467213ec59312ac02809a93b03e1407f61aceeacbb134bd7284eff692a9f1",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "有一家出租 AI 算力的公司叫 CoreWeave，今年拿同一種晶片，借了三次錢。租客是信用很好的大公司那一次，利息是基準利率再加二點二五個百分點。租客信用差一級、合約只有三年的那一次，加五點五。Meta 用自己的名字借，只比美國公債多不到一個百分點。晶片是同一批，貸款方算利息的時候，看的是誰在付租金、誰當保人。這集回答：蓋 AI 機房的錢有多少是借來的？誰在當保人？真的出事，誰先賠，台灣又站在哪裡？",
+  "lint": {
+   "chars": 196,
+   "precise_numbers": [
+    "二點二五",
+    "百",
+    "五點五",
+    "百"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 23.5,
+   "max_sentence_len": 37,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 3,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "拿同一批晶片去借錢，利息可以差到兩倍以上。<short pause>有一家算力出租公司叫 CoreWeave，今年拿同一種晶片，借了三次錢。租客是大公司那次，利息加二點二五個百分點。租客信用差一點，加的利息直接翻倍耶。你猜銀行看的是什麼？其實根本不看晶片，看的是誰在付租金嘛。像 Meta 用自己名字借，利息就便宜非常多。我看到這個利差真的覺得很扯。<short pause>現在蓋 AI 機房，到底有多少錢是借來的？真的出事誰先賠？台灣又站在哪裡？",
+   "lint": {
+    "chars": 194,
+    "precise_numbers": [
+     "二點二五",
+     "百"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 16.6,
+    "max_sentence_len": 34,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "拿同一批晶片去借錢，利息居然可以差超多耶。\n有一家算力公司叫 CoreWeave。\n他們今年拿同一種晶片，去抵押借了三次錢。\n你猜決定利息的關鍵是什麼？<short pause>\n其實根本不是晶片啦，是看後面的租客是誰。\n租客是大公司那次，利息加二點二五個百分點。\n租客差一點、只簽三年，利息加五個多百分點。\nMeta 用自己名義借，比公債多不到一個百分點。\n我看到這段利息差距真的傻眼。<laugh>\n所以蓋機房的錢，現在越來越多都是借來的。\n重點是，到底誰在當保人？\n真的出事誰先賠？台灣又站在哪裡？",
+   "lint": {
+    "chars": 219,
+    "precise_numbers": [
+     "二點二五",
+     "百",
+     "百",
+     "百"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 22,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "拿同一批 AI 晶片去抵押借錢，利息居然可以差到兩倍以上？<short pause>算力出租公司 CoreWeave，今年拿同一種晶片借了三次錢。租給頂級大公司那次，利息是基準利率加二點二五個百分點。換成信用差一點的租客，利息直接多加五個多百分點。<sigh>我看到這個差距真的傻眼。連 Meta 自己去借，也比美國公債多不到一個百分點而已。其實晶片根本一模一樣嘛。那借錢的到底看什麼？看的是誰在付租金、誰在當保人。現在蓋機房的錢很多都是借來的。要是出事到底誰先賠？台灣又站在哪裡？",
+   "lint": {
+    "chars": 217,
+    "precise_numbers": [
+     "二點二五",
+     "百",
+     "百",
+     "百"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 17.1,
+    "max_sentence_len": 29,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "拿同一批晶片去借錢，利息可以差到兩倍以上。<short pause>有一家算力出租公司叫 CoreWeave，今年拿同一種晶片，借了三次錢。租客是大公司那次，利息加二點二五個百分點。租客信用差一點，加的利息直接翻倍耶。你猜銀行看的是什麼？其實根本不看晶片，看的是誰在付租金嘛。像 Meta 用自己名字借，利息就便宜非常多。我看到這個利差真的覺得很扯。<short pause>現在蓋 AI 機房，到底有多少錢是借來的？真的出事誰先賠？台灣又站在哪裡？",
+   "to": "有一家出租 AI 算力的公司，叫 CoreWeave。今年，它拿同一種晶片借了三次錢。租客是信用很好的大公司那一次，利息是基準利率，再加二點二五個百分點。租客信用差一級、合約只有三年的那一次，要加五點五。<short pause>那 Meta 用自己的名字借呢？只比美國公債多不到一個百分點。晶片是同一批。貸款的人算利息的時候，看的是誰在付租金、誰當保人。這集來回答三件事。蓋 AI 機房的錢，有多少是借來的？誰在當保人？真的出事，誰先賠，台灣又站在哪裡？",
+   "reason": "改寫加了個人反應與避用詞（你猜、重點來了、我看到這、很扯、超級大），誇大（完全看租客、根本不是），也拿掉了數字、出處與但書；逐段對照 sources 重寫、斷句縮短。英文公司名改台灣慣用中文（甲骨文、輝達、馬斯克、朗訊），CoreWeave、Meta、OpenAI 保留。"
+  },
+  {
+   "from": "有一家出租 AI 算力的公司，叫 CoreWeave。今年，它拿同一種晶片借了三次錢。租客是信用很好的大公司那一次，利息是基準利率，再加二點二五個百分點。租客信用差一級、合約只有三年的那一次，要加五點五。<short pause>那 Meta 用自己的名字借呢？只比美國公債多不到一個百分點。晶片是同一批。貸款的人算利息的時候，看的是誰在付租金、誰當保人。這集來回答三件事。蓋 AI 機房的錢，有多少是借來的？誰在當保人？真的出事，誰先賠，台灣又站在哪裡？",
+   "to": "有一家出租 AI 算力的公司，叫 CoreWeave。今年它拿同一種晶片，借了三次錢，可是三次的利息都不一樣。租客是信用很好的大公司那次，利息最便宜。租客信用差一點、合約又比較短的那次，利息就貴了一倍多。<short pause>那如果是 Meta 自己出面借呢？只比美國政府借錢貴一點點而已。你看，晶片明明是同一批，借錢給你的人看的，其實是誰在付租金、誰幫你擔保。這集就來聊三件事。蓋 AI 機房的錢，有多少是借來的？誰在當保人？真的出事，誰先賠，台灣又站在哪裡？",
+   "reason": "Clarence 試聽後說像唸稿、數字太多：每段數字減到 1–2 個並改成約略說法（細數字留說明欄），加回語助詞、問句和白話比喻，不加 Ping 的情緒反應"
+  },
+  {
+   "from": "利息就貴了一倍多",
+   "to": "利息就多了三個多百分點",
+   "reason": "查證：利差 2.25→5.5，不是利息貴一倍"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "segment": "s05_coreweave",
+ "position": "第 6 段，共 12 段",
+ "avoid": [
+  "你猜",
+  "我看到這",
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "f9761b52132475beba1f3868b72f66163459937774c0167085067ee89c388c23",
+ "previous_context": "那這筆保證真的會賠嗎？Meta 在季報說，其實不太可能需要付啦。",
+ "original": {
+  "text": "第二層是出租繪圖晶片算力的公司，最大的一家就是開頭的 CoreWeave。它的三筆貸款可以拆出兩個價格。第一個是租客信用的價格：租客從投資級換成非投資級，利差從二點二五跳到四點五。第二個是合約長短的價格：後面兩筆的評等一模一樣，利差卻差一個百分點，差別只在合約比較短，貸款還沒還完，合約就先到期了。所以貸款方真正當成擔保品的是租約，晶片排在後面。因為晶片的替代用途少，每出一代就可能貶值，二手市場的公開成交也很少。",
+  "lint": {
+   "chars": 206,
+   "precise_numbers": [
+    "二點二五",
+    "四點五",
+    "百"
+   ],
+   "enumerations": [
+    "第二",
+    "第一",
+    "第二"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 33.3,
+   "max_sentence_len": 58,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，那第二層專門出租算力的公司呢？\n裡面規模最大的就是 CoreWeave 嘛。\n其實它們去借錢，銀行看的根本不是晶片。\n你把算力租給大公司，利息就很便宜。\n換成信用差一點的，利息就貴很多。\n利差整整差了二點二五個百分點。<short pause>\n那要是租約簽得比較短呢？\n銀行馬上又會把利息再往上灌。<laugh>\n說真的，銀行真正看重的擔保品是租約啦。\n因為新晶片一直出，舊的二手市場很淺。\n萬一租客跑掉，舊晶片根本很難賣掉。\n難怪銀行只認租約不認硬體。",
+   "lint": {
+    "chars": 197,
+    "precise_numbers": [
+     "二點二五",
+     "百",
+     "萬一"
+    ],
+    "enumerations": [
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 15.4,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "既然保證不用賠，那借錢買晶片的人呢？\n第二層就是專門出租 GPU 算力的公司。\n最大的一家叫 CoreWeave。\n其實他們借錢的利息，完全看租客是誰喔。\n租客如果從頂級大客戶，換成普通客戶，\n利率直接多加二點二五個百分點！\n<short pause>\n這差距真的超級大。\n而且如果合約比較短，利息還要再往上加。\n重點來了，銀行真正在乎的是晶片嗎？\n根本不是。<laugh>\n他們真正看重的擔保品是租約啦。\n畢竟晶片每出一代就貶值，\n二手市場又冷清到不行。\n拿著一堆舊晶片，銀行自己也怕被套牢耶。",
+   "lint": {
+    "chars": 211,
+    "precise_numbers": [
+     "二點二五",
+     "百"
+    ],
+    "enumerations": [
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 16.6,
+    "max_sentence_len": 32,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實第二層出租 GPU 的公司更誇張。像是裡面規模最大的 CoreWeave 好了。他們去借錢買晶片，利息到底怎麼算？答案全看來租晶片的客人是誰喔。客人信用如果很好，利息就便宜很多。一旦換成信用普通的租客，<short pause> 利差直接貴了二點二五個百分點。那如果客戶簽的約太短呢？貸款還沒還完，租約就先到期了。銀行怕晶片租不出去，利息就會再加碼。我越看越覺得妙，銀行真正看上的擔保品其實是租約。晶片根本排在後面啦。畢竟新規格一直出，二手市場又很小，大家根本不敢賭嘛。",
+   "lint": {
+    "chars": 219,
+    "precise_numbers": [
+     "二點二五",
+     "百"
+    ],
+    "enumerations": [
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 17.2,
+    "max_sentence_len": 26,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "既然保證不用賠，那借錢買晶片的人呢？第二層就是專門出租 GPU 算力的公司。最大的一家叫 CoreWeave。其實他們借錢的利息，完全看租客是誰喔。租客如果從頂級大客戶，換成普通客戶，利率直接多加二點二五個百分點！<short pause>這差距真的超級大。而且如果合約比較短，利息還要再往上加。重點來了，銀行真正在乎的是晶片嗎？根本不是。<laugh>他們真正看重的擔保品是租約啦。畢竟晶片每出一代就貶值，二手市場又冷清到不行。拿著一堆舊晶片，銀行自己也怕被套牢耶。",
+   "to": "第二層，是出租繪圖晶片算力的公司。最大的一家，就是開頭的 CoreWeave。它的三筆貸款，可以拆出兩個價格。第一個是租客信用的價格。租客從投資級換成非投資級，利差從二點二五跳到四點五。第二個是合約長短的價格。後面兩筆的評等一模一樣，利差卻差了一個百分點。差別只在合約比較短：貸款還沒還完，合約就先到期了。<short pause>所以，貸款的人真正當成擔保品的是租約，晶片排在後面。因為晶片能拿去做別的用途很少，每出一代就可能貶值，二手市場的公開成交也很少。",
+   "reason": "改寫加了個人反應與避用詞（你猜、重點來了、我看到這、很扯、超級大），誇大（完全看租客、根本不是），也拿掉了數字、出處與但書；逐段對照 sources 重寫、斷句縮短。英文公司名改台灣慣用中文（甲骨文、輝達、馬斯克、朗訊），CoreWeave、Meta、OpenAI 保留。"
+  },
+  {
+   "from": "第二層，是出租繪圖晶片算力的公司。最大的一家，就是開頭的 CoreWeave。它的三筆貸款，可以拆出兩個價格。第一個是租客信用的價格。租客從投資級換成非投資級，利差從二點二五跳到四點五。第二個是合約長短的價格。後面兩筆的評等一模一樣，利差卻差了一個百分點。差別只在合約比較短：貸款還沒還完，合約就先到期了。<short pause>所以，貸款的人真正當成擔保品的是租約，晶片排在後面。因為晶片能拿去做別的用途很少，每出一代就可能貶值，二手市場的公開成交也很少。",
+   "to": "再來是第二層，出租算力的公司，最大的就是開頭講的 CoreWeave。它那三筆貸款，其實可以看出兩件事。第一，租客的信用很重要。同樣的晶片，租客從信用很好的大公司，換成信用差一點的，利息就跳了一大截。第二，合約長短也很重要。合約比較短的那筆，貸款還沒還完，合約就先到期了，所以利息又更貴。<short pause>這代表什麼？借錢給它的人，真正在看的是那張租約，晶片反而排在後面。因為晶片每出一代就可能掉價，舊的也不太好轉賣嘛。",
+   "reason": "Clarence 試聽後說像唸稿、數字太多：每段數字減到 1–2 個並改成約略說法（細數字留說明欄），加回語助詞、問句和白話比喻，不加 Ping 的情緒反應"
+  }
+ ]
+}
