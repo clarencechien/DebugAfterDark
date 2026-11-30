@@ -348,12 +348,15 @@ function _render(d){
       byEp[num(e.ep)] = {n: num(e.ep), date: d, time: t ? fmtTime.format(new Date(t)) : "", title: e.title, kind: prOf(e) ? "等合併" : st === "已排程" ? "已排定" : st}; });
     ((repo && repo.tentative) || []).forEach(function(t){ t.eps.forEach(function(ep){ if(!dateOf[num(ep)]) dateOf[num(ep)] = t.date; }); });
     next.forEach(function(x){ if(!x.ep || byEp[num(x.ep)]) return; byEp[num(x.ep)] = {n: num(x.ep), title: x.angle, report: x.report, kind: "預排", tag: x.kind}; });
-    // 沒寫日期的預排：從前面最近一集有日期的推（一天兩集，偶數集開頭）
+    // 沒寫日期的預排：從前面最近一集有日期的往後一集一集推（12/4 以前一天兩集、偶數集開頭；12/5 起一天一集，strategy.md「Podcast 節奏」）
+    var ONE_A_DAY = "2026-12-05";
     var known = Object.keys(dateOf).map(Number).sort(function(a,b){ return a-b; });
     var guess = function(n){ var m = known.filter(function(k){ return k <= n; }).pop(); if(m == null) return null;
-      var d = new Date(dateOf[m]+"T12:00:00+08:00"); d = new Date(d.getTime() + (Math.floor(n/2) - Math.floor(m/2))*DAY); return dayKey(d); };
+      var d = new Date(dateOf[m]+"T12:00:00+08:00");
+      for(var k = m + 1; k <= n; k++){ if(dayKey(d) >= ONE_A_DAY || k % 2 === 0) d = new Date(d.getTime() + DAY); }
+      return dayKey(d); };
     Object.keys(byEp).forEach(function(k){ var r = byEp[k]; if(!r.date){ r.date = dateOf[r.n] || guess(r.n); r.approx = !dateOf[r.n]; } rows.push(r); });
-    // 暫定排檔：一天一列（兩集），已經有製作或預排的集數就不重複
+    // 暫定排檔：一天一列（12/4 以前兩集、12/5 起一集），已經有製作或預排的集數就不重複
     var rq = {}; allQ.forEach(function(x){ rq[x.id] = x; });
     ((repo && repo.tentative) || []).forEach(function(t){
       var left = t.eps.filter(function(ep){ var r = byEp[num(ep)]; return !r || r.kind === "預排"; });

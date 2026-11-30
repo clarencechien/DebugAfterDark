@@ -146,7 +146,7 @@ def next_batch(root, made):
 
 
 def tentative(root, year):
-    """docs/report-candidates.md「暫定排檔」表：每列一天兩集（日期、集數、類別、報告、狀態），隨時會變。"""
+    """docs/report-candidates.md「暫定排檔」表：每列一天（12/4 以前兩集、12/5 起一集；日期、集數、類別、報告、狀態），隨時會變。"""
     md = (root / "docs" / "report-candidates.md").read_text(encoding="utf-8")
     head, rows, _ = md_table_after(md, r"暫定排檔[^\n]*")
     out = []
