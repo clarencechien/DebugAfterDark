@@ -167,6 +167,15 @@ function showCached(){
   } catch(e) {}
 }
 var REPORT_URL = "https://claude.ai/artifact/TiWp48ojRAq9K5QRUZk1uJ";   // 成效報表（每週一更新，獨立的成品）
+// 每月排程表（podcast、影片版、Short 一天一列；一個月一份 Artifact，原始檔在專案檔案 strategy/<月份>-calendar.html）
+// 新的一個月就加一行；當月沒有就顯示下個月的
+var MONTH_URL = {"2026-12": "https://claude.ai/artifact/GrJhZBi18vB33Tvzpwbtms"};
+function monthLink(){
+  var t = new Date(Date.now() + 8*3600000), k = function(d){ return d.toISOString().slice(0,7); };
+  var cur = k(t), nxt = k(new Date(Date.UTC(t.getUTCFullYear(), t.getUTCMonth()+1, 1)));
+  var key = MONTH_URL[cur] ? cur : MONTH_URL[nxt] ? nxt : null;
+  return key ? '<a class="btn" href="'+MONTH_URL[key]+'" target="_blank" rel="noopener">看 '+Number(key.slice(5))+' 月排程</a>' : "";
+}
 var DAY = 86400000;
 function epName(n){ return typeof n === "number" ? "EP"+(n<10?"0":"")+n : String(n||""); }
 function openBtn(p, title, label, mp3){ return '<button type="button" class="open" data-path="'+esc(p)+'" data-title="'+esc(title)+'"'+(mp3 ? ' data-mp3="'+esc(mp3)+'"' : "")+'>'+esc(label)+'</button>'; }
@@ -409,7 +418,7 @@ function _render(d){
   var via = repo && repo._via === "github" ? '<span class="muted">GitHub 自動更新</span>' :
     repo ? '<span class="muted stale" title="'+esc(repo._why||"")+'">⚠ 讀不到 GitHub，顯示專案資料夾的備份</span>' : "";
   // 流程圖：repo 的 docs/podcast-pipeline.svg，複製一份在專案檔案 factory/ 給這裡開
-  pl += '<div class="opens">'+openBtn(path("factory/podcast-pipeline.svg"), "Podcast 製作流程圖", "看流程圖")+'</div>';
+  pl += '<div class="opens">'+monthLink()+openBtn(path("factory/podcast-pipeline.svg"), "Podcast 製作流程圖", "看流程圖")+'</div>';
   html += '<section id="podcast">'+sectionHead("Podcast 線",repo,5,via)+pl+'</section>';
 
   // ── 3. 自動研究線 ──
