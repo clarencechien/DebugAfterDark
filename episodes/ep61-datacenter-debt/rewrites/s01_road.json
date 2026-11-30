@@ -1,0 +1,140 @@
+{
+ "segment": "s01_road",
+ "position": "第 2 段，共 12 段",
+ "avoid": [
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "6fba9d5f1d52c95445dc0425ad0867af884b6b4c016f6ae5452ab3ac05aaa9d7",
+ "previous_context": "真的出事誰先賠？台灣又站在哪裡？",
+ "original": {
+  "text": "先說好，這集提到公司股票和債券的地方，都不是投資建議。這份報告來自自動研究系列，用 AI 把美國聯準會、國際貨幣基金、國際清算銀行今年的三份報告，跟 Meta、Oracle、CoreWeave、Nvidia 送交美國證管會的財報原檔對在一起，查詢日是十一月二十四號，金額都是美元。報告把借錢的人分成三層。第一層是科技巨頭，自己借得到，而且便宜。第二層是替巨頭蓋機房、出租算力的公司，靠別人當保人在借。第三種是賣晶片的 Nvidia，自己下來當保人。",
+  "lint": {
+   "chars": 219,
+   "precise_numbers": [
+    "十一",
+    "二十四"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 35.5,
+   "max_sentence_len": 108,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "先說好喔，這集聊的股票跟債券都不是投資建議。\n我們把聯準會等三份國際報告，\n跟 Meta 還有 Nvidia 的財報原檔對在一起。\n我看到這邊真的覺得水超深。<short pause>\n其實這份報告把借錢的人分成三層。\n你猜第一層是誰？\n就是科技巨頭自己，\n它們借錢容易而且非常便宜。\n第二層是替巨頭蓋機房、出租算力的公司，\n它們要借錢，得靠大客戶作保才借得到。\n然後最妙的是第三種，\n賣晶片的 Nvidia 居然自己跳下來當保人。\n這背後到底在玩什麼把戲啊？\n我們一層一層來看。",
+   "lint": {
+    "chars": 208,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 19.8,
+    "max_sentence_len": 36,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先說好喔，這集提到的股票跟債券，完全不是投資建議啦。這份報告把聯準會的三份公開報告，拿去跟巨頭們送交官方的財報對在一起。裡面包括 Meta、Oracle 還有 Nvidia。<short pause> 其實借錢的人主要分成三層。第一層就是科技巨頭，自己借錢超便宜。第二層是替巨頭蓋機房、出租算力的公司。這種公司能不能借到錢，全看租客信用好不好。那最酷的是第三種，你猜是誰？就是賣晶片的 Nvidia 自己啦。<laugh> 它居然跳下來替客戶作保，甚至承諾買回賣不掉的算力耶。我看到這邊真的整個愣住。",
+   "lint": {
+    "chars": 223,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 19.3,
+    "max_sentence_len": 33,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先講好喔，這集聊到的股票都不是投資建議。\n其實這份報告做了一件很有趣的事。\n它把聯準會的報告，\n跟幾家科技巨頭的官方財報對在一起。\n結果發現，借錢蓋機房的人分成三種。\n第一種就是科技巨頭自己，\n它們信用好，借錢便宜到不行。\n那第二種是誰？\n就是幫巨頭蓋機房、出租算力的公司，\n利息高低全看大客戶是誰。\n重點來了，還有第三種，\n賣晶片的 Nvidia 竟然自己下來當保人。<laugh>\n我看到這邊真的覺得超不可思議耶。\n賣鏟子的人，怎麼會跑去幫淘金客作保啦？",
+   "lint": {
+    "chars": 207,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 19.7,
+    "max_sentence_len": 30,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "先說好喔，這集提到的股票跟債券，完全不是投資建議啦。這份報告把聯準會的三份公開報告，拿去跟巨頭們送交官方的財報對在一起。裡面包括 Meta、Oracle 還有 Nvidia。<short pause> 其實借錢的人主要分成三層。第一層就是科技巨頭，自己借錢超便宜。第二層是替巨頭蓋機房、出租算力的公司。這種公司能不能借到錢，全看租客信用好不好。那最酷的是第三種，你猜是誰？就是賣晶片的 Nvidia 自己啦。<laugh> 它居然跳下來替客戶作保，甚至承諾買回賣不掉的算力耶。我看到這邊真的整個愣住。",
+   "to": "先說好，這集提到公司股票跟債券的地方，都不是投資建議。這份報告來自自動研究系列，是用 AI 整理的，查詢日是十一月二十四號。它把美國聯準會、國際貨幣基金、國際清算銀行今年的三份報告，跟 Meta、甲骨文、CoreWeave、輝達交給美國證管會的財報原檔，對在一起。金額都是美元。<short pause>這份報告把借錢的人分成三層。第一層是科技巨頭，自己借得到，而且便宜。第二層，是替巨頭蓋機房、出租算力的公司，靠別人當保人在借。第三種，是賣晶片的輝達，自己下來當保人。",
+   "reason": "改寫加了個人反應與避用詞（你猜、重點來了、我看到這、很扯、超級大），誇大（完全看租客、根本不是），也拿掉了數字、出處與但書；逐段對照 sources 重寫、斷句縮短。英文公司名改台灣慣用中文（甲骨文、輝達、馬斯克、朗訊），CoreWeave、Meta、OpenAI 保留。"
+  },
+  {
+   "from": "先說好，這集提到公司股票跟債券的地方，都不是投資建議。這份報告來自自動研究系列，是用 AI 整理的，查詢日是十一月二十四號。它把美國聯準會、國際貨幣基金、國際清算銀行今年的三份報告，跟 Meta、甲骨文、CoreWeave、輝達交給美國證管會的財報原檔，對在一起。金額都是美元。<short pause>這份報告把借錢的人分成三層。第一層是科技巨頭，自己借得到，而且便宜。第二層，是替巨頭蓋機房、出租算力的公司，靠別人當保人在借。第三種，是賣晶片的輝達，自己下來當保人。",
+   "to": "先說好喔，這集提到公司股票跟債券的地方，都不是投資建議。這份報告來自自動研究系列，是用 AI 把美國聯準會、國際貨幣基金這些機構今年的報告，跟幾家大公司的財報對在一起整理出來的，金額都是美元。<short pause>它把借錢的人分成三層。第一層是科技巨頭，自己就借得到錢，而且很便宜。第二層，是幫巨頭蓋機房、出租算力的公司，它們要靠別人當保人才借得到。第三種最特別，是賣晶片的輝達，它自己跳下來當保人。",
+   "reason": "Clarence 試聽後說像唸稿、數字太多：每段數字減到 1–2 個並改成約略說法（細數字留說明欄），加回語助詞、問句和白話比喻，不加 Ping 的情緒反應"
+  }
+ ]
+}

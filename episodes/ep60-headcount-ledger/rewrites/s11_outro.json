@@ -1,0 +1,145 @@
+{
+ "segment": "s11_outro",
+ "position": "第 12 段，共 12 段（最後一段）",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "我看到這",
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "230370896d4d025da96a152e706eab1071de8f4cf5897ba146c5fc2837136d49",
+ "previous_context": "坐在位子上的人，年報裡看不到自己。但還沒進來的新人，門就這樣關上了。",
+ "original": {
+  "text": "今晚的 breakpoint。第一，沒有一份年報會寫誰被 AI 換掉；一句 AI 省人能不能核對，要看那家公司有沒有開那一格。第二，Klarna 省下的人頭費，有一部分變成了留下來的人的薪水和股票，AI 頂掉的主要是外包。第三，整體就業還看不出 AI 取代人，看得到的是少聘年輕人；不補的那個缺，最常是給新人的。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 184,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 25.3,
+   "max_sentence_len": 45,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。\n\n大家最擔心的到底是什麼？\n就是 AI 有沒有搶走飯碗嘛。<short pause>\n我看完這幾份報告其實蠻感慨的。\n第一，年報根本不會寫誰被 AI 換掉。\n能不能查證，要看公司開了哪一格。\n第二，省下來的錢其實沒消失喔。\n像 Klarna 還拿去給留下的人加薪。\n第三，AI 擋下的不是老鳥。\n而是門外的新人，缺就這樣不補了啦。\n\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 189,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 13.5,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\nAI 真的搶走大家的工作了嗎？\n對，年報裡其實根本看不出來耶。\n第一，沒有年報會寫誰被 AI 換掉。\n第二，省下的錢有一部分拿去幫留下的人加薪。\n第三，整體還沒大裁員，但新人缺先不補了。<sigh>\n你發現了嗎？\n這代表痛的其實是還沒進門的人啦。\n我讀完這份資料真的滿感慨的。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 175,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 13.6,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。看完這些數字，你是不是也稍微鬆了口氣？我整集看下來，心裡其實踏實很多。<short pause>AI 到底搶了誰的工作？大家都在傳裁員，但答案其實是外包啦。第一，年報不寫原因，要看公司開了哪一格。第二，省下來的錢很多拿去幫留下的人加薪。第三，整體沒大裁員，但新人變得很難進來。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 177,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 15.1,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "好，今晚的 breakpoint。大家最擔心的到底是什麼？就是 AI 有沒有搶走飯碗嘛。<short pause>我看完這幾份報告其實蠻感慨的。第一，年報根本不會寫誰被 AI 換掉。能不能查證，要看公司開了哪一格。第二，省下來的錢其實沒消失喔。像 Klarna 還拿去給留下的人加薪。第三，AI 擋下的不是老鳥。而是門外的新人，缺就這樣不補了啦。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。第一，沒有一份年報會寫誰被 AI 換掉；一句 AI 省人能不能核對，要看那家公司有沒有開那一欄。第二，Klarna 省下的人頭費，有一部分變成了留下來的人的薪水跟股票；AI 頂掉的，主要是外包。第三，整體就業還看不出 AI 取代人，看得到的是少聘年輕人；不補的那個缺，最常是給新人的。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "改寫加了個人反應（耐人尋味、很扯、玩文字遊戲、殘酷）、避用詞（你猜、重點來了、我看到這）與誇大（完全是兩回事、全都是外包、連裁員都算不上），也拿掉了報告的數字與但書；逐段對照 sources 重寫，口語化保留。「格」ASR 常聽成「個」，全改「欄」。"
+  },
+  {
+   "from": "好，今晚的 breakpoint。第一，沒有一份年報會寫誰被 AI 換掉；一句 AI 省人能不能核對，要看那家公司有沒有開那一欄。第二，Klarna 省下的人頭費，有一部分變成了留下來的人的薪水跟股票；AI 頂掉的，主要是外包。第三，整體就業還看不出 AI 取代人，看得到的是少聘年輕人；不補的那個缺，最常是給新人的。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。第一，沒有一份年報會寫誰被 AI 換掉。一句 AI 省人能不能核對，要看那家公司有沒有開那一欄。第二，Klarna 省下的人頭費，有一部分變成了留下來的人的薪水跟股票。AI 頂掉的，主要是外包。第三，整體就業還看不出 AI 取代人。看得到的，是少聘年輕人。不補的那個缺，最常是給新人的。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "斷句縮短、bare_report 改「這份報告」"
+  },
+  {
+   "from": "好，今晚的 breakpoint。第一，沒有一份年報會寫誰被 AI 換掉。一句 AI 省人能不能核對，要看那家公司有沒有開那一欄。第二，Klarna 省下的人頭費，有一部分變成了留下來的人的薪水跟股票。AI 頂掉的，主要是外包。第三，整體就業還看不出 AI 取代人。看得到的，是少聘年輕人。不補的那個缺，最常是給新人的。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。第一，沒有一份年報會寫誰被 AI 換掉。一句 AI 省人能不能核對，要看那家公司願意攤開多少。第二，Klarna 省下的人頭費，有一部分變成了留下來的人的薪水跟股票，AI 頂掉的主要是外包。第三，整體就業還看不出 AI 取代人，看得到的是少找年輕人，不補的那個缺，最常是給新人的。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "Clarence 試聽後說像唸稿、數字太多：每段數字減到 1–2 個並改成約略說法，加回語助詞、問句和白話解釋（照 EP58 的口氣），不加 Ping 的情緒反應"
+  }
+ ]
+}

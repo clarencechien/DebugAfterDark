@@ -1,0 +1,154 @@
+{
+ "segment": "s06_cw_interest",
+ "position": "第 7 段，共 12 段",
+ "avoid": [
+  "你猜",
+  "我看到這",
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "21fed10d86dd26711ca89834b4b2639fab99765d4d75400fe2558c542b858de2",
+ "previous_context": "畢竟晶片每出一代就貶值，二手市場又冷清到不行。拿著一堆舊晶片，銀行自己也怕被套牢耶。",
+ "original": {
+  "text": "第二層撐不撐得住？CoreWeave 今年第三季營收三十六億多美元，營業利益兩億，淨利息費用八億多，利息是營業利益的四倍。同樣被市場擔心的 Oracle，是倒過來，營業利益是利息的四倍多。這就是第一層和第二層的差別。到了十月，媒體報導，替 CoreWeave 的債買倒債保險，一年要付本金的一成，債券殖利率超過百分之十六。Musk 也發文說，債市對沒有其他營收的算力公司幾乎關門。不過報告提醒，他是這個市場的競爭者，說別人借不到錢對他有利，要打折看。",
+  "lint": {
+   "chars": 220,
+   "precise_numbers": [
+    "三十六",
+    "百分之十六"
+   ],
+   "enumerations": [
+    "第二",
+    "第三",
+    "第一",
+    "第二"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 30.4,
+   "max_sentence_len": 50,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以第二層算力公司到底撐不撐得住？\n其實看 CoreWeave 就知道了。\n他們第三季營業利益只有兩億美元。\n結果要付的利息，居然是營業利益的四倍。\n這根本是在幫債主打工吧。<sigh>\n對照同樣被擔心的 Oracle，完全相反。\n人家的營業利益可是利息的四倍多欸。\n這就是第一層跟第二層的差別。\n重點來了，十月的時候融資環境更慘。\n幫 CoreWeave 的債券買倒債保險，\n一年得付本金的一成當保費。\n他們的債券殖利率甚至飆破百分之十六。\nMusk 還在網路上發文，\n說債市對算力公司的門早就關上了。<short pause>\n不過他是競爭對手啦，話要打折看。",
+   "lint": {
+    "chars": 243,
+    "precise_numbers": [
+     "百分之十六"
+    ],
+    "enumerations": [
+     "第二",
+     "第三",
+     "第一",
+     "第二"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 31,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那第二層算力公司到底撐不撐得住？\n其實情況真的很不妙。\n像專門出租算力的 CoreWeave，\n第三季光是利息就八億多。\n但他們本業才賺兩億多耶。\n利息竟然是本業獲利的四倍。\n<sigh> 賺兩塊卻要繳八塊利息，\n這到底要怎麼撐？\n反過來看巨頭 Oracle，\n賺的錢是利息的四倍多。\n重點來了，十月市場開始縮手。\n替 CoreWeave 買倒債保險，\n一年保費就吃掉本金的一成。\n債券殖利率甚至超過百分之十六。<short pause>\n連 Musk 都在發文說，\n債市對這類算力公司已經關門。\n雖然他是競爭對手，話要打折啦。\n但整個資金風向真的變了。",
+   "lint": {
+    "chars": 234,
+    "precise_numbers": [
+     "百分之十六"
+    ],
+    "enumerations": [
+     "第二",
+     "第三"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 17.0,
+    "max_sentence_len": 29,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那第二層這些算力公司撐得住嗎？\n其實看 CoreWeave 就知道了。<short pause>\n它第三季付的利息，是本業獲利的四倍。\n我算完這筆帳整個人都傻了。\n可是同樣被市場擔心的 Oracle，\n情況完全倒過來。\n它的本業獲利，反而是利息的四倍多耶。\n這就是大巨頭跟第二層的差別啦。\n然後到了十月，借錢的門檻更高了。\n你想替它的債務買保險？\n一年要先交出本金的一成喔。\n債券的殖利率，甚至衝破了百分之十六。\n連 Musk 都說，借錢的門幾乎被關上了。\n所以市場真的開始縮手了。\n不過他也是競爭者，這話還是要打折看啦。",
+   "lint": {
+    "chars": 229,
+    "precise_numbers": [
+     "百分之十六"
+    ],
+    "enumerations": [
+     "第二",
+     "第三",
+     "第二"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 15.4,
+    "max_sentence_len": 24,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "那第二層這些算力公司撐得住嗎？其實看 CoreWeave 就知道了。<short pause>它第三季付的利息，是本業獲利的四倍。我算完這筆帳整個人都傻了。可是同樣被市場擔心的 Oracle，情況完全倒過來。它的本業獲利，反而是利息的四倍多耶。這就是大巨頭跟第二層的差別啦。然後到了十月，借錢的門檻更高了。你想替它的債務買保險？一年要先交出本金的一成喔。債券的殖利率，甚至衝破了百分之十六。連 Musk 都說，借錢的門幾乎被關上了。所以市場真的開始縮手了。不過他也是競爭者，這話還是要打折看啦。",
+   "to": "那第二層撐不撐得住？CoreWeave 今年第三季，營收三十六億多美元，營業利益兩億，淨利息費用八億多。利息是營業利益的四倍。同樣被市場擔心的甲骨文，是倒過來的，營業利益是利息的四倍多。這就是第一層跟第二層的差別。<short pause>到了十月，媒體報導，替 CoreWeave 的債買倒債保險，一年要付本金的一成，債券殖利率超過百分之十六。馬斯克也發文說，債市對沒有其他營收的算力公司，幾乎關門了。不過這份報告提醒，他是這個市場的競爭者。說別人借不到錢，對他有利，要打個折看。",
+   "reason": "改寫加了個人反應與避用詞（你猜、重點來了、我看到這、很扯、超級大），誇大（完全看租客、根本不是），也拿掉了數字、出處與但書；逐段對照 sources 重寫、斷句縮短。英文公司名改台灣慣用中文（甲骨文、輝達、馬斯克、朗訊），CoreWeave、Meta、OpenAI 保留。"
+  },
+  {
+   "from": "那第二層撐不撐得住？CoreWeave 今年第三季，營收三十六億多美元，營業利益兩億，淨利息費用八億多。利息是營業利益的四倍。同樣被市場擔心的甲骨文，是倒過來的，營業利益是利息的四倍多。這就是第一層跟第二層的差別。<short pause>到了十月，媒體報導，替 CoreWeave 的債買倒債保險，一年要付本金的一成，債券殖利率超過百分之十六。馬斯克也發文說，債市對沒有其他營收的算力公司，幾乎關門了。不過這份報告提醒，他是這個市場的競爭者。說別人借不到錢，對他有利，要打個折看。",
+   "to": "那第二層撐不撐得住？看 CoreWeave 今年第三季的數字。它的營收有三十多億美元，可是本業賺的錢，還不夠付利息，利息差不多是本業獲利的四倍。同樣被市場擔心的甲骨文，剛好倒過來，本業賺的是利息的四倍多。第一層跟第二層的差別，就在這裡。<short pause>到了十月，市場的態度也變了。有媒體報導，替 CoreWeave 的債買違約保險，一年要付本金的一成，這是很貴的價錢。馬斯克也發文說，債市對這種算力公司幾乎關門了。不過他自己就是競爭者，這句話聽聽就好喔。",
+   "reason": "Clarence 試聽後說像唸稿、數字太多：每段數字減到 1–2 個並改成約略說法（細數字留說明欄），加回語助詞、問句和白話比喻，不加 Ping 的情緒反應"
+  },
+  {
+   "from": "這句話聽聽就好喔",
+   "to": "這句話要打個折看喔",
+   "reason": "照報告說法"
+  }
+ ]
+}

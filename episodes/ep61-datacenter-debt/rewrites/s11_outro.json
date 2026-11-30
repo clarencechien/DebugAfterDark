@@ -1,0 +1,140 @@
+{
+ "segment": "s11_outro",
+ "position": "第 12 段，共 12 段（最後一段）",
+ "avoid": [
+  "你猜",
+  "我看到這",
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "e8eb09f9b8f4e89b8b3e7a86619df56c1faf425d43bf319d568aeb245a85c865",
+ "previous_context": "AI 投資急降的時候，亞洲股市傷最重。所以台灣最先有反應的，就是台股跟匯率啦。",
+ "original": {
+  "text": "今晚的 breakpoint。第一，晶片是同一批，利息看的是誰付租金、誰當保人；租客差一級貴二點二五，合約短再貴一個百分點。第二，巨頭借得到，真正大的是帳外的租約和保證；Nvidia 也下來當保人，營收最多兩成可能是自己的錢繞回來，實際更低。第三，真的出事，先倒的是沒有保人的那一層；台灣先感受到的，會是股市和匯率。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 193,
+   "precise_numbers": [
+    "二點二五",
+    "百"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 26.6,
+   "max_sentence_len": 57,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n\n第一，大家同樣借錢買晶片。\n但利息高低，全看背後是誰付租金、誰作保。\n第二，科技巨頭真正的負擔，其實全藏在帳外。\n連 Nvidia 都自己跳下來作保。\n我光看就捏一把冷汗。\n你說萬一出事會怎樣？\n最先倒楣的，絕對是沒有人作保的公司啦。<short pause>\n第三，所以台灣最先反應的，就是台股跟匯率。\n\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 183,
+    "precise_numbers": [
+     "萬一"
+    ],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 14.2,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n聊了這麼多，這跟我有什麼關係？\n其實影響可大了。\n第一，晶片明明都同一批。\n利息高不高，看誰付租金、誰作保啦。\n然後，巨頭真正的大動作都在帳外。\n連 Nvidia 都自己跳下來作保。\n營收最多兩成，可能是自己的錢繞回來。\n最後，要是風向變了。\n台灣最先有反應的就是股市跟匯率。\n看這整套層層打包的借錢架構，\n真的讓人捏一把冷汗。<sigh>\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 205,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 13.6,
+    "max_sentence_len": 23,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n聊到這裡，大家最在意的會是什麼？\n其實就是這串骨牌到底穩不穩嘛。\n想到這裡我也替科技股捏一把冷汗。<sigh>\n所以今晚帶走三個重點。\n第一，晶片雖然同一批，利息看的是誰作保。\n然後，巨頭壓力都在帳外，Nvidia 也下來作保。\n最後如果急凍，沒人保的先倒，台股先受傷啦。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 176,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 15.0,
+    "max_sentence_len": 23,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "好，今晚的 breakpoint。<short pause>聊了這麼多，這跟我有什麼關係？其實影響可大了。第一，晶片明明都同一批。利息高不高，看誰付租金、誰作保啦。然後，巨頭真正的大動作都在帳外。連 Nvidia 都自己跳下來作保。營收最多兩成，可能是自己的錢繞回來。最後，要是風向變了。台灣最先有反應的就是股市跟匯率。看這整套層層打包的借錢架構，真的讓人捏一把冷汗。<sigh>原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。第一，晶片是同一批，利息看的是誰付租金、誰當保人。租客差一級，利差多二點二五；合約短，再多一個百分點。第二，巨頭借得到錢，真正大的是帳外的租約跟保證。輝達也下來當保人，營收最多兩成可能是自己的錢繞回來，實際更低。第三，真的出事，先倒的是沒有保人的那一層。台灣先感受到的，會是股市跟匯率。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "改寫加了個人反應與避用詞（你猜、重點來了、我看到這、很扯、超級大），誇大（完全看租客、根本不是），也拿掉了數字、出處與但書；逐段對照 sources 重寫、斷句縮短。英文公司名改台灣慣用中文（甲骨文、輝達、馬斯克、朗訊），CoreWeave、Meta、OpenAI 保留。"
+  },
+  {
+   "from": "好，今晚的 breakpoint。第一，晶片是同一批，利息看的是誰付租金、誰當保人。租客差一級，利差多二點二五；合約短，再多一個百分點。第二，巨頭借得到錢，真正大的是帳外的租約跟保證。輝達也下來當保人，營收最多兩成可能是自己的錢繞回來，實際更低。第三，真的出事，先倒的是沒有保人的那一層。台灣先感受到的，會是股市跟匯率。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。第一，晶片是同一批，利息看的是誰付租金、誰當保人，租客信用差一點、合約短一點，利息就貴很多。第二，巨頭借得到錢，可是真正大的是帳外的租約跟保證，輝達也跳下來當保人了。第三，真的出事，先倒的是沒有保人的那一層，台灣最先感覺到的，會是股市跟匯率。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "Clarence 試聽後說像唸稿、數字太多：每段數字減到 1–2 個並改成約略說法（細數字留說明欄），加回語助詞、問句和白話比喻，不加 Ping 的情緒反應"
+  }
+ ]
+}

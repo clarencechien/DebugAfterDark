@@ -1,0 +1,143 @@
+{
+ "segment": "s07_nvidia",
+ "position": "第 8 段，共 12 段",
+ "avoid": [
+  "你猜",
+  "我看到這",
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "e561edc1ca53f5f57942e8711a76909f1e5098328d6ffef307e30c2601860522",
+ "previous_context": "所以市場真的開始縮手了。不過他也是競爭者，這話還是要打折看啦。",
+ "original": {
+  "text": "那第二層借不到錢的時候怎麼辦？賣晶片給它們的 Nvidia，自己下來當保人。到今年十月，Nvidia 手上入股客戶和夥伴的股權約一千一百億美元，替客戶的機房租約擔保的上限也差不多一千一百億，另外承諾向算力出租公司回租三百六十億的算力。這三個數字，一年前幾乎都不存在。擔保上限最大的一筆，是替 OpenAI 關係企業的機房租約作保。批評的人把這叫循環融資：Nvidia 出錢給客戶，客戶拿錢買 Nvidia 的晶片，Nvidia 再認列營收。",
+  "lint": {
+   "chars": 212,
+   "precise_numbers": [
+    "一千一百",
+    "一千一百",
+    "三百六十"
+   ],
+   "enumerations": [
+    "第二"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 34.3,
+   "max_sentence_len": 77,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那第二層借不到錢，該怎麼辦？\n結果賣晶片的 Nvidia，自己跳下來當保人。\n其實到今年十月，他們入股客戶的金額，\n還有替人擔保的上限，雙雙衝破一千億美元。\n然後還承諾要回租幾百億的算力喔。\n更神的是，一年前這些數字幾乎都是零耶。<short pause>\n批評的人把這種操作叫做循環融資。\n這到底是什麼意思？\n就是 Nvidia 先把錢跟信用借給客戶，\n客戶拿到錢，再轉頭回來買晶片，\n最後營收又認列回自己帳上。\n這種左手換右手的玩法，我真的大開眼界。\n要是客戶哪天出事，自己也會跟著重傷啦。",
+   "lint": {
+    "chars": 219,
+    "precise_numbers": [
+     "一千",
+     "百"
+    ],
+    "enumerations": [
+     "第二"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 20.9,
+    "max_sentence_len": 46,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果第二層客戶借不到錢怎麼辦？\n答案是賣晶片的 Nvidia 自己跳下來作保。\n其實 Nvidia 不只幫忙擔保，\n他們還直接撒錢去買客戶的股票。\n光是替客戶擔保租約的上限，\n現在就已經衝到一千億美元以上耶。\n而且裡面最大的一筆，\n就是替 OpenAI 的關係企業背書。\n這整套操作一年前幾乎都不存在喔。<short pause>\n所以有人把這叫做循環融資。\n意思就是我借你錢，你去買我的晶片，\n然後我再把錢認列成自己的營收。<laugh>\n這種左手換右手的玩法，\n真的讓人替他們捏一把冷汗。",
+   "lint": {
+    "chars": 208,
+    "precise_numbers": [
+     "一千"
+    ],
+    "enumerations": [
+     "第二"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 22.1,
+    "max_sentence_len": 31,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "不過如果第二層借不到錢，那該怎麼辦啊？\n晶片龍頭 Nvidia，自己跳下來當保人。\n這操作真的讓我下巴差點掉下來。<short pause>\n他們直接拿錢入股客戶，還幫忙擔保租約。\n替客戶擔保的上限，就有一千零八十五億。\n另外還承諾回租幾百億的算力。\n這些數字在一年前，其實幾乎都不存在。\n最大的一筆，還是替 OpenAI 作保喔。\n這在業界被叫做循環融資啦。\n他們把錢借給你，你再回頭買晶片。\n營收就醬繞了一圈，又回到自己手上耶。",
+   "lint": {
+    "chars": 190,
+    "precise_numbers": [
+     "一千零八十五",
+     "百"
+    ],
+    "enumerations": [
+     "第二"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 16.3,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "那如果第二層客戶借不到錢怎麼辦？答案是賣晶片的 Nvidia 自己跳下來作保。其實 Nvidia 不只幫忙擔保，他們還直接撒錢去買客戶的股票。光是替客戶擔保租約的上限，現在就已經衝到一千億美元以上耶。而且裡面最大的一筆，就是替 OpenAI 的關係企業背書。這整套操作一年前幾乎都不存在喔。<short pause>所以有人把這叫做循環融資。意思就是我借你錢，你去買我的晶片，然後我再把錢認列成自己的營收。<laugh>這種左手換右手的玩法，真的讓人替他們捏一把冷汗。",
+   "to": "那第二層借不到錢的時候，怎麼辦？賣晶片給它們的輝達，自己下來當保人。到今年十月，輝達手上入股客戶跟夥伴的股權，大約一千一百億美元。替客戶的機房租約擔保的上限，也差不多一千一百億。另外，它還承諾向算力出租公司，回租三百六十億的算力。這三個數字，一年前幾乎都不存在。<short pause>擔保上限最大的一筆，是替 OpenAI 關係企業的機房租約作保。批評的人把這叫做循環融資。輝達出錢給客戶，客戶拿錢買輝達的晶片，輝達再認列營收。",
+   "reason": "改寫加了個人反應與避用詞（你猜、重點來了、我看到這、很扯、超級大），誇大（完全看租客、根本不是），也拿掉了數字、出處與但書；逐段對照 sources 重寫、斷句縮短。英文公司名改台灣慣用中文（甲骨文、輝達、馬斯克、朗訊），CoreWeave、Meta、OpenAI 保留。"
+  },
+  {
+   "from": "那第二層借不到錢的時候，怎麼辦？賣晶片給它們的輝達，自己下來當保人。到今年十月，輝達手上入股客戶跟夥伴的股權，大約一千一百億美元。替客戶的機房租約擔保的上限，也差不多一千一百億。另外，它還承諾向算力出租公司，回租三百六十億的算力。這三個數字，一年前幾乎都不存在。<short pause>擔保上限最大的一筆，是替 OpenAI 關係企業的機房租約作保。批評的人把這叫做循環融資。輝達出錢給客戶，客戶拿錢買輝達的晶片，輝達再認列營收。",
+   "to": "那第二層借不到錢的時候，怎麼辦？這時候，賣晶片給它們的輝達，自己跳下來當保人。到今年十月，輝達投資客戶跟合作夥伴的股權，大概一千一百億美元。幫客戶的機房租約擔保的上限，也差不多一千一百億。另外，它還答應跟這些出租公司，回頭租用它們的算力。<short pause>重點是，這些數字一年前幾乎都還不存在。最大的一筆擔保，是幫 OpenAI 那邊的機房租約作保。批評的人就說，這是一個循環：輝達出錢給客戶，客戶拿錢買輝達的晶片，輝達再把它算成營收。",
+   "reason": "Clarence 試聽後說像唸稿、數字太多：每段數字減到 1–2 個並改成約略說法（細數字留說明欄），加回語助詞、問句和白話比喻，不加 Ping 的情緒反應"
+  }
+ ]
+}
