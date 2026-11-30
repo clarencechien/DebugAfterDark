@@ -214,6 +214,18 @@
    "change_date": null,
    "status": "planned",
    "next_review": "2026-12-19"
+  },
+  {
+   "id": "ep48-retitle",
+   "kind": "ab_single",
+   "name": "EP48 改標題＋縮圖字",
+   "tests": "照 hooks.md 改寫 EP48 標題（真實個案＋流行說法對上資料），改 episode.json title 經 RSS 同步到 YouTube",
+   "baseline": "改之前自然點閱率 0.42%（5,031 曝光，11/21–27 週報）",
+   "ep": 48,
+   "baseline_ctr": 0.42,
+   "change_date": "2026-11-30",
+   "status": "running",
+   "next_review": "2026-12-14"
   }
  ]
 }
