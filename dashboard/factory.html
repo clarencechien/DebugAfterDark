@@ -543,18 +543,21 @@ function _render(d){
   var PK = {"已排定": "ok", "等合併": "warn", "等試聽": "warn", "製作中": "warn", "預排": "todo", "暫定": "todo"};
   var podDay = function(k){ return (plan.rows || []).filter(function(r){ return r.date === k; }); };
   var risk = [];
+  var vTitle = function(v){ return String(v.title || "").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,"").slice(0, 40); };
   var cell = function(cls, ep, t){ return '<div class="wi '+cls+'"><b>'+esc(ep)+'</b> '+esc(t || "")+'</div>'; };
   var wkHtml = wk.map(function(k, i){
     var ps = podDay(k), pod = ps.map(function(r){
       var ep = r.eps ? "EP"+Number(String(r.eps[0]).replace(/\D/g,""))+(r.eps.length > 1 ? "–"+Number(String(r.eps[r.eps.length-1]).replace(/\D/g,"")) : "") : epName(r.n);
       var cls = PK[r.kind] || "todo"; if(cls !== "ok" && i <= 3){ cls = "bad"; risk.push(mdOf(k)+" podcast "+ep+" 還沒排程"); }
-      return cell(cls, ep, String(r.title || "").replace(/^EP\d+\s*/,"").slice(0, 18));
+      var tt = String(r.title || "").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,"");
+      if(r.kind === "暫定") tt = tt.replace(/（[^）]*）/g, "").replace(/＋/g, "、").trim() + "（報告名，標題還沒定）";
+      return cell(cls, ep, tt.slice(0, 60));
     }).join("") || (k >= "2026-12-05" ? cell("bad", "—", "沒排") : "");
     var v = vrows.filter(function(r){ return r.date === k; })[0], vid = "";
-    if(v){ var vc = v.stage === "已上傳" || v.stage === "已上線" ? "ok" : v.stage === "已錄好" ? "warn" : i <= 2 ? "bad" : "todo"; if(vc === "bad") risk.push(mdOf(k)+" 影片版 "+v.ep+" 還沒錄好"); vid = cell(vc, v.ep, "開場 "+v.opening); }
+    if(v){ var vc = v.stage === "已上傳" || v.stage === "已上線" ? "ok" : v.stage === "已錄好" ? "warn" : i <= 2 ? "bad" : "todo"; if(vc === "bad") risk.push(mdOf(k)+" 影片版 "+v.ep+" 還沒錄好"); vid = cell(vc, v.ep, vTitle(v)+"（開場 "+v.opening+"）"); }
     var sh = shorts.filter(function(x){ return x.published && dayKey(new Date(x.published)) === k; })[0], sv = "";
-    if(sh) sv = cell(pubT(sh) <= now ? "ok" : "ok", sh.ep, "Short");
-    else if(v && v.kind === "錢") sv = cell(v.short ? "warn" : i <= 2 ? "bad" : "todo", v.ep, v.short ? "Short 做好未排" : "Short 還沒做");
+    if(sh) sv = cell("ok", sh.ep, (v && v.ep === sh.ep ? vTitle(v) : String(sh.title || "").slice(0, 40)));
+    else if(v && v.kind === "錢") sv = cell(v.short ? "warn" : i <= 2 ? "bad" : "todo", v.ep, vTitle(v)+(v.short ? "（做好未排）" : "（還沒做）"));
     return '<div class="wd'+(k === todayK ? " today" : "")+'"><div class="wh">'+esc(fmtDay.format(new Date(k+"T12:00:00+08:00")))+'</div>'+
       '<div class="wl">Podcast</div>'+(pod || '<div class="wi none">—</div>')+'<div class="wl">影片 12:00</div>'+(vid || '<div class="wi none">—</div>')+'<div class="wl">Short 20:00</div>'+(sv || '<div class="wi none">—</div>')+'</div>';
   }).join("");
