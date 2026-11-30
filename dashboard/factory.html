@@ -49,6 +49,10 @@ ul.rows>li:first-child{border-top:0}
 .chip{display:inline-block;font-size:12px;line-height:1.4;padding:1px 8px;border-radius:999px;background:var(--chip);color:var(--ink2);margin:2px 4px 0 0;white-space:nowrap}
 .chip.good{background:var(--good-bg);color:var(--good)}
 .chip.warn{background:var(--warn-bg);color:var(--warn)}
+table.split th{white-space:nowrap}
+.chip.gpt{background:#e6f4f1;color:#0f6b5c}
+:root[data-theme="dark"] .chip.gpt{background:#16332d;color:#7fd8c4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip.gpt{background:#16332d;color:#7fd8c4}}
 .chip.bad{background:var(--bad-bg);color:var(--bad)}
 .day{font-size:12px;font-weight:600;color:var(--ink3);margin:10px 0 0;letter-spacing:.02em}
 .day.today{color:var(--accent)}
@@ -226,7 +230,13 @@ function _render(d){
   var byState = {}; RSTATES.forEach(function(w){ byState[w] = []; });
   allQ.forEach(function(x){ x.rstate = rstate(x); byState[x.rstate].push(x); });
   var prio = function(x){ var m = /優先\s*(\d+)/.exec(x.status||""); return m ? Number(m[1]) : 999; };
-  var queued = byState["排隊"].sort(function(a,b){ return prio(a) - prio(b); });
+  // 分流：題庫狀態寫了「GPT 初稿」，或 research/gpt-outbox/ 有這題的題目檔，就是 gptresearch 做初稿；其他是 Opus（每天 20:47 一題）
+  //   GPT 交回來的初稿在 research/gpt-drafts/<ID>-draft.md；到了就跟 Opus 的題目一起照「優先 N」每天 20:47 跑審稿＋HTML，還沒到的在「等 GPT」
+  var gptMap = (rs && rs.gpt) || {}, gptDraft = (rs && rs.gptDrafts) || {};
+  var isGpt = function(x){ return /GPT\s*初稿/i.test(x.status || "") || !!gptMap[x.id] || !!gptDraft[x.id]; };
+  var waitGpt = function(x){ return isGpt(x) && !gptDraft[x.id]; };
+  var queuedAll = byState["排隊"].sort(function(a,b){ return prio(a) - prio(b); });
+  var queued = queuedAll.filter(function(x){ return !waitGpt(x); }), gptQueued = queuedAll.filter(waitGpt);
   var lastAt = function(x){ var it = runById[x.id]; return it ? it.at : 0; };
   var toReview = byState["等你看"].sort(function(a,b){ return lastAt(a) - lastAt(b); });   // 最早做好的先審
   var inMill = byState["研究中"], doneR = byState["已上線"].sort(function(a,b){ return lastAt(b) - lastAt(a); });
@@ -379,6 +389,7 @@ function _render(d){
       rows.push({n: num(t.eps[0]), date: t.date, eps: t.eps, title: t.text, links: t.links, kind: "暫定", tag: t.kind, status: t.status,
                  qs: t.qids.map(function(id){ var x = rq[id]; if(!x) return id;
                    if(x.rstate !== "排隊") return id+" "+x.rstate;
+                   if(waitGpt(x)) return id+" 等 GPT 初稿";
                    // 每天 20:47 跑一題：排第 i 個 ≈ i 天後跑完；上架前至少要留 3 天給你審、做音檔
                    var i = queued.indexOf(x), run = new Date(nr.getTime() + Math.max(0, i)*DAY), late = run.getTime() > new Date(t.date+"T12:00:00+08:00").getTime() - 3*DAY;
                    if(late) t._late = true;
@@ -440,20 +451,35 @@ function _render(d){
   };
   var runRow = function(x){
     var it = runById[x.id] || {id: x.id, files: x.file ? {draft: x.file} : {}, stages: []}, p = prio(x);
-    var label = x.rstate === "排隊" && p < 999 ? "排隊・優先 "+p : x.rstate;
+    var label = x.rstate === "排隊" && p < 999 ? "排隊・優先 "+p : x.rstate, g = gptMap[x.id], gd = gptDraft[x.id];
+    // GPT 交回來的初稿當成這題的初稿（「打開初稿」開 gpt-drafts 裡的檔，進度點亮第一格）
+    if(gd && !(it.files||{}).draft){ it.files = it.files || {}; it.files.draft = gd; it.stages = (it.stages||[]).concat(["draft"]); }
+    var extra = g ? openBtn(g.path, x.id+" 給 GPT 的題目檔", "GPT 題目檔") : "";
+    var ob = openButtons(it);
+    if(extra) ob = ob ? ob.replace('</div>', extra+'</div>') : '<div class="opens">'+extra+'</div>';
     return '<li><div class="when">'+esc(x.id)+'</div><div class="body"><div class="t">'+(x.url ? link(x.q, x.url) : esc(x.q))+'</div>'+
-      chip(label, RKIND[x.rstate])+dots(it)+(it.at ? '<span class="muted">'+esc(ago(new Date(it.at).toISOString()))+'</span>' : "")+openButtons(it)+'</div></li>';
+      chip(label, RKIND[x.rstate])+(isGpt(x) ? chip(waitGpt(x) ? "等 GPT 初稿" : "GPT 初稿", "gpt") : chip("Opus 初稿"))+dots(it)+(it.at ? '<span class="muted">'+esc(ago(new Date(it.at).toISOString()))+'</span>' : "")+ob+'</div></li>';
   };
   var qRow = function(x, extra){ return '<li><div class="when">'+esc(x.id)+'</div><div class="body"><div class="t">'+esc(x.q)+'</div>'+(x.group ? chip(x.group, /錢/.test(x.group) ? "warn" : "") : "")+(extra||"")+'</div></li>'; };
   var rl = !rs ? '<p class="empty">讀不到 research/ 資料夾。</p>' : flow("rline", [
-    {label: "候選", count: pending.length, body: rowsOf(pending, function(x){ return qRow(x, x.added ? '<span class="muted">'+esc(x.added)+' 加入</span>' : ""); }), hot: pending.length > 0},
-    {label: "排隊", count: queued.length, hint: "每天 20:47 跑一題",
-     body: '<div class="sub">下一次：'+esc(fmtDay.format(nr)+" "+fmtTime.format(nr))+(queued[0] ? "，排第一的是 "+queued[0].id : "")+'</div>'+rowsOf(queued, runRow)},
+    {label: "候選", count: pending.length, body: rowsOf(pending, function(x){ return qRow(x, (gptMap[x.id] ? chip("轉 GPT 初稿","gpt") : "")+(x.added ? '<span class="muted">'+esc(x.added)+' 加入</span>' : "")); }), hot: pending.length > 0},
+    {label: "排隊", count: queuedAll.length, hint: "可以跑 "+queued.length+"・等 GPT "+gptQueued.length,
+     body: '<h3>可以跑（'+queued.length+'，每天 20:47 照優先跑一題）</h3><div class="sub">下一次：'+esc(fmtDay.format(nr)+" "+fmtTime.format(nr))+(queued[0] ? "，排第一的是 "+queued[0].id : "")+
+       '。Opus 初稿的從初稿做起；GPT 初稿已經到的跳過初稿，直接審稿＋HTML。</div>'+rowsOf(queued, runRow)+
+       '<h3>等 GPT 初稿（'+gptQueued.length+'）</h3><div class="sub">題目檔在 gpt-outbox，GPT 交回來（gpt-drafts）就移到上面。</div>'+rowsOf(gptQueued, runRow)},
     {label: "研究中", count: inMill.length, body: rowsOf(inMill, runRow)},
     {label: "等你看", count: toReview.length, body: rowsOf(toReview, runRow), hot: toReview.length > 0, open: toReview.length > 0},
     {label: "已上線", count: doneR.length, hint: "imitator", body: rowsOf(doneR, runRow)}
   ]);
-  if(rs) rl += '<div class="opens">'+openBtn(path("research/pipeline.svg"), "自動研究流程圖", "看流程圖")+'</div>';
+  if(rs){
+    // 分流總表：兩條初稿路線各有幾題在哪一步（不收、候選不算）
+    var RS2 = ["等 GPT","排隊","研究中","等你看","已上線"], split = {gpt: {}, opus: {}};
+    allQ.forEach(function(x){ var w = waitGpt(x) && x.rstate === "排隊" ? "等 GPT" : x.rstate; if(RS2.indexOf(w) < 0) return; var k = isGpt(x) ? "gpt" : "opus"; split[k][w] = (split[k][w]||0) + 1; });
+    var srow = function(name, o){ var tot = RS2.reduce(function(a,w){ return a + (o[w]||0); }, 0); return '<tr><td>'+esc(name)+'</td>'+RS2.map(function(w){ return '<td class="num">'+esc(o[w]||0)+'</td>'; }).join("")+'<td class="num"><b>'+tot+'</b></td></tr>'; };
+    rl = '<div class="scroll"><table class="split"><thead><tr><th>初稿誰做</th>'+RS2.map(function(w){ return '<th class="num">'+w+'</th>'; }).join("")+'<th class="num">合計</th></tr></thead><tbody>'+
+      srow("Opus（API，每天一題）", split.opus)+srow("GPT（gptresearch）", split.gpt)+'</tbody></table></div>'+rl;
+    rl += '<div class="opens">'+openBtn(path("research/pipeline.svg"), "自動研究流程圖", "看流程圖")+'</div>';
+  }
   html += '<section id="research">'+sectionHead("自動研究線",rs,24*8)+rl+'</section>';
 
   // Shorts／影片版的實驗（影片版線裡列，其他實驗放「其他」）
@@ -575,7 +601,7 @@ function _render(d){
     tile("Podcast 已排程", '<span class="'+(podStock < 4 ? "stale" : "")+'">'+esc(podStock)+'</span>', "門檻 4 集"+(listening.length + merging.length ? "；另有 "+(listening.length + merging.length)+" 集等試聽或合併" : ""))+
     tile("影片版庫存", '<span class="'+(vStock < 4 ? "stale" : "")+'">'+esc(vStock)+'</span>', "門檻 4 集；已上傳 "+vBy("已上傳").length)+
     tile("Short 已排程", esc(shorts.filter(function(x){ return pubT(x) > now; }).length), "錢的影片版那天 20:00")+
-    tile("研究等你看", '<span class="'+(toReview.length ? "stale" : "")+'">'+esc(toReview.length)+'</span>', "排隊 "+queued.length+" 題")+'</div>'+
+    tile("研究等你看", '<span class="'+(toReview.length ? "stale" : "")+'">'+esc(toReview.length)+'</span>', "排隊 "+queued.length+" 題・等 GPT "+gptQueued.length)+'</div>'+
     (risk.length ? '<div class="err">⚠ '+esc(risk.slice(0,4).join("；"))+'</div>' : "")+
     '<div class="week">'+wkHtml+'</div><div class="muted">綠＝已排程或已上傳，黃＝做好或做到一半，灰＝還沒做，紅＝快到了還沒好。</div>'+
     '<details id="month"><summary>排程到 '+esc(mLabel)+'底（'+mDays.length+' 天，每天三條線）</summary>'+monthHtml+'</details></section>';
@@ -731,7 +757,15 @@ function loadResearch(){
     });
     res.cost.total = Math.round(Object.keys(res.cost.months).reduce(function(a, k){ return a + res.cost.months[k]; }, 0) * 100) / 100;   // 跟月加總一致
   }).catch(function(){});
-  return Promise.all([q, runs, cost, remake, cap]).then(function(){
+  // 分到 gptresearch 的題目：research/gpt-outbox/<日期>/<qNN|rNN|cNNN>-*.md
+  res.gpt = {};
+  var gpt = listAll("research/gpt-outbox", true).then(function(es){
+    es.forEach(function(e){ var m = !e.isDirectory && /\/([qrc]\d+)-[^\/]*\.md$/i.exec("/"+e.path); if(m) res.gpt[m[1].toUpperCase()] = {path: e.path}; });
+  }).catch(function(){}).then(function(){ return listAll("research/gpt-drafts"); }).then(function(es){
+    res.gptDrafts = {};
+    (es||[]).forEach(function(e){ var m = !e.isDirectory && /\/([QRC]\d+)-draft\.md$/i.exec("/"+e.path); if(m) res.gptDrafts[m[1].toUpperCase()] = e.path; });
+  }).catch(function(){});
+  return Promise.all([q, runs, cost, remake, cap, gpt]).then(function(){
     res.generated = newest ? new Date(newest).toISOString() : new Date().toISOString();
     return res;
   });
