@@ -1,0 +1,160 @@
+{
+ "segment": "s04_cushion",
+ "position": "第 5 段，共 11 段",
+ "avoid": [
+  "我看到這"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0069a20ed9d62e150b2ee1640e6fc2f5a2db17802cb4aa63ee03184be09e1b8e",
+ "previous_context": "我看到這邊其實蠻震撼的。這就像老闆拿錢給自家店補現金嘛。",
+ "original": {
+  "text": "墊子有多厚，怎麼量？中國叫償付能力充足率，台灣類似的指標叫資本適足率，就是手上的本錢，除以監管機關算出來最少該有的本錢。中國的及格線是綜合百分之一百。補錢之前，這幾家都在紅線上方很遠的地方。最薄的是太平人壽，核心充足率大約百分之一百二十八，還比同業平均高一點。值得看的是方向：它一季之內掉了快六個百分點。券商估計，這次注資讓各家多四到六個百分點，是把一百多的數字再墊高幾格，離從水裡撈起來很遠。官方說這是事先加固，不是救援；報告提醒，這句話出自券商和官方媒體，讀的時候要記得來源。",
+  "lint": {
+   "chars": 240,
+   "precise_numbers": [
+    "百分之一百",
+    "百分之一百二十八",
+    "百",
+    "百",
+    "一百"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 29.0,
+   "max_sentence_len": 49,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "既然是老闆給自家店補現金，那原本缺不缺？\n其實中國有個數字，叫償付能力充足率。\n這在台灣差不多就是資本適足率啦。\n簡單講就是手上的本錢，除以規定的低標。\n官方規定的及格線，是綜合百分之一百。<short pause>\n那你猜這些保險公司原本幾分？\n每一家其實都離及格紅線超遠。\n手頭最緊的一家，算下來也有一百二十幾。\n這甚至比同業的平均還要高耶。\n可是重點來了，它正在往下掉。\n光是一季之內，就掉了快六個百分點。\n所以注資只是把一百多的數字，再墊高一點。\n這離從水裡撈起來差得遠呢。<laugh>\n報告裡說這是提早補強，不是風險救援。\n對，不過這出自官方跟券商，參考就好。",
+   "lint": {
+    "chars": 252,
+    "precise_numbers": [
+     "百分之一百",
+     "一百二十",
+     "百",
+     "一百"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那他們原本的墊子到底有多厚？\n其實中國看的是償付能力充足率。\n這個名字很長齁。\n台灣類似的概念叫資本適足率。\n簡單講就是手上的本錢夠不夠賠。\n那及格線是多少？\n標準是綜合百分之一百。\n重點來了。\n這幾家大公司本來都在及格線之上。\n而且離紅線其實還非常遠。\n墊子最薄的太平人壽也比平均高。\n比較讓人擔心的其實是方向。\n它才一季就縮水了快六個百分點。\n所以這次補錢算不算是救急？\n<laugh> 券商說根本不算。\n這只是把一百多分的成績再加個幾分。\n離溺水被撈起來還差得遠呢。\n官方稱呼這個叫事先加固資本啦。\n不過這份報告說這話出自官方宣傳。\n聽的時候還是要記得看一下來源喔。",
+   "lint": {
+    "chars": 259,
+    "precise_numbers": [
+     "百分之一百",
+     "百",
+     "一百"
+    ],
+    "enumerations": [],
+    "sentences": 20,
+    "avg_sentence_len": 11.9,
+    "max_sentence_len": 16,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "既然要補錢，那他們的墊子到底有多薄？\n在台灣我們看資本適足率。\n中國那邊叫償付能力充足率。\n其實就是手上的本錢，除以規定要有的本錢。\n官方的及格線是百分之一百。\n你猜這幾家補錢前是多少？\n每一家其實都遠遠超過紅線耶。\n墊子最薄的是太平人壽。\n核心也有百分之一百二十七點八。\n那為什麼還要補錢？\n<short pause>\n重點其實是往下掉的速度。\n它短短一季，就掉了快六個百分點。\n這次拿到的錢，大概也就多墊個幾趴。\n所以離溺水救命還很遠啦。\n官方說這是預先加固，不是要救災。\n不過這份報告也提醒喔。\n這話是官方跟券商說的，聽聽就好。",
+   "lint": {
+    "chars": 237,
+    "precise_numbers": [
+     "百分之一百",
+     "百分之一百二十七點八",
+     "百"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 12.9,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "重點來了。這幾家大公司本來都在及格線之上。",
+   "to": "這幾家大公司本來都在及格線之上。",
+   "reason": "avoid 詞"
+  },
+  {
+   "from": "墊子最薄的太平人壽也比平均高。",
+   "to": "墊子最薄的是太平人壽，核心充足率大約百分之一百二十八，還比同業平均高一點。",
+   "reason": "補數字"
+  },
+  {
+   "from": "所以這次補錢算不算是救急？<laugh> 券商說根本不算。這只是把一百多分的成績再加個幾分。",
+   "to": "券商估計，這次注資讓各家多四到六個百分點，等於把一百多的數字再墊高幾格。",
+   "reason": "拿掉笑聲與誇大；照素材"
+  },
+  {
+   "from": "官方稱呼這個叫事先加固資本啦。不過這份報告說這話出自官方宣傳。",
+   "to": "官方和券商說這是事先加固，不是救援。不過報告提醒，這句話出自券商和官方媒體。",
+   "reason": "歸屬照素材"
+  },
+  {
+   "from": "不過報告提醒",
+   "to": "不過這份報告提醒",
+   "reason": "bare_report"
+  },
+  {
+   "from": "等於把一百多的數字再墊高幾格。",
+   "to": "等於把一百多的數字，再往上墊高一點。",
+   "reason": "兩套辨識都把「格」聽成「個」"
+  }
+ ]
+}

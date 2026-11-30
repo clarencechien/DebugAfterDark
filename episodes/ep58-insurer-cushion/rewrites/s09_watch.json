@@ -1,0 +1,134 @@
+{
+ "segment": "s09_watch",
+ "position": "第 10 段，共 11 段",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "更扯的是",
+  "我看到這"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "8f8e79760bab45522f2984fd01b442eccf245bbebd03a743704a31d386086048",
+ "previous_context": "就是官方強制把舊保單的利率砍掉。不過說真的，這種事到現在根本還沒發生喔。",
+ "original": {
+  "text": "所以開頭那個問題：要擔心的話，該盯什麼？報告說，要盯的是慢的風險，而且都有數字可以追。第一，中國十年期國債殖利率，現在一點六三，再往下，舊保單更重。第二，預定利率的參考值，現在一點九四，跌破一點七五又維持兩季，上限會再降一次。第三，太平人壽的核心充足率，注資後應該回升；如果繼續掉，表示本錢被吃的速度比補的快。第四，保險公司手上股票的比重，九月底大約一成，升得越快，本錢吃得越多。不值得被嚇到的，是那句政府一出手，就表示明天保單領不到。",
+  "lint": {
+   "chars": 218,
+   "precise_numbers": [
+    "一點六三",
+    "一點九四",
+    "一點七五"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三",
+    "第四"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 30.1,
+   "max_sentence_len": 41,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以大家到底該注意什麼？\n<short pause>其實要盯的是慢慢來的風險。\n這份報告說，這些都有公開數字可以追喔。\n中國十年期國債殖利率，現在是一點六三。\n要是再往下掉，舊保單的壓力會更重。\n然後也要看保險公司的本錢夠不夠。\n補了錢要是還繼續掉，就表示失血太快了。\n還有他們買股票的比例，現在大約一成。\n股票占比衝越快，本錢被吃掉得越多。\n大家真的不用被嚇到啦，\n以為政府一出手，明天保單就領不到錢。<sigh>\n看到這種拖延戰術，真的會覺得很可怕。\n日本給的提醒是，低利率配上拖延，\n會悄悄把十年全部吃掉。",
+   "lint": {
+    "chars": 224,
+    "precise_numbers": [
+     "一點六三"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 28,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以一般人到底要盯什麼？\n答案是那些慢慢發生的風險。<short pause>\n像是中國的十年期公債利率，\n現在大概是一點六三。\n如果繼續往下掉，\n舊保單的壓力就會更重。\n然後也要看保單的利率上限會不會再降，\n還有保險公司買股票的比例，\n比例衝得越高，本錢就被吃得越快。\n欸，其實你完全不用被那種，\n明天保單就領不到錢的話嚇到。<short pause>\n這幾家的緩衝都還在安全線上方啦。\n真正要小心的，\n是低利率一直拖下去，\n在不知不覺中把十年悄悄吃掉。",
+   "lint": {
+    "chars": 188,
+    "precise_numbers": [
+     "一點六三"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 22.5,
+    "max_sentence_len": 46,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以如果真的要盯，大家該看什麼？\n答案是那些慢慢來的風險。\n這些東西看得到嗎？\n其實都有數字可以追喔。\n像是中國十年期的國債利率，\n現在大概是一點六三。<short pause>\n如果這個數字繼續掉，\n舊保單的壓力就會越來越沉重。\n然後也要看保險公司的老本，\n有沒有被越吃越快。\n所以真的不用被領不到錢這種話嚇到啦。\n我看這整件事，\n真正可怕的才不是突然完蛋。\n日本給的提醒是低利率加上一直拖，\n就醬在不知不覺中，\n把十年悄悄吃掉了。<sigh>",
+   "lint": {
+    "chars": 189,
+    "precise_numbers": [
+     "一點六三"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 17.9,
+    "max_sentence_len": 33,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "<sigh>看到這種拖延戰術，真的會覺得很可怕。日本給的提醒是",
+   "to": "<sigh>日本給的提醒是",
+   "reason": "拿掉個人反應；照素材"
+  }
+ ]
+}

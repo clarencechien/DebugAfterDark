@@ -1,0 +1,141 @@
+{
+ "segment": "s05_korea",
+ "position": "第 6 段，共 11 段",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "我看到這",
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "482fd84bb7578fbf2f96f4c9a924e66489d71d2452c9da50153747836adb1b97",
+ "previous_context": "更麻煩的是，處理期間你連想解約都不行喔。最後大家拿回來的，根本是一張被改過數字的保單嘛。",
+ "original": {
+  "text": "韓國走的是另一條路。一九九七年底韓國爆發外匯危機，韓國政府先把保障拉到最滿：到二零零零年底，存款和保險解約金原則上全額保障。最大的一張帳單是大韓生命。一九九九和二零零一年，韓國的存款保險公社兩次投錢，合計三兆五千五百億韓元，整家公司變成政府的。二零零二年賣了一半多給韓華集團，可是政府手上還留著一成股份，到今年還沒賣掉。今年三月的報導估計，股價要到一萬韓元才打平，十一月中還不到四千。韓國保戶全拿，帳記在政府名下。一九九九年投進去的錢，二零二六年還在等股價。",
+  "lint": {
+   "chars": 229,
+   "precise_numbers": [
+    "五千五百",
+    "一萬",
+    "十一",
+    "四千"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 27.6,
+   "max_sentence_len": 51,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那隔壁的韓國呢？\n其實韓國走的是完全相反的路。<short pause>\n一九九七年金融危機的時候，\n韓國政府直接宣布全額保障喔。\n你可能會想說，錢從哪裡來？\n對，答案就是政府自己掏腰包。\n像當時最大的大韓生命，\n政府乾脆整家買下來。\n後來雖然把大部分股份賣掉，\n但官方手上其實還留了一成。\n算一算，\n股價要漲到一萬韓元才打平，\n可是現在連四千都不到耶。<sigh>\n這真的讓我覺得超誇張的。\n保戶雖然一毛都沒少拿，\n但代價全記在政府名下。\n二十多年前丟進去的錢，\n到二零二六年都還在等回本啦。",
+   "lint": {
+    "chars": 211,
+    "precise_numbers": [
+     "一萬",
+     "四千",
+     "二十"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 28,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那隔壁的韓國怎麼做？\n其實他們走了完全相反的路喔。\n當年外匯危機，韓國政府直接把保障拉到最滿。\n保單全部全額買單，保戶一毛錢都沒少拿。\n那這筆錢誰來出？\n對，全算在政府頭上。<sigh>\n像最大的大韓生命，整家公司被政府買下來。\n光這一家，就砸了三兆五千五百億韓元。\n然後政府把大部分股份賣掉，自己留了一成。\n結果賺錢了嗎？\n完全沒有，股價要翻快三倍才能打平耶。<laugh>\n我看資料的時候整個傻眼。\n所以二十多年前投的錢，現在還在等解套。\n保戶是全拿了，但這筆帳全記在政府名下嘛。",
+   "lint": {
+    "chars": 216,
+    "precise_numbers": [
+     "五千五百",
+     "二十"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 14.4,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "不過韓國走的是完全另一條路。\n他們政府當時把保障拉到最滿。\n保險解約金原則上全額保障喔。\n保戶是一毛都沒少拿。\n那代價是誰在扛？\n其實答案是政府自己買單。\n<short pause>\n當時最大的苦主叫做大韓生命。\n政府兩次投錢救它，\n直接砸了三兆五千五百億韓元進去。\n整家保險公司變成政府的。\n後來雖然把過半股權賣掉，\n所以官方手上還留著一成股份。\n你知道為什麼一直留著嗎？\n因為現在賣掉就賠慘啦。<sigh>\n算下來股價要漲到一萬韓元才能打平，\n結果現在連四千韓元都不到。\n二十幾年前救市投進去的錢，\n居然到現在都還在等解套。\n這個漫長的解套期真的讓我看傻眼。",
+   "lint": {
+    "chars": 243,
+    "precise_numbers": [
+     "五千五百",
+     "一萬",
+     "四千",
+     "二十"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.2,
+    "max_sentence_len": 29,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "保單全部全額買單，保戶一毛錢都沒少拿。",
+   "to": "到二零零零年底，存款和保險解約金原則上全額保障。",
+   "reason": "照素材"
+  },
+  {
+   "from": "像最大的大韓生命，整家公司被政府買下來。光這一家，就砸了三兆五千五百億韓元。然後政府把大部分股份賣掉，自己留了一成。結果賺錢了嗎？完全沒有，股價要翻快三倍才能打平耶。<laugh>我看資料的時候整個傻眼。所以二十多年前投的錢，現在還在等解套。",
+   "to": "最大的一張是大韓生命。韓國的存款保險公社兩次投錢，合計三兆五千五百億韓元，整家公司變成政府的。二零零二年賣了一半多給韓華集團，政府手上還留著一成。今年三月的報導估計，股價要到一萬韓元才打平，十一月中還不到四千。所以一九九九年投的錢，二零二六年還在等股價。",
+   "reason": "照素材；倍數是自己算的，改用報導數字；拿掉個人反應；照素材"
+  }
+ ]
+}

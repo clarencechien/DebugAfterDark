@@ -1,0 +1,166 @@
+{
+ "segment": "s07_taiwan_money",
+ "position": "第 8 段，共 11 段",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "我看到這",
+  "很扯",
+  "傻眼"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "1dc5536af38414ef18c34729aef8e401fac4691db5c09789d6e1f04a0d6ad670",
+ "previous_context": "光是國華人壽那一筆，就貼了八百八十多億。我光是看到那個數字就倒抽一口氣。",
+ "original": {
+  "text": "那八百八十多億從哪裡來？報告拆了安定基金的決算書：業者自己提撥的錢一百六十多億，金融業的營業稅撥來一百五十億，剩下五百七十億是向金融機構借的。借的錢，後來主要也靠營業稅來還。所以國華這張帳單，大半是用稅款付的。安定基金說這叫自己的金融自己救，批評的人說全民買單，兩邊講的其實是同一筆稅。還有一個數字值得記：拖的代價。國華被接管時，缺口是六百四十三億，三年後標出去，變成七百五十億左右。朝陽那一案，安定基金說，每拖一個月就多一億的成本。所以二零一五年修法，資本適足率太低又補不足，就直接接管。",
+  "lint": {
+   "chars": 245,
+   "precise_numbers": [
+    "八百八十",
+    "一百六十",
+    "一百五十",
+    "五百七十",
+    "六百四十三",
+    "七百五十"
+   ],
+   "enumerations": [],
+   "sentences": 9,
+   "avg_sentence_len": 26.2,
+   "max_sentence_len": 58,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那這八百多億到底是從哪裡來的？\n這份報告裡把決算書拆開來看。<short pause>\n業者自己提撥的只有一百多億。\n另外一百五十億是金融業的營業稅。\n剩下大頭五百多億，全是跟銀行借的。\n那借來的錢要怎麼還？\n其實主要還是靠後續收來的營業稅。\n所以國華這張天價帳單，大半是稅款付的。\n安定基金說這叫金融業自己救自己。\n但也有人覺得，這根本就是全民買單嘛。\n其實兩邊講的都是同一筆稅款啦。\n<sigh> 而且你知道最可怕的是什麼嗎？\n就是拖延的代價。\n國華從被接管到賣出去，拖了三年。\n缺口就從六百多億，暴增到七百五十億。\n朝陽那時候，每拖一個月就多燒一億。\n所以二零一五年修法規定，\n只要財務太差又補不齊，就直接接管，\n不要再讓洞越補越大了。",
+   "lint": {
+    "chars": 283,
+    "precise_numbers": [
+     "八百",
+     "一百",
+     "一百五十",
+     "五百",
+     "六百",
+     "七百五十"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 15.6,
+    "max_sentence_len": 39,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那麼多錢到底打哪來的？\n看這份報告拆出來的帳。\n其實大半都是借來的喔。\n保險業者自己出的只有一百六十多億。\n稅款撥了一百五十億。\n剩下五百多億全是跟銀行借的。<short pause>\n借了錢要怎麼還？\n最後還是靠金融業繳的營業稅來填啦。\n安定基金說這是自己救自己。\n但那筆稅本來該進國庫耶。\n所以大家才會罵全民買單嘛。\n我覺得最嚇人的是拖延的代價。\n國華被接管時缺口六百多億。\n拖了三年標出去。\n竟然直接飆到七百五十三億。\n朝陽那時候每多拖一個月。\n成本就多增加一億元。<sigh>\n所以後來法規才趕快修改。\n資本太低又補不足，就直接接管。",
+   "lint": {
+    "chars": 234,
+    "precise_numbers": [
+     "一百六十",
+     "一百五十",
+     "五百",
+     "六百",
+     "七百五十三"
+    ],
+    "enumerations": [],
+    "sentences": 19,
+    "avg_sentence_len": 11.3,
+    "max_sentence_len": 16,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那這麼大一筆錢到底是哪裡來的？\n你可能會好奇是誰在付這筆帳？\n這份報告拆開決算書來看。\n裡面有一百多億是保險業自己出的。\n還有一百多億是金融業繳的稅。\n然後最大一塊，是向銀行借了五百七十億。<short pause>\n後面要還的錢，其實大半也靠稅款。\n所以安定基金說這是自己救自己。\n但批評的人說，這根本是全民買單嘛。\n大家吵半天，講的其實是同一筆稅款。\n我看到這個說法真的覺得蠻妙的。\n而且你知道拖下去代價有多大嗎？\n國華剛被接管時缺口六百多億。\n三年後標出去，直接變成七百多億。\n每拖一個月，就多燒掉差不多一億耶。<sigh>\n所以後來法規才趕快修改。\n只要資本不夠又沒補齊，就直接接管。",
+   "lint": {
+    "chars": 261,
+    "precise_numbers": [
+     "一百",
+     "一百",
+     "五百七十",
+     "六百",
+     "七百"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 14.4,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "稅款撥了一百五十億。剩下五百多億全是跟銀行借的。",
+   "to": "金融業的營業稅撥來一百五十億。剩下五百七十億，是向金融機構借的。",
+   "reason": "照素材"
+  },
+  {
+   "from": "安定基金說這是自己救自己。但那筆稅本來該進國庫耶。所以大家才會罵全民買單嘛。我覺得最嚇人的是拖延的代價。",
+   "to": "安定基金說這叫自己的金融自己救，批評的人說全民買單，兩邊講的其實是同一筆稅。還有一個數字值得記，就是拖延的代價。",
+   "reason": "兩邊並陳；拿掉個人反應；照素材"
+  },
+  {
+   "from": "竟然直接飆到七百五十三億。",
+   "to": "變成七百五十億左右。",
+   "reason": "照素材"
+  },
+  {
+   "from": "那麼多錢到底打哪來的？",
+   "to": "那麼多錢，到底從哪裡來？",
+   "reason": "兩套辨識都聽錯「打」"
+  },
+  {
+   "from": "借了錢要怎麼還？",
+   "to": "借的錢要怎麼還？",
+   "reason": "兩套辨識都聽錯「了」"
+  }
+ ]
+}

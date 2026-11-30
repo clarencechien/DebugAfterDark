@@ -1,0 +1,138 @@
+{
+ "segment": "s09_top",
+ "position": "第 10 段，共 11 段",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "我看到這",
+  "很扯",
+  "傻眼"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "ffd052e365f5b72e2a2d49fc7a0c74f1b1c9b0364ccc76c2964a6a644f0f6032",
+ "previous_context": "大家紙上都寫有上限，你覺得誰真的照做？ 算到最後，只有日本真的敢照規矩少給。",
+ "original": {
+  "text": "報告最後再往上問一層：個人有保險公司保，保險公司有基金保，基金不夠有政府，那國家誰來保？國家不會像公司那樣關門清算。它倒的方式，是改掉自己答應過的數字。像二零零二年的阿根廷，把美元存款強制換成披索，美元計價的年金保單也照換，之後披索三個月貶了快七成。台灣自己也有過一次：一九四九年發行新台幣，四萬元舊台幣換一元。這幾次都有一個共同點：保單還在，上面的數字可能一個字都沒改，變少的是那個數字買得到的東西。最上面那一層沒有保險，只有分攤。",
+  "lint": {
+   "chars": 217,
+   "precise_numbers": [
+    "四萬"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 30.0,
+   "max_sentence_len": 48,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "可是如果問題再往上走呢？個人靠保險公司，保險公司後面有政府。那要是連國家都撐不住，誰來保？<short pause>答案是根本沒有人。國家不會直接關門，它只會改掉答應過的數字。像阿根廷以前把美元保單強制換成披索，三個月內價值就縮水了將近七成。台灣以前其實也發生過，四萬元舊台幣換一元新台幣嘛。你手上的保單數字一個都沒少喔，只是能買到的東西早就變少了。想到這裡真的會背脊發涼。<sigh>原來走到最上面根本沒有保險，最後所有損失，還是只能大家一起分攤啦。",
+   "lint": {
+    "chars": 207,
+    "precise_numbers": [
+     "四萬"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 19.7,
+    "max_sentence_len": 32,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實這份報告問了一個很深的問題。\n如果連政府都撐不住，那國家誰來保？\n你覺得國家會像公司那樣倒閉嗎？\n當然不會嘛。\n它出事的方法，是改掉自己答應過的數字。\n對，像阿根廷就把大家的美元存款換成披索。\n連原本買的年金保單也跟著被硬換。\n然後他們的錢三個月就貶了將近七成。\n台灣以前也有過四萬換一塊的歷史。<short pause>\n最妙的是，保單上的數字可能完全沒變喔。\n真正變少的，是那個數字買得到的東西。<sigh>\n所以算到最後，最上面那一層根本沒有保險。\n遇到這種大事，最後只能所有人一起分攤啦。",
+   "lint": {
+    "chars": 219,
+    "precise_numbers": [
+     "四萬"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果連政府都快撐不住呢？\n這份報告最後問了一個很深的問題。\n個人找保險公司，保險公司找政府。\n那政府要是倒了，到底誰來保？<short pause>\n其實國家倒閉，不會像公司一樣關門大吉。\n它倒的方式，是直接改掉以前答應你的數字。\n像阿根廷就曾把美元保單強制換成披索。\n結果不到三個月，披索就貶了快七成。\n台灣以前也有過這種事。\n就是四萬元舊台幣換一元新台幣嘛。\n老實說，我覺得這比直接賴帳還要可怕。\n你的保單明明都還在，上面的數字也沒改。\n但那些錢能買到的東西，早就縮水了。\n所以走到最上面那一層，根本沒有保險啦。\n剩下的，就只有大家一起分攤而已。<short pause>",
+   "lint": {
+    "chars": 249,
+    "precise_numbers": [
+     "四萬"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.6,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "老實說，我覺得這比直接賴帳還要可怕。",
+   "to": "",
+   "reason": "Ping 不加個人意見"
+  },
+  {
+   "from": "像阿根廷就曾把美元保單強制換成披索。結果不到三個月，披索就貶了快七成。",
+   "to": "像二零零二年的阿根廷，把美元存款強制換成披索，美元計價的年金保單也照換，之後披索三個月貶了快七成。",
+   "reason": "照素材"
+  },
+  {
+   "from": "就是四萬元舊台幣換一元新台幣嘛。",
+   "to": "一九四九年發行新台幣，四萬元舊台幣換一元。",
+   "reason": "補年份"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "segment": "s04_japan_cut",
+ "position": "第 5 段，共 11 段",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "我看到這",
+  "很扯"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "79bbdba9ee2a83a86b858a4d53b6e6cd57856b6f1ad9237c8435a0b85fd166f0",
+ "previous_context": "但是前提很現實。保單利率必須先改低，他們才肯接。",
+ "original": {
+  "text": "日本保戶被動了兩刀。第一刀是準備金，也就是公司替你存著的那筆錢，八家裡有六家削到九成左右。第二刀比較痛：把保單當初答應的利率改低，改到百分之一到二點七五。金融廳二零零三年的試算就是開頭那個例子：三十歲投保、保額一百萬日圓。一九八八年買的養老險剩八十五萬，同一年買的終身險，剩四十二萬。利率越高、年期越長的保單，被削得越多。實際寄給保戶的通知也接近，三十年滿期的契約，保額大約剩原本的六成到八成多。處理期間還不能解約。日本保戶拿回來的，是一張改過數字的保單。",
+  "lint": {
+   "chars": 228,
+   "precise_numbers": [
+    "百分之一",
+    "二點七五",
+    "三十",
+    "一百萬",
+    "八十五萬",
+    "四十二萬",
+    "三十"
+   ],
+   "enumerations": [
+    "第一",
+    "第二"
+   ],
+   "sentences": 9,
+   "avg_sentence_len": 24.3,
+   "max_sentence_len": 36,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以日本保戶當時直接被動了兩刀。第一刀是責任準備金。也就是保險公司替你存的那筆錢。大部分公司直接削掉一成左右。然後第二刀更痛。接手的公司把當初講好的利率整個改低。那保戶到底少拿多少？<short pause>官方其實做過試算。假設三十歲買了一百萬的終身險。最後居然只剩四十二萬。直接砍到連一半都不到。這真的讓人心涼了一半耶。<sigh>而且買越久的保單，被削得越多。更麻煩的是，處理期間你連想解約都不行喔。最後大家拿回來的，根本是一張被改過數字的保單嘛。",
+   "lint": {
+    "chars": 208,
+    "precise_numbers": [
+     "三十",
+     "一百萬",
+     "四十二萬"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 12.9,
+    "max_sentence_len": 23,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以日本保戶當時被動了兩刀。第一刀是責任準備金，也就是保險公司替你存的那筆錢，直接被削了一成。第二刀更痛，是把當初答應給你的利率改低。那保戶最後拿到多少？其實買越久、利率越高的保單，縮水越嚴重。<short pause> 官方試算過，三十歲買的一百萬終身險，最後只剩下四十二萬。實際寄給保戶的通知也差不多，三十年期滿的單子，只剩原本的六成到八成。更慘的是，這段處理期間你還完全不能解約喔。<sigh> 我光看那個試算都覺得心涼了一半。你以為買的是保障？結果最後拿回來的，只是一張被改過數字的保單啦。",
+   "lint": {
+    "chars": 228,
+    "precise_numbers": [
+     "三十",
+     "一百萬",
+     "四十二萬",
+     "三十"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 19.7,
+    "max_sentence_len": 33,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以日本保戶當時直接被切了兩刀。<short pause>\n第一刀是替你存的準備金，也就是公司存的錢直接被打九折。\n第二刀更痛，保單當初答應的利息直接被大砍。\n那保額到底縮水多少？\n官方算過一個很誇張的例子。\n三十歲買的一百萬日圓終身險，最後居然只剩下四十二萬。\n我看到這個試算真的背脊發涼。\n你買的時間越長，保額就被砍得越兇。<sigh>\n實際寄到保戶手上的通知也差不多，保障直接剩下六成到八成。\n然後處理期間你想解約還不行喔。\n大家最後拿回來的，其實是一張被改過數字的保單嘛。",
+   "lint": {
+    "chars": 211,
+    "precise_numbers": [
+     "三十",
+     "一百萬",
+     "四十二萬"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 27,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "大部分公司直接削掉一成左右。然後第二刀更痛。接手的公司把當初講好的利率整個改低。",
+   "to": "八家裡六家削到九成上下。然後第二刀更痛，把保單當初講好的利率改低，改到百分之一到二點七五。",
+   "reason": "照素材，改利率不是接手公司做的"
+  },
+  {
+   "from": "假設三十歲買了一百萬的終身險。最後居然只剩四十二萬。直接砍到連一半都不到。這真的讓人心涼了一半耶。",
+   "to": "就是開頭那個例子：三十歲、一九八八年買的終身險，保額一百萬日圓，剩四十二萬，連一半都不到。同一年買的養老險，剩八十五萬。",
+   "reason": "補素材；拿掉個人反應；照素材"
+  },
+  {
+   "from": "而且買越久的保單，被削得越多。",
+   "to": "利率越高、年期越長的保單，被削得越多。",
+   "reason": "照素材"
+  }
+ ]
+}

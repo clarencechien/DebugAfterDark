@@ -1,0 +1,135 @@
+{
+ "segment": "s08_china",
+ "position": "第 9 段，共 11 段",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "我看到這",
+  "很扯",
+  "傻眼"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "8d9ce7a676154aef630639c1dec97f07f5d8b34c87c7498ffebb57ed961279ad",
+ "previous_context": "所以後來法規才趕快修改。資本太低又補不足，就直接接管。",
+ "original": {
+  "text": "最後是中國。上一集提過，二零一八年安邦被接管，後來華夏、天安、恒大三家壽險的保單，也由新成立的公司接手，保戶的保單照原樣履行，錢出自保障基金、同業和國營資本。可是中國紙上早就有上限：公司倒了，保障基金補貼接手公司時，個人保單以九成為限，只是到現在沒用過。今年九月四號，中國公布保險法修訂草案，要把限額救助寫進法律，超過的部分，保戶要從倒閉公司的財產裡去分。兩天後，就是上一集那則注資公告。草案還不是法律，條文可能會變。四個國家紙上都有上限，真的照上限做的，目前只有日本。",
+  "lint": {
+   "chars": 235,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 32.6,
+   "max_sentence_len": 72,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "看完台灣，我們順便看中國。\n\n中國過去幾家壽險出事，保單都是全額賠。\n\n錢誰出的？\n\n主要是保障基金跟公家資本去補。\n\n其實他們規定早就寫過，個人保單只救九成。\n\n只是過去一直沒真正照著做。\n\n這種事情對比起來真的很有意思。\n\n最近修法草案準備把這個上限寫死。\n\n以後要是超過上限，保戶就得自己去承擔喔。\n\n這真的會執行嗎？\n\n草案其實還在討論，條文隨時可能變啦。\n\n不過把日本、韓國、台灣跟中國放在一起。\n\n大家紙上都寫有上限，你覺得誰真的照做？\n\n<sigh> 算到最後，只有日本真的敢照規矩少給。",
+   "lint": {
+    "chars": 218,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 14.6,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "再來看看中國。\n過去幾家大壽險出事，保單都是照舊全賠。\n那保戶真的永遠能全拿嗎？\n其實不一定喔。\n他們法規早就寫著，個人保單最多補九成。\n只是以前從來沒真的用過。\n結果九月公布了修法草案，\n要把救助上限正式寫進法律。\n白話講，就是以後不保證全賠了。\n這真的讓人捏一把冷汗耶。<short pause>\n雖然草案還沒正式通過啦。\n但把日本、韓國、台灣跟中國排在一起。\n你會發現這四個地方紙上都有上限。\n可是幾十年下來，\n真正照著規定砍保單的，\n目前竟然只有日本。",
+   "lint": {
+    "chars": 202,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 14.5,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 2.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說到接管，最後來看中國的情況。\n之前安邦還有好幾家大壽險出事，保戶手上的保單都是照原樣履行。\n錢全由保障基金跟國營資本去扛。\n但你有沒有想過？\n其實紙上早就規定，個人保單最多補貼九成。\n只是官方以前一直沒真正用過啦。\n<short pause>\n最近中國公布了保險法草案。\n他們打算把這種限額救助，正式寫進法律。\n超過的部分，保戶得去分倒閉公司的財產。\n雖然草案還不是法律，條文還可能會變。\n不過把四個國家排在一起看，真的很微妙。\n大家紙上明明都寫著有上限。\n但真正照上限少給的，算下來竟然只有日本耶。<sigh>",
+   "lint": {
+    "chars": 225,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 16.3,
+    "max_sentence_len": 29,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "錢誰出的？主要是保障基金跟公家資本去補。",
+   "to": "錢誰出的？主要是保障基金、同業跟國營資本。",
+   "reason": "照素材"
+  },
+  {
+   "from": "只是過去一直沒真正照著做。這種事情對比起來真的很有意思。最近修法草案準備把這個上限寫死。以後要是超過上限，保戶就得自己去承擔喔。",
+   "to": "只是到現在沒用過。今年九月四號，中國公布保險法修訂草案，要把限額救助寫進法律，超過的部分，保戶要從倒閉公司的財產裡去分。兩天後，就是上一集那則注資公告。",
+   "reason": "照素材；拿掉個人反應；照素材"
+  },
+  {
+   "from": "這真的會執行嗎？草案其實還在討論，條文隨時可能變啦。",
+   "to": "草案還不是法律，條文可能會變。",
+   "reason": "語氣"
+  },
+  {
+   "from": "<sigh> 算到最後，只有日本真的敢照規矩少給。",
+   "to": "<sigh> 真的照上限做的，目前只有日本。",
+   "reason": "照素材"
+  }
+ ]
+}

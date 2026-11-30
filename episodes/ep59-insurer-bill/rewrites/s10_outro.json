@@ -1,0 +1,148 @@
+{
+ "segment": "s10_outro",
+ "position": "第 11 段，共 11 段（最後一段）",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "我看到這",
+  "很扯",
+  "傻眼"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "cdf5d481f200d0f2d60e2609fc4521e1e59f29d917f3eee882bbd7bc3db32e33",
+ "previous_context": "所以走到最上面那一層，根本沒有保險啦。剩下的，就只有大家一起分攤而已。",
+ "original": {
+  "text": "今晚的 breakpoint。第一，限額表寫的是最低保證；台灣這幾次處置都比它寬，可是那是每一次個案的決定，下一次不一定一樣。第二，回答開頭那一格：台灣的限額表裡，解約金只墊兩成，而被削最多的，是高利率、長年期的儲蓄型保單。第三，洞不會消失，保戶不少拿，就換同業和納稅人付，拖越久洞越大；最上面那一層沒有保險，只有分攤。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 196,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 27.0,
+   "max_sentence_len": 48,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n大家聽完，是不是也覺得保險不是萬能？\n對，很多眉角其實我們平常都沒注意到。\n那手上如果有保單，到底該記住什麼？\n第一，限額表是最低保證，下次未必這麼寬。\n第二，解約金只墊兩成，高利儲蓄險砍最兇。\n第三，洞不會自己消失，最後還是全民分攤啦。\n你問我怎麼看這件事？\n看到最後的分攤機制，我其實覺得很震撼耶。<laugh>\n原文連結在節目資訊欄。\n我是 Ping。\n有收到的話，回我一個 pong。\n下次見。",
+   "lint": {
+    "chars": 197,
+    "precise_numbers": [
+     "萬"
+    ],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 14.2,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n保險公司要是倒了，保單真的就沒救了嗎？\n其實多半還在，只是裡面的數字會被改掉。\n第一，限額表只是最低保證，下一次未必一樣。\n第二，解約金墊付只有兩成，算縮水最嚴重的。\n第三，高利率儲蓄險削最多，虧損得大家分攤啦。\n想到這裡，心裡真的會抖一下。<short pause>\n原文連結在節目資訊欄。\n我是 Ping。有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 169,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 14.4,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n你可能會好奇，公司倒了保單會怎樣？\n其實保單多半都還在啦。\n關鍵是上面的數字會被改成多少。\n第一，限額表只是最低保證，下一次未必一樣喔。\n第二，高利率儲蓄險砍最多，解約只賠兩成。\n第三，虧損的洞不會消失，最後只能大家分攤。\n說真的，最上層根本沒有保險。\n這套機制想想，我心裡其實蠻震撼的。<sigh>\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 190,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 21,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "第一，限額表只是最低保證，下一次未必一樣。第二，解約金墊付只有兩成，算縮水最嚴重的。第三，高利率儲蓄險削最多，虧損得大家分攤啦。想到這裡，心裡真的會抖一下。",
+   "to": "第一，限額表寫的是最低保證；台灣這幾次處置都比它寬，可是那是個案的決定，下一次不一定一樣。第二，回答開頭那一格：台灣的限額表裡，解約金只墊兩成；被削最多的，是高利率、長年期的儲蓄型保單。第三，洞不會消失，保戶不少拿，就換同業和納稅人付，拖越久洞越大。",
+   "reason": "breakpoint 照前面講過的；收回開頭的迴圈"
+  },
+  {
+   "from": "台灣這幾次處置都比它寬",
+   "to": "台灣這幾次的處理都比它寬",
+   "reason": "兩套辨識都把「處置」聽成「出資」"
+  },
+  {
+   "from": "回答開頭那一格：",
+   "to": "回答開頭那個問題：",
+   "reason": "兩套辨識都把「格」聽成「個」"
+  }
+ ]
+}

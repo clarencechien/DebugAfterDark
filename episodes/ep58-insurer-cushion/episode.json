@@ -1,0 +1,63 @@
+{
+ "id": "ep58-insurer-cushion",
+ "number": 58,
+ "type": "full",
+ "guid": "debug-after-dark:ep58",
+ "title": "EP58 中國給保險公司補錢，是要爆炸了嗎？",
+ "description": "今年九月六號，中國財政部用政府專門發的公債，替五家國營保險公司補本錢，合計七百億人民幣，這是第一次。很多人第一個反應是：政府都出手救保險公司了，是不是快爆炸了？這份報告查下去，答案是不等於：補錢是墊子變薄了先加厚，爆炸是已經付不出答應過的錢。保險課上篇。\n\n00:00 中國用國債補保險公司七百億：是要爆炸了嗎？\n00:58 先講清楚是中國的事；今晚三件事\n01:49 保險公司怕的不是擠兌，是答應的利息給不起\n02:51 九月六號那天：注資是什麼，錢給了誰\n03:49 墊子有多厚：充足率和太平人壽\n04:52 日本當年兩條線：政府救的是銀行\n05:48 八家中型壽險倒下：同業和保戶買單\n06:34 1992 年的簡保撐股市，和中國的 A 股\n07:35 中國現在最像日本的一條：利息\n08:25 要擔心，該盯哪幾個數字\n09:18 今晚的 breakpoint\n\n先講清楚：這是中國的事。出錢的是中國財政部，拿錢的是中國的國營銀行和保險公司，和台灣的財政部、台灣的保險公司無關；金額沒另外標明的是人民幣，講日本的部分是日圓。\n\n數字的出處與但書：\n・報告是白話稿 v0.2，資料截至 2026-11-21；Ping 只轉述報告。\n・注資：八家合計 3,600 億，其中 3,000 億由中國財政部用特別國債出；保險五家 700 億（國壽集團 350 億、人保 ≤150 億、太平 70、信保 100、中再 30）。9/6 是公告日，國債 10/8、11/18 各 1,500 億招標。出處：新華財經與經濟參考報 2026-09-08、《財經》2026-09-07、21 世紀經濟報道 2026-11-20。\n・償付能力：各公司 2026 年半年報與償付能力報告摘要、金融監管總局 2026 年三季度監管指標。太平人壽核心 127.8%（6 月底）；注資多 4 到 6 個百分點是光大證券的估算；「前置性資本加固」出自賣方研究和官方媒體。\n・日本：銀行注資累計約 13 兆日圓（預金保險機構）；八家破綻壽險資不抵債合計約 2 兆 7,289 億日圓、保護機構出資 7,807 億（金融廳〈生命保険会社の破綻処理の概要〉）；1992 年綜合經濟對策與 PKO（內閣府經濟社會總合研究所）。\n・中國的利率：保單保證利率上限 2013–2023 年 3.5%、現 2.0%；預定利率參考值 1.94%（2026 年 7 月）；十年期國債殖利率 1.63%（2026-11-16）。人身險公司股票占資金運用 10.6%（9 月底）。\n・原文還有國壽集團 1999 年以前舊保單、日本 2003 年修法、中國房地產那條線，節目沒有細講。\n\n原文：〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉https://imitator.ai-apps.work/r/japan-insurer-bailout-report-1\n\n延伸收聽：EP24–26 退休三部曲\n\n今晚的 breakpoint：\n1. 補錢是加墊子，不是按了引爆器；保險公司怕的，是多年前答應的利息現在給不起。\n2. 日本政府當年真金白銀救的是銀行，倒掉的八家中型壽險，是同業和保戶買單。\n3. 要擔心就盯慢的數字：國債殖利率，和本錢被吃掉的速度。\n\n提到股市和保險公司的地方不構成投資建議。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "japan-insurer-bailout-report-1",
+ "source_url": "https://imitator.ai-apps.work/r/japan-insurer-bailout-report-1",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac"
+ },
+ "report_version": "2026-11-21 v0.2",
+ "audio": {
+  "file": "ep58-insurer-cushion.mp3",
+  "bytes": 9533537,
+  "sha256": "4864a6f4abb41a9a9932a4df77b13aeac3c6953e98cead29778b856f7c5fb621",
+  "duration_s": 595.8,
+  "duration": "9:55",
+  "lufs": -16.8
+ },
+ "youtube": {
+  "title": "中國用特別國債給保險公司補 700 億人民幣，是要爆炸了嗎？日本前車之鑑真正翻車的是銀行和中型壽險｜保險課",
+  "thumbnail": [
+   [
+    "中國補保險 700 億",
+    "不是爆炸"
+   ],
+   [
+    "日本前車之鑑",
+    "倒的是中型"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "qa": {
+  "breeze_cer_mean": 0.011,
+  "gemini_cer_mean": 0.013,
+  "jitter_semitones": 0.218,
+  "gates": "Flash-Lite 全集，第一輪 Batch：Breeze 1.1%、Gemini 1.3%、音高跳動 0.218 通過；s01 音色偏暗 352 Hz（剛好在 ±350 邊上）；接縫亮度 s07、s10 跳 700–960 Hz，保留",
+  "retakes": "s04「幾格」、s06「全縮水」兩套辨識都聽錯，改稿重錄；s08「勒令停業」Clarence 試聽說念錯，改「下令停業」重錄；s01「白話稿」Clarence 說發音怪，改「用很白的話」重錄",
+  "manual_pick": "s00、s02 音高偏 7–8 Hz 換同段另一次；s03、s06 照 Clarence 在試聽頁的選擇（affect_judge apply）",
+  "affect": "抽樣 s03、s04、s06、s08：Gemini 1/4、select_takes 1/4（s08 他選 take1，重錄後作廢），qa/affect_picks.json",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Modal",
+  "fact_check": "逐段對照素材：拿掉個人反應；「完全不等於」「根本不是」改回報告說法；補撥款時程、太平人壽 127.8%、券商估 4–6 個百分點與來源；「政府根本沒掏錢」改成後門備而未用；breakpoint 只講前面講過的",
+  "voice_drift": 0.894
+ },
+ "published": "2026-12-01T20:00:00+08:00"
+}

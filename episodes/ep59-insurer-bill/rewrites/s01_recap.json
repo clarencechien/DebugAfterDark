@@ -1,0 +1,125 @@
+{
+ "segment": "s01_recap",
+ "position": "第 2 段，共 11 段",
+ "avoid": [],
+ "recap": "EP58〈中國給保險公司補錢，是要爆炸了嗎？〉：上一集講中國政府給保險公司補本錢不等於爆炸；日本當年倒掉的是中型壽險，同業和保戶買單。這集接著問：真的倒了，各國怎麼分帳。",
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "5024bc00e54d8af51d4281edc3f81585d4bd550376f0809ec6395ad5310fc844",
+ "previous_context": "重點只在於這筆帳單，最後到底寄給誰。所以這集我們把四個國家的帳單排開，看看如果台灣真的出事，你最該注意哪一格。",
+ "original": {
+  "text": "上一集講中國政府給保險公司補錢，答案是補錢不等於爆炸，那是墊子變薄了先加厚。日本當年倒掉的是中型壽險，買單的是同業和保戶。這集接著問那最後一格：真的倒了，各國怎麼分？先說好，這集提到保險和保單的地方，都不是投資建議。還有，這集講四個國家，日本用日圓、韓國用韓元、台灣用新台幣、中國用人民幣，各算各的，不互相換算。今晚講三件事：第一，洞可以往哪些口袋塞；第二，日本、韓國、台灣、中國各挑了哪一種；第三，你手上的保單要看哪裡。",
+  "lint": {
+   "chars": 211,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 34.2,
+   "max_sentence_len": 54,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "上一集我們聊到，中國政府給保險公司補錢。其實那不等於要爆炸啦。日本當年倒掉的中型壽險，最後也是同業跟保戶買單。所以這集接著問，真的倒了各國怎麼分帳？先說好喔，這集講的都不是投資建議。然後這次會聊到四個國家。<short pause>日本、韓國、台灣還有中國，各算各的帳。幣別不同，我們就不互相換算了。你猜保險公司出事會怎樣？其實重點就是那個大洞，最後塞進誰的口袋。我看到各國的解法，真的覺得差超級多。<laugh>待會就來看看，你手上的保單要看哪裡。",
+   "lint": {
+    "chars": 205,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 23,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集我們聊到中國政府給保險公司補本錢，其實補錢不等於要爆炸啦。日本當年倒掉中型壽險，最後也是同業跟保戶一起買單。\n\n所以這集要接著問，要是真的倒了，各國到底怎麼分帳？先說好喔，這集聊到的內容完全不是投資建議。而且四個國家各算各的錢，日本用日圓，韓國用韓元，台灣算新台幣，中國算人民幣，彼此不互相換算。\n\n我看到各國的帳本排開，真的覺得差超多的。<short pause>到底保險公司捅出來的洞，可以塞進誰的口袋？你猜大家都一樣嗎？其實完全不同。然後日本、韓國、台灣跟中國，各自挑了哪一種作法？重點是，你手上的保單到底該看哪裡？",
+   "lint": {
+    "chars": 247,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 21.5,
+    "max_sentence_len": 45,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 5,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集聊到中國政府幫保險公司補錢，其實不等於要爆炸啦。日本當年壽險倒閉，買單的也是同業跟保戶。這集接著看，如果真的倒了，各國到底怎麼分帳？<short pause> 你可能會想，各國幣值要怎麼比？其實這四個國家各算各的，日本用日圓、台灣用新台幣，彼此不用互相換算喔。我看這四個國家的帳本，處理方式真的差超多。<sigh> 今晚主要看三件事。第一，虧損的大洞可以往哪裡塞；然後這四個國家各自選了哪一種；最後，你手上的保單到底該看哪裡。",
+   "lint": {
+    "chars": 195,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 23.4,
+    "max_sentence_len": 45,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "先說好喔，這集講的都不是投資建議。",
+   "to": "先說好喔，這集講到保險和保單的地方，都不是投資建議。",
+   "reason": "但書寫法"
+  },
+  {
+   "from": "你猜保險公司出事會怎樣？其實重點就是那個大洞，最後塞進誰的口袋。我看到各國的解法，真的覺得差超級多。<laugh>待會就來看看，你手上的保單要看哪裡。",
+   "to": "今晚講三件事：第一，洞可以往哪些口袋塞；第二，四個國家各挑了哪一種；第三，你手上的保單要看哪裡。",
+   "reason": "你猜額度；拿掉個人反應；照素材；路線圖"
+  }
+ ]
+}

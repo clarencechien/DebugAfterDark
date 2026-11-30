@@ -1,0 +1,139 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 11 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "8c6c3f6b2436a2c72bdc4fab95bdf4970040e94c8a58831b7352c0f0f0790431",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "今年九月六號，中國財政部宣布，用政府專門發的公債，替五家國營保險公司補本錢，合計七百億人民幣。拿國債補保險公司，這是第一次。很多人第一個反應是：政府都出手救保險公司了，是不是快爆炸了？還有人拿日本當前車之鑑。這份報告查下去，答案是不等於。補錢是墊子變薄了先加厚，爆炸是已經付不出答應過的錢，兩件事差很遠。那日本當年真正翻車的是什麼？如果要擔心，該盯哪幾個數字？這集最後回答。",
+  "lint": {
+   "chars": 187,
+   "precise_numbers": [
+    "七百"
+   ],
+   "enumerations": [
+    "第一",
+    "第一"
+   ],
+   "sentences": 9,
+   "avg_sentence_len": 19.8,
+   "max_sentence_len": 46,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 3,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "中國財政部今年九月宣布了一件事。\n他們要拿政府公債替保險公司補本錢。\n五家加起來，整整補了七百億人民幣。\n拿國債補保險公司，這還是頭一遭耶。\n很多人看到新聞就嚇一跳。\n政府都出手了，難道快爆炸了嗎？\n<short pause>\n其實完全不等於。\n我看到這份資料滿有共鳴的。\n補錢只是墊子變薄了，先幫它加厚啦。\n真的爆炸，是連答應的錢都付不出來。\n這兩件事差超多好嗎。\n大家常拿日本當前車之鑑。\n但日本當年真正翻車的是什麼？\n如果要擔心，又該看哪幾個數字？\n這集最後回答你。",
+   "lint": {
+    "chars": 208,
+    "precise_numbers": [
+     "七百"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 12.9,
+    "max_sentence_len": 16,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "政府突然給保險公司補錢，是不是快爆炸了？九月初，中國財政部第一次發公債，幫五家國營保險公司補了七百億人民幣。很多人甚至拿日本當前車之鑑。但這份報告查下去，其實完全不是同一件事。補錢只是墊子變薄了先加厚，跟已經付不出答應過的錢，差得遠了。<short pause>我看到這個比喻覺得超貼切。那日本當年真正翻車的是什麼？如果要擔心，該盯哪幾個數字？對，這集最後我們就來搞清楚啦。",
+   "lint": {
+    "chars": 174,
+    "precise_numbers": [
+     "七百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 18.3,
+    "max_sentence_len": 33,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "政府出手給保險公司補錢，是不是快爆炸了？最近中國政府第一次發公債，幫五家保險公司補本錢，一共七百億喔。<short pause>很多人看到新聞嚇一大跳，覺得日本當年的慘劇要重演了。我看到這份報告其實蠻驚訝的，因為這兩件事差很多耶。補錢只是墊子變薄了先加厚，真的爆炸，是已經付不出答應過的錢。所以大家到底在擔心什麼？日本當年真正翻車的關鍵又是什麼？這集我們就來把這筆帳看清楚啦。",
+   "lint": {
+    "chars": 175,
+    "precise_numbers": [
+     "七百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 20.9,
+    "max_sentence_len": 30,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "中國財政部今年九月宣布了一件事。他們要拿政府公債替保險公司補本錢。五家加起來，整整補了七百億人民幣。",
+   "to": "今年九月六號，中國財政部宣布，要拿政府專門發的公債，替五家國營保險公司補本錢。五家加起來，七百億人民幣。",
+   "reason": "補回日期、國營；拿掉「整整」"
+  },
+  {
+   "from": "<short pause>其實完全不等於。我看到這份資料滿有共鳴的。補錢只是墊子變薄了，先幫它加厚啦。",
+   "to": "<short pause>這份報告查下去，答案是不等於。補錢是墊子變薄了，先幫它加厚。",
+   "reason": "拿掉個人反應；照素材"
+  },
+  {
+   "from": "這兩件事差超多好嗎。",
+   "to": "這兩件事差很遠。",
+   "reason": "照素材，語氣"
+  }
+ ]
+}

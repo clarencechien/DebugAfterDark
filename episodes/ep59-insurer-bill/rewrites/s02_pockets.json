@@ -1,0 +1,136 @@
+{
+ "segment": "s02_pockets",
+ "position": "第 3 段，共 11 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "d5dbb049e8732985b3f95b91728a0ec9881d75510363b79138991e433535e406",
+ "previous_context": "我看到各國的解法，真的覺得差超級多。待會就來看看，你手上的保單要看哪裡。",
+ "original": {
+  "text": "保險的本質是分攤：一千個人各出一點錢，今年誰家失火，就從這筆錢裡賠。前提是壞事不能同時發生在所有人身上。整條街一起燒，池子裡的錢就不夠。所以風險分兩種：生病、意外是各人各的，可以保；利率一路往下、股市崩盤，是大家一起遇到的，只能分攤。壽險公司倒，常常倒在第二種。答應的錢比手上的資產多，中間就是洞。股東的本錢最先賠光，接著有四個口袋可以填：保戶，保單數字被改小；同業，平常繳錢到共同基金；接手的公司，拿比較寬的規定來換；最後是納稅人。",
+  "lint": {
+   "chars": 217,
+   "precise_numbers": [
+    "一千"
+   ],
+   "enumerations": [
+    "第二"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 30.0,
+   "max_sentence_len": 67,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "先從保險的底層邏輯聊起。\n其實保險的概念很簡單，就是大家湊錢。\n一千個人各出一點，誰出事就賠給誰。\n但重點來了，壞事不能大家一起發生欸。<short pause>\n如果整條街同時失火，裡面的錢哪夠賠嘛。\n所以風險其實分兩種。\n一種是生病意外，各人碰各人的，這可以保。\n另一種是利率大跌，大家一起遇到。\n你猜壽險公司通常倒在哪一種？\n對，就是大家一起碰到的那種。<short pause>\n答應給的錢比手頭資產多，中間就破個洞。\n股東賠光之後，洞太大要找誰補？\n我看到這邊列的四個口袋，真的覺得很扯。\n第一個是保戶，保單數字直接被改小。\n然後是同業用共同基金去貼。\n再來是接手的公司，拿寬鬆規定來換。\n最後沒招了，就是掏納稅人的錢啦。",
+   "lint": {
+    "chars": 274,
+    "precise_numbers": [
+     "一千"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 17,
+    "avg_sentence_len": 15.1,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實保險的原理很簡單，就是大家湊錢分攤啦。\n像是一千個人出錢，誰家失火就賠給誰。\n但有個大前提，壞事不能所有人一起遇到。\n如果整條街同時燒起來，你猜會怎樣？\n<short pause>池子裡的錢根本不夠賠嘛。\n生病意外算得出來，但利率暴跌大家一起扛。\n壽險公司會倒，通常都是踩到後面這一種。\n股東本錢賠光之後，中間會留下一個大洞。\n我看到要填洞的方式，真的覺得超誇張。\n重點來了，基本上有四個口袋可以挖。\n可能是保戶拿到的錢變少，或是同業湊錢。\n然後接手的人吞一點，甚至全民買單掏稅金。\n各國最大的差別，就在於最後挖了誰的口袋。",
+   "lint": {
+    "chars": 239,
+    "precise_numbers": [
+     "一千"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 17.4,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實要搞懂保單，得先看保險到底在保什麼。\n它的原理其實超簡單，就是大家分攤嘛。\n假設一千個人各出一點錢，放進同一個池子。\n要是有人生病出意外，就從裡面賠。<short pause>\n但重點來了，壞事不能大家一起遇到喔。\n如果整條街同時失火，池子裡的錢哪夠賠？\n所以像利率下跌這種大家一起碰到的災難，\n保險公司根本沒辦法靠人數把它攤平。\n那公司虧出大洞怎麼辦？你猜最後誰要扛？\n股東本錢賠光之後，就輪到四個口袋了。\n保戶的錢可能被改小，同業的基金要補，\n再來是接手的公司，最後甚至換納稅人買單。",
+   "lint": {
+    "chars": 222,
+    "precise_numbers": [
+     "一千"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 19.2,
+    "max_sentence_len": 37,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "但重點來了，壞事不能大家一起發生欸。",
+   "to": "但前提是，壞事不能大家一起發生。",
+   "reason": "avoid 詞"
+  },
+  {
+   "from": "你猜壽險公司通常倒在哪一種？對，就是大家一起碰到的那種。",
+   "to": "壽險公司倒，常常倒在大家一起碰到的那種。",
+   "reason": "你猜額度"
+  },
+  {
+   "from": "股東賠光之後，洞太大要找誰補？我看到這邊列的四個口袋，真的覺得很扯。",
+   "to": "股東的本錢最先賠光，接著有四個口袋可以填。",
+   "reason": "拿掉個人反應；照素材"
+  }
+ ]
+}

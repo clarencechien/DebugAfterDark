@@ -1,0 +1,142 @@
+{
+ "segment": "s03_news",
+ "position": "第 4 段，共 11 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "f5cf673978cbfe4fc477fc7560707d8a053721bcd4c24f2a9207fecac0e9f0ff",
+ "previous_context": "日本當年一批壽險公司就是走上這條路，專業名詞叫利差損。講白了，就是答應給的比賺到的還多嘛。",
+ "original": {
+  "text": "那九月六號那天到底發生什麼？中國八家中央直屬的金融機構同時公告增資，合計三千六百億人民幣，大半給了銀行。保險這邊五家，合計七百億，最大一筆是中國人壽集團的三百五十億。注資是什麼意思？是股東把現金放進公司當本錢。它不替你繳保費，中國財政部也沒有因此直接進股市買股票。可以想成老闆再掏一筆錢，把廚房的地基墊高。而且錢不是當天到的：九月六號是公告，國債是十月和十一月才分兩期招標。這幾家本來就是中國政府當大股東，比較像老闆給自家店補現金。",
+  "lint": {
+   "chars": 216,
+   "precise_numbers": [
+    "三千六百",
+    "七百",
+    "三百五十",
+    "十一"
+   ],
+   "enumerations": [],
+   "sentences": 9,
+   "avg_sentence_len": 23.0,
+   "max_sentence_len": 37,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [
+    "因此"
+   ],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那中國面對這種狀況，到底做了什麼？九月的時候，官方一口氣砸了大錢。這筆錢有多大？總共三千六百億人民幣喔。重點來了，這裡面大半是給銀行，只有一小部分分給五家保險公司。你可能會好奇，政府注資到底是什麼意思？<short pause>其實就是股東把現金放進公司當本錢啦。它不會幫你代繳保費，也沒有拿這筆錢直接衝進股市買股票。這就像老闆自己再掏錢，把廚房的地基墊高。本錢變厚了，公司才禁得起虧損嘛。我看到這個比喻才恍然大悟。<short pause>而且這幾家本來就是政府當大股東，說穿了，比較像老闆給自家店補現金而已。",
+   "lint": {
+    "chars": 230,
+    "precise_numbers": [
+     "三千六百"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 34,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那面對這種狀況，中國政府怎麼做？\n他們在九月初丟出一個震撼彈。\n八家國營金融機構同時宣布增資。\n總共加了三千六百億人民幣進去。<short pause>\n你猜這些錢是拿來幹嘛？\n其實就是政府這個大老闆自己掏錢補本錢。\n概念就像把廚房地基墊高一點啦。\n本錢變厚了，公司比較禁得起虧損。\n但這筆錢不會幫保戶繳保費喔。\n政府也沒有拿去股市買股票。\n重點來了，這些錢大部分都跑去銀行。\n五家保險公司只拿到一小部分。\n裡面最大的一家直接拿走一半。<short pause>\n我看到這邊其實蠻震撼的。\n這就像老闆拿錢給自家店補現金嘛。",
+   "lint": {
+    "chars": 221,
+    "precise_numbers": [
+     "三千六百"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 13.7,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那遇到這種狀況，中國那邊怎麼處理？\n九月六號那天，八家大機構同時公告增資。\n加起來有三千六百億人民幣這麼多。\n你可能會好奇，政府注資到底是什麼意思？\n其實就是大股東拿現金進來當本錢啦。\n它可不是幫你繳保費喔。\n政府也沒有拿這筆錢跑去買股票。\n可以想成老闆自己掏錢，把廚房地基墊高。\n本錢變厚，公司就比較禁得起虧損嘛。\n<short pause>\n重點來了，這些錢大部分其實都給了銀行。\n保險公司只分到一小部分。\n而且這筆錢也不是公告當天就進帳。\n我看到這邊真的覺得很有意思。\n這幾家公司的大股東本來就是政府。\n所以這就很像老闆在幫自家的店補現金。",
+   "lint": {
+    "chars": 245,
+    "precise_numbers": [
+     "三千六百"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.3,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "他們在九月初丟出一個震撼彈。八家國營金融機構同時宣布增資。",
+   "to": "九月六號那天，中國八家中央直屬的金融機構同時宣布增資。",
+   "reason": "拿掉「震撼彈」；照素材"
+  },
+  {
+   "from": "<short pause>你猜這些錢是拿來幹嘛？其實就是政府這個大老闆自己掏錢補本錢。",
+   "to": "<short pause>這叫注資，就是股東把現金放進公司當本錢。",
+   "reason": "你猜額度；照素材"
+  },
+  {
+   "from": "政府也沒有拿去股市買股票。重點來了，這些錢大部分都跑去銀行。",
+   "to": "中國財政部也沒有因此直接進股市買股票。還有，這些錢大部分給了銀行。",
+   "reason": "照素材；avoid 詞"
+  },
+  {
+   "from": "裡面最大的一家直接拿走一半。<short pause>我看到這邊其實蠻震撼的。這就像老闆拿錢給自家店補現金嘛。",
+   "to": "合計七百億，最大一筆是中國人壽集團的三百五十億。<short pause>錢也不是當天到的，九月六號是公告，國債十月和十一月才分兩期招標。這幾家本來就是中國政府當大股東，比較像老闆給自家店補現金。",
+   "reason": "拿掉個人反應；照素材；補回撥款時程"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "segment": "s07_pko",
+ "position": "第 8 段，共 11 段",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "更扯的是",
+  "我看到這"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "b766b41f31f0fe52d374a57db9bc71cc2a359b565394386ca1b609c92e4b563b",
+ "previous_context": "光是用想的都覺得那些保戶超無辜吧。其實政府根本沒掏錢，全留給民間自己吞啦。",
+ "original": {
+  "text": "有一段日本的歷史跟這次更像，卻很少被拿出來講。一九九二年八月，日經指數幾度跌破一萬七，日本政府讓郵政儲金、年金，和郵局賣的簡易保險，拿錢進場買股票。研究者把這一段叫做 PKO，取維持價格的意思。國營的保險被政府請去撐股市，結果指數三十多年後才回到高點。中國這邊，二零二五年的方案要大型國營保險公司，力爭把每年新增保費的三成拿去買 A 股。問題是，買的東西波動越大，要準備的本錢就越多。太平人壽的季報看得到，光市場風險這一項，要準備的本錢就多了快六十億。補進去的錢，不會自動變成股價上漲。",
+  "lint": {
+   "chars": 240,
+   "precise_numbers": [
+    "一萬七",
+    "三十",
+    "六十"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 29.0,
+   "max_sentence_len": 50,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實日本以前也幹過一模一樣的事。\n那時候日經指數狂跌。\n日本政府就叫國營的簡易保險進場買股票。\n這招叫做 PKO，也就是維持價格的意思。\n但護盤有用嗎？根本沒有。\n日本指數等了三十多年才爬回高點。\n<sigh>\n中國現在也是叫國營保險去買 A 股。\n而且買越多股票，要準備的本錢就越多。\n你看太平人壽的報告。\n光是市場風險，要留的本錢就多了快六十億。\n這真的會讓人替保險公司捏一把冷汗耶。\n所以補進去的錢，會讓股票大漲嗎？不會。\n那只是讓保險公司更有資格進場買而已啦。",
+   "lint": {
+    "chars": 212,
+    "precise_numbers": [
+     "三十",
+     "六十"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 13.1,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實日本還有一段歷史更像，只是大家平常很少聊到。一九九二年日本股市暴跌，政府直接叫國營保險進場護盤。這招當時被叫做 PKO，意思就是硬把價格撐住啦。結果股市三十多年後才爬回高點。<sigh> 我讀到這段歷史真的覺得很諷刺。回頭看中國這次的做法，他們要求大型保險公司，把每年三成的新保費拿去買 A 股。但你知道買股票有什麼代價嗎？投資波動越大的標的，規定要準備的本錢就越多。光是一家太平人壽，為了扛市場風險，要押的本錢就多了快六十億。補錢進去只是讓你有資格買，可不代表股價就會跟著漲上去喔。",
+   "lint": {
+    "chars": 234,
+    "precise_numbers": [
+     "三十",
+     "六十"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 22.4,
+    "max_sentence_len": 36,
+    "sentences_over_20": 7,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實日本以前也幹過一模一樣的事。\n那時候日經指數一路狂跌。\n日本政府就叫國營的簡易保險拿錢進場護盤。\n這招在歷史上有個代號叫 PKO。\n也就是維持價格的意思。<short pause>\n結果指數多久才爬回來？\n居然花了三十多年耶。<sigh>\n我看到這種歷史紀錄真的會怕。\n現在中國也要求大型國營保險，拿三成的新保費去買 A 股。\n但你有想過保險公司的立場嗎？\n買的東西波動越厲害，公司要準備的本錢就越多。\n對啊，像太平人壽這份報告裡面，\n光是市場風險，要準備的本錢就多了快六十億。\n所以政府補錢進去，\n只是讓保險公司比較有資格去買。\n買了到底會不會賺，根本是另一回事啦。",
+   "lint": {
+    "chars": 249,
+    "precise_numbers": [
+     "三十",
+     "六十"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 16.8,
+    "max_sentence_len": 35,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "其實日本以前也幹過一模一樣的事。那時候日經指數狂跌。日本政府就叫國營的簡易保險進場買股票。",
+   "to": "有一段日本的歷史，跟這次更像。一九九二年八月，日經指數幾度跌破一萬七，日本政府讓郵政儲金、年金和郵局賣的簡易保險進場買股票。",
+   "reason": "拿掉「一模一樣」；照素材"
+  },
+  {
+   "from": "但護盤有用嗎？根本沒有。日本指數等了三十多年才爬回高點。",
+   "to": "結果錢進去了，價格沒有因此回來，指數三十多年後才回到高點。",
+   "reason": "照素材"
+  },
+  {
+   "from": "中國現在也是叫國營保險去買 A 股。",
+   "to": "中國二零二五年的方案，也要大型國營保險公司，力爭把新增保費的三成拿去買 A 股。",
+   "reason": "補素材"
+  },
+  {
+   "from": "這真的會讓人替保險公司捏一把冷汗耶。",
+   "to": "",
+   "reason": " 拿掉個人反應；照素材"
+  },
+  {
+   "from": "你看太平人壽的報告。光是市場風險",
+   "to": "太平人壽的季報看得到，光是市場風險",
+   "reason": "照素材"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "segment": "s08_china_rate",
+ "position": "第 9 段，共 11 段",
+ "avoid": [
+  "你猜",
+  "重點來了",
+  "更扯的是",
+  "我看到這"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "3b310a734001610a87167a9d48b48e9b2a6c5a29739955e05fa08f5b0cf56f37",
+ "previous_context": "不會。那只是讓保險公司更有資格進場買而已啦。",
+ "original": {
+  "text": "中國現在跟日本最像的一條，是利息。二零一三到二零二三年，中國新保單的保證利率上限是百分之三點五，現在已經一路降到百分之二。可是十年期國債殖利率，十一月中只有一點六三左右。那十年賣出去的三點五保單還在帳上，現在買國債收到的利息不到一半。差別在高度：日本高點是五點五到六點二五，中國這一輪低得多，傷在舊單加上長期低利率。中型公司出事那一輪，中國也走過了，像二零一八年的安邦，可是保戶的保單全額照付，帳由保障基金和國營資本吸收。還沒看到的，是大型國營壽險被勒令停業，或官方強制調降舊保單利率。",
+  "lint": {
+   "chars": 243,
+   "precise_numbers": [
+    "百分之三點五",
+    "百分之二",
+    "十一",
+    "一點六三",
+    "三點五",
+    "五點五",
+    "六點二五"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 33.7,
+   "max_sentence_len": 52,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實中國跟日本最像的地方，就是利息啦。過去賣出去百分之三點五的保單，現在都還在帳上。可是現在去買公債，賺到的利息連原本的一半都不到耶。你說這壓力大不大？真的超級大。<sigh>不過中型保險公司被接管這件事，其實他們前幾年就走過一輪了。那保戶的權益怎麼辦？新公司承諾全部照付，換成官方基金跟國營資本買單。所以帳根本沒有消失，只是換了一本記而已。目前真的還沒看到的，是官方強制調降舊保單利率。把以後的擔心講成已經發生，我覺得就有點自己嚇自己了啦。",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [
+     "百分之三點五"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 18.5,
+    "max_sentence_len": 28,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實中國現在跟日本最像的地方，是利息。<short pause>\n以前他們賣了好多保單，承諾給保戶百分之三點五的利息。\n結果現在公債利息跌超慘，賺到的利息連原本的一半都不到。\n這代表什麼？\n代表公司去投資根本賺不夠賠啊。<sigh>\n不過兩邊其實有差啦。\n日本當年利息飆到五六趴，中國這次沒有那麼誇張。\n而且前幾年中型保險公司出事，中國其實早就處理過一輪了。\n那保戶有跟著倒楣嗎？\n完全沒有喔。\n全由政府基金跟國營資本去買單。\n大家擔心的官方強制調降舊保單利率，目前根本都還沒發生嘛。",
+   "lint": {
+    "chars": 212,
+    "precise_numbers": [
+     "百分之三點五"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 16.7,
+    "max_sentence_len": 27,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實中國跟日本現在最像的地方，就是利息。之前賣了很多保證利率百分之三點五的保單，現在公債利息跌到連一半都不到。<sigh> 留在帳上的那些舊承諾，壓力真的超大。那保險公司會像日本當年一樣倒閉嗎？其實狀況不太一樣。前幾年確實有些中型保險公司出事，但官方直接找了國營資金進來接手。你知道最神奇的是什麼嗎？新公司承諾舊保單全額照付耶。這等於是政府把帳換了一本記啦。所以大家現在真正怕的是什麼？就是官方強制把舊保單的利率砍掉。不過說真的，這種事到現在根本還沒發生喔。",
+   "lint": {
+    "chars": 222,
+    "precise_numbers": [
+     "百分之三點五"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 17.5,
+    "max_sentence_len": 34,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "你知道最神奇的是什麼嗎？新公司承諾舊保單全額照付耶。",
+   "to": "像二零一八年的安邦。新公司承諾舊保單全額照付，帳由保障基金和國營資本吸收。",
+   "reason": "拿掉個人反應；照素材；補素材"
+  },
+  {
+   "from": "所以大家現在真正怕的是什麼？就是官方強制把舊保單的利率砍掉。不過說真的，這種事到現在根本還沒發生喔。",
+   "to": "現在還沒看到的，是大型國營壽險被勒令停業，或官方強制調降舊保單的利率。",
+   "reason": "照素材，不替聽眾說怕什麼"
+  },
+  {
+   "from": "被勒令停業",
+   "to": "被下令停業",
+   "reason": "Clarence 試聽：「勒令」念錯，換說法"
+  }
+ ]
+}

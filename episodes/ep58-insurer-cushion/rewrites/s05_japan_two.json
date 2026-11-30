@@ -1,0 +1,142 @@
+{
+ "segment": "s05_japan_two",
+ "position": "第 6 段，共 11 段",
+ "avoid": [
+  "重點來了",
+  "我看到這"
+ ],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "49f37feb4ad2235af1b9429f07b79c3f0ca663065d966f655800a71ddf05792e",
+ "previous_context": "不過這份報告說這話出自官方宣傳。聽的時候還是要記得看一下來源喔。",
+ "original": {
+  "text": "那日本呢？一九九零年前後，日本房地產和股市泡沫破掉，接著慢燒十年。這十年常被講成一句：日本政府去救保險公司，然後一起爆炸。報告翻了檔案，發現是兩條線。日本政府真金白銀救的是銀行。一九九七年北海道拓殖銀行和山一證券倒下，隔年日本政府開始對大型銀行注資，算到後來注入銀行的資本累計約十三兆日圓。這些錢穩住的是大家還能轉帳、還能領錢。可是價格救不回來：日經指數一九八九年底的高點，要到二零二四年才回去。倒掉的壽險，買單的是同行和保戶。",
+  "lint": {
+   "chars": 214,
+   "precise_numbers": [
+    "十三"
+   ],
+   "enumerations": [],
+   "sentences": 9,
+   "avg_sentence_len": 22.8,
+   "max_sentence_len": 55,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那大家常講的日本前車之鑑呢？很多人都以為，日本政府當年是跑去救保險公司。這份報告翻了紀錄才發現，根本不是醬。<short pause>政府真金白銀去救的，其實只有銀行。你猜為什麼要先救銀行？因為銀行要是倒了，大家連存款都領不出來，連日常生活轉帳都會直接卡死欸。所以政府算到後來，丟進銀行的資本累計大概十三兆日圓。然後救成這樣，股市還是花了三十幾年才爬回去。更扯的是，那些倒掉的壽險公司呢？最後居然是同行跟保戶自己買單啦。<sigh>",
+   "lint": {
+    "chars": 197,
+    "precise_numbers": [
+     "十三",
+     "三十"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 18.7,
+    "max_sentence_len": 34,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那常被拿來當借鏡的日本呢？很多人以為是政府跑去救保險公司。其實報告裡說，政府真金白銀救的是銀行啦。因為銀行一倒，大家可能連錢都領不出來。算到後來，注進銀行的資本大約十三兆日圓。<short pause>你猜這些錢穩住了什麼？就只是讓大家還能提款跟轉帳而已。股價根本救不回來，高點等了三十幾年耶。更扯的是，倒掉的壽險公司政府根本沒救。最後全是由同行跟保戶自己買單。<short pause>這反差真的大到讓人起雞皮疙瘩。",
+   "lint": {
+    "chars": 183,
+    "precise_numbers": [
+     "十三",
+     "三十"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 15.6,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "講到日本的前車之鑑，大家常常會搞混。\n很多人以為日本政府砸大錢，是去救保險公司。\n其實根本不是這樣。<short pause>\n日本政府真金白銀救的，其實是銀行啦。\n你想想看，銀行如果倒了會怎樣？\n大家錢領不出來，連平常轉帳都會直接卡死。\n所以日本政府砸了十幾兆日圓進去。\n這些錢就只是為了讓大家還能轉帳領錢。\n那倒掉的壽險公司呢？\n政府根本沒救，最後是同行跟保戶自己扛。<sigh>\n更扯的是，股市高點整整等了三十幾年才回去。\n光是想像那個慢燒十年的過程，就很可怕耶。",
+   "lint": {
+    "chars": 205,
+    "precise_numbers": [
+     "三十"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "講到日本的前車之鑑，大家常常會搞混。很多人以為日本政府砸大錢，是去救保險公司。其實根本不是這樣。",
+   "to": "那日本呢？一九九零年前後泡沫破掉，接著慢燒十年。很多人以為日本政府砸大錢，是去救保險公司。報告翻了檔案，發現是兩條線。",
+   "reason": "照素材，拿掉「根本」"
+  },
+  {
+   "from": "所以日本政府砸了十幾兆日圓進去。",
+   "to": "算到後來，注入銀行的資本累計約十三兆日圓。",
+   "reason": "照素材"
+  },
+  {
+   "from": "政府根本沒救，最後是同行跟保戶自己扛。<sigh>更扯的是，股市高點整整等了三十幾年才回去。光是想像那個慢燒十年的過程，就很可怕耶。",
+   "to": "買單的是同行跟保戶。<sigh>而且價格救不回來，日經指數一九八九年底的高點，要到二零二四年才回去。",
+   "reason": "拿掉個人反應；照素材"
+  },
+  {
+   "from": "報告翻了檔案",
+   "to": "這份報告翻了檔案",
+   "reason": "bare_report"
+  }
+ ]
+}
