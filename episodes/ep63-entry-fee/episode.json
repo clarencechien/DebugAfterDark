@@ -1,0 +1,63 @@
+{
+ "id": "ep63-entry-fee",
+ "number": 63,
+ "type": "full",
+ "guid": "debug-after-dark:ep63",
+ "title": "EP63 辭職走自己的路，入場費是誰付的？",
+ "description": "想過辭職，最後還是留下來？《無路之路》的作者 Paul Millerd 用一條公式解釋人為什麼離不開工作。這份報告把公式當程式碼除錯，對著他自己公開的帳，找到一件書裡沒寫的事：他走得出去，是有人先付了入場費。這集算這筆入場費是誰付的，再把同一套算法換成台灣的參數。\n\n00:00 想辭職，最後還是留下來\n01:00 無路之路和預設路徑\n01:48 書裡的公式；2008 年福特廣告的算式\n02:32 福特的解法是一台車：標了價的應對機制\n03:30 把公式寫成程式：少了事件、錢、家人和回頭路\n04:17 Millerd 的帳：存款、履歷、Stripe 的開價\n05:17 美元存款、台幣開銷：跑道拉長三倍\n06:05 走出去又回來的人：Tom Grundy、Nicole\n07:17 研究怎麼說：先做再想、先有事件\n08:13 真正在跑的函式：跑道、小實驗、付不付得起\n09:08 拿六個案例來測\n10:04 換成台灣的參數\n11:02 行的價錢；他算不算倖存者\n11:52 今晚的 breakpoint\n\n數字的出處與但書：\n・報告是知行筆記第四篇（2026-11-26 v0.3），作者註明沒有讀完全書，根據讀者劃線、Millerd 的電子報和訪談；Ping 只轉述報告。\n・公式「不確定的不適感＜確定的不適感＋應對機制」出自 Goodreads 讀者劃線；福特 New Mondeo（2008）「找回真實的自己」工作篇算式與劇情，根據 2008–2010 年的部落格紀錄，報告作者沒看到影片本身；唐崇達的評論（2008）。\n・Millerd：2017 年離開紐約一家高階獵才公司；離職時存款 5 萬美元；自雇第一年曾單月進帳 2 萬美元；波士頓一年開銷約 3.6 萬美元，2019 年在台灣每月約 1,000 美元；2021 年底談過 Stripe 全職，自己開價 35 萬美元（電子報 #239）。5 萬美元撐 1.4 年 vs 4.2 年是存款除以支出的粗算，沒計入收入。外公過世出自《經理人》整理文，不是親訪。\n・Tom Grundy 的經過登在 Millerd 自己的電子報上。Ibarra 研究 39 個轉職個案；Schabram、Bloom、DiDonna 訪談 50 位放長假的人（Academy of Management Journal）；Lee、Mitchell、Holtom 的離職研究（一千兩百多位離職者）。\n・函式是報告作者照六個案例事後寫的，不能當驗證；「回不去就除以二」作者說沒有根據。\n・台灣：匯率以當年約 30 元粗算；113 年全年總薪資中位數 54.6 萬（主計總處）；2026 年第一季全國房貸負擔率 41.46%；勞退新制專戶可攜；健保不跟雇主。中年離開再回來的成功率，報告查不到資料。\n・書自費出版，賣超過 6.5 萬本。\n\n原文：〈砝碼是誰放的？不如問入場費是誰付的〉https://imitator.ai-apps.work/r/who-paid-the-entry-fee\n\n知行筆記：EP30、EP31、EP46。延伸收聽：EP31 AI 幫你做完了，你知道它做對了嗎？\n\n今晚的 breakpoint：\n1. 無路之路的入場費，是預設路徑付的：存款、履歷，還有美元和台幣的價差。\n2. 真正在跑的不是書上那條公式：先遇到一件事，再找最便宜的小實驗，先看跑道付不付得起。\n3. 值得問自己的三件事：跑道有幾個月、有沒有退路、現在付得起的最便宜的小實驗是哪一個。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "who-paid-the-entry-fee",
+ "source_url": "https://imitator.ai-apps.work/r/who-paid-the-entry-fee",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac"
+ },
+ "report_version": "2026-11-26 v0.3",
+ "audio": {
+  "file": "ep63-entry-fee.mp3",
+  "bytes": 12105228,
+  "sha256": "aee71fcf4bc1123c4add001d7ba03ca08190c6869765783531e596ce7f3a1779",
+  "duration_s": 756.5,
+  "duration": "12:36",
+  "lufs": -16.8
+ },
+ "youtube": {
+  "title": "辭職走自己的路，入場費是誰付的？《無路之路》作者的帳：5 萬美元存款、住台灣撐四年｜知行筆記",
+  "thumbnail": [
+   [
+    "無路之路",
+    "入場費誰付"
+   ],
+   [
+    "跑道幾個月",
+    "你算過嗎"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "qa": {
+  "breeze_cer_mean": 0.028,
+  "gemini_cer_mean": 0.023,
+  "jitter_semitones": 0.223,
+  "gates": "Flash-Lite Batch 42 次全成功；第一次混音兩套都聽錯 22 處、音高跳動 0.231，改說法重錄 8 段並跑 steady_pick 後 Breeze 2.8%、Gemini 2.6%、音高跳動 0.225 通過",
+  "retakes": "「式子」兩套都聽成市值、試紙（書裡那條式子→樹林那條獅子），全改「公式」；天平→留下那一邊；知行筆記→第三十一集；做成過→做成功一次；薄→少；兼→多接；一半的上班族→改句（聽成一般）；s10 補 3 次（音高）",
+  "manual_pick": "steady_pick（整集音高跳動超過 0.23）",
+  "affect": "抽樣 s02、s06、s08、s10：Clarence 改 s02（Gemini 不一致）→take2、s06→take0（音高 +11 Hz，他選的）；Gemini 2/4、select_takes 3/4",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Colab L4，重挑改 Modal",
+  "fact_check": "Gemini 改寫：EP31 講成上一集、「書名很帥」、Stripe 寫成「大公司找他、頂級年薪」、單月進帳寫成每月、整理文歸屬錯、結尾加建議口吻與「焦慮很正常」；39 處照 sources 改回",
+  "voice_drift": 0.897
+ },
+ "published": "2026-12-03T20:01:00+08:00"
+}

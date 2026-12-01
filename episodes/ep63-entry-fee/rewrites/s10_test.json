@@ -1,0 +1,130 @@
+{
+ "segment": "s10_test",
+ "position": "第 11 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0d26bcc96d188486d4e3dea078b50468c023c9e9873d1dcefcaf9bc686e806d9",
+ "previous_context": "所以那些應對機制，不是天平的另一邊。它其實是付不起小實驗時，走的那條路啦。",
+ "original": {
+  "text": "報告拿六個案例去跑這個函式。Millerd 兩次、Tom Grundy、福特廣告的主角都對得上。Nicole 那一列一開始是錯的，因為第一版只檢查養不養得活，照它算，她應該留在新路上。她回去的理由有兩個跟錢無關，想念團隊、不想當老闆。所以函式補了一個條件：做完小實驗，還要問自己還想不想要。作者也說，案例是他挑的，函式是照著案例寫的，不能當成驗證。要推翻它，得找到沒有遇到事件、跑道很短、回不去，卻直接跳出去還過得不錯的人。這種人一定有，只是他沒查到有多少。",
+  "lint": {
+   "chars": 226,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 27.2,
+   "max_sentence_len": 42,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "這份報告接著拿六個案例，來跑這個函式。\n像在跑測試那樣，看看結果對不對。\n<short pause>結果大部分都符合，只有一個人算錯了。\n那個案例叫 Nicole，收入其實過得去。\n照舊版算她該留下來，她卻跑回去上班。\n為什麼呢？\n因為她想念團隊，而且不想當老闆。\n小實驗會讓你看清楚，自己到底想不想要嘛。\n所以函式後來多加了一個條件，叫還想要。\n不過作者也說，這不能算嚴謹的驗證喔。\n畢竟函式是照著挑好的案例去改的。\n你想想看，要推翻這個函式，需要什麼人？\n大概是跑道很短又回不去，卻過得很好的人。\n這種人一定有，只是作者沒查到占多少啦。",
+   "lint": {
+    "chars": 243,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 16.4,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接著看，報告裡拿六個案例來跑函式。\n像是 Millerd 跟福特廣告的主角，\n其實結果都對得上。\n只有 Nicole 那一筆，一開始算錯了。\n因為第一版只檢查養不養得活。\n但她回去上班，理由其實跟錢無關喔。\n她想念團隊，而且不想自己當老闆啦。<short pause>\n小實驗會告訴你，你可能根本不想要。\n所以函式後來補了一個條件，\n就是看你還想不想要。\n作者也說這不能算驗證，\n畢竟案例是他自己挑的嘛。\n你想想看，要推翻這個函式要找誰？\n就是沒遇到大事、存款很少、又回不去，\n結果直接跳出去，還過得很好的人。\n對，這種人一定有，\n只是目前不知道有多少啦。",
+   "lint": {
+    "chars": 245,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 19.4,
+    "max_sentence_len": 33,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份報告接著拿六個案例來跑跑看。大部分案例都對得上。但中途卡在一個人身上。照第一版的寫法，Nicole 應該留在新路上。可是她最後回去了，對吧？因為她想念團隊，而且不想當老闆啦。<short pause>這就是做實驗的價值。它會告訴你，你其實不想要這條路。所以函式後來多補了一個條件，叫做還想要。不過作者也講得很白，這不能算驗證喔。畢竟案例是他挑的，也是對著寫出來的嘛。那要怎樣才能推翻它？你得找到跑道很短、回不去，卻直接跳出去還過得很好的人。這種人一定有，只是作者沒查到有多少。",
+   "lint": {
+    "chars": 226,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 15.1,
+    "max_sentence_len": 26,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "結果大部分都符合，只有一個人算錯了。",
+   "to": "結果大部分都對得上，只有一個不符。",
+   "reason": "措辭"
+  },
+  {
+   "from": "不過作者也說，這不能算嚴謹的驗證喔。畢竟函式是照著挑好的案例去改的。",
+   "to": "不過作者也說，這不能算驗證。案例是他挑的，函式是照著案例寫的。",
+   "reason": "照原文；語助詞"
+  },
+  {
+   "from": "大概是跑道很短又回不去，卻過得很好的人。",
+   "to": "是沒遇到什麼事件、跑道很短又回不去，卻直接跳出去過得很好的人。",
+   "reason": "照原文補齊條件"
+  }
+ ]
+}

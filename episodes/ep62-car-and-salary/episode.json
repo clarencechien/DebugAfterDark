@@ -1,0 +1,63 @@
+{
+ "id": "ep62-car-and-salary",
+ "number": 62,
+ "type": "full",
+ "guid": "debug-after-dark:ep62",
+ "title": "EP62 年薪五十萬美元，為什麼住進車裡？",
+ "description": "一位資深軟體工程師，總薪酬一年大約五十萬美元；2026 年 10 月他發文說 AI 讓他無家可歸，現在和未婚妻、兩隻貓住在車裡。網路上最多的反應是：賺這麼多錢，怎麼可能完全沒存錢？這集照一份整理報告，把 Eric Elliott 的故事分成查得到的、只有他自己說的、外界怎麼看，最後回答「AI 害的」這句話能信到哪裡。\n\n00:00 年薪五十萬美元，住進車裡\n00:52 他是誰：查得到的專業背景\n01:35 高峰：總薪酬五十萬，部落格是業務入口\n02:13 ChatGPT 之後：部落格流量掉了九成九（他自己說的）\n02:41 進 Adobe Firefly，再被裁\n03:19 被裁這件事：只有他自己的文章\n04:07 失去大客戶，住進車裡\n04:38 現在真的沒有收入嗎？加州失業金上限\n05:25 外界的質疑\n06:07 大環境：雇主說是 AI 的裁員\n06:48 「AI 害的」能信到哪裡\n07:37 今晚的 breakpoint\n\n數字的出處與但書：\n・報告整理於 2026-10-30，根據公開資料和他本人的第一人稱敘述（Medium〈AI Made Me Homeless〉，2026 年 10 月底）；Ping 只轉述報告，沒有另外查證。\n・查得到：專業背景（O'Reilly 2014《Programming JavaScript Applications》、《Composing Software》、GitHub、個人網站、訪談）；曾任 Adobe Firefly 工程管理（GitHub bio、O'Reilly、個人網站、X）。加州失業金每週上限 450 美元。\n・只有他自己說的：2025 年 10 月被 Adobe 裁員（報告查不到新聞或 WARN 通知；Adobe 當時有小規模 WARN 通知與「悄悄裁員」的討論，都沒有指向他或 Firefly 團隊）；部落格月閱讀量約 70 萬→7 萬→7 千；目前沒有像樣的收入。\n・部分支持：沒有公開的全職工作紀錄；他是 Parallel Drive 創辦人，公開接案（時薪 100 美元顧問等），2026 年 2 月提過某專案每月 6.2 萬美元營收，之後沒更新。\n・年薪約 50 萬美元：他後來澄清是總薪酬，含股票，在舊金山灣區。入住新公寓約需 2,000 美元（首月房租加搬家費）。\n・大環境：Challenger, Gray & Christmas 等報告，2026 年到目前雇主把 AI 列為裁員原因的公告達十幾萬人規模；這是雇主自己說的理由。\n\n原文：〈Eric Elliott：從年薪五十萬到住車〉https://imitator.ai-apps.work/r/eric-elliott-report\n\n延伸收聽：EP60 AI 省了人，年報裡對得到嗎？\n\n今晚的 breakpoint：\n1. 他的專業背景和在 Adobe 的經歷查得到；被裁、沒收入、住車，主要是他自己說的。\n2. 從高薪到住車，中間疊了生意、裁員、生活費、存款好幾件事；「AI 害的」是他對因果的解讀。\n3. 收入再高，一斷掉，存款可能比你想的還撐不久。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "eric-elliott-report",
+ "source_url": "https://imitator.ai-apps.work/r/eric-elliott-report",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac"
+ },
+ "report_version": "2026-10-30",
+ "audio": {
+  "file": "ep62-car-and-salary.mp3",
+  "bytes": 7998359,
+  "sha256": "aa1bb860f26163107e887e863cc6082b15e3bcbcc657457932c637afb6d60e07",
+  "duration_s": 499.9,
+  "duration": "8:19",
+  "lufs": -16.8
+ },
+ "youtube": {
+  "title": "年薪 50 萬美元的工程師住進車裡，「AI 害的」能信幾成？查得到的、只有他自己說的｜Eric Elliott",
+  "thumbnail": [
+   [
+    "年薪五十萬",
+    "住進車裡"
+   ],
+   [
+    "AI 害的？",
+    "一半查不到"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "qa": {
+  "breeze_cer_mean": 0.028,
+  "gemini_cer_mean": 0.012,
+  "jitter_semitones": 0.209,
+  "gates": "Flash-Lite 全集 Batch 36 次全成功：Breeze 2.3%、Gemini 1.3%、兩套都錯的內容詞 0、音高跳動 0.205 通過",
+  "retakes": "s11 音高低 8.5 Hz，補錄 3 次換成 -3.9 Hz 那次；12/1 Clarence：「安全墊」台灣少用，s00/s08/s10/s11 改「存錢／存款撐不久」重錄（Batch 12 次）；s00 take2 漏念「賺」換 take0；s08 select_takes 那次音高 +11 Hz 換 take0",
+  "manual_pick": "無",
+  "affect": "抽樣 s00、s03、s08、s09，Clarence 沒反對（4/4）；s00、s08 之後改稿重錄，抽樣作廢，只套 s03、s09",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Colab L4",
+  "fact_check": "11/30 新 prompt 的 Gemini 改寫評語變少，但仍把「被裁」講成確定、加嘆氣、藉口、不是個案、高薪族都很薄；22 處照 sources 改回，語助詞降到約 12 個",
+  "voice_drift": 0.901
+ },
+ "published": "2026-12-03T20:00:00+08:00"
+}

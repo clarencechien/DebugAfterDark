@@ -1,0 +1,140 @@
+{
+ "segment": "s13_outro",
+ "position": "第 14 段，共 14 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "84951ff42c3b6301b2ac7e120ca6ce4fa23bc52aec9c40d2957d26f920dcea8f",
+ "previous_context": "但他走的路不太算啦。因為他最壞的結果，也就是回去上班而已。",
+ "original": {
+  "text": "好，今晚的 breakpoint。第一，無路之路的入場費，是預設路徑付的：存款、履歷，還有美元和台幣的價差。第二，真正在跑的不是書裡那條式子，是先有一件事，再找最便宜的小實驗，先看跑道付不付得起。第三，讀完這本書值得問自己的三件事：我的跑道有幾個月，我有沒有退路，我現在付得起的最便宜的小實驗是哪一個。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 187,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 25.7,
+   "max_sentence_len": 52,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，走新路的入場費，是預設路徑付的。\n你的存款跟履歷，都是上班累積的本錢啦。\n第二，遇到事情先別急著賭大的。\n找最便宜的小實驗，先看自己付不付得起。\n付不起小實驗的時候，那些焦慮其實很正常。\n第三，問自己三個很具體的問題。\n你的跑道有幾個月？你有沒有退路？\n還有你現在付得起的小實驗，是哪一個？\n算清楚這些，心裡就比較有底，對吧？<short pause>\n原文連結在節目資訊欄。\n我是 Ping。\n有收到的話，回我一個 pong。\n下次見。",
+   "lint": {
+    "chars": 211,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 13.1,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n聊到這邊，其實就是這三件事啦。\n第一，新路的入場費，是原本工作付的喔。\n你的存款跟履歷，都是上班給你的本錢。\n第二，遇到事情就找小實驗來試試看。\n挑最便宜的方法做，確認自己付得起嘛。\n第三，算算跑道剩幾個月，退路在哪，對吧？\n還有你現在付得起的小實驗，到底是哪一個。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 180,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 15.4,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>除錯除到最後，帳上到底還剩下什麼？其實你想想看，留下來的就是三件事嘛。第一，無路之路的入場費，是預設路徑付的。上班存的本錢，剛好幫你買了換跑道的門票。第二，遇到變化，先找付得起的最便宜實驗。第三，常常問自己能撐幾個月，退路在哪裡。把這幾件事算清楚，走起來就踏實很多啦。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 187,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 16.0,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "你的存款跟履歷，都是上班累積的本錢啦。第二，遇到事情先別急著賭大的。找最便宜的小實驗，先看自己付不付得起。付不起小實驗的時候，那些焦慮其實很正常。",
+   "to": "存款、履歷，還有美元跟台幣的價差。第二，真正在跑的不是書裡那條式子，是先遇到一件事，再找最便宜的小實驗，先看跑道付不付得起。",
+   "reason": "「先別急著賭大的」是建議口吻、「焦慮很正常」原文沒有；照前面講過的收"
+  },
+  {
+   "from": "算清楚這些，心裡就比較有底，對吧？<short pause>",
+   "to": "",
+   "reason": "原文沒有"
+  },
+  {
+   "from": "真正在跑的不是書裡那條式子",
+   "to": "真正在跑的不是書上那條公式",
+   "reason": "「書裡那條式子」兩套都聽成樹林那條獅子"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "segment": "s06_car",
+ "position": "第 7 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "a9af55b488516abab0eb4857b365552da950f974d9d69e490b7070d45cead0fc",
+ "previous_context": "但到底是真被裁、自己走，還是其他原因？說穿了，現在根本沒辦法確認。",
+ "original": {
+  "text": "被裁之後，他重新接顧問案。曾經有一個大客戶，佔了他大約九成的收入，結果合約突然結束。今年夏天，他付不起房租被請出去，之後就住進車裡。到十月，他已經找到一間公寓，可是要先湊到大約兩千美元，也就是第一個月房租加搬家費，才能搬進去。",
+  "lint": {
+   "chars": 113,
+   "precise_numbers": [
+    "兩千"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 4,
+   "avg_sentence_len": 27.2,
+   "max_sentence_len": 46,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "離開之後，他改接案過日子。\n其實他一度有個大客戶，\n包辦了他幾乎全部的收入。\n結果合約突然結束。<short pause>\n然後夏天付不出房租，\n他跟未婚妻還有貓，只能搬去住車上。\n你可能會想，住車上要怎麼洗澡？\n對啊，辦健身房會員就是為了洗澡。\n現在雖然找到公寓，\n但要先湊到大約兩千美元，才能搬進去啦。",
+   "lint": {
+    "chars": 131,
+    "precise_numbers": [
+     "兩千"
+    ],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 27,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "離開之後，他其實有重新接案。\n他一度接到大客戶，幾乎所有收入都靠對方。\n結果合約突然就斷了嘛。\n夏天因為繳不出房租，他只好搬去車上住。\n那他現在過得怎麼樣？\n他跟未婚妻還有貓住在車裡，去健身房洗澡。<short pause>\n最近他是找到公寓了啦，\n可是要先湊到大概兩千塊美金，才能搬進去。",
+   "lint": {
+    "chars": 125,
+    "precise_numbers": [
+     "兩千"
+    ],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 16.9,
+    "max_sentence_len": 30,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "他後來重新接案，主要靠一個大客戶撐著。\n結果合約突然沒了。<short pause>\n收入瞬間斷掉，房租也付不出來。\n夏天就被趕出來，只能搬去車上住。\n那現在要怎麼生活？\n其實他就跟未婚妻還有兩隻貓擠在車裡喔。<short pause>\n連洗澡都要跑去健身房。\n雖然最近有找到公寓啦，\n但得先湊齊兩千塊美金，才搬得進去。",
+   "lint": {
+    "chars": 126,
+    "precise_numbers": [
+     "兩千"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 27,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "其實他就跟未婚妻還有兩隻貓擠在車裡喔。",
+   "to": "他跟未婚妻還有兩隻貓，一起住在車裡。",
+   "reason": "語助詞太多；「擠」是加的"
+  }
+ ]
+}

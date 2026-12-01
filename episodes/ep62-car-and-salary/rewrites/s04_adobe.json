@@ -1,0 +1,124 @@
+{
+ "segment": "s04_adobe",
+ "position": "第 5 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "b65f8ab4a2ef479fdd13cb1eddcbf515866154d0008060809e91b97f6c0bc797",
+ "previous_context": "新客戶大幅減少，只能開始動用存款啦。不過這份報告也特別提醒喔，流量暴跌只有他自己的說法，其實找不到獨立的資料可以查證。",
+ "original": {
+  "text": "接下來他找了大約一年的工作，二〇二四年進了 Adobe，在 Firefly 團隊當工程主管。Firefly 是 Adobe 做 AI 生成圖片的產品。為了這份工作搬到灣區，又用掉一筆存款。在 Adobe 工作這件事，報告說查得到，GitHub、O'Reilly、他的網站都有。二〇二五年十月，他說主管離職，新的主管還沒見過他，就決定不要他，他被裁了。",
+  "lint": {
+   "chars": 165,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 32.0,
+   "max_sentence_len": 42,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "接著看後面。然後他花了一年找工作，進了 Adobe。<short pause>\n他在 Firefly 團隊擔任工程主管。其實 Firefly 就是 Adobe 做 AI 產圖的工具。\n你想想看，為了上班特地搬到灣區。存款是不是又少了一大筆？\n對，這份報告說，他在那裡上班是真的喔。很多公開紀錄都查得到。\n結果到了二〇二五年十月，主管換人了。新主管連一面都沒見過，就決定不要他。所以他就這樣被裁掉了。<sigh>",
+   "lint": {
+    "chars": 173,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 14.7,
+    "max_sentence_len": 24,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "後來他花了一年找工作。<short pause>\n二〇二四年他進了 Adobe，當工程主管。\n他進了 Firefly 團隊，專門做 AI 生成圖片。\n為了去灣區上班，又花掉他不少積蓄。\n那這段經歷是真的嗎？\n其實報告裡查過公開紀錄，GitHub 都有喔。\n然後到了隔年十月，原本的主管離職了。\n他說新主管連面都沒見過，就決定不要他。\n你想想看，他就這樣直接被裁掉了啦。<short pause>",
+   "lint": {
+    "chars": 157,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 16.4,
+    "max_sentence_len": 22,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "然後他找了一年工作。<short pause>\n二〇二四年他進了 Adobe，\n在 Firefly 團隊當工程主管。\nFirefly 就是 Adobe 做 AI 圖片的產品嘛。\n報告裡說，他這段經歷是真的，\n公開的 GitHub 跟個人網站都查得到。\n不過為了上班搬去灣區，\n積蓄又被花掉一大筆，對吧？\n結果隔年主管離職，\n他說新主管連面都沒見過，\n就直接決定不要他，\n然後他就被公司裁掉了。<sigh>",
+   "lint": {
+    "chars": 162,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 6,
+    "avg_sentence_len": 26.0,
+    "max_sentence_len": 40,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "其實 Firefly 就是 Adobe 做 AI 產圖的工具。",
+   "to": "Firefly 就是 Adobe 做 AI 產圖的工具。",
+   "reason": "精簡"
+  },
+  {
+   "from": "對，這份報告說，他在那裡上班是真的喔。",
+   "to": "對，這份報告說，他在那裡上班是真的。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "結果到了二〇二五年十月，主管換人了。新主管連一面都沒見過，就決定不要他。所以他就這樣被裁掉了。<sigh>",
+   "to": "他說，到了二〇二五年十月，主管離職了。新主管連一面都沒見過，就決定不要他，他就被裁了。",
+   "reason": "被裁是他自己的說法，要標出來；原文是主管離職；拿掉嘆氣（主持人情緒）"
+  }
+ ]
+}

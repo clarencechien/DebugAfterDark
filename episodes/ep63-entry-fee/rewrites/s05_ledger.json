@@ -1,0 +1,147 @@
+{
+ "segment": "s05_ledger",
+ "position": "第 6 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "9e6e1f1ac8d09c2e1db85ee9c3a2085340a0f9729552963a0a961e27e96dcb4e",
+ "previous_context": "這只是作者走通之後寫的摘要。真正在跑的邏輯，要去看他的紀錄喔。",
+ "original": {
+  "text": "Millerd 二〇一七年離開紐約一家高階獵才公司。觸發點是，他念完 MBA 之後因為健康問題請過無薪假，外公過世也讓他開始問自己為了什麼而活。離職前，他已經一邊上班一邊接職涯教練的案子。他離職時有五萬美元的存款，還有一份很硬的履歷：GE、McKinsey、BCG，加上 MIT 的 MBA。報告特別說，他大學念的不是顧問業會去徵才的學校，申請 McKinsey 還被拒絕過一次，所以不算天生的優勢。只是這些東西，要照著預設路徑走才累積得出來。二〇二一年他談過 Stripe 的全職工作，自己開的價是三十五萬美元，最後沒去。",
+  "lint": {
+   "chars": 252,
+   "precise_numbers": [
+    "五萬",
+    "三十五萬"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 35.0,
+   "max_sentence_len": 51,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "我們來看他當時的紀錄吧。<short pause>\n他在二〇一七年離開紐約的高階獵才公司。\n觸發點其實是生病請過無薪假，\n加上外公過世。\n他開始問自己，到底為了什麼而活？\n而且離職前，他已經一邊上班一邊接案了。\n那他離開時帶走了什麼？\n首先是五萬美元的存款。<short pause>\n再來是一份很硬的履歷。\n裡面有 GE、McKinsey 還有 BCG，\n加上 MIT 的 MBA。\n其實他不是一路順遂，\n申請 McKinsey 還先被拒絕過一次。\n這些算不上天生優勢，\n但確實要待在體制裡，才累積得出來對吧？\n所以後來他想回去，\n還能開價三十幾萬美元去談大公司呢。",
+   "lint": {
+    "chars": 234,
+    "precise_numbers": [
+     "五萬",
+     "三十",
+     "萬"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 18.5,
+    "max_sentence_len": 29,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們直接來看他離職時的底牌好了。\n那時候他因為生病請過無薪假，\n加上外公過世，\n讓他開始想自己到底為了什麼而活。<short pause>\n不過他可不是衝動離職喔。\n他離職前就已經一邊上班、一邊接案了。\n那他離職時到底帶了多少本錢？\n其實除了一筆五萬美元的存款啦，\n他手上還有一張超硬的履歷。\n像是 GE、BCG，還有 MIT 的 MBA。\n這份整理文提到，\n他申請 McKinsey 還先被拒絕過一次，\n所以這算不上天生優勢，\n而是照著原本的路才累積出來的。\n你想想看，\n有這張履歷當退路，\n後來大公司找他談全職，\n他開價也是頂級年薪對吧？",
+   "lint": {
+    "chars": 235,
+    "precise_numbers": [
+     "五萬"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 25.1,
+    "max_sentence_len": 53,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先看 Millerd 自己的帳本。\n他在幾年前離開紐約的高薪工作。\n其實離職的導火線，是健康出了點狀況。\n他請了無薪假，剛好外公又過世。\n這讓他開始想，自己到底為了什麼而活。\n但在辭職之前，他可不是什麼都沒準備喔。\n那時候他已經一邊上班，一邊在接案了。\n再來看看他的本錢到底有多少？\n他離職的時候，戶頭裡有五萬美元。\n而且他手上還有一份很漂亮的履歷。\n像是 McKinsey、BCG，還有 MIT 的 MBA。\n報告裡提到，他以前也被 McKinsey 拒絕過。\n所以這算不上天生優勢，對吧？\n這就像是隨時能回頭的安全繩。<short pause>\n只是這些籌碼，要照原本的路走才累積得到。\n後來他去聊 Stripe 的全職工作。\n他自己開價三十幾萬美元，最後也沒去。",
+   "lint": {
+    "chars": 295,
+    "precise_numbers": [
+     "五萬",
+     "三十",
+     "萬"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 16.4,
+    "max_sentence_len": 24,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "我們直接來看他離職時的底牌好了。那時候他因為生病請過無薪假",
+   "to": "Millerd 是二〇一七年離開紐約一家獵才公司的。之前他因為健康問題請過無薪假",
+   "reason": "補時間地點；照原文「健康問題」"
+  },
+  {
+   "from": "不過他可不是衝動離職喔。他離職前就已經一邊上班、一邊接案了。",
+   "to": "不過他不是說走就走。他離職前就已經一邊上班、一邊接職涯教練的案子。",
+   "reason": "語助詞；照原文"
+  },
+  {
+   "from": "其實除了一筆五萬美元的存款啦，他手上還有一張超硬的履歷。像是 GE、BCG，還有 MIT 的 MBA。這份整理文提到，他申請 McKinsey 還先被拒絕過一次，所以這算不上天生優勢，而是照著原本的路才累積出來的。你想想看，有這張履歷當退路，後來大公司找他談全職，他開價也是頂級年薪對吧？",
+   "to": "除了一筆五萬美元的存款，他手上還有一張很硬的履歷，GE、McKinsey、BCG，還有 MIT 的 MBA。這份報告特別說，他大學念的不是顧問業會去徵才的學校，申請 McKinsey 還先被拒絕過一次，所以這不算天生的優勢。只是這些東西，要照著預設路徑走才累積得出來。這張履歷也是退路：二〇二一年他跟 Stripe 談過全職，自己開價三十五萬美元，最後沒去。",
+   "reason": "歸屬錯（是報告，不是整理文）；漏 McKinsey 與學校；「大公司找他、頂級年薪」不精確，照原文寫 Stripe 與開價"
+  },
+  {
+   "from": "他大學念的不是顧問業會去徵才的學校，申請 McKinsey 還先被拒絕過一次，所以這不算天生的優勢。",
+   "to": "他大學念的，不是顧問業會去徵才的學校。申請 McKinsey 還先被拒絕過一次。所以這不算天生的優勢。",
+   "reason": "句子太長，拆開"
+  },
+  {
+   "from": "除了一筆五萬美元的存款，他手上還有一張很硬的履歷，GE、McKinsey、BCG，還有 MIT 的 MBA。",
+   "to": "除了一筆五萬美元的存款，他手上還有一張很硬的履歷。GE、McKinsey、BCG，還有 MIT 的 MBA。",
+   "reason": "句子太長，拆開"
+  }
+ ]
+}

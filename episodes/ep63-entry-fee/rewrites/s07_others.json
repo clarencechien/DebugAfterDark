@@ -1,0 +1,142 @@
+{
+ "segment": "s07_others",
+ "position": "第 8 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "08c0f03ccdef018ab52786dcdf4a39b916317f64623a59e423aadc31dfa724c9",
+ "previous_context": "他說撐住全家的存款，是以前的自己送的禮物。所以講白了，走新路的入場費，其實就是原本那條路付的嘛。",
+ "original": {
+  "text": "只看一個人的帳，寫出來的還是他的故事，所以報告也找了別人。Tom Grundy 在銀行做了十三年，倦怠之後請了六個月長假，假放一半讀了這本書，二〇二一年就辭職了。他上課、考教練證照，一直到存款用完、信用卡開始吃緊。投了幾家銀行都沒上，後來是舊同事通知他原本的職位有缺，才回到老東家。這篇文章登在 Millerd 自己的電子報上，聽的時候要記得。另一位是軟體工程師 Nicole，她接案一年，收入過得去，最後還是回去當全職。理由有四個：美國自己接案的人醫療保險很貴，夫妻都自雇的話銀行不愛放款，她想念團隊，還有，她發現自己不想當老闆。",
+  "lint": {
+   "chars": 261,
+   "precise_numbers": [
+    "十三"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 36.3,
+   "max_sentence_len": 54,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那如果只看一個人的帳，終究只是特例嘛。這份報告也看了一些走出去又回來的人。像是有位 Tom，在銀行做了十三年。<short pause>他倦怠之後請了半年長假。休假時讀了這本書，後來乾脆把工作辭了。他跑去上課、考證照，結果存款全花光了。信用卡也開始吃緊，面試幾家都沒上。你想想看，錢快沒了怎麼辦？還好舊同事通知他，原來的位子剛好有缺。他就這樣回到老東家上班。他說回去之後壓力變小了，也終於睡得著了。這篇文章是登在作者自己的電子報上喔。聽的時候要稍微放在心上啦。然後還有一位軟體工程師 Nicole。她自己接案收入過得去，最後還是回去上班。為什麼呢？因為在美國自己保醫療險太貴了。夫妻都接案的話，銀行也不太願意借錢。加上她很想念團隊，發現自己不想當老闆嘛。",
+   "lint": {
+    "chars": 312,
+    "precise_numbers": [
+     "十三"
+    ],
+    "enumerations": [],
+    "sentences": 19,
+    "avg_sentence_len": 15.4,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "不過只看作者一個人的帳，其實不太夠對吧？這份報告也看了一些走出去又回來的人。像是 Tom 在銀行做了十三年。因為職業倦怠，他先請了半年的長假。假放一半讀了這本書，乾脆直接辭職。他跑去上課、考證照，直到存款見底。後來老東家原本的職位有缺，他就回去了。他說回去之後壓力變小，而且睡得更好。這篇文章登在作者的電子報上。大家聽的時候，要記得這一點喔。<short pause>另外一位是軟體工程師 Nicole。她自己接案接了一陣子，收入其實過得去。但最後她還是決定回去當全職。理由其實很實際啦。像是美國自己接案的醫療保險非常貴。夫妻都接案的話，銀行也不太想借錢。然後她想念團隊，發現自己不想當老闆。",
+   "lint": {
+    "chars": 280,
+    "precise_numbers": [
+     "十三"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 15.5,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實只看一個人的帳，終究只是個人的故事。\n所以這份報告也看那些走出去又回來的人。\n像是有位在銀行做了十三年的 Tom。<short pause>\n他工作倦怠之後，請了半年的長假。\n假休到一半讀了這本書，後來乾脆直接辭職。\n他跑去上課、考證照，一路撐到存款用完。\n投了幾家銀行都沒上，你想想看那個壓力。<short pause>\n還好舊同事通知老東家有缺，他才回得去。\n他說回去之後壓力小了，也睡得比較好啦。\n這篇文章登在作者自己的電子報上。\n聽的時候心裡要記得這件事喔。\n然後另一位是軟體工程師 Nicole。\n她接案接了一陣子，案源和收入都過得去。\n但最後她還是回去當全職。\n為什麼呢？\n因為在美國接案，醫療保險真的好貴。\n而且夫妻都自雇的話，銀行根本不愛放款。\n再來她想念團隊，也發現自己不想當老闆嘛。",
+   "lint": {
+    "chars": 308,
+    "precise_numbers": [
+     "十三"
+    ],
+    "enumerations": [],
+    "sentences": 18,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "終究只是特例嘛。",
+   "to": "寫出來的還是他的故事。",
+   "reason": "照原文"
+  },
+  {
+   "from": "信用卡也開始吃緊，面試幾家都沒上。",
+   "to": "信用卡也開始吃緊，投了幾家銀行都沒上。",
+   "reason": "照原文"
+  },
+  {
+   "from": "也終於睡得著了。",
+   "to": "也睡得比較好了。",
+   "reason": "照原文「睡得好了」，「終於」是加的"
+  },
+  {
+   "from": "這篇文章是登在作者自己的電子報上喔。聽的時候要稍微放在心上啦。",
+   "to": "這篇文章登在 Millerd 自己的電子報上，聽的時候要記得這一點。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "發現自己不想當老闆嘛。",
+   "to": "還有她發現自己不想當老闆。",
+   "reason": "語助詞太多"
+  }
+ ]
+}

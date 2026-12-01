@@ -1,0 +1,116 @@
+{
+ "segment": "s09_function",
+ "position": "第 10 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "32e37f5fa09ea174c213dc8f381f75b61fee19291159ddb364110aaef1e4b196",
+ "previous_context": "他回信給一位二十五歲的讀者，給了一張檢查表。最後一題問得很直接：你想想看，你還回得去現在的位置嗎？",
+ "original": {
+  "text": "把這些紀錄疊起來，報告寫出真正在跑的那個函式。先有一件夠大的事，才開始算。接著找最便宜的下一步，叫小實驗，像兼一個案子、請一段長假、搬到便宜的地方。做之前先問：付得起嗎？這裡要算跑道，就是存款除以每個月的開銷，開銷要算進你養的人。回不去的人，跑道要打折，報告作者寫除以二，他自己說這個數字沒有根據。付不起，就留下來，去找讓自己撐下去的辦法。所以應對機制不在天平的哪一邊，它是付不起小實驗時走的那條路。",
+  "lint": {
+   "chars": 200,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 24.0,
+   "max_sentence_len": 36,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "因為回不回得去，算式完全不一樣。\n把這些紀錄疊起來看，背後其實有個函式。\n它不是天天跑，是遇到夠大的事才觸發。\n然後你去找最便宜的下一步，叫小實驗。<short pause>\n像是接個案子，或是請一段長假。\n那要怎麼知道自己付不付得起？\n這就要算你的跑道了。\n也就是存款除以每個月的開銷。\n開銷記得算進你要養的人喔。\n回不去的人，作者隨手給跑道除以二。\n如果算出來付不起，會怎樣？\n人會去找買得到的安慰，也就是應對機制啦。\n說穿了，它只是付不起小實驗時走的那條路。",
+   "lint": {
+    "chars": 207,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 14.9,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "把這些執行紀錄疊起來看。這份報告其實寫出了一個背後在跑的函式。它平常是不會隨便跑的喔。一定要先遇到夠大的事，才會被觸發。然後你開始找最便宜的下一步。像是兼個差、請長假，去試水溫。這叫作小實驗。<short pause>但動手之前，要先算一下跑道有多長，對吧？跑道就是拿你的存款，除以每個月的開銷。要是你發現自己回不去，預算就得打折。那萬一付不起呢？你就只能留下來，去找花錢買得到的安慰。所以應對機制其實不是別的。說穿了，就是付不起小實驗時走的那條路啦。",
+   "lint": {
+    "chars": 213,
+    "precise_numbers": [
+     "萬一"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 14.2,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "把這些紀錄疊在一起看，<short pause> 它其實像一段程式。平常根本不會跑。你得先遇到一件夠大的事，才會被觸發。然後呢？你去找最便宜的下一步。也就是做個小實驗，像接案或請長假試水溫。但動手之前要先問，你付得起嗎？這要看你的跑道有多長。講白了就是存款除以每個月的支出。如果回不去原本的位置呢？報告作者就把它除以二，先打個折。要是小實驗付不起怎麼辦？你只能留在原位，找買得到的安慰撐下去嘛。所以那些應對機制，不是天平的另一邊。它其實是付不起小實驗時，走的那條路啦。",
+   "lint": {
+    "chars": 220,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 13.7,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 1,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "報告作者就把它除以二，先打個折。",
+   "to": "報告作者就把它除以二，先打個折。他自己也說，這個數字沒有根據。",
+   "reason": "保留原文的但書"
+  }
+ ]
+}

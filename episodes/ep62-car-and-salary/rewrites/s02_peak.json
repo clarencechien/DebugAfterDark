@@ -1,0 +1,124 @@
+{
+ "segment": "s02_peak",
+ "position": "第 3 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "3b752a45d46b5c794744d30e4a91e1f685ba2ca1569e89e84b1bce111ad7e595",
+ "previous_context": "接著看，今晚我們就來對照一下。看看哪些查得到，哪些是他自己說的吧。",
+ "original": {
+  "text": "時間線從高峰講起。大約二〇二二到二〇二三年，他說自己年薪約五十萬美元。後來他澄清，這是總薪酬，包含股票，而且是在舊金山灣區，實際拿到手沒有聽起來那麼多。那時候他的收入主要來自軟體顧問、帶人，還有部落格。部落格的流量會帶來客戶，等於是他的業務入口。",
+  "lint": {
+   "chars": 123,
+   "precise_numbers": [
+    "五十萬"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 23.6,
+   "max_sentence_len": 40,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "先從他的高峰期看起。大概兩三年前，他說自己年薪有五十萬美元。這數字聽起來很驚人對吧？其實他後來有出來解釋。這算的是全部薪資加股票期權。而且人在舊金山灣區，實際拿到手沒那麼多啦。<short pause>他當時的收入主要是軟體顧問跟指導。然後靠部落格帶來流量，客戶就會自己找上門。這就像在網路上開店，部落格就是招牌。",
+   "lint": {
+    "chars": 144,
+    "precise_numbers": [
+     "五十萬"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 15.0,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先看他在兩三年前的高峰期。<short pause> 他那時候說自己年薪大概五十萬美元。五十萬聽起來超多，對吧？其實他後來有解釋。那是包含股票期權的總薪酬。而且人在舊金山灣區，扣完稅真正到手的沒那麼多。他當時大部分的錢，是做軟體顧問還有指導別人。然後靠部落格吸引流量，再把讀者變成找他諮詢的客戶啦。",
+   "lint": {
+    "chars": 135,
+    "precise_numbers": [
+     "五十萬",
+     "五十萬"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 15.9,
+    "max_sentence_len": 25,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先從他的高峰期看起。大概兩三年前，他說自己年薪有五十萬美元。五十萬聽起來超多，對吧？其實他後來有解釋，那是算進股票期權的總額啦。而且人在舊金山灣區，扣一扣實際拿到的沒那麼多。<short pause> 那時候他的錢從哪裡來？主要是接軟體顧問、指導別人，還有靠部落格吸引客戶，就像把文章當成業務門面一樣。",
+   "lint": {
+    "chars": 137,
+    "precise_numbers": [
+     "五十萬",
+     "五十萬"
+    ],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 18.6,
+    "max_sentence_len": 38,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "大概兩三年前，他說自己年薪有五十萬美元。",
+   "to": "大概二〇二二到二〇二三年，他說自己年薪有五十萬美元。",
+   "reason": "時間照原文（離現在三、四年）"
+  }
+ ]
+}

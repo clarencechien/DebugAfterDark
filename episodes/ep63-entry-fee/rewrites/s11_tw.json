@@ -1,0 +1,167 @@
+{
+ "segment": "s11_tw",
+ "position": "第 12 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "7819f4bfb8cba985f6cba230f10ff8eee03e72b4788aedb68a474793f3a266eb",
+ "previous_context": "大概是跑道很短又回不去，卻過得很好的人。這種人一定有，只是作者沒查到占多少啦。",
+ "original": {
+  "text": "那換成台灣的參數呢？以當年大約三十塊的匯率粗算，Millerd 一個月的顧問收入大約六十萬台幣。主計總處公布的一百一十三年全年總薪資中位數，是五十四萬六千。他一個月接案，比台灣一半的上班族一整年還多。再看開銷，今年第一季全國的房貸負擔率大約四成，跑道算出來是以月計，不是以年計。可是有一個地方跟作者原本想的不一樣：台灣綁人的制度其實比美國輕。勞退新制的錢存在你自己名下，換工作照樣累積；健保也不跟著老闆走，Nicole 回去上班的第一個理由，在台灣不存在。重的是存款薄、房貸重。所以多數人付得起的，只剩最便宜的小實驗：投一份履歷、兼一個案子、約人聊聊。",
+  "lint": {
+   "chars": 274,
+   "precise_numbers": [
+    "三十",
+    "六十萬",
+    "一百一十三",
+    "五十四萬六千"
+   ],
+   "enumerations": [
+    "第一",
+    "第一"
+   ],
+   "sentences": 9,
+   "avg_sentence_len": 29.4,
+   "max_sentence_len": 55,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那如果把這套算式換成台灣的參數呢？\n先看收入好了。\nMillerd 當年一個月接案兩萬美元，\n換算下來大概是六十萬台幣。<short pause>\n你知道台灣全年的薪資中位數是多少嗎？\n只有五十四萬六千元。\n他單月賺的錢，\n比台灣一半的人一整年還要多。\n然後看開銷，房貸就吃掉大家四成所得。\n所以算出來的跑道，都是用幾個月在算的啦。\n不過，其實台灣也有比較輕鬆的地方喔。\n像是退休金專戶是跟著你走，\n健保也不用綁在老闆身上。\nNicole 回去上班的理由，在台灣並不存在。\n真正卡的，是存款太薄加上房貸太重。\n那你付得起的小實驗還有哪些？\n講白了，只剩最便宜的那幾種。\n像是投個履歷、兼個小案子，\n或是約人喝杯咖啡聊聊天嘛。",
+   "lint": {
+    "chars": 279,
+    "precise_numbers": [
+     "兩萬",
+     "六十萬",
+     "五十四萬六千"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 17.6,
+    "max_sentence_len": 31,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果把這些條件，換成台灣的狀況呢？\n說穿了，光是收入差距就很大。\nMillerd 一個月接案賺大約六十萬台幣。\n主計總處公布的中位數，只有五十四點六萬。\n他一個月賺的，比台灣一半的人一年還多耶。\n而且房貸吃掉大約四成收入，\n你的跑道算下來，通常只能用幾個月來算。\n不過其實有一個地方，台灣比美國輕鬆很多。\n像是我們的退休金可以帶著走，\n健保也不會因為沒上班就斷掉，對吧？\nNicole 當初為了健保回去上班，\n這件事在台灣根本不存在嘛。\n真正卡住大家的，其實是存款薄跟房貸重。\n所以能負擔的小實驗，就很便宜啦。<short pause>\n大概只剩投投履歷、兼個案子，\n或者是約人喝杯咖啡聊聊天了。",
+   "lint": {
+    "chars": 269,
+    "precise_numbers": [
+     "六十萬",
+     "五十四點六萬"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 21.4,
+    "max_sentence_len": 31,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果把這套算式搬回台灣呢？\n先換算幣別看看。\nMillerd 一個月接案大約賺六十萬台幣。<short pause>\n台灣整年薪資中位數只有五十四萬六千。\n他一個月賺的，比台灣一半的人一年還多耶。\n再加上房貸吃掉四成左右的收入。\n算出來的跑道，通常只能用月來抓。\n不過，台灣綁人的制度其實比美國輕喔。\n你想想看，勞退是存在你自己的專戶。\n換工作照樣能累積。\n健保也不靠雇主，離職照樣能看病。\n所以真正卡住大家的，其實是存款薄跟房貸啦。\n能負擔的小實驗，就只剩最便宜的幾種。\n像是投一份履歷、兼個小案子。\n或是找同行喝杯咖啡聊聊。",
+   "lint": {
+    "chars": 237,
+    "precise_numbers": [
+     "六十萬",
+     "五十四萬六千"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "Millerd 一個月接案大約賺六十萬台幣。<short pause>台灣整年薪資中位數只有五十四萬六千。他一個月賺的，比台灣一半的人一年還多耶。",
+   "to": "以當年大約三十塊的匯率粗算，Millerd 自雇第一年，有一個月接案進帳大約六十萬台幣。<short pause>主計總處公布的一百一十三年全年總薪資中位數，是五十四萬六千。他那一個月賺的，比台灣一半的上班族一整年還多。",
+   "reason": "原文是單月最高，不是每月；補匯率和出處"
+  },
+  {
+   "from": "不過，台灣綁人的制度其實比美國輕喔。",
+   "to": "不過，台灣綁人的制度其實比美國輕。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "其實是存款薄跟房貸啦。",
+   "to": "是存款薄跟房貸。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "主計總處公布的一百一十三年全年總薪資中位數，是五十四萬六千。",
+   "to": "主計總處公布的全年總薪資中位數，大約五十五萬。",
+   "reason": "一段數字太多，改約略說法；精確數字放說明欄"
+  },
+  {
+   "from": "再加上房貸吃掉四成左右的收入。",
+   "to": "再看開銷，買房的人，房貸大約吃掉四成收入。",
+   "reason": "照原文：房貸負擔率是有房貸的人"
+  },
+  {
+   "from": "是存款薄跟房貸。",
+   "to": "是存款少跟房貸重。",
+   "reason": "「薄」聽成包"
+  },
+  {
+   "from": "像是投一份履歷、兼個小案子。",
+   "to": "像是投一份履歷、多接一個小案子。",
+   "reason": "「兼」聽成建、接"
+  },
+  {
+   "from": "他那一個月賺的，比台灣一半的上班族一整年還多。",
+   "to": "台灣有一半的上班族，一整年賺得比他那一個月還少。",
+   "reason": "「一半」兩套都聽成「一般」，意思會變"
+  }
+ ]
+}

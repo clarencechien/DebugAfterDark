@@ -1,0 +1,143 @@
+{
+ "segment": "s12_price",
+ "position": "第 13 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "fe73c92725b519a84eeec571f75f2848d46ae9e499fb5a4e2be0aa2c97fadb5e",
+ "previous_context": "像是投一份履歷、兼個小案子。或是找同行喝杯咖啡聊聊。",
+ "original": {
+  "text": "拿知行筆記那把尺來量。流傳的另一條式子，是在離開那邊加上「好奇」，天平就翻過來。可是好奇是一種情緒，屬於比較弱的來源。Millerd 實際走的是強的那條：先接案，先搬去便宜的地方住一年，做完才知道自己要什麼。他的式子寫的是知，他的做法是行。差別在價錢。EP31 說 agent 把行的價錢打了下來；換到職涯上，行沒有變便宜，每一次小實驗都要拿跑道去付。至於他算不算倖存者？書算，自費出版賣了超過六萬五千本。路不太算，他最壞的結果是回去上班。",
+  "lint": {
+   "chars": 216,
+   "precise_numbers": [
+    "31",
+    "六萬五千"
+   ],
+   "enumerations": [],
+   "sentences": 10,
+   "avg_sentence_len": 20.6,
+   "max_sentence_len": 46,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "接著看知行筆記提過的觀念。\n其實信念是排在行動後面的。\n想要有信心，最強的方法就是親手做成過。\n所以作者走的就是這一條喔。<short pause>\n他先接案子，先搬去生活費低的地方住。\n等做完了，才知道自己想要什麼。\n講白了，他的公式寫的是想法。\n做法其實全都是行動。\n不過職涯上的行動可沒有變便宜。\n你每一次做實驗，都要拿存款當跑道去燒。\n那他算不算倖存者？\n其實這本書算喔。<short pause>\n自費出版賣了超過六萬五千本。\n但他走的路不太算啦。\n因為他最壞的結果，也就是回去上班而已。",
+   "lint": {
+    "chars": 209,
+    "precise_numbers": [
+     "六萬五千"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 12.9,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "小實驗其實就是實際去做。\n拿知行筆記的標準來看。\n有人說離職可以靠好奇心。<short pause>\n可是好奇只是一種情緒，其實撐不久喔。\nMillerd 真正走的是行動這條路。\n他先接小案子，搬去便宜的地方住一年。\n做完了，才知道自己要什麼。\n他的公式寫的是想法，做法其實是行動。\n那兩邊的差別在哪裡？\n答案是成本。\n寫程式的行動變便宜了，\n但在職涯上，行動可沒有變便宜喔。\n每一次實驗，都要拿存款去燒吧？\n那他到底算不算倖存者？\n這本書肯定是，\n自費出版賣了超過六萬五千本。\n但他走的路不太算啦。\n最壞的結果，也就是回去上班嘛。",
+   "lint": {
+    "chars": 235,
+    "precise_numbers": [
+     "六萬五千"
+    ],
+    "enumerations": [],
+    "sentences": 16,
+    "avg_sentence_len": 13.7,
+    "max_sentence_len": 26,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這其實就是拿行動來換認知。知行筆記之前聊過，信念本來就排在行動後面。有人說只要加上好奇心，天平就會翻過來。但好奇心只算情緒，其實撐不久喔。<short pause> Millerd 走的是實打實的路線。他先接案子，先搬去便宜的地方住一年。做完了，才知道自己要什麼。那差別到底在哪裡？差別在價錢。<short pause> 軟體的行動變便宜了，可是職涯沒有。每一次實驗都要拿自己的跑道去付耶。那他算不算是倖存者？書算，自費出版賣了超過六萬五千本。但他的路不太算啦。說穿了，他最壞的結果也就是回去上班嘛。",
+   "lint": {
+    "chars": 221,
+    "precise_numbers": [
+     "六萬五千"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 13.7,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "所以作者走的就是這一條喔。",
+   "to": "Millerd 實際走的就是這一條。",
+   "reason": "語助詞；指明是誰"
+  },
+  {
+   "from": "講白了，他的公式寫的是想法。做法其實全都是行動。",
+   "to": "講白了，他的式子寫的是想法，他的做法是行動。",
+   "reason": "「全都是」誇大"
+  },
+  {
+   "from": "接著看知行筆記提過的觀念。",
+   "to": "再拿第三十一集那把尺來量。",
+   "reason": "「知行」容易聽錯"
+  },
+  {
+   "from": "最強的方法就是親手做成過。",
+   "to": "最強的方法就是親手做成功一次。",
+   "reason": "「做成過」聽成做成果"
+  },
+  {
+   "from": "式子（全段）",
+   "to": "公式",
+   "reason": "「式子」兩套都聽成市值、識字、試紙"
+  }
+ ]
+}
