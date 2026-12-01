@@ -1,0 +1,5 @@
+2026 年 10 月底有一張清單被大量轉存：Next.js 換 TanStack Start 或 vinext，Vercel 換 Workers，Supabase 拆成四塊，資料庫換 D1，登入換 Better Auth，檔案換 R2，即時功能換 Durable Objects，Redis 換 KV，背景工作換 Queues，結論是「一個 Worker、一張帳單、每月約 5 美元」。Santhanavanich 讀完官方價目，替兩個範例 app 算了帳。小型 app 落在 Workers Paid 的內含額度裡，月費 $5。同樣的 app 放在 Vercel Pro、Supabase Pro 和 Upstash 上是 $45。成長型 app（兩位開發者、每月 3,000 萬次動態請求、1 TB 檔案下載）在 Cloudflare 約 $70.20，對照組約 $192.83。
+我用 Cloudflare 現行價目逐項重算，$70.20 對得上，連分都一樣。
+照 12/1 以後的價目，原文漏了三件事。第一，它的設定檔開了 observability。12/1 以前 Workers Logs 每月含 2,000 萬筆、之後每百萬筆 $0.60，這會多出 $6 到 $24。12/1 起改成以 GB 計價，每月含 50 GB 擷取，3,000 萬筆事件大約 30 GB，這行歸零。第二，Better Auth 的信要自己寄，Email Sending 每月含 3,000 封、之後每千封 $0.35，一萬封約 $2.45。第三，開啟 Workers Cache 之後，靜態資源請求也照一般請求計費，原文說的「靜態資源免費」要在沒開這個功能時才成立。
+所以原文的成長型 app 照新價目是 $72.65。把 KV 快取改到 Cache API 或 D1，R2 下載前面加一層快取，Durable Objects 確實走 Hibernation（原文範例用的就是 ctx.acceptWebSocket），可以壓到 $30.75。
+原文的算式沒有問題，它只算了一種產品。它挑的兩個範例剛好都是讀多、下載多的形狀，換一種形狀，答案就會變。

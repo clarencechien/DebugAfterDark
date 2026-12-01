@@ -1,0 +1,130 @@
+{
+ "segment": "s12_outro",
+ "position": "第 13 段，共 13 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "f93ac9f2de4f93d91c96da110e3359ae0a0700d3d11e919f4650ef82eec7c203",
+ "previous_context": "但請求單價跟免流量費，一整年都沒變過喔。說穿了，大家叫它菩薩，給的其實都是它本來就有的東西啦。",
+ "original": {
+  "text": "好，今晚的 breakpoint。第一，選 Cloudflare 八成不會錯，但真的省很多的，新公司裡大約一成，差在下載和流量。第二，中間那六成買到的是一張帳單，而這張帳單有價格，模型費用要多付百分之五。第三，它便宜的地方，是你用到它本來就要蓋的網路；要它另外買硬體的，它照行情收。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 175,
+   "precise_numbers": [
+    "百分之五"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 24.0,
+   "max_sentence_len": 44,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n聽完這集，你想好要怎麼選了嗎？\n第一，流量吃很兇的產品，新公司只有一成啦。\n只有這類產品，選它才真的省超多喔。\n再來，大部分的人，只是買到一張整合帳單。\n看似沒吃虧，但模型費用多付了百分之五。\n最後，要用到它本來就有的網路，才會便宜。\n要它另外買硬體，照行情算你就輸囉。<short pause>\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 182,
+    "precise_numbers": [
+     "百分之五"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 15.5,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，流量跟下載吃很兇的，選它真的超省。\n但這種新創團隊，其實只有一成，對吧？\n再來，大部分的人只是買到一張方便的帳單。\n最後，它便宜是因為用了本來就有的網路。\n要是要它另外買硬體，照行情算就沒優勢啦。\n原文連結在節目資訊欄。\n我是 Ping，有收到的話，回我一個 pong。\n下次見。",
+   "lint": {
+    "chars": 150,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 15.7,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，吃很多流量跟下載的服務，真的超級省。\n但這種在新創裡大概只有一成，對吧？\n再來，大部分的人買到的是一張整合好的帳單。\n其實這張帳單有代價，模型費得多付百分之五喔。\n最後，它便宜是因為你用了它本來就有的網路。\n所以要它額外買硬體，照行情算就會輸啦。\n原文連結在節目資訊欄。\n我是 Ping，有收到的話，回我一個 pong。\n下次見。",
+   "lint": {
+    "chars": 174,
+    "precise_numbers": [
+     "百分之五"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 16.4,
+    "max_sentence_len": 21,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "好，今晚的 breakpoint。<short pause>第一，流量跟下載吃很兇的，選它真的超省。但這種新創團隊，其實只有一成，對吧？再來，大部分的人只是買到一張方便的帳單。最後，它便宜是因為用了本來就有的網路。要是要它另外買硬體，照行情算就沒優勢啦。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。<short pause>第一，選 Cloudflare 八成不會錯，但真的省很多的，新公司裡大約一成，差在下載和流量。第二，中間那六成買到的是一張帳單，而這張帳單有價格，模型費用要多付百分之五。第三，它便宜的地方，是你用到它本來就要蓋的網路。要它另外買硬體的，它照行情收。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "改寫漏了「八成不會錯」與帳單的價格，照草稿收"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "segment": "s04_temporal",
+ "position": "第 5 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "7fa45b0a344215734e29e7125f50064b285d5477bc1550e75f115b6205c69da7",
+ "previous_context": "前面兩則就會再發一次。因為這本帳只記得哪個節點失敗了，根本沒記住裡面做到第幾筆啦。",
+ "original": {
+  "text": "第三本帳的故事有兩個主角。Maxim Fateev 和 Samar Abbas 先在 Amazon 做過一套流程服務，後來 Abbas 回到微軟做了類似的東西，兩人又在 Uber 重逢，二〇一七年開源了 Cadence，二〇一九年離開 Uber 創立 Temporal。同一個想法，跟著兩個人換了三家公司。這一派把流程從圖改成程式碼：先做 A，等審核，再做 B。系統在背後把每一步的結果記下來。機器當掉之後，新的機器從頭再跑一次這段程式，碰到已經有結果的步驟就直接拿結果，一路快轉回中斷的地方。",
+  "lint": {
+   "chars": 230,
+   "precise_numbers": [],
+   "enumerations": [
+    "第三"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 37.3,
+   "max_sentence_len": 106,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以就有了第三本帳的做法。\n這本帳背後有兩個關鍵人物，\n就是 Maxim Fateev 跟 Samar Abbas。\n他們先在 Amazon 做流程服務。\n然後 Abbas 去了微軟。\n兩個人又在 Uber 碰頭。\n後來他們一起創立了 Temporal。\n同一個想法，跟著他們換了三家公司喔。\n這一派最大的差別，是把畫圖改成寫程式碼。\n流程就是一段普通的函式。\n先做 A，等審核，再做 B。\n系統會在背後，把每一步的結果記下來。<short pause>\n那要是機器突然當掉了怎麼辦？\n你想想看，\n新的 worker 只要從頭重跑一次。\n碰到已經有結果的步驟，就直接拿舊答案。\n完全不用重做，一路快轉回中斷的地方啦。",
+   "lint": {
+    "chars": 263,
+    "precise_numbers": [],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 16.5,
+    "max_sentence_len": 37,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以後來就出現了第三本帳啦。\n這背後有兩個工程師。\n也就是 Maxim 和 Samar。\n他們先在 Amazon 做流程服務，\n後來在 Uber 開源了 Cadence，\n最後在二〇一九年創立了 Temporal。\n說穿了，同一個想法跟著他們換了三家公司。\n他們最大的轉折，是把畫圖改成寫程式。\n流程就像一段普通的函式嘛，\n先做 A，等審核，再做 B。\n系統在背後把每一步的結果記下來。\n那機器當掉的話怎麼辦？<short pause>\n新的 worker 會從頭重新跑這段程式。\n碰到已經有結果的步驟，就直接拿來用，\n完全不用真的重做喔。\n就像看影片按快轉，\n一路跳回剛才中斷的地方。",
+   "lint": {
+    "chars": 251,
+    "precise_numbers": [],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 19.9,
+    "max_sentence_len": 53,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以，後來就有人想出第三種記帳方法。這套想法背後有兩位工程師。他們換了三家公司都在做這件事。二〇一九年他們創立了 Temporal。他們最大的改變，是把畫流程圖換成寫程式。流程其實就是一段普通的 code。像是先做 A，等審核，再做 B。那機器要是當掉了怎麼辦？<short pause>系統早就把每一步的結果記在歷史裡了。新的 worker 會從頭重跑這段程式。只要碰到做過的步驟，就直接拿結果跳過。你想想看，這就像看錄影直接快轉，對吧？一路快轉回中斷點，就不會重複發送了啦。",
+   "lint": {
+    "chars": 220,
+    "precise_numbers": [],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 15.9,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "所以，後來就有人想出第三種記帳方法。這套想法背後有兩位工程師。他們換了三家公司都在做這件事。二〇一九年他們創立了 Temporal。他們最大的改變，是把畫流程圖換成寫程式。",
+   "to": "所以，後來就有人想出第三種記帳方法。這本帳的故事有兩個主角，Maxim Fateev 和 Samar Abbas。他們先在 Amazon 做過一套流程服務，後來 Abbas 回到微軟，做了類似的東西。兩人又在 Uber 重逢，二〇一七年開源了 Cadence。二〇一九年，他們離開 Uber，創立了 Temporal。同一個想法，跟著兩個人換了三家公司。這一派最大的改變，是把畫流程圖換成寫程式。",
+   "reason": "補回原稿的人物與年份"
+  },
+  {
+   "from": "系統早就把每一步的結果記在歷史裡了。新的 worker 會從頭重跑這段程式。只要碰到做過的步驟，就直接拿結果跳過。",
+   "to": "系統在背後早就把每一步的結果記下來了。新的機器會從頭重跑這段程式。碰到已經有結果的步驟，就直接拿結果。",
+   "reason": "照原稿用語"
+  },
+  {
+   "from": "這就像看錄影直接快轉，對吧？一路快轉回中斷點，就不會重複發送了啦。",
+   "to": "這就像看錄影直接快轉。一路快轉，回到中斷的地方。",
+   "reason": "刪錯誤宣稱：耐久執行不保證不重複發送（s05 才講限制）"
+  }
+ ]
+}

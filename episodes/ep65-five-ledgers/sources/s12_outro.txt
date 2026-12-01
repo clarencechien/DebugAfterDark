@@ -1,0 +1,36 @@
+收尾 · 一把尺、一個坑
+五本帳加一本底帳，和一個躲不掉的坑
+帳本
+記什麼
+失敗怎麼重來
+代表
+第一本簽核帳
+流程走到圖上哪一格、誰核准過
+退回、重新送簽
+Camunda、Flowable
+第二本執行快照帳
+每次執行、每個節點的輸入輸出
+從失敗的節點重跑
+n8n、Zapier 與 Make
+第三本執行歷史帳
+程式每一步的結果
+重播回中斷點
+Temporal、Step Functions 與 Cloudflare Workflows
+第四本時段帳
+任務 × 日期區間的成敗
+清掉重跑、回補
+Airflow、Dagster
+第五本游標帳
+每條資料流讀到哪一筆
+從 cursor 續讀
+Airbyte、Fivetran
+底帳位置帳
+offset 與運算子狀態
+從 checkpoint 還原
+Kafka、Flink
+不是帳實體狀態
+某個東西現在的樣子
+狀態一直都在，做到一半的事要自己推回來
+Durable Objects、機台狀態
+每一本帳都只對帳內的事負責。n8n 重試會重發訊息。Temporal 的步驟逾時會重跑，它接 MCP server 時也明說，耐久保證管不到 MCP 那一端。Flink 的恰好一次，到了外部系統也要靠交易或冪等寫入才成立。
+挑哪一本帳，買到的都是「有人替你記帳」。事情只發生一次這件事，沒有人替你保證，帳本邊界上一律要自己帶 idempotency key。

@@ -1,0 +1,63 @@
+{
+ "id": "ep64-cloudflare-bill",
+ "number": 64,
+ "type": "full",
+ "guid": "debug-after-dark:ep64",
+ "title": "EP64 都說用 Cloudflare 最省，真的嗎？",
+ "description": "網路上瘋傳一張清單：整個服務搬去 Cloudflare，一張帳單、每月 5 美元。這份報告拿 6,360 家 YC 公司去算「選 Cloudflare 八成最省」，結果這句話不成立：八成只是不吃虧，真的省很多的在新公司裡約一成。這集講那張清單算對了沒有、「八成」是哪一種八成，還有它為什麼能這麼便宜。\n\n00:00 每月 5 美元的清單\n00:54 上集回顧；Cloudflare 是誰\n01:39 逐項重算那張清單\n02:24 「八成是對的」有兩種意思\n03:14 6,360 家 YC 公司怎麼分\n04:02 不吃虧八成，真省一成\n04:57 有沒有用 AI 差不多\n05:29 四張帳單\n06:19 中間那六成買的是一張帳單\n07:13 加上 agent：平台省三四倍，整張帳單差 5% 到 8%\n08:06 為什麼能這麼便宜\n08:58 便宜在哪裡\n09:38 今晚的 breakpoint\n\n數字的出處與但書：\n・報告是 AI 平台地形番外（2026-11-10 v0.2），查核日 2026-11-09，價目以 2026-12-01 起生效的版本為準；Ping 只轉述報告。\n・清單與兩個範例 app 的帳出自 Santhanavanich 的文章：小型 app $5 vs 對照組 $45；成長型 $70.20 vs 約 $192.83。報告逐項重算對得上；照 12/1 以後的價目補上寄信等項目是 $72.65。\n・分母：yc-oss/api 的 YC 公開名錄，扣掉沒標產業的剩 6,360 家；分類是作者照產業預設再看一句話介紹調整的規則，會有誤判，所以給寬鬆與嚴格兩版。名錄偏美國、偏 B2B，代表不了台灣。\n・2024 年以後的公司扣掉無關類：不吃虧 85.3%，金融醫療全算形狀不對是 71.4%。真省 12.6% 是上限；另請一個模型盲評 80 家（誤差約正負 9 個百分點），真省更低，報告估實際約一成。這套標準沒拿去量別的平台。\n・有 AI 標籤 85.6%、沒有 84.7%。\n・四張帳單：內容型約 $24 vs Vercel Pro 約 $640；跑滿整月的容器比 VPS 貴將近三倍。\n・「中間那六成買的是一張帳單」是報告作者的推測，沒有使用者調查。AI Gateway Unified Billing 儲值收 5%；agent 情境每月 token $7,680，多付約 $384，吃掉平台省下的六到九成。\n・agent 情境（每月 3 萬個任務）：平台層便宜三到四倍，其中含 Mem0 託管溢價 $249；整張帳單只差 5% 到 8%。預算警示與每日結算見報告附錄。\n・便宜的原因：10-K、2024 年官方部落格（免費流量用離峰空檔）、isolate 架構。2026 年第三季營收 7.825 億美元；5,006 家年付超過 10 萬美元的客戶貢獻 75% 營收，是財務長在法說會上說的，報告用財報整理交叉核對。\n\n原文：〈8 成不會錯，1 成真的省：選 Cloudflare 的實戰帳〉https://imitator.ai-apps.work/r/ai-platform-2026-11-cf\n\nAI 平台地形：EP50、EP51。延伸收聽：EP51 AI 幫你按下購買，帳單上寫的是誰？\n\n今晚的 breakpoint：\n1. 選 Cloudflare 八成不會錯，但真的省很多的，新公司裡大約一成，差在下載和流量。\n2. 中間那六成買到的是一張帳單，而這張帳單有價格，模型費用要多付 5%。\n3. 它便宜的地方，是你用到它本來就要蓋的網路；要它另外買硬體的，它照行情收。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "ai-platform-2026-11-cf",
+ "source_url": "https://imitator.ai-apps.work/r/ai-platform-2026-11-cf",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac"
+ },
+ "report_version": "2026-11-10 v0.2",
+ "audio": {
+  "file": "ep64-cloudflare-bill.mp3",
+  "bytes": 9941030,
+  "sha256": "6846b649fccf6ca288f73169fa4e21b7a704ac4399f461899066d6bbdc3a8354",
+  "duration_s": 621.3,
+  "duration": "10:21",
+  "lufs": -16.7
+ },
+ "youtube": {
+  "title": "都說用 Cloudflare 最省，真的嗎？6,360 家 YC 新創算完：8 成不會錯，真省的只有 1 成｜AI 平台地形",
+  "thumbnail": [
+   [
+    "Cloudflare",
+    "最省？"
+   ],
+   [
+    "八成不吃虧",
+    "一成真的省"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "qa": {
+  "breeze_cer_mean": 0.028,
+  "gemini_cer_mean": 0.016,
+  "jitter_semitones": 0.215,
+  "gates": "Flash-Lite Batch 39 次全成功；第一次混音音高跳動 0.221，s04 選到低 8.9 Hz 那次，steady_pick 換掉後 0.225；Breeze 2.5%、Gemini 1.7%，兩套都聽錯只有 1 處（大約→大概，稿子改成大概），不用重錄；套用 Clarence 的語氣選擇後音高跳動 0.215",
+  "manual_pick": "steady_pick（s04 音高）",
+  "affect": "抽樣 s00、s03、s04、s12：Gemini 四段都不一致，Clarence 選 s00 take1、s03 take1（-11 Hz）、s04 take2（-8 Hz）、s12 take1",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong、Cloudflare、YC、token 都判英文念法",
+  "asr": "Modal",
+  "fact_check": "Gemini 改寫：上集回顧塞進 s08 的內容、念成「EP五十一」、把「金融醫療拿掉」講反、盲評估計沒講、加了 <laugh>、5% 到 8% 與六到九成數字錯、離峰說法沒歸屬官方部落格；25 處照 sources 改回，s01、s12 整段換回原稿",
+  "voice_drift": 0.9,
+  "retakes": "s11「二〇二六年」念得怪（Clarence 12/1）→「今年」重錄 3 次"
+ },
+ "published": "2026-12-04T20:00:00+08:00"
+}

@@ -1,0 +1,6 @@
+07 · 中間那六成
+買到的是一張帳單，而且有價格
+不吃虧那一類占了將近六成。這些產品選 Cloudflare，價格解釋不了，因為差額小到看不出來。我的推測是帳單上印的名字。這一節沒有使用者調查，手上的證據只有 Cloudflare 自己在賣什麼。
+2026 年 Cloudflare 把別家的服務一項一項收進自己的帳單。6 月起可以從 Cloudflare 後台開 PlanetScale 的 Postgres，帳單印在 Cloudflare 的發票上，價格和直接向 PlanetScale 買一樣，最便宜的 PS-5 每月 $5（1/16 vCPU、512 MB），建立當天起按日計費到刪除為止，有沒有查詢都照收。夾在中間的 Hyperdrive 不收錢。模型那一側，AI Gateway 的 Unified Billing 讓 OpenAI、Anthropic 和 Google 的 token 改由 Cloudflare 收款，儲值時收 5%。搜尋那一側，Web Search API 的供應商費用也從同一筆儲值扣。
+這張帳單有價格。08 的 agent 情境每月 token 是 $7,680，走 Unified Billing 要多付 5%，約 $384。同一個情境的平台層，Cloudflare 比外部組合省 $435 到 $665。把 token 也併進同一張帳單，省下的錢就被吃掉六成到九成。
+接回下篇 下篇的定義裡，Merchant of Record 是帳單上那個名字，也是出事要找的那一個，名字和責任綁在一起。Cloudflare 在這裡把兩者拆開了。PlanetScale 的帳單印 Cloudflare，資料庫出問題的支援仍然由 PlanetScale 負責。它拿走了帳單上的名字，責任留在原廠。

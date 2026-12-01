@@ -1,0 +1,124 @@
+{
+ "segment": "s05_limit",
+ "position": "第 6 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "bcb45c1506221d0f764cc5f23d55f34464b94f6913d670c293dcb9cd0fc187a9",
+ "previous_context": "你想想看，這就像看錄影直接快轉，對吧？一路快轉回中斷點，就不會重複發送了啦。",
+ "original": {
+  "text": "這本帳有代價：流程程式每次重跑都要走同一條路，所以不能在流程裡直接讀時間、直接打外部的 API，這些都要包成一個步驟。後來各家雲端也做了同一種帳，像 AWS 的 Step Functions、Cloudflare 的 Workflows。可是它記得每一步的結果，管不到帳外面的世界。一個步驟等太久被重跑，外面的付款 API 可能已經扣過一次款了。文章裡講得很直接：耐久執行，不會讓外部的 API 只執行一次。",
+  "lint": {
+   "chars": 193,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 37.6,
+   "max_sentence_len": 57,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "但這種快轉是有代價的喔。你的程式重播時，必須走出一模一樣的路。所以你不能直接讀時間。你也不能在流程裡隨便打 API。這些動作都要包成獨立的步驟嘛。像 AWS 跟 Cloudflare 也有類似的機制。其實這本帳只管得到自己，管不到外面的世界。你想想看，如果步驟等太久重跑，會怎樣？<short pause>外面的付款 API，搞不好早就扣過一次款了。耐久執行沒辦法讓外部 API 只跑一次啦。",
+   "lint": {
+    "chars": 175,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 16.5,
+    "max_sentence_len": 22,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "不過這種重播其實是有代價的喔。你的程式每次重跑都要走同一條路，所以不能在流程裡直接讀時間，也不能直接去打外部 API，這些動作都要另外包成一個步驟。後來各家雲端也都有做這種帳，像是 AWS 的 Step Functions，還有 Cloudflare 的 Workflows。可是你想想看，這本帳管得到外面的世界嗎？<short pause>其實完全管不到。如果一個步驟等太久被重跑，外面的付款系統可能早就扣過一次款了。所以文章講得很直接，耐久執行不會讓外部的 API 只跑一次啦。",
+   "lint": {
+    "chars": 218,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 30.1,
+    "max_sentence_len": 57,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "快轉聽起來很棒，但這本帳其實有代價喔。\n你的程式碼每次重跑，都必須走同一條路。\n所以流程裡不能直接抓時間，\n也不能直接打外部 API。\n這些動作都要包成一個獨立步驟。\n像 AWS 的 Step Functions，\n還有 Cloudflare 的 Workflows，\n用的都是同一種帳。<short pause>\n可是你想想看，這本帳管得到外面的世界嗎？\n管不到嘛。\n如果某個步驟等太久重跑，\n外面的付款 API 可能早就扣過一次款了。\n所以文章講得很直接喔。\n耐久執行，不會讓外部 API 只跑一次啦。",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 20.5,
+    "max_sentence_len": 50,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "這些動作都要包成獨立的步驟嘛。",
+   "to": "這些動作都要包成獨立的步驟。",
+   "reason": "語助詞減量"
+  },
+  {
+   "from": "像 AWS 跟 Cloudflare 也有類似的機制。其實這本帳",
+   "to": "後來 AWS 的 Step Functions、Cloudflare 的 Workflows，也做了同一種帳。可是這本帳",
+   "reason": "照原稿具體產品名"
+  },
+  {
+   "from": "耐久執行沒辦法讓外部 API 只跑一次啦。",
+   "to": "那篇文章講得很直接：耐久執行，不會讓外部的 API 只執行一次。",
+   "reason": "歸屬原文作者"
+  }
+ ]
+}

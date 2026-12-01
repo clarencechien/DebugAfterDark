@@ -1,0 +1,127 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 13 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "f338b3b8e49d71792dbf90c32d78e25d329a003a9325cdb82152ead2d9b3a0bb",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "二〇二六年十月底，有一張清單在工程師之間被大量轉存：把整個 app 搬到 Cloudflare 上，一個 Worker、一張帳單，一個月大約五美元。這份報告的作者原本想驗證一句話：選 Cloudflare，八成是最省的。他拿六千多家 YC 新創公司去算，結果這句話不成立。真的省很多的，在新公司裡大約只有一成；八成只是不吃虧。這集要回答：Cloudflare 到底便宜在哪裡，什麼樣的產品用了才真的省？",
+  "lint": {
+   "chars": 192,
+   "precise_numbers": [
+    "六千"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 37.4,
+   "max_sentence_len": 68,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "最近有一張架構清單被大家到處轉傳。\n說把整個 app 搬去 Cloudflare，\n只要一個 Worker，每個月大約五美元。\n真的有這麼划算嗎？\n這份報告的作者去算了六千多家新創公司。\n結果發現根本不是這麼一回事。<short pause>\n真正省到很多的，新公司裡其實只有一成喔。\n八成的人頂多沒吃虧，就像買便當送紅茶啦。\n那它到底便宜在哪裡？\n什麼樣的產品搬過去，才真的能省到錢？",
+   "lint": {
+    "chars": 167,
+    "precise_numbers": [
+     "六千"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 17.6,
+    "max_sentence_len": 39,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "前陣子有一張架構清單在社群被瘋傳。\n說把整個 app 搬去 Cloudflare。\n只要一個 Worker、一張帳單。\n一個月只要五美元，超划算對吧？\n其實這份報告的作者，\n拿了六千多家新創去算。\n想驗證選 Cloudflare 是不是最省的。\n結果這句話根本不成立。<short pause>\n真的省很多的公司，在新創裡只有一成。\n有八成只是不吃虧而已。\n所以 Cloudflare 到底便宜在哪裡？\n什麼樣的產品搬過去才真的會省？\n今天就帶你一起把這筆帳算清楚啦。",
+   "lint": {
+    "chars": 201,
+    "precise_numbers": [
+     "六千"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "網路上一度瘋傳一張架構清單。\n說把整個服務搬去 Cloudflare。\n一張帳單，每個月只要五美元。<short pause>\n真的有這麼划算嗎？\n其實有人拿了六千多家新創公司去算。\n想驗證選它是不是八成最省。\n結果發現這句話不成立。\n真的省很多的，在新公司裡大概只有一成啦。\n有八成的公司，說穿了只是不吃虧。\n那它到底便宜在哪裡？\n什麼樣的產品搬過去，才真的有省到錢？",
+   "lint": {
+    "chars": 161,
+    "precise_numbers": [
+     "六千"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 13.6,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "其實有人拿了六千多家新創公司去算。想驗證選它是不是八成最省。",
+   "to": "這份報告的作者，拿六千多家 YC 的新創公司去算。他想驗證，選它是不是八成最省。",
+   "reason": "歸屬：是報告作者；補 YC"
+  },
+  {
+   "from": "網路上一度瘋傳一張架構清單。",
+   "to": "今年十月底，網路上瘋傳一張架構清單。",
+   "reason": "補時間"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "segment": "s02_bpm",
+ "position": "第 3 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "b0e9cd12bf101b4052512f4360aa5dc005f81f396a22b64d2b382b3111b90781",
+ "previous_context": "一種是這件事走到哪一步。另一種是這批資料處理到哪裡了。",
+ "original": {
+  "text": "第一本帳最老，是一九九〇年代的簽核系統。公文要誰簽、簽完往哪裡送，畫成一張圖，再讓系統照著圖跑。後來有了 BPMN 這套標準，統一流程圖的畫法，讓業務和工程師看同一張圖。這本帳記的是流程走到圖上哪一格、誰核准過，出事了就退回、重新送簽。它的長處是不寫程式的人也看得懂、改得動，圖本身就是業務和工程師之間的合約。",
+  "lint": {
+   "chars": 153,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 5,
+   "avg_sentence_len": 29.6,
+   "max_sentence_len": 36,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "先來看第一種，最老的一九九〇年代簽核帳。<short pause>\n你想想看公司的公文流程，對吧？\n公文要找誰簽、簽完往哪送，全畫成一張圖。\n然後系統就照著圖跑。\n後來有了 BPMN 標準，把畫法統一下來。\n這樣業務跟工程師，就能看同一張圖溝通。\n這本帳記的是流程走到哪一格、誰核准過。\n要是沒過，那就退回重新送簽嘛。\n不寫程式的人也看得懂、改得動。\n說穿了，這張圖就是業務跟 IT 的合約喔。",
+   "lint": {
+    "chars": 171,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以我們先看第一種，也就是簽核帳。\n這本帳最老，從一九九〇年代就有了。\n公文要誰簽、簽完送哪裡，直接畫成圖。\n然後系統就照著圖跑。\n像大家常用的 BPMN，就是把畫法統一起來。\n那它到底記什麼？\n其實就是記流程走到哪一格、誰核准過。\n要是出錯了，就退回重新送簽嘛。<short pause>\n你想想看，這樣最大的好處是什麼？\n就是不寫程式的人也看得懂、改得動。<short pause>\n這張圖就像業務跟工程師之間的合約。",
+   "lint": {
+    "chars": 174,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先來看第一種，也就是最老的簽核帳。\n這其實在一九九〇年代就有了。\n你平常請假或報帳，應該都送過簽核吧？\n公文要誰簽、簽完送哪裡，直接畫成一張圖。\n然後系統就照著圖一步一步跑。<short pause>\n後來有了 BPMN 標準，統一了圖的畫法。\n它記的就是流程走到哪一格、誰核准過。\n要是被退件，就退回去重新送簽。\n這本帳的好處，是不寫程式也看得懂。\n講白了，這張圖就是業務跟工程師的合約啦。",
+   "lint": {
+    "chars": 172,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 16.2,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "就退回重新送簽嘛。",
+   "to": "就退回重新送簽。",
+   "reason": "語助詞減量"
+  }
+ ]
+}

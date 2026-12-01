@@ -1,0 +1,141 @@
+{
+ "segment": "s07_bills",
+ "position": "第 8 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "61eda8911451cb0fdd2c6fff2fc9d8ac9273a772593904585633e77db09c865a",
+ "previous_context": "公司規模越大，形狀不對的就越少。規模做大之後，選 Cloudflare 更不會錯，但說穿了，你也更省不到錢啦。",
+ "original": {
+  "text": "報告照十二月一號以後的價目，算了四張帳單。第一張是內容或影音 app，每個月下載五 TB。在 Cloudflare 大約二十四美元，在 Vercel 要六百四十美元，差了好幾倍，差在下載流量，因為 Cloudflare 的檔案儲存不收流量費。第二張是一般的企業軟體，每個月只省三、五十美元，放在兩個工程師的薪水旁邊就看不出來了。第三張是原文的成長型 app。第四張是一個整個月不停在跑的程式，這時候 Cloudflare 照用量算錢，反而比固定月租的虛擬主機貴了快三倍。",
+  "lint": {
+   "chars": 224,
+   "precise_numbers": [
+    "十二",
+    "二十四",
+    "六百四十",
+    "五十"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三",
+    "第四"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 36.3,
+   "max_sentence_len": 69,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "報告裡實際算了四張帳單。\n第一張是內容為主的服務，像影音 app。\n每個月要下載好幾 TB 的檔案。\n在 Cloudflare 大約二十四塊美金。\n換到其他平台卻要六百多塊。\n為什麼差這麼多？\n講白了，因為它的儲存不收流量費啦。\n再來是常見的企業系統。\n每個月頂多幫你省個幾十美元。\n你想想看，\n這點差額放在薪水旁邊，根本看不出來吧？\n還有一個是整個月跑不停的背景程式。\n這時候照用量算錢，反而不划算了。<short pause>\n算下來比固定月租的主機，貴了將近三倍。\n說穿了，這就是形狀合不合的問題嘛。",
+   "lint": {
+    "chars": 221,
+    "precise_numbers": [
+     "二十四",
+     "六百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 23,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份報告用年底的新價目，\n算了四張帳單來看。\n第一種是影音為主的 app，\n每個月要下載好幾 TB 的檔案。\n在 Cloudflare 只要二十幾塊美金，\n但在 Vercel 要六百四十美元。<short pause>\n差在哪裡？\n其實就差在下載流量。\n因為 Cloudflare 的儲存不收流量費嘛。\n再來是一般的公司系統。\n算下來一個月只省三、五十塊美金。\n你想想看，\n這點錢放在工程師薪水旁邊，\n根本看不出來，對吧？\n然後是原文那個成長型 app。\n最後一種是整個月不關機的容器。\n這時候照用量算錢，\n反而比固定月租的主機貴了快三倍啦。",
+   "lint": {
+    "chars": 231,
+    "precise_numbers": [
+     "二十",
+     "六百四十",
+     "五十"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 35,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "報告裡用新的價目表，算了四張帳單。<short pause>\n第一張是影音內容 app，下載量滿大的。\n在 Cloudflare 只要二十四點二五美元。\n但如果換到 Vercel，要六百多美元耶。\n差在哪裡？\n其實就差在下載流量啦。\n因為那邊的檔案儲存不收流量費。\n再來第二張是常見的公司內部系統。\n每個月大概只差幾十美元。\n你想想看，這在薪水旁邊哪看得出來？\n然後是原文那種成長型的 app。\n還有一個是一整個月跑不停的容器。\n這時候照用量計費，\n反而比固定月租的主機貴了快三倍喔。",
+   "lint": {
+    "chars": 211,
+    "precise_numbers": [
+     "二十四點二五",
+     "六百"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 15.2,
+    "max_sentence_len": 25,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "講白了，因為它的儲存不收流量費啦。",
+   "to": "因為它的檔案儲存，不收流量費。",
+   "reason": "語助詞太多"
+  }
+ ]
+}

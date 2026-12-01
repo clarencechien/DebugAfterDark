@@ -1,0 +1,121 @@
+{
+ "segment": "s06_data",
+ "position": "第 7 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "74f45ba375ddb803f08f1275cec079e16a5b376064d0a52b8ef9c0584081ec55",
+ "previous_context": "外面的付款 API，搞不好早就扣過一次款了。耐久執行沒辦法讓外部 API 只跑一次啦。",
+ "original": {
+  "text": "前三本帳管的是「一件事」，像一張公文、一筆訂單。做資料的人面對的是每天都會來一批的資料，所以又有兩本帳。第四本是 Airflow，二〇一四年在 Airbnb 誕生，它的帳按日期切：哪個任務在哪一天成功或失敗。某一天的資料有問題，就把那一天清掉重跑。第五本是專門搬資料的工具，像 Airbyte、Fivetran，記的是每條資料讀到哪一筆，下次從那裡接著讀，就像書籤。最底下還有 Kafka 這種一直流進來、沒有終點的資料，它只記讀到哪個位置。",
+  "lint": {
+   "chars": 215,
+   "precise_numbers": [],
+   "enumerations": [
+    "第四",
+    "第五"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 34.8,
+   "max_sentence_len": 57,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "前面講的那些帳本，管的都是單一一件事，像一張訂單。那做資料的人呢？每天都有整批資料要處理，帳要怎麼算？\n\n其實他們是按時間去切的。像二〇一四年出來的 Airflow，就是看哪一天成功還是失敗。<short pause>要是哪天的資料出錯，就把那天清掉重跑就好啦。\n\n再來是專門搬資料的工具，像 Airbyte。它記的是資料讀到哪一筆，就像看書夾書籤一樣，下次直接從那個記號接著讀，對吧？\n\n最底下還有 Kafka 這種串流系統。資料一直流進來，根本沒有結束的一天。所以它更單純，就只記自己讀到哪個位置而已。",
+   "lint": {
+    "chars": 230,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 19.9,
+    "max_sentence_len": 37,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "前面講的都是單一事件，像公文或訂單。\n可是做資料的人，每天面對的是一大批資料。\n他們用的帳就不太一樣了。<short pause>\n第四本帳是 Airflow。\n它二〇一四年在 Airbnb 誕生。\n它的帳是按日期切喔。\n看哪個任務在哪一天成功或失敗。\n要是某一天的資料有問題，就把那天清掉重跑。\n那專門搬資料的工具呢？\n像 Airbyte 或 Fivetran，記的是讀到哪一筆。\n這就像書籤一樣，失敗就從記號接著讀。\n最底下還有 Kafka 這類串流系統。\n資料一直流進來，根本沒有跑完的時候嘛。\n你想想看，這種要怎麼記？\n其實它只記讀到哪個位置，壞掉就從那裡還原。",
+   "lint": {
+    "chars": 250,
+    "precise_numbers": [],
+    "enumerations": [
+     "第四"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 15.7,
+    "max_sentence_len": 26,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "前面聊的那些帳，管的都是一件事。像是一張訂單，跑完就算了啦。但做資料的人，面對的是每天一直來的資料。所以他們另外記了兩本帳。第四本帳是 Airflow 這類工具。它在二〇一四年誕生於 Airbnb。<short pause>它的帳是按日期切的喔。看哪個任務在哪一天成功或失敗。如果某一天的資料有問題，就把那一天重跑。對，那專門搬資料的工具呢？像 Airbyte 這種工具，記的又是另一種帳。它們記的是讀到哪一筆，就像在書裡夾書籤。下次失敗了，就能直接從書籤接著讀。其實最底層還有 Kafka 這種串流系統。<short pause>資料一直流進來，完全沒有終點，對吧？所以它只記讀到哪個位置，壞了就從那裡還原。",
+   "lint": {
+    "chars": 272,
+    "precise_numbers": [],
+    "enumerations": [
+     "第四"
+    ],
+    "sentences": 16,
+    "avg_sentence_len": 16.0,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "它的帳是按日期切喔。",
+   "to": "它的帳是按日期切。",
+   "reason": "語助詞減量"
+  }
+ ]
+}

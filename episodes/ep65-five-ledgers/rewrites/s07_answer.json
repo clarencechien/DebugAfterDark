@@ -1,0 +1,131 @@
+{
+ "segment": "s07_answer",
+ "position": "第 8 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "fcea21fd5295cd6027357d24e61b428e75ea47bc63667ba4ab3a853406f29e10",
+ "previous_context": "你想想看，這種要怎麼記？其實它只記讀到哪個位置，壞掉就從那裡還原。",
+ "original": {
+  "text": "現在可以回答那則留言了。Airflow 記的是第四本帳，按日期記資料批次；Temporal 記的是第三本帳，記程式每一步的結果。兩個都叫 workflow，記的東西不一樣。更有意思的是 Airbyte：它記的是第五本帳，可是每一次同步怎麼排、怎麼取消，都交給 Temporal 管。一次同步走下來，會經過三本帳，每一本只知道自己那一段。真正把資料寫進資料倉儲的那一層，反而沒有人替你記帳。",
+  "lint": {
+   "chars": 188,
+   "precise_numbers": [],
+   "enumerations": [
+    "第四",
+    "第三",
+    "第五"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 30.3,
+   "max_sentence_len": 51,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以，現在就能回答留言那個問題了。\nAirflow 跟 Temporal 都叫 workflow，\n但兩邊記的帳完全不同。\nAirflow 是第四本帳，\nTemporal 算第三本。\n那搬資料的 Airbyte 呢？\n它自己記第五本帳。\n可是排程和取消，全交給 Temporal 管。\n同時間只能跑一次，也是靠它守著。\n你有發現嗎？\n這樣跑一次同步，其實跨了三本帳耶。<short pause>\n每一本都只管自己那一段。\n就像接力賽跑，大家只管把棒子交出去。\n但真正把資料寫進倉儲的那一層，\n其實根本沒有人替你記帳喔。",
+   "lint": {
+    "chars": 222,
+    "precise_numbers": [],
+    "enumerations": [
+     "第四",
+     "第三",
+     "第五"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 17.5,
+    "max_sentence_len": 37,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以講到這裡，<short pause>\n就可以回頭回答一開始那則留言了。\n你有發現嗎？\nAirflow 跟 Temporal 雖然都叫 workflow，\n但它們記帳的方向完全不一樣。\nAirflow 記的是資料批次，\nTemporal 記程式每一步的結果。\n那 Airbyte 呢？\n它自己記同步的狀態，\n但排程跟取消，其實都交給 Temporal 管。\n所以一次同步跑下來，<short pause>\n中間會跨過三本帳。\n每一本，都只知道自己那一段。\n真正把資料寫進倉儲的那一層，\n說穿了，其實沒有人替你記帳喔。",
+   "lint": {
+    "chars": 209,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 22.2,
+    "max_sentence_len": 42,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以現在可以回答 Medium 那則留言了。Airflow 記的是第四本帳，Temporal 記的是第三本帳。<short pause>兩個都叫 workflow，但記的東西完全不一樣，對吧？更有意思的是 Airbyte。它自己算第五本帳。可是每次同步怎麼排、怎麼取消，全都交給 Temporal 去管。連同一條連線同時只能跑一個，也是它在守著。光是一次同步，背後就經過三本帳。每一本其實只知道自己那一段。那真正把資料寫進倉儲的那一層呢？說穿了，那裡完全沒有人替你記帳喔。",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [],
+    "enumerations": [
+     "第四",
+     "第三",
+     "第五"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 18.5,
+    "max_sentence_len": 30,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "其實跨了三本帳耶。",
+   "to": "其實跨了三本帳。",
+   "reason": "語助詞減量"
+  },
+  {
+   "from": "其實根本沒有人替你記帳喔。",
+   "to": "反而沒有人替你記帳。",
+   "reason": "照原稿、語助詞減量"
+  }
+ ]
+}

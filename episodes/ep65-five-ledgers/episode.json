@@ -1,0 +1,62 @@
+{
+ "id": "ep65-five-ledgers",
+ "number": 65,
+ "type": "full",
+ "guid": "debug-after-dark:ep65",
+ "title": "EP65 按下重試，為什麼訊息又發了一遍？",
+ "description": "在 n8n 發十筆通知，發到一半失敗，按下重試，前面成功的又發了一遍。n8n、Temporal、Airflow 都叫 workflow，記的卻是不同的帳。這份報告把 workflow 工具拆成五本帳：記住了什麼、出事從哪裡重來。這集一本一本看，再看哪一件事是沒有人替你記的。\n\n00:00 按下重試，訊息又發了一遍\n00:54 「這不就是 Airflow 嗎？」兩個問題\n01:43 第一本帳：簽核流程圖\n02:21 第二本帳：n8n 的節點快照\n03:15 第三本帳：Temporal 的快轉重播\n04:20 快轉的代價：管不到帳外面\n05:07 第四、第五本帳：按日期、按書籤\n06:05 回答那則留言：一次同步跨三本帳\n06:50 銀行核貸：畫成圖還是寫成程式\n07:36 電商退款：saga 與號碼牌\n08:22 都改叫 agent，帳本沒換\n09:17 什麼時候該換一本帳\n10:04 今晚的 breakpoint\n\n數字的出處與但書：\n・報告是說書系列〈同一個字，五本帳〉（2026-11-09），引文皆為轉述，廠商與個案數字照原出處說法，未獨立查證；Ping 只轉述報告。\n・開場的留言出自 Medium〈6 Open-Source Projects for Serious AI Infrastructure〉（2026-11）；「耐久執行不會讓外部 API 只執行一次」也是這篇的說法。\n・Maxim Fateev、Samar Abbas：Amazon SWF（2012 年初推出）、Abbas 在微軟 Azure 做 Durable Task Framework、2017 年在 Uber 開源 Cadence、2019 年 10 月創立 Temporal。\n・Airflow 2014 年誕生於 Airbnb。Airbyte 把同步的排程、取消和「同一條連線同時只跑一個」交給 Temporal。\n・UKRSIBBANK 用 Camunda，中小企業放款從最長 28 天縮到最短 12 天；ANZ 用 Temporal，新房貸系統六週上線。兩者都是廠商個案的說法。\n・Stripe 對同一把 idempotency key 回傳第一次的結果，key 至少保留 24 小時。\n・Camunda 2026 年調查：71% 的組織說有在用 AI agent，過去一年只有 11% 的 agentic 用例進到正式環境。廠商調查，照廠商說法。\n\n原文：〈同一個字，五本帳〉https://imitator.ai-apps.work/r/one-word-five-ledgers\n\n今晚的 breakpoint：\n1. 每一種 workflow 工具都在替你記一本帳，分辨它們只要問：它記住什麼、出事從哪裡重來。\n2. 名字都掛上了 agent，帳本一本也沒換；先想清楚你最怕丟哪一本。\n3. 事情只發生一次，沒有人替你保證；帳本的邊界上，號碼牌要自己帶。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "one-word-five-ledgers",
+ "source_url": "https://imitator.ai-apps.work/r/one-word-five-ledgers",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac"
+ },
+ "report_version": "2026-11-09",
+ "audio": {
+  "file": "ep65-five-ledgers.mp3",
+  "bytes": 10425032,
+  "sha256": "2d7d867f94d9edfe3dd5b127a34156ea11c9804063ff08c1b2103800e8b6bc97",
+  "duration_s": 651.5,
+  "duration": "10:51",
+  "lufs": -16.8
+ },
+ "youtube": {
+  "title": "按下重試，為什麼訊息又發了一遍？n8n、Temporal、Airflow 都叫 workflow，記的是五本不同的帳",
+  "thumbnail": [
+   [
+    "按下重試",
+    "又發一遍"
+   ],
+   [
+    "五本帳",
+    "沒人保證一次"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "qa": {
+  "breeze_cer_mean": 0.026,
+  "gemini_cer_mean": 0.014,
+  "jitter_semitones": 0.223,
+  "gates": "Flash-Lite Batch 39 次全成功；第一次混音音高跳動 0.234，steady_pick 後 0.226；Breeze 2.4%、Gemini 1.1%；兩套都聽錯 5 處都是虛字或 Breeze 的固定偏誤（編排層三次生成都聽成編排成），不用重錄；套用 Clarence 的語氣選擇後音高跳動 0.223",
+  "manual_pick": "steady_pick（整集音高跳動超過 0.23）",
+  "affect": "抽樣 s00、s06、s08、s10：Gemini s00 選 take2、s08 選 take0，s06、s10 不一致；Clarence 改 s00→take0、s06→take2（書籤兩套聽成數錢，他確認 OK）、s10→take0；Gemini 1/4",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong、n8n、Temporal、Airflow、Camunda、Zapier、Kafka、idempotency 都判英文念法",
+  "asr": "Modal",
+  "fact_check": "Gemini 改寫：拿掉 Fateev／Abbas、SWF、Uber、Cadence 2017 的來歷；說快轉重播「就不會重複發送了」（錯，下一段才講限制）；28 天→12 天寫成「少了一大半」；只對 ANZ 加廠商但書；11% 講成公司（是用例）；「記在第三本就夠了」與選購口吻；「居然」與大量喔／啦；29 處照 sources 改回，s12 整段換回原稿",
+  "voice_drift": 0.894
+ },
+ "published": "2026-12-04T20:01:00+08:00"
+}

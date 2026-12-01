@@ -1,0 +1,130 @@
+{
+ "segment": "s02_math",
+ "position": "第 3 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "78cfa231bf81e402540e93a93ba97e9cf3e4c37c96050ac47f74eae79a3390f5",
+ "previous_context": "等於它拿走帳單上的名字，責任卻留給原廠。所以我們接著看，那張清單到底算對了沒有，還有它到底為什麼能這麼便宜啦。",
+ "original": {
+  "text": "先看那張清單。原文作者 Santhanavanich 讀了官方價目，替兩個範例 app 算帳。小型 app 每月五美元，放在別家組合要四十五美元。成長型 app 在 Cloudflare 大約七十美元，對照組大約一百九十三美元。這份報告用現行價目逐項重算，七十點二美元對得上，連分都一樣。只是照十二月一號以後的新價目，原文漏了寄信這類小項，算起來大約七十三美元。報告的結論是：原文的算式沒有問題，它只算了一種產品，剛好是讀得多、下載得多的那種形狀。",
+  "lint": {
+   "chars": 214,
+   "precise_numbers": [
+    "四十五",
+    "七十",
+    "一百九十三",
+    "七十點二",
+    "十二",
+    "七十三"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 29.6,
+   "max_sentence_len": 42,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "先來看那張被大家轉傳的清單。<short pause>原作者替兩個 app 算過帳。如果是小型專案，搬過去每個月只要五塊美金。但如果留在原本的平台，一個月差不多要四十五塊喔。那如果是規模大一點的成長型專案呢？原作者算出來是七十點二美元，別家加起來要一百九十幾塊。報告裡照著現行價目重算，數字完全對得上，連小數點都一樣。<short pause>不過照年底的新價目來看，原文漏掉了寄信這些小地方，算起來大約七十三塊左右啦。所以算式本身其實沒算錯，只是他挑的剛好都是讀取多、還有檔案下載多的這種形狀。換別的架構，答案就不一樣了。",
+   "lint": {
+    "chars": 234,
+    "precise_numbers": [
+     "四十五",
+     "七十點二",
+     "一百九十",
+     "七十三"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 22.4,
+    "max_sentence_len": 37,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先看那張在網路上瘋傳的清單。原文作者替兩個範例 app 算帳。小型 app 一個月只要五美元。放在別家組合要四十五美元。差很多對吧？那規模大一點的 app 呢？在 Cloudflare 大約只要七十美元。對照組算下來要快兩百美元喔。這份報告用現行價目去重算。七十點二美元完全對得上。<short pause>雖然新價目漏算了寄信這種小錢。加回去大概也才七十三美元啦。其實原文的算式沒有問題。只是它剛好挑了讀取跟下載特別多的類型。換一種形狀答案就不一樣囉。",
+   "lint": {
+    "chars": 206,
+    "precise_numbers": [
+     "四十五",
+     "七十",
+     "兩百",
+     "七十點二",
+     "七十三"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 12.7,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先來看這張清單。\n原文作者算過兩個範例 app 的花費。\n小型 app 一個月只要五塊美金。\n換成其他家的組合，就要快十倍的錢。\n那成長型的呢？\n在 Cloudflare 大概是七十點二美元。\n搬去對照組，就要將近兩百塊了。\n這份報告逐項重算，數字完全對得上。<short pause>\n不過照十二月以後的新價目看，\n原文漏算了寄信這類的小項目，\n總共大概是七十三塊美金。\n所以作者有算錯嗎？\n其實沒有喔。<short pause>\n他只是挑了一種特定的產品形狀，\n剛好都是讀取多、下載多的服務啦。",
+   "lint": {
+    "chars": 205,
+    "precise_numbers": [
+     "七十點二",
+     "兩百",
+     "十二",
+     "七十三"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 39,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2
+}
