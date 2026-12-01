@@ -30,6 +30,10 @@ from yt_upload import API, ROOT, access_token, request, with_retries, my_channel
 CHANNEL = "UCet7D-lLR3LKQY0NeMjYxoA"      # 深夜 Debug
 KEEP_PRIVATE = {                            # video ids that must never be made public
     "3babsAxEIbo",   # EP36 RSS import, made private on purpose: replaced by the uploaded video version (2026-11-20)
+    "ozPWFQC9SxM",   # EP41 RSS import: replaced by the video version 7jf0lER5k3o (public 2026-12-05 12:00)
+    "XsDUOCsi8h0",   # EP30 RSS import: replaced by the video version TvWXBalAMLs (public 2026-12-06 12:00)
+    "_AWT1J_YpQU",   # EP45 RSS import: replaced by the video version qZl2u4Ytd9o (public 2026-12-07 12:00)
+    "HaIkK8w67Yo",   # EP27 RSS import: replaced by the video version YFUNt0E4ZTw (public 2026-12-08 12:00)
 }
 MAX_AGE = timedelta(hours=48)               # only fresh RSS imports; an older private video was made private on purpose
 KEEP_FIELDS = ("privacyStatus", "publishAt", "embeddable", "license", "publicStatsViewable")
