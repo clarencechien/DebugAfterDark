@@ -14,6 +14,7 @@ one videos.update sets status.containsSyntheticMedia = true and privacyStatus = 
 next run leaves it alone, so each episode costs one update. Never touched: public or unlisted videos, scheduled
 videos (publishAt), private videos with no matching published episode, video ids listed in KEEP_PRIVATE, and
 anything tools/yt_upload.py uploaded (youtube/uploads.json: video versions and Shorts), so only the RSS imports change.
+The RSS import of an episode that has a video version in uploads.json also stays private (2026-12-01).
 An episode someone makes public by hand before the job runs does not get the AI label; set it in Studio.
 (The API accepts containsSyntheticMedia on write but never returns it on read, so the label cannot be checked later.)
 videos.update replaces the whole status part, so every other status field is sent back unchanged.
@@ -70,7 +71,10 @@ def main():
     if cid != CHANNEL:
         sys.exit(f"credentials point at {title} ({cid}), not 深夜 Debug ({CHANNEL}); nothing changed")
     eps = published_episodes(now)
-    ours = {vid for kinds in load_uploads().values() for vid in kinds.values()}
+    uploads = load_uploads()
+    ours = {vid for kinds in uploads.values() for vid in kinds.values()}
+    # episodes that have an uploaded video version: their RSS import stays private (the video version replaces it)
+    has_video = {int(k[2:]) for k, kinds in uploads.items() if re.fullmatch(r"ep\d+", k) and kinds.get("video")}
     fails = 0
     todo = 0
     for v in newest_videos(token):
@@ -81,7 +85,8 @@ def main():
         age = now - datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
         if age > MAX_AGE:
             continue
-        if "publishAt" in st or v["id"] in KEEP_PRIVATE or v["id"] in ours or m is None or int(m.group(1)) not in eps:
+        if "publishAt" in st or v["id"] in KEEP_PRIVATE or v["id"] in ours or m is None or int(m.group(1)) not in eps \
+                or int(m.group(1)) in has_video:
             print(f"left private: {v['id']} {vt}")
             continue
         todo += 1
