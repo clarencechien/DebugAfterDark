@@ -194,22 +194,34 @@ def video_line(root, year):
         return None
     arms = exp.get("arms") or {}
     money, other = arms.get("money", []), arms.get("other", [])
-    # 後來加進來的集數（例如 11/30 接上的保留集）在 held.dates 寫死日期，不參加輪流
-    fixed = {int(n): d for d, n in ((exp.get("held") or {}).get("dates") or {}).items()}
+    # 後來加進來的集數（11/30 接上的保留集）照 held.dates 的先後接在輪流之後；
+    # inserts（12/1 起錢的新集）佔掉的日子，舊集往後順延一天
+    fixed = [int(n) for _, n in sorted(((exp.get("held") or {}).get("dates") or {}).items())]
     money = [x for x in money if x[0] not in fixed]
     other = [x for x in other if x[0] not in fixed]
     order = []
     for i in range(max(len(money), len(other))):
         order += [(*money[i], "錢")] if i < len(money) else []
         order += [(*other[i], "其他")] if i < len(other) else []
+    arm_of = {x[0]: (x[1], k) for k, xs in (("錢", arms.get("money", [])), ("其他", arms.get("other", []))) for x in xs}
+    order += [(n, *arm_of[n]) for n in fixed if n in arm_of]
     m = re.search(r"(\d{1,2})/(\d{1,2})\s*起每天\s*(\d{1,2}:\d\d)", exp.get("schedule") or "")
     start = dt.date(year, int(m.group(1)), int(m.group(2))) if m else None
-    arm_of = {x[0]: (x[1], k) for k, xs in (("錢", arms.get("money", [])), ("其他", arms.get("other", []))) for x in xs}
-    dates = [(start + dt.timedelta(days=i)).isoformat() if start else None for i in range(len(order))]
-    for n, d in sorted(fixed.items(), key=lambda x: x[1]):
-        if n in arm_of:
-            order.append((n, *arm_of[n]))
-            dates.append(d)
+    inserts = {dt.date.fromisoformat(k): v for k, v in (exp.get("inserts") or {}).items()}
+    dates, merged, day = [], [], start
+    for x in order:
+        while day and day in inserts:
+            merged.append((inserts[day][0], inserts[day][1], "錢・新集"))
+            dates.append(day.isoformat())
+            day += dt.timedelta(days=1)
+        merged.append(x)
+        dates.append(day.isoformat() if day else None)
+        day = day + dt.timedelta(days=1) if day else None
+    for k in sorted(inserts):
+        if not day or k >= day:
+            merged.append((inserts[k][0], inserts[k][1], "錢・新集"))
+            dates.append(k.isoformat())
+    order = merged
     vids = exp.get("videos") or {}
     rows = []
     for i, (n, arm, kind) in enumerate(order):
