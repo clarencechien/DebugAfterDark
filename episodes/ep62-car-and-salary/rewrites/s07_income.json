@@ -1,0 +1,131 @@
+{
+ "segment": "s07_income",
+ "position": "第 8 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "9a0bd55f307ce4e36381f97892c02ef508aef997b7f8f3209d0496898d3d5e56",
+ "previous_context": "連洗澡都要跑去健身房。雖然最近有找到公寓啦，但得先湊齊兩千塊美金，才搬得進去。",
+ "original": {
+  "text": "那他現在真的沒有收入嗎？報告說只能算部分支持。公開紀錄看不到他有一般的全職工作。可是他是一家叫 Parallel Drive 的小公司的創辦人，網站還在運作，也公開接案，例如一小時一百美元的顧問。今年二月他還提過，有個案子一個月有好幾萬美元的營收，之後就沒有再更新。他說現在沒有像樣的收入，這也是他自己的說法。查得到而且確定的是另一件事：加州的失業金，一週最多四百五十美元，這個上限很多年沒有調，在生活費高的地方明顯不夠。",
+  "lint": {
+   "chars": 208,
+   "precise_numbers": [
+    "一百",
+    "萬",
+    "四百五十"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 28.7,
+   "max_sentence_len": 55,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那他現在到底有沒有收入？\n這份報告裡說，這只能算部分符合。\n公開紀錄確實看不到他有正職工作。\n但他其實開了一家軟體公司，\n名字叫 Parallel Drive。\n公司網站現在都還在運作，\n而且他一直有在公開接案做諮詢。\n今年二月他甚至提過，\n某個專案每個月能賺好幾萬美金。\n只是後來就沒有再更新了。\n所以他說完全沒收入，\n其實只是他單方面的說法啦。\n那真正能確定的事實是什麼？<short pause>\n就是加州的失業補助金。\n那邊一週最多四百五十塊美金。\n這個金額很多年沒調了，\n在物價那麼高的地方，根本不夠用吧？",
+   "lint": {
+    "chars": 227,
+    "precise_numbers": [
+     "萬",
+     "四百五十"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 17.9,
+    "max_sentence_len": 29,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那他現在真的完全沒有收入嗎？\n其實這份報告裡說，只能算部分符合。\n公開紀錄確實看不到他有全職工作。\n但他是一家軟體公司的創辦人兼執行長。\n公司的網站現在都還在運作喔。\n而且他有公開接案，接一些時薪諮詢。\n他之前提過，有個案子每個月能收幾萬美金。\n<short pause>\n只是後來就沒再更新了。\n講白了，他說自己沒收入，沒辦法查證嘛。\n不過有一件事是完全確認的。\n就是加州的失業補助金。\n一週上限只有四百五十美元。\n這個數字很多年沒調過囉。\n你想想看，加州物價那麼高，\n這點錢哪裡夠用？對吧？",
+   "lint": {
+    "chars": 219,
+    "precise_numbers": [
+     "萬",
+     "四百五十"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 13.6,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那他現在真的完全沒收入嗎？\n這份報告說，這點只能算部分成立。\n公開紀錄確實看不到他有正職工作。\n不過他是一家軟體公司的創辦人。\n公司名字叫 Parallel Drive。\n網站現在都還在運作喔。\n而且他之前也多次在網路上公開接案。\n雖然他說目前沒有像樣的收入，\n但這只是他個人的說法。\n那真正能確定的是什麼？\n其實是加州的失業補助金。\n上限一週就是四百五十塊美金。<short pause>\n而且這個規定很多年沒調了。\n在那種物價超高的地方，真的很不夠用吧。",
+   "lint": {
+    "chars": 201,
+    "precise_numbers": [
+     "四百五十"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 14.5,
+    "max_sentence_len": 24,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "網站現在都還在運作喔。而且他之前也多次在網路上公開接案。",
+   "to": "網站現在還在運作。而且他也公開接案，例如一小時一百美元的顧問。",
+   "reason": "語助詞太多；照原文補例子"
+  },
+  {
+   "from": "在那種物價超高的地方，真的很不夠用吧。",
+   "to": "在生活費高的地方，明顯不夠。",
+   "reason": "照原文措辭，去掉加強語氣"
+  }
+ ]
+}

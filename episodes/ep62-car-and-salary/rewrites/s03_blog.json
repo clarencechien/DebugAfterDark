@@ -1,0 +1,120 @@
+{
+ "segment": "s03_blog",
+ "position": "第 4 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "4e875662e2ebb608419a007a0e4617d50c21a7fa1b6ea2b7a3fda94c868e65e7",
+ "previous_context": "然後靠部落格帶來流量，客戶就會自己找上門。這就像在網路上開店，部落格就是招牌。",
+ "original": {
+  "text": "然後 ChatGPT 出來了。他說，二〇二三年起，部落格一個月的閱讀量從大約七十萬掉到七萬，再掉到七千，九成九不見了。客戶的來源跟著斷掉，新客戶大幅減少，生意撐不住，開始動用存款。要注意，這段流量只有他自己的說法，報告找不到獨立的流量資料可以核對。",
+  "lint": {
+   "chars": 122,
+   "precise_numbers": [
+    "七十萬",
+    "七萬",
+    "七千"
+   ],
+   "enumerations": [],
+   "sentences": 4,
+   "avg_sentence_len": 29.5,
+   "max_sentence_len": 43,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "結果 ChatGPT 出來之後，\n那個招牌像直接被拆掉一樣。\n他說自己的部落格流量一路狂掉，\n最後掉了百分之九十九。\n你想想看，客人不來了要怎麼辦？\n新客戶大幅減少，只能開始動用存款啦。\n不過這份報告也特別提醒喔，<short pause>\n流量暴跌只有他自己的說法，\n其實找不到獨立的資料可以查證。",
+   "lint": {
+    "chars": 127,
+    "precise_numbers": [
+     "百分之九十九"
+    ],
+    "enumerations": [],
+    "sentences": 5,
+    "avg_sentence_len": 24.4,
+    "max_sentence_len": 40,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "然後 ChatGPT 出現了。<short pause>\n照他的說法，這兩年開始，\n原本每個月有好幾十萬人看的招牌，\n一路縮水，流失了百分之九十九。\n招牌沒人看，新客人就不來了，對吧？\n所以生意撐不住，只能動用積蓄。\n不過這份報告特別提到，\n流量暴跌其實只有他自己講，\n目前找不到第三方的資料能核對喔。",
+   "lint": {
+    "chars": 128,
+    "precise_numbers": [
+     "十萬",
+     "百分之九十九"
+    ],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 5,
+    "avg_sentence_len": 24.6,
+    "max_sentence_len": 42,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "結果 ChatGPT 一出來，這塊招牌直接被拆了。他說後來部落格的流量一路崩跌，<short pause>整整掉了百分之九十九，跌到只剩零頭。你想想看，門口沒人了，哪裡來的新客戶？所以他的生意撐不住，只能開始花積蓄啦。不過這份報告說，流量其實是他自己講的，目前完全找不到獨立的資料可以核對喔。",
+   "lint": {
+    "chars": 131,
+    "precise_numbers": [
+     "百分之九十九"
+    ],
+    "enumerations": [],
+    "sentences": 5,
+    "avg_sentence_len": 25.2,
+    "max_sentence_len": 36,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0
+}

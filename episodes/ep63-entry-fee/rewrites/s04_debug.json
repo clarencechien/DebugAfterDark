@@ -1,0 +1,125 @@
+{
+ "segment": "s04_debug",
+ "position": "第 5 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0431a17be2e41513377ff389b3588ea4b489ecac87c6defbe5a0927c62338a18",
+ "previous_context": "福特的版本有家庭責任，Millerd 的式子完全沒有家人這一項。因為他離職的時候，其實根本還沒成家啦。",
+ "original": {
+  "text": "報告把這條式子寫成程式，問題就比較好指出來。第一個問題，它沒有事件。照它的寫法，人每天早上都在重算要不要離職。第二個，沒有錢，也沒有家人，存款、每個月的開銷、要養幾個人，一個參數都沒有。第三個，沒有回頭路。回得去的人和回不去的人，面對的是兩種不一樣的不確定，式子分不出來。報告說，式子說不通，不代表作者走錯。它是他走通之後才寫的摘要，要找真正在跑的東西，得去看他的紀錄。",
+  "lint": {
+   "chars": 185,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 22.1,
+   "max_sentence_len": 37,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "這份報告直接把他的式子寫成 code。轉成程式碼之後，問題就很明顯了。<short pause>首先，這個判斷式完全沒有觸發事件。照他的邏輯，人每天早上醒來，都在重算一次今天該不該提離職，對吧？再來是沒有錢，也沒有家人。存款、每個月的開銷，通通沒放進參數裡。然後，它也沒考慮能不能回頭。回得去跟回不去的人，承擔的風險完全不同嘛。不過報告裡說，式子說不通，不代表他走錯。這只是作者走通之後寫的摘要。真正在跑的邏輯，要去看他的紀錄喔。",
+   "lint": {
+    "chars": 201,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 31,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份報告把這個式子寫成 code。<short pause>\n寫成程式之後，很多 bug 就浮出來了。\n第一個問題是，它完全沒有事件觸發。\n你想想看，難道每天早上起床，\n你都要重算一次要不要離職嗎？<laugh>\n再來，裡面完全沒有錢，也沒有家人。\n存款有多少、每個月花多少，\n式子裡一個參數都沒有。\n然後是回頭路。\n回得去跟回不去的人，\n面對的根本是不一樣的不確定性吧？\n其實式子說不通，不代表作者走錯了。\n這只是他走通之後補寫的摘要。\n想知道實際怎麼跑的，\n還是得去看他當時的紀錄啦。",
+   "lint": {
+    "chars": 207,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 17.8,
+    "max_sentence_len": 27,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份報告把他的式子寫成程式碼來看。\n問題其實就浮出來了。\n首先它裡面完全沒有觸發事件。\n你想想看，\n人難道每天起床都在重算要不要離職嗎？<short pause>\n再來就是沒有錢，也沒有家人。\n存款多少、每個月花多少、要養誰，\n這些參數全都沒放進去。\n還有一個是沒有退路。\n回得去跟回不去的人，\n面對的不確定完全不同吧？<short pause>\n這份報告裡說，\n式子說不通，不代表作者走錯啦。\n這只是他走通之後補寫的摘要嘛。\n想知道當初到底怎麼跑的，\n得去看他留下來的執行紀錄。",
+   "lint": {
+    "chars": 199,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 17.1,
+    "max_sentence_len": 26,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "真正在跑的邏輯，要去看他的紀錄喔。",
+   "to": "真正在跑的邏輯，要去看他的紀錄。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "式子（全段）",
+   "to": "公式",
+   "reason": "「式子」兩套都聽成市值、識字、試紙"
+  }
+ ]
+}

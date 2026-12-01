@@ -1,0 +1,142 @@
+{
+ "segment": "s08_research",
+ "position": "第 9 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "661f02769c573704f9bf10e73cd22b9d6041898e702310b9a8d29b3ffd6626d3",
+ "previous_context": "夫妻都接案的話，銀行也不太願意借錢。加上她很想念團隊，發現自己不想當老闆嘛。",
+ "original": {
+  "text": "研究也說了類似的事。倫敦商學院的 Ibarra 研究過三十九個轉職的人，結論跟一般職涯建議的順序相反：成功轉職的人是先做再想，「知道自己要什麼」是做了之後才有的，而且通常要好幾年。另一組研究訪談了五十位放過長假的專業工作者，因為倦怠去休息的人，最不會回到原本的工作。還有一個從一九九四年就在研究離職的團隊發現，人會離職，最直接的原因多半是一個事件，不太是不滿慢慢累積到滿出來。連 Millerd 自己，今年一月回一位二十五歲讀者的信，給的也是一張檢查表，最後一題問得很直接：你回得去現在的位置嗎？",
+  "lint": {
+   "chars": 244,
+   "precise_numbers": [
+    "三十九",
+    "五十",
+    "二十五"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 47.8,
+   "max_sentence_len": 77,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實學術研究也是醬講的喔。有位教授看過幾十個轉職的人。她發現成功轉職是先做再想。你想想看，知道自己要什麼，通常是動手之後才知道，對吧？而且這整個過程往往要好幾年。<short pause>然後，另一份研究看了一群放長假的人。如果是累到職業倦怠才去休息，基本上就回不去原本的工作了。還有一個團隊研究過一千多位離職的人。大家會走，多半是因為一個突發事件，就像踩到開關一樣，比較少是委屈慢慢累積到爆發。所以連作者自己，年初回覆一位二十五歲讀者的信，給的也是一張檢查表。<short pause>他最後問得很白：你回得去現在的位置嗎？",
+   "lint": {
+    "chars": 237,
+    "precise_numbers": [
+     "一千",
+     "二十五"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 20.5,
+    "max_sentence_len": 39,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實學術界的研究也發現類似的事。\n倫敦商學院研究過三十九個轉職的人。<short pause>\n結論是成功轉職的人都是先做再想。\n知道自己要什麼，是做了之後才有的結果。\n而且整個過程通常要花上好幾年喔。\n再來，有研究訪談了幾十位放長假的人。\n如果是因為倦怠才去休息，\n後來最不會回到原本的工作。\n那人到底為什麼會離職？\n你想想看嘛，真的是不滿慢慢累積嗎？\n上千筆離職資料顯示，其實不是。\n多半是碰上了某個衝擊事件啦，\n學者把它叫作 shock。<short pause>\n然後連作者自己，回信給年輕讀者時，\n給的也是一張檢查表。\n最後那題問得很直接，\n你還回得去現在的位置嗎？",
+   "lint": {
+    "chars": 245,
+    "precise_numbers": [
+     "三十九",
+     "千"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 17.8,
+    "max_sentence_len": 26,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實學術研究也發現類似的事喔。<short pause>像倫敦商學院有位學者，看過幾十個轉職案例。她的結論跟一般人的想法剛好相反。成功轉職的人，其實都是先做再想。你真的動手做了，才會知道自己要什麼。而且這個過程，通常要拖好幾年。再來，有篇論文訪談放長假的工作者。因為倦怠才去休息的人，最不會回原本的工作。還有一個研究看了一千多個人的資料。大家會離職，其實很少是慢慢累積到滿出來。多半是突然遇到某件事，被 shock 了一下，對吧？連這本書的作者自己，也變得很務實。他回信給一位二十五歲的讀者，給了一張檢查表。最後一題問得很直接：你想想看，你還回得去現在的位置嗎？",
+   "lint": {
+    "chars": 266,
+    "precise_numbers": [
+     "一千",
+     "二十五"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 18.0,
+    "max_sentence_len": 26,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "其實學術研究也發現類似的事喔。",
+   "to": "學術研究也發現類似的事。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "成功轉職的人，其實都是先做再想。",
+   "to": "成功轉職的人，是先做再想。",
+   "reason": "「都是」誇大"
+  },
+  {
+   "from": "多半是突然遇到某件事，被 shock 了一下，對吧？連這本書的作者自己，也變得很務實。他回信給",
+   "to": "多半是一個事件，研究的人叫它 shock。這本書的作者自己，今年一月回信給",
+   "reason": "照原文；「變得很務實」是加的評價"
+  },
+  {
+   "from": "最後一題問得很直接：你想想看，你還回得去現在的位置嗎？",
+   "to": "最後一題問得很直接：你回得去現在的位置嗎？",
+   "reason": "照原文"
+  }
+ ]
+}

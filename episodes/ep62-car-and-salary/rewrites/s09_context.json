@@ -1,0 +1,147 @@
+{
+ "segment": "s09_context",
+ "position": "第 10 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "150c37fc77523173bb1f698886864dc38003ce31f939d56f9316ca2ba5c78c3a",
+ "previous_context": "後來他有回應，澄清那是總薪酬，然後搬家跟生意垮掉，確實把積蓄吃光了。不過他始終沒有拿出詳細的財務明細。",
+ "original": {
+  "text": "他的故事不是發生在真空裡。二〇二五到二〇二六年，科技業一直在裁員。照 Challenger 這家顧問公司的統計，今年到目前，雇主把 AI 列成裁員原因的，已經有十幾萬人的規模。EP60 講過，這個數字是雇主自己說的理由。報告也提醒，實際情況很複雜，AI 常被拿來當成本削減的理由，同時還有年齡歧視、競爭變激烈這些因素。",
+  "lint": {
+   "chars": 153,
+   "precise_numbers": [
+    "萬",
+    "60"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 29.6,
+   "max_sentence_len": 50,
+   "sentences_over_20": 2,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實他的遭遇不是個案。<short pause>這兩年科技業還是一直在裁員。那大家真的都是被 AI 淘汰的嗎？照顧問公司的統計，今年雇主拿 AI 當裁員理由的，就已經有十幾萬人這麼多。對，像我們在第六十集聊過的，這只是老闆自己說的理由喔。報告裡說，背後的狀況其實很複雜。AI 常常只是被拿來當削減成本的藉口，然後還有年齡歧視跟競爭變激烈這些因素。所以不一定全都是 AI 的問題啦。",
+   "lint": {
+    "chars": 170,
+    "precise_numbers": [
+     "萬",
+     "六十"
+    ],
+    "enumerations": [
+     "第六十"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 20.2,
+    "max_sentence_len": 36,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實他的遭遇不是少數個案。\n這兩年科技業還是一直在裁員。<short pause>\n有份顧問公司的統計說，\n今年雇主把 AI 當成裁員原因的，\n已經有十幾萬人這麼多。\n就像第六十集講過的，\n這個數字只是老闆自己報的說法。\n那這真的是 AI 害的嗎？\n這份報告裡面提醒，\n背後的原因其實複雜得多。\nAI 很多時候只是拿來砍成本的藉口啦，\n同時還有年齡歧視，\n或是市場競爭變激烈這些問題。",
+   "lint": {
+    "chars": 162,
+    "precise_numbers": [
+     "萬",
+     "六十"
+    ],
+    "enumerations": [
+     "第六十"
+    ],
+    "sentences": 7,
+    "avg_sentence_len": 22.1,
+    "max_sentence_len": 40,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實他的故事不是個案。這兩年科技業裁員一直沒停過。照顧問公司的統計，今年把 AI 當成裁員理由的，就有十幾萬人的規模。<short pause>但你想想看，真的全都是 AI 害的嗎？對，之前第六十集有聊過，那個數字只是老闆自己填的原因。這份報告也提醒，實際狀況複雜很多。AI 常常只是拿來砍成本的藉口，背後其實還有年齡歧視，跟整個市場競爭變激烈這些因素啦。",
+   "lint": {
+    "chars": 160,
+    "precise_numbers": [
+     "萬",
+     "六十"
+    ],
+    "enumerations": [
+     "第六十"
+    ],
+    "sentences": 7,
+    "avg_sentence_len": 21.9,
+    "max_sentence_len": 41,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "其實他的遭遇不是個案。",
+   "to": "他的故事也不是發生在真空裡。",
+   "reason": "「不是個案」原文沒有"
+  },
+  {
+   "from": "照顧問公司的統計",
+   "to": "照 Challenger 這家顧問公司的統計",
+   "reason": "補出處"
+  },
+  {
+   "from": "這只是老闆自己說的理由喔。",
+   "to": "這是雇主自己說的理由。",
+   "reason": "措辭；語助詞"
+  },
+  {
+   "from": "AI 常常只是被拿來當削減成本的藉口",
+   "to": "AI 常常被拿來當削減成本的理由",
+   "reason": "原文是理由，「藉口」是加的判斷"
+  }
+ ]
+}

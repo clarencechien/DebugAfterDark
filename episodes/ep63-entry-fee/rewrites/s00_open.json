@@ -1,0 +1,119 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 14 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "c989fe08041fc1a6ef56125c5d8cedacd3a1479ba63056ef12a0ab66c44a6eff",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "有一本書叫《無路之路》，很多想辭職的上班族都讀過。作者 Paul Millerd 用一條式子解釋，人為什麼離不開現在的工作：離開的不適感，要小於留下的不適感，加上讓你撐下去的那些辦法。這份報告的作者把這條式子當成程式碼來除錯，對著 Millerd 自己公開的帳，找到一件書裡沒有寫的事：他走得出去，是有人先幫他付了入場費。這集要回答，這筆入場費是誰付的，換成台灣的上班族，付不付得起。",
+  "lint": {
+   "chars": 187,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 4,
+   "avg_sentence_len": 45.8,
+   "max_sentence_len": 66,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "你是不是也想過要離職，卻一直走不掉？有一本書叫《無路之路》。作者用了一條公式，解釋人為什麼離不開工作。簡單說，留下來雖然很煩，但加上特休跟年終這些撐下去的辦法，好像就比離職的未知更容易忍受，對吧？其實這條公式有 bug。<short pause>有人去對了作者公開的帳本，發現他當初走得出去，是因為早就有人先幫他付了入場費啦。那這筆入場費到底是誰付的？換成台灣的上班族，你付得起嗎？",
+   "lint": {
+    "chars": 177,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 21.1,
+    "max_sentence_len": 46,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你想過要辭職，最後還是選擇留下來嗎？\n很多上班族都讀過一本書，叫《無路之路》。\n作者寫了一條式子，解釋人為什麼離不開工作。\n其實留下來雖然很煩，但撐到年終還能忍嘛。\n只要離開的不確定感更大，人就動不了了。\n<short pause>\n然後有人把這條式子，當成程式碼來除錯。\n對完作者自己的帳，發現一件書裡沒寫的事。\n他能順利走出去，是因為入場費有人先付了喔。\n所以這筆入場費是誰付的？\n換成台灣的上班族，你真的付得起嗎？",
+   "lint": {
+    "chars": 187,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你應該也想過吧？\n為什麼明知道工作很卡，\n卻還是離不開？\n有一本書叫《無路之路》，\n作者用一條算式來解釋這件事。\n簡單講，留下來的痛苦加上撐下去的辦法，\n要大於跳出去的不安。\n那些辦法就像特休或等年終獎金嘛。\n然後有人把這條算式當成程式碼來除錯，\n對著作者公開的帳本一查，\n其實發現一件書裡沒明講的事喔。<short pause>\n他能走得出去，\n是因為有人先幫他付了入場費。\n那這筆入場費到底是誰付的？\n換成台灣的上班族，我們付得起嗎？",
+   "lint": {
+    "chars": 192,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 20.3,
+    "max_sentence_len": 44,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "是因為入場費有人先付了喔。",
+   "to": "是因為入場費有人先付了。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "式子（全段）",
+   "to": "公式",
+   "reason": "「式子」兩套都聽成市值、識字、試紙"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "segment": "s01_who",
+ "position": "第 2 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "a88785fc604d6e4521110270e4f5aaeaf8f0a7a27ba9caabb57d8312fa5a3caf",
+ "previous_context": "其實這裡面有些能查證，有些是他自己說的。所以他說被 AI 害慘，到底能不能信啊？",
+ "original": {
+  "text": "先講他是誰。Eric Elliott 是真實存在的資深 JavaScript 工程師，也是作者，二〇一四年在 O'Reilly 出過書，在寫程式的圈子裡算有名。報告說，他的專業背景有很長的公開紀錄，書、GitHub、個人網站、訪談都對得上。這份報告是十月底整理的，根據公開資料和他自己的文章。今晚只講三件事：他的時間線、哪些查得到哪些查不到、外面怎麼看。",
+  "lint": {
+   "chars": 171,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 33.2,
+   "max_sentence_len": 67,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "我們先來看這個人到底是誰喔。\n他叫 Eric Elliott。\n他是真實存在的資深工程師。\n主要寫 JavaScript。\n他在二〇一四年出過一本技術書。\n在國外寫程式的圈子其實蠻有名的。\n<short pause>\n你可能會想，會不會是網路上隨便掰的帳號？\n其實不是喔。\n他的 GitHub 還有個人網站都對得上。\n這份報告說，他的專業背景確實是真的。\n然後這些資料是十月底整理出來的。\n接著看，今晚我們就來對照一下。\n看看哪些查得到，哪些是他自己說的吧。",
+   "lint": {
+    "chars": 198,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 14.2,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先來看這個主角是誰好了。<short pause>\n他叫 Eric Elliott。\n在寫 JavaScript 的圈子裡，\n他其實算滿有名的資深工程師。\n你可能也看過他寫的技術書對吧？\n他在二〇一四年就在 O'Reilly 出過書喔。\n然後這份報告去查了他的背景，\n不管是 GitHub 還是個人網站，\n連訪談影片也都對得上，\n所以工程師身分是真的啦。\n這份資料是十月底整理出來的。<short pause>\n今晚我們就接著看他的時間線，\n看哪些查得到，哪些是他自己說的。",
+   "lint": {
+    "chars": 191,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 22.9,
+    "max_sentence_len": 52,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先來看這個人是誰喔。<short pause> 他叫 Eric Elliott，真的是有這個人啦。他在 JavaScript 圈子裡，其實滿有名的。二〇一四年他就在 O'Reilly 出過書。你想想看，能在那裡出書，功力應該不假吧？然後這份報告說，他的經歷都有公開紀錄。他的 GitHub、個人網站跟訪談，全都對得上。這份資料是十月底整理的。<short pause> 今天我們就來看他的時間線，看哪些查得到，還有大家怎麼看。",
+   "lint": {
+    "chars": 180,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 19.0,
+    "max_sentence_len": 27,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "我們先來看這個人到底是誰喔。",
+   "to": "先來看這個人是誰。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "其實不是喔。他的 GitHub 還有個人網站都對得上。",
+   "to": "其實不是。他的書、GitHub 還有個人網站都對得上。",
+   "reason": "語助詞太多；照原文補書"
+  }
+ ]
+}

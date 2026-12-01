@@ -1,0 +1,114 @@
+{
+ "segment": "s02_formula",
+ "position": "第 3 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "f779506549c8860e294fac5fd99ddc2a50d2825e17ee7020ef67ccd4f47b6084",
+ "previous_context": "這本書的主張說穿了很小。他只反對把預設路徑，當成唯一的選項啦。",
+ "original": {
+  "text": "回到那條式子。左邊是離開，右邊是留下。右邊的「應對機制」，指的是讓日子過得下去的那些辦法，像是把特休排滿，或是再撐到下一次年終。有趣的是，台灣人二〇〇八年就在電視上看過同一種寫法。福特 New Mondeo 有一支廣告，畫面打出一條算式：你，加壓力，減身段，乘堅強，除以任性，等於什麼？",
+  "lint": {
+   "chars": 140,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 27.0,
+   "max_sentence_len": 49,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實書裡有一條很有名的算式。<short pause>\n用來解釋人為什麼留在不滿意的工作裡。\n左邊是離開，右邊是留下。\n所以留下來那邊，還要加上應對機制。\n什麼是應對機制？\n講白了，就是讓日子過得下去的辦法。\n像是把特休排滿，或是再撐到下一次年終嘛。\n你想想看，這是不是很眼熟？\n二〇〇八年福特 New Mondeo 的廣告，\n畫面上也打過類似的算式喔。\n你加上壓力，減掉身段，\n乘以堅強，除以任性，等於什麼？",
+   "lint": {
+    "chars": 178,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 16.8,
+    "max_sentence_len": 32,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "書裡有一條算式，解釋人為什麼離不開不滿意的工作。<short pause>算式左邊是離開，右邊是留下。留在原本的位子，雖然很難受，但你至少都習慣了。然後你還有應對機制喔，像是把特休排滿，或是撐到領年終，對吧？其實二〇〇八年，福特 New Mondeo 的廣告就玩過類似算式。畫面上寫著：你加壓力，減身段，乘上堅強，除以任性，等於什麼？",
+   "lint": {
+    "chars": 151,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 6,
+    "avg_sentence_len": 24.2,
+    "max_sentence_len": 29,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那人為什麼會留在一份不滿意的工作？<short pause> 書裡列了一條算式。左邊是離開，右邊是留下。右邊多了一個應對機制，就是讓日子過得下去的辦法。像把特休排滿，或是再撐到領年終，對吧？其實台灣在二〇〇八年，就出現過這種算式喔。福特汽車在廣告裡寫著，你加壓力減身段，乘堅強除以任性，等於什麼？",
+   "lint": {
+    "chars": 134,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 18.1,
+    "max_sentence_len": 31,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "畫面上也打過類似的算式喔。",
+   "to": "畫面上也打過類似的算式。",
+   "reason": "語助詞太多"
+  }
+ ]
+}

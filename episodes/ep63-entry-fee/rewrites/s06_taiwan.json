@@ -1,0 +1,137 @@
+{
+ "segment": "s06_taiwan",
+ "position": "第 7 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "5c5bf3f84e1a2b86971e1ff4e5f7a128f96a596b67ca48f0fbc2ddac0df5d28a",
+ "previous_context": "這份整理文提到，他申請 McKinsey 還先被拒絕過一次，所以這算不上天生優勢，而是照著原本的路才累積出來的。你想想看，有這張履歷當退路，後來大公司找他談全職，他開價也是頂級年薪對吧？",
+ "original": {
+  "text": "最特別的一筆是生活費。二〇一八年他搬到台灣，隔年把開銷壓到每個月大約一千美元。存款是美元，花的是台幣。報告粗算，同樣五萬美元，住波士頓大概撐一年多，住台灣可以撐四年多，拉長成三倍。這只是存款除以支出，沒算任何收入。他自己也承認這筆帳，回顧收入掉一半的那一年，他說撐住全家的存款，是以前的自己送的禮物。所以報告的結論是：無路之路的入場費，是預設路徑付的。",
+  "lint": {
+   "chars": 176,
+   "precise_numbers": [
+    "一千",
+    "五萬"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 24.1,
+   "max_sentence_len": 42,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "再來第四個條件，其實更特別。他後來搬到台灣生活。你想想看，賺的是美元，花的是台幣。這份報告裡粗算過喔，同樣一筆五萬美元的存款，如果在波士頓，一年多就花完了。但在台灣，可以撐四年多。<short pause>能撐的時間直接拉長成三倍，對吧？而且這還完全沒算進任何新收入喔。他後來回頭看收入少一半的那一年，也說當時撐住全家的存款，就像以前的自己送給現在的禮物。講白了，你想要走自己的路，門票錢其實還是原本那條路幫你付的嘛。",
+   "lint": {
+    "chars": 196,
+    "precise_numbers": [
+     "五萬"
+    ],
+    "enumerations": [
+     "第四"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 20.8,
+    "max_sentence_len": 42,
+    "sentences_over_20": 3,
+    "particles_per_100": 2.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "然後，第四筆生活費其實最特別。<short pause>他幾年前搬來台灣，把每個月開銷壓得很低。你想想看，賺的是美元，花的是台幣，錢是不是就變耐用了？報告裡粗算，同樣五萬美元，在波士頓只能撐一年多，換到台灣能撐四年多，時間直接拉長成三倍喔。<short pause>這還只是純花存款，沒算任何收入耶。他後來回想收入少一半的那年，說撐住全家的錢，是以前的自己送的禮物。所以說穿了，走新路的入場券，其實是舊路幫忙付的嘛。",
+   "lint": {
+    "chars": 182,
+    "precise_numbers": [
+     "五萬"
+    ],
+    "enumerations": [
+     "第四"
+    ],
+    "sentences": 7,
+    "avg_sentence_len": 25.0,
+    "max_sentence_len": 44,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "除了履歷，再來有一筆最特別的生活費。他搬來台灣，把每月開銷壓到一千美元左右。<short pause>你想想看，存款是美元，花的是台幣，對吧？這份報告算了一下，拿同一筆存款來看。在波士頓大概只能撐一年多。搬來台灣能撐四年多，時間直接變成三倍喔。而且這只是純花老本，完全沒算任何收入。他後來收入掉了一半，自己也承認這筆帳。他說撐住全家的存款，是以前的自己送的禮物。<short pause>所以講白了，走新路的入場費，其實就是原本那條路付的嘛。",
+   "lint": {
+    "chars": 195,
+    "precise_numbers": [
+     "一千"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 18.5,
+    "max_sentence_len": 26,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "他搬來台灣，把每月開銷",
+   "to": "他二〇一八年搬來台灣，隔年把每月開銷",
+   "reason": "補時間"
+  },
+  {
+   "from": "時間直接變成三倍喔。",
+   "to": "時間拉長成三倍。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "其實就是原本那條路付的嘛。",
+   "to": "就是原本那條預設路徑付的。",
+   "reason": "語助詞；用回原文的詞"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 12 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "9eb68bc5f06500626239966041b0b8b76976ec18786c43c3b76b402aa493027a",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "一位資深軟體工程師，總薪酬一年大約五十萬美元。今年十月，他在 Medium 發了一篇文章，標題是 AI Made Me Homeless，AI 讓我無家可歸。他和未婚妻、兩隻貓住在車裡，健身房的會員主要是拿來洗澡。文章傳開之後，網路上最多的反應不是同情，是一個問題：年薪五十萬，怎麼會連一點安全墊都沒有？這集照一份整理報告，把他的故事分成查得到的、只有他自己說的，最後回答：「AI 害的」這句話，能信到哪裡。",
+  "lint": {
+   "chars": 196,
+   "precise_numbers": [
+    "五十萬",
+    "五十萬"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 38.2,
+   "max_sentence_len": 50,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "一個在灣區年薪五十萬美元的資深工程師，\n十月底在 Medium 發了一篇文章。\n標題叫 AI Made Me Homeless。<short pause>\n也就是 AI 讓我無家可歸啦。\n他說他現在跟未婚妻、兩隻貓住在車裡。\n跑去健身房辦會員，其實只是為了洗澡。\n文章傳開之後，大家都在問同一個問題，對吧？\n賺了這麼多年，怎麼會連一點老本都沒有？\n所以這集我們照著一份整理報告，\n把他的說法拆開來看。\n看看哪些查得到紀錄，\n哪些只有他自己說過。\n最後再來聊，\n「AI 害我失業」這句話，到底能信到哪裡。",
+   "lint": {
+    "chars": 216,
+    "precise_numbers": [
+     "五十萬"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 20.6,
+    "max_sentence_len": 35,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "一個資深工程師，一年可以領到五十萬美元。最近他寫了一篇文章，說 AI 害他無家可歸。標題就叫 AI Made Me Homeless。<short pause>現在他和未婚妻帶著貓，直接住在車裡。辦健身房會員，其實只是為了去洗個澡喔。網路上很多人看到，第一個反應是什麼？賺這麼多錢，怎麼可能完全沒留安全墊？對吧？其實這裡面有些能查證，有些是他自己說的。所以他說被 AI 害慘，到底能不能信啊？",
+   "lint": {
+    "chars": 175,
+    "precise_numbers": [
+     "五十萬"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 16.5,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "一個年薪五十萬美元的資深工程師，後來居然跑去住在車子裡。<short pause> 他在 Medium 寫了一篇文章，標題叫 AI Made Me Homeless，也就是 AI 害我無家可歸的意思。他和未婚妻還有兩隻貓睡車上，健身房會員其實只是為了洗澡喔。你想想看，大家第一個反應是什麼？不是同情他，而是滿滿的質疑吧。領這麼多錢，怎麼會連一點安全墊都沒有？所以這集我們照著一份整理報告來看，看看 AI 害的這句話，到底能信到哪裡。",
+   "lint": {
+    "chars": 192,
+    "precise_numbers": [
+     "五十萬"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 7,
+    "avg_sentence_len": 26.4,
+    "max_sentence_len": 49,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "一個資深工程師，一年可以領到五十萬美元。最近他寫了一篇文章",
+   "to": "一個資深工程師，一年的總薪酬大約五十萬美元。今年十月，他寫了一篇文章",
+   "reason": "照原文：總薪酬、約；時間"
+  },
+  {
+   "from": "辦健身房會員，其實只是為了去洗個澡喔。",
+   "to": "辦健身房會員，主要是為了去洗澡。",
+   "reason": "語助詞太多；原文「主要」"
+  },
+  {
+   "from": "所以他說被 AI 害慘，到底能不能信啊？",
+   "to": "這集照一份整理報告來分。他說 AI 害的，能信到哪裡？",
+   "reason": "交代來源；收回開頭的問題"
+  },
+  {
+   "from": "賺這麼多錢，怎麼可能完全沒留安全墊？",
+   "to": "賺這麼多錢，怎麼可能完全沒存錢？",
+   "reason": "Clarence：「安全墊」台灣很少這樣用"
+  }
+ ]
+}

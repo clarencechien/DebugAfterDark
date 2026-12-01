@@ -1,0 +1,137 @@
+{
+ "segment": "s03_ford",
+ "position": "第 4 段，共 14 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "ee4c302e1143fd6846bf99ad446a1f5f57566c4807378196439b7b3eed21dd84",
+ "previous_context": "二〇〇八年福特 New Mondeo 的廣告，畫面上也打過類似的算式喔。你加上壓力，減掉身段，乘以堅強，除以任性，等於什麼？",
+ "original": {
+  "text": "廣告的主角是四十歲上下的主管，在大家面前被老闆丟文件，他忍下來，然後把車開出地下室，一路開到山裡和海邊。當年評這支片的文案老師唐崇達說，片中那張辭呈，很多上班族心裡早就寫過又揉掉；他也提醒，放空是暫時的，回來還是要面對現實。兩條式子隔了十四年，Millerd 的解法是離開，福特的解法是一台房車。用 Millerd 的詞來說，那台車就是應對機制，而且有標價。還有一個差別：福特的家庭篇有責任和自由，Millerd 的式子裡沒有一項跟家人有關。他離職時還沒成家。",
+  "lint": {
+   "chars": 226,
+   "precise_numbers": [
+    "四十",
+    "十四"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 36.7,
+   "max_sentence_len": 59,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "這支廣告的主角，是個中年主管。\n他在大家面前被老闆丟文件，只能忍下來。\n然後他把車開出地下室，一路開去看山看海。\n文案老師唐崇達當年說過，\n片子裡那張辭呈，\n很多上班族心裡早就寫過又揉掉了，對吧？<short pause>\n可是放空只是暫時的。\n你開完車回來，還是得面對現實。\n這兩條式子隔了十幾年，解法完全不同。\nMillerd 的解法是直接離開。\n福特的解法呢？是一台柴油房車。\n說穿了，那台車就是有標價的應對機制。\n天平右邊的重量，有一顆是廣告放上去的。\n還有一個差別喔。\n福特的版本有家庭責任，\nMillerd 的式子完全沒有家人這一項。\n因為他離職的時候，其實根本還沒成家啦。",
+   "lint": {
+    "chars": 262,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 16.5,
+    "max_sentence_len": 38,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "廣告裡的主角大概四十歲上下。\n他在大家面前被老闆丟文件，\n只能硬吞下來。<short pause>\n然後他把車開出地下室，\n一路開到海邊去放空。\n你想想看，\n那張心裡的辭呈，\n你是不是也寫過又揉掉？對吧。\n可是放空只是暫時的，\n回來還是得面對現實。\n這兩條算式隔了十四年。\nMillerd 的解法是直接離開，\n廣告的解法是買一台車。\n說穿了，\n那台車也是一種應對機制，\n而且是有標價的喔。\n還有一個差別啦。<short pause>\n廣告裡算進了家庭的責任，\nMillerd 離職時還沒成家，\n算式裡完全沒有家人這一項。",
+   "lint": {
+    "chars": 213,
+    "precise_numbers": [
+     "四十",
+     "十四"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 18.4,
+    "max_sentence_len": 39,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "廣告裡的主管在大家面前被老闆丟文件。<short pause>他忍下來，把車開到山裡跟海邊放空。文案老師唐崇達當年就說過，很多人心裡早就寫過那張辭呈，又揉掉了。可是放空只是暫時的，對吧？你回來還是得面對現實嘛。你看，這兩條算式隔了十四年。Millerd 的解法是離開。福特的解法呢？是一台有標價的柴油房車。講白了，那台車就是買得起的應對機制。然後還有一個差別喔。福特的廣告裡算進了家庭的責任跟自由。但 Millerd 辭職的時候還沒成家，他的算式裡，完全沒有任何一項跟家人有關。",
+   "lint": {
+    "chars": 223,
+    "precise_numbers": [
+     "十四"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 16.2,
+    "max_sentence_len": 37,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "還有一個差別喔。福特的版本有家庭責任，Millerd 的式子完全沒有家人這一項。因為他離職的時候，其實根本還沒成家啦。",
+   "to": "還有一個差別。福特的家庭篇有責任和自由，Millerd 的式子沒有一項跟家人有關。他離職的時候，還沒成家。",
+   "reason": "「因為」是加的因果；照原文"
+  },
+  {
+   "from": "這支廣告的主角",
+   "to": "這個廣告的主角",
+   "reason": "「支」聽成次、車子"
+  },
+  {
+   "from": "天平右邊的重量，有一顆是廣告放上去的。",
+   "to": "留下那一邊的重量，有一塊是廣告放上去的。",
+   "reason": "「天平」兩套都聽錯（甜品、秤）"
+  },
+  {
+   "from": "式子（全段）",
+   "to": "公式",
+   "reason": "「式子」兩套都聽成市值、識字、試紙"
+  }
+ ]
+}

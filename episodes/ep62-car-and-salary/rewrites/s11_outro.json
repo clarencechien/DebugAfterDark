@@ -1,0 +1,133 @@
+{
+ "segment": "s11_outro",
+ "position": "第 12 段，共 12 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "9580bdc47a1f09c07ed80af202d9ebbadf8d37a461fb919272bca09da707dee4",
+ "previous_context": "所以這只是他的個人解讀，不是唯一的答案。但這也讓人看到，高薪族的安全墊其實很薄喔。",
+ "original": {
+  "text": "好，今晚的 breakpoint。第一，他的專業背景和在 Adobe 的工作查得到，被裁和住車主要靠他自己說。第二，從高薪到住車，中間疊了生意、裁員、生活費、存款好幾件事，「AI 害的」是他的解讀。第三，收入再高，一斷掉，安全墊可能比你想的薄。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 155,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 21.1,
+   "max_sentence_len": 42,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，他在 Adobe 的經歷是真的。\n但住車這件事，其實沒有第三方驗證喔。\n第二，從高薪到睡車上，疊了太多現實問題。\n說穿了，AI 害的只是他個人的解讀啦。\n第三，薪水再高，一旦突然沒了也很危險。\n高薪族的安全墊，可能比你想的薄，對吧？\n原文連結在節目資訊欄。\n我是 Ping，有收到的話，回我一個 pong。\n下次見。",
+   "lint": {
+    "chars": 164,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第三",
+     "第二",
+     "第三"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 15.4,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>第一，他在 Adobe 的經歷是真的。但被裁員跟住車，目前只有他自己講喔。第二，住車牽涉到生活費跟存款很多事。所以推給 AI，其實只是他的個人解讀。還有一個，高收入的安全墊其實很薄，對吧？突然沒了工作，如果存款不夠真的撐不住。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 163,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 15.3,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，他在 Adobe 工作是真的，但住車沒人查證過喔。\n再來，這牽涉太多事情，全怪給 AI 只是他的解讀，對吧？\n最後，高收入一旦中斷，安全墊其實比你想的薄喔。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 128,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 7,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 25,
+    "sentences_over_20": 4,
+    "particles_per_100": 2.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "第一，他在 Adobe 的經歷是真的。但被裁員跟住車，目前只有他自己講喔。第二，住車牽涉到生活費跟存款很多事。所以推給 AI，其實只是他的個人解讀。還有一個，高收入的安全墊其實很薄，對吧？突然沒了工作，如果存款不夠真的撐不住。",
+   "to": "第一，他的背景和在 Adobe 的經歷查得到，被裁員跟住車，主要是他自己講的。第二，從高薪到住車，中間疊了生意、裁員、生活費、存款好幾件事，AI 害的是他的解讀。第三，收入再高，一斷掉，安全墊可能比你想的薄。",
+   "reason": "照前面講過的內容收；不說所有高收入都很薄"
+  },
+  {
+   "from": "收入再高，一斷掉，安全墊可能比你想的薄。",
+   "to": "收入再高，一斷掉，存款可能比你想的還撐不久。",
+   "reason": "Clarence：「安全墊」台灣很少這樣用"
+  }
+ ]
+}

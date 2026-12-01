@@ -1,0 +1,127 @@
+{
+ "segment": "s08_reaction",
+ "position": "第 9 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "18805812bec828b2f1f6a0be99bf9e5647537b8d3a6ab22383c0bef30f74bc22",
+ "previous_context": "而且這個規定很多年沒調了。在那種物價超高的地方，真的很不夠用吧。",
+ "original": {
+  "text": "再來看外面怎麼說。X 上的討論以質疑為主。最常見的一句，就是開頭那個問題，年薪五十萬好幾年，怎麼會沒有安全墊？有人說，這比較像理財習慣、灣區生活費太高，或是自己做生意本來就有的風險，不能全算在 AI 頭上。有人覺得這是一個警訊，也有人覺得他把個人的責任推給技術趨勢。他有回應一部分，澄清那是總薪酬，也說搬家和生意垮掉吃掉了存款，但沒有公開詳細的財務。",
+  "lint": {
+   "chars": 172,
+   "precise_numbers": [
+    "五十萬"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 27.7,
+   "max_sentence_len": 45,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那網路上其他人怎麼看這件事？\n其實 X 上面大部分都在質疑喔。\n大家最常問的，\n就是年薪五十萬拿了好幾年，\n手邊怎麼會連一點預備金都沒有？\n對啊，你想想看，\n這比較像是平時花費太高，\n或是自己做生意本來就有的風險，\n不能全算在 AI 頭上吧。<short pause>\n有人覺得這是一個警示，\n但也有人覺得他把個人責任推給新技術。\n他後來是有出來解釋啦，\n說搬家加上生意垮掉把存款燒光了，\n只是詳細的財務數字他還是沒公開。",
+   "lint": {
+    "chars": 181,
+    "precise_numbers": [
+     "五十萬"
+    ],
+    "enumerations": [],
+    "sentences": 6,
+    "avg_sentence_len": 29.2,
+    "max_sentence_len": 45,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實網路上大家都在討論。X 上面大部分的聲音都在質疑。大家最常問的是，年薪拿了五十萬好幾年，怎麼會完全沒有安全墊？對吧？很多人覺得這更像理財習慣，或是灣區花費太高，還有做生意的風險。所以不能單純算在 AI 頭上啦。<short pause>有人覺得這是警訊，但也有人覺得，他把責任推給了技術趨勢。後來他有回應，澄清那是總薪酬，然後搬家跟生意垮掉，確實把積蓄吃光了。不過他始終沒有拿出詳細的財務明細。",
+   "lint": {
+    "chars": 183,
+    "precise_numbers": [
+     "五十萬"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 19.3,
+    "max_sentence_len": 33,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接著看網路上的反應。<short pause>其實 X 上面大部分都在質疑。大家最常問，年薪五十萬美元拿了好幾年，怎麼會完全沒有預備金？對吧？不少人覺得，這比較像理財習慣的問題，或是灣區開銷太大，還有自己做生意的風險，不能全都怪給 AI 嘛。有人覺得這是警訊，但也有人覺得，他把責任推給了技術趨勢。後來他有出來澄清，說那是總薪酬，而且搬家加上生意垮掉，才把存款花光的。不過他還是沒有公開詳細的財務明細啦。",
+   "lint": {
+    "chars": 185,
+    "precise_numbers": [
+     "五十萬"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 22.1,
+    "max_sentence_len": 47,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "後來他有回應，澄清那是總薪酬，然後搬家跟生意垮掉，確實把積蓄吃光了。",
+   "to": "後來他有回應，澄清那是總薪酬，也說搬家跟生意垮掉吃掉了存款。",
+   "reason": "是他的說法，不是查證過的事實"
+  },
+  {
+   "from": "怎麼會完全沒有安全墊？",
+   "to": "怎麼會完全沒存到錢？",
+   "reason": "Clarence：「安全墊」台灣很少這樣用"
+  }
+ ]
+}

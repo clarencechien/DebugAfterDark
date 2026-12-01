@@ -1,0 +1,119 @@
+{
+ "segment": "s05_layoff",
+ "position": "第 6 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0ed50da02bd8f653917a6f2008c071104af4d269011371f5ed49d897f0af851f",
+ "previous_context": "新主管連一面都沒見過，就決定不要他。所以他就這樣被裁掉了。",
+ "original": {
+  "text": "可是被裁這件事，目前唯一的來源是他自己的文章。報告查了新聞，也查了 WARN 通知。WARN 是美國的規定，公司大規模裁員要先通知政府，所以會留下公開紀錄。結果沒有任何紀錄提到他。Adobe 那段時間有幾份小規模的通知，但都沒有指向他或 Firefly 團隊。他之後一直自稱前 Adobe 主管，這點前後一致，只是分不出來是被裁、自己離開，還是別的原因。",
+  "lint": {
+   "chars": 169,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 27.2,
+   "max_sentence_len": 44,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "可是被裁員這件事，目前只有他自己說過。\n你想想看，這是不是有點奇怪？\n這份報告去查了新聞，也翻了公開通報。\n在美國，大裁員依法都要先跟政府申報。\n這叫 WARN 通知，一定會有紀錄，對吧？\n結果完全找不到他的名字。<short pause>\n其實 Adobe 那時有幾次小規模縮編。\n但完全沒提到他，或是 Firefly 團隊。\n他後來都自稱前主管，這點前後一致啦。\n所以到底是被裁還是自己走，沒辦法確認。",
+   "lint": {
+    "chars": 175,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 16.5,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "可是被裁這件事，\n其實只有他自己在講喔。<short pause>\n這份報告去翻了新聞，\n還有官方的 WARN 通知。\n這是一種規定，\n公司大規模裁員要先通報政府。\n所以照理說，\n一定會留下公開紀錄，對吧？\n結果完全找不到任何紀錄提到他。\nAdobe 那陣子確實有小規模通報，\n但也沒對到他待的 Firefly 團隊。\n他後來一直自稱是前主管，\n這點前後是一致的啦。\n只是他到底是真被裁，\n還是自己離職？\n現在根本分不出來。<short pause>",
+   "lint": {
+    "chars": 179,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 18.9,
+    "max_sentence_len": 34,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "可是講到被裁，其實只有他自己在文章講過。\n你有聽過美國的裁員通知嗎？<short pause>\n那邊有個規定叫 WARN 通知。\n也就是公司要大裁員，得先通報政府。\n這就像官方留收據，大家都查得到。\n但這份報告查了新聞跟紀錄，完全找不到他。\n那時候公司確實有點小動作。\n私底下也傳出在悄悄裁員。\n但通報完全沒有他，也沒有他的團隊喔。\n他後來一直自稱前主管，這點前後一致啦。\n但到底是真被裁、自己走，還是其他原因？\n說穿了，現在根本沒辦法確認。",
+   "lint": {
+    "chars": 195,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 15.2,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "那時候公司確實有點小動作。私底下也傳出在悄悄裁員。但通報完全沒有他，也沒有他的團隊喔。",
+   "to": "Adobe 那段時間有幾份小規模的通知，網路上也有人在討論悄悄裁員。但都沒有指向他，也沒有指向他的團隊。",
+   "reason": "照原文：小規模 WARN 通知與討論，未指向他或 Firefly"
+  },
+  {
+   "from": "說穿了，現在根本沒辦法確認。",
+   "to": "現在沒辦法分辨。",
+   "reason": "去掉加強語氣"
+  }
+ ]
+}
