@@ -1,0 +1,126 @@
+{
+ "segment": "s11_pit",
+ "position": "第 12 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "ee8ee7e7a6fe05d167d4015a6b900d0a5b3aa2ce43d9817166d4a29d242ac7fa",
+ "previous_context": "話說回來，廠商的調查也滿有意思的。有七成多的公司說自己在用 agent，但過去一年真正進到正式環境的，只有百分之十一。",
+ "original": {
+  "text": "報告最後說，每一本帳都只對帳裡面的事負責。n8n 重試會重發訊息，Temporal 的步驟重跑可能重複扣款。挑哪一本帳，買到的都是有人替你記帳；可是一件事只發生一次，沒有人替你保證，帳本的邊界上，都要自己帶號碼牌。那什麼時候該換一本帳？最省的做法是先自己記：每做完一步，就在一張表裡寫一筆，重跑時跳過做過的。等這張表開始長出新欄位，像要等多久、要能從外面喊停、要能補償，你其實已經在自己手刻第三本帳了，這時候換成現成的工具通常比較划算。",
+  "lint": {
+   "chars": 216,
+   "precise_numbers": [
+    "8"
+   ],
+   "enumerations": [
+    "第三"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 35.0,
+   "max_sentence_len": 63,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "報告裡說，每本帳都只對自己負責。<short pause>你挑哪種工具，其實都只是買有人替你記帳。但是事情只發生一次，沒有工具能替你保證。在帳本的邊界上，你還是要自己處理重複。那什麼時候該換一本帳？一開始最省的做法，其實是自己用一張表記。每做完一步就寫一筆，重跑時直接跳過去。等這張表越長越大，開始要等、要能喊停，甚至還要做失敗補償。<short pause>這時候你其實已經在手刻第三本帳了，對吧？直接換成現成工具，通常比較划算啦。",
+   "lint": {
+    "chars": 191,
+    "precise_numbers": [],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 18.1,
+    "max_sentence_len": 28,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份報告最後提醒了一件事。不管你選哪一本帳，它都只管自己帳內的事喔。你買到的，其實只是有人幫你記帳而已。事情會不會重複發生？<short pause>根本沒有人能替你保證。系統跟系統的交界，你要自己帶號碼牌。那什麼時候才該換一本帳呢？其實最省的做法，是先自己用一張表來記。每做完一步就記一筆，重跑時直接跳過。可是當你的表開始長出新欄位，像是要等時間、要能從外面喊停，甚至還要去補償之前的步驟。這時候你其實已經在手刻第三本帳了啦。所以換成現成的工具，通常比較划算。",
+   "lint": {
+    "chars": 218,
+    "precise_numbers": [],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 17.2,
+    "max_sentence_len": 41,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份報告最後提醒，每一本帳都只對帳內負責。像 n8n 重試會重發訊息。說穿了，買工具都只是有人替你記帳。但事情只發生一次，框架能替你保證嗎？其實不行喔。<short pause> 到了系統邊界，都要自己帶防重複標籤。那什麼時候該換一本帳？一開始最省的做法，是在資料庫自己記。每做完一步記一筆，重跑時直接跳過。你想想看，等這張表開始越長越寬，出現要等多久、中途喊停、還要能補償，這就表示，你其實已經在手刻第三本帳了啦。這時候換成現成的引擎，通常比較划算。",
+   "lint": {
+    "chars": 210,
+    "precise_numbers": [
+     "8"
+    ],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 18.1,
+    "max_sentence_len": 53,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "帳內的事喔。",
+   "to": "帳內的事。",
+   "reason": "語助詞減量"
+  }
+ ]
+}

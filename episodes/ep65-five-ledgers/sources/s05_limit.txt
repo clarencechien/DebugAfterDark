@@ -1,0 +1,4 @@
+代價寫在規則裡：流程程式碼必須是確定性的。重播時要走出同一條路，所以不能在流程裡直接讀時間或打 API，這類動作都要包成一個「步驟」。AWS 在 2025 年 12 月推出的 Lambda durable functions 用的也是這套規則，重播時會檢查每一步的名稱與型別是否對得上紀錄。
+這本帳後來在雲端各長出一份。AWS Step Functions 用 JSON 寫狀態機，記的是同一種帳，而且讓你自己選耐久程度：Standard 版保證每一步恰好執行一次、最長跑一年。Express 版只保證至少執行一次、最長五分鐘，計價方式也跟著不同。Cloudflare 在 2024 年 10 月推出 Workflows 公測，技術文章寫明每個 workflow instance 都對應一個以 SQLite 儲存的 Durable Object。
+接回〈演員登台〉 講到 Durable Objects，順手把第三類東西請出場。Durable Object 是一個 Actor：每個 ID 一個實體，自己保管一份狀態，一次處理一則訊息。它記的是「這個東西現在的樣子」，所以它本身不是 workflow。Cloudflare 把 Actor 當成地基，在上面蓋出記執行歷史帳的 Workflows。Actor 從 1973 年走到 Durable Objects 的那段路，在〈演員登台〉講過。
+這本帳記得每一步的結果，管不到帳外面的世界。一個步驟逾時重跑，外面的付款 API 可能已經扣過一次款。Medium 那篇文章講得很直接：耐久執行不會讓外部 API 只執行一次。

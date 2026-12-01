@@ -1,0 +1,139 @@
+{
+ "segment": "s08_one_bill",
+ "position": "第 9 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "427225f996d1b5d4811c170b0938f32f027d106e869c00bd95a856bb8d5724e2",
+ "previous_context": "算下來比固定月租的主機，貴了將近三倍。說穿了，這就是形狀合不合的問題嘛。",
+ "original": {
+  "text": "那中間那六成、省不了多少的產品，為什麼還選它？報告說，這一段沒有使用者調查，只是作者的推測：買到的是一張帳單。二〇二六年，Cloudflare 把別家的服務一項一項收進自己的帳單，像別家的資料庫，還有 OpenAI、Anthropic、Google 的模型費用。可是這張帳單有價格：模型費用走它的帳單，儲值時要多付百分之五。報告算了一個 agent 的例子，平台費省下來的錢，有六到九成會被這百分之五吃掉。接回上一集：帳單上的名字，原本跟出事要負責的人綁在一起。Cloudflare 把兩個拆開了，名字印它的，資料庫出問題，還是找原廠。",
+  "lint": {
+   "chars": 262,
+   "precise_numbers": [
+    "百分之五",
+    "百分之五"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 36.4,
+   "max_sentence_len": 72,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那中間那將近六成、沒省多少錢的人呢？\n既然沒差多少，大家為什麼還要選？\n這份報告推測，其實大家買的是一張帳單。<short pause>\n它把別家的服務，通通包進自己的帳單裡。\n不管是資料庫，還是各大模型的 token 費用。\n但這張帳單，是有代價的喔。\n走它的儲值系統，要多收百分之五的手續費。\n你想想看，這樣划算嗎？\n報告裡算了一個 agent 的情境。\n原本省下來的錢，大半都被這筆費用吃掉了。<short pause>\n而且，帳單抬頭印的是 Cloudflare。\n要是資料庫出事了，你還是得找原廠處理。\n講白了，它拿走了帳單上的名字。\n但維護的責任，依然留在原廠身上嘛。",
+   "lint": {
+    "chars": 246,
+    "precise_numbers": [
+     "百分之五"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 16.6,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那中間那六成差額不大的產品，大家到底在買什麼？這份報告推測，大家買的其實是一張帳單。Cloudflare 把別人的服務，一項一項收進自己的發票裡。像別家的資料庫，還有各大廠的模型費用。全部整合成一張，聽起來很方便對吧？可是這張便利的帳單，其實有代價喔。<short pause> 如果模型費用走他們的系統，儲值的時候要多收百分之五。算下來，平台省下的錢，大半都被吃掉了。那出事的時候要找誰？帳單上印的是 Cloudflare。但資料庫要是掛掉，支援還是得找原廠處理。講白了，它拿走發票上的名字，責任還是留在原廠那邊啦。",
+   "lint": {
+    "chars": 243,
+    "precise_numbers": [
+     "百分之五"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 19.2,
+    "max_sentence_len": 29,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那中間將近六成、省不了多少錢的產品呢？\n既然價錢差不多，大家為什麼還選它？\n報告裡說，大家買的其實是一張整合帳單。\n這就像去百貨公司，所有專櫃可以一起結帳嘛。\n他們把別家的服務，通通包進自己的發票裡。\n像是開外部資料庫，或是串接各家的模型。\n但這張方便的帳單，其實是有代價的喔。<short pause>\n光是模型費用走他們儲值，就要加收百分之五。\n算下來，原本省下的平台費，\n大概有六成到九成，全被這筆費用吃掉了。\n而且你想想看，名字跟責任其實被拆開了對吧？\n帳單上面雖然印著 Cloudflare，\n但資料庫真出事，你還是得回頭找原廠處理啦。",
+   "lint": {
+    "chars": 247,
+    "precise_numbers": [
+     "百",
+     "百分之五"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 21.5,
+    "max_sentence_len": 39,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "這份報告推測，其實大家買的是一張帳單。",
+   "to": "這份報告推測，大家買的是一張帳單。作者也說，這段沒有使用者調查。",
+   "reason": "補原文的但書"
+  },
+  {
+   "from": "但這張帳單，是有代價的喔。走它的儲值系統，要多收百分之五的手續費。你想想看，這樣划算嗎？",
+   "to": "但這張帳單有價格。模型費用走它的帳單，儲值時要多付百分之五。",
+   "reason": "「這樣划算嗎」是加的判斷；照原文"
+  },
+  {
+   "from": "原本省下來的錢，大半都被這筆費用吃掉了。",
+   "to": "平台省下來的錢，有六到九成會被這百分之五吃掉。",
+   "reason": "照原文"
+  },
+  {
+   "from": "但維護的責任，依然留在原廠身上嘛。",
+   "to": "但出事要負責的，還是原廠。",
+   "reason": "措辭"
+  }
+ ]
+}

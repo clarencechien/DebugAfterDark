@@ -1,0 +1,158 @@
+{
+ "segment": "s10_agent",
+ "position": "第 11 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "1b05e7fdf73d5b02d698a2979fd172ef56751195d1a58c6c2546fdc3b01a2315",
+ "previous_context": "所以付款 API 都要帶 idempotency key。這就像抽號碼牌一樣，Stripe 收到同一把 key 的話，就只會回傳第一次的結果，完全不會再扣一次錢喔。",
+ "original": {
+  "text": "二〇二五年起，這幾本帳的主人幾乎同時改口，都說自己是 agent 的編排層。名字都掛上了 agent，帳本一本也沒換。所以挑 agent 工具時，先問一句：你的 agent 最怕丟哪一本帳？怕丟掉誰核准過的紀錄，看第一本。怕 agent 跑到一半要整個重來，看第三本。怕餵給它的資料過期，那其實是第四、第五本帳的問題，換一個 agent 框架也解決不了。順帶一提，Camunda 自己的調查說，七成多的組織說有在用 agent，但過去一年只有大約一成的用法真正上線，這是廠商的調查。",
+  "lint": {
+   "chars": 228,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第三",
+    "第四",
+    "第五"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 31.6,
+   "max_sentence_len": 61,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "話說回來，到了這兩年，<short pause>\n這些工具幾乎都改口了。\n每家都說自己是 agent 的編排層。\n講白了，名字掛上去，\n底下的帳本一本都沒換啊。\n所以挑工具的時候，先問一個核心問題。\n你想想看，你的 agent 最怕丟哪一本帳？<short pause>\n如果怕稽核紀錄不見，那就去看第一本。\n要是怕 loop 跑一半得全部重來，\n那就去看第三本。\n那如果怕餵進去的資料過期呢？\n其實這是第四、第五本帳的責任，\n你換再多 agent 框架也救不回來啦。\n再來看看這波熱潮，\n廠商調查說，七成多的組織說有在用，\n但真正上線的，只有百分之十一喔。",
+   "lint": {
+    "chars": 230,
+    "precise_numbers": [
+     "百分之十一"
+    ],
+    "enumerations": [
+     "第一",
+     "第三",
+     "第四",
+     "第五"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 22.0,
+    "max_sentence_len": 41,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "到了二〇二五年，<short pause> 這幾本帳的主人幾乎都改口了。大家突然都說自己是 agent 的編排層。其實說穿了，名字都掛上 agent，底層記的帳本一本也沒換啦。那你幫公司挑工具的時候，要怎麼選？先問一句，你的 agent 最怕丟哪一本帳？如果怕丟掉誰核准過的紀錄，就看第一本。怕 agent 跑到一半整輪重來，看第三本。那要是怕餵給它的資料過期呢？這其實是第四、第五本資料帳的問題，換一個 agent 框架也解決不了。接著看 Camunda 自己的調查，七成多的公司說自己在用 agent，但過去一年真正上線的，只有百分之十一。這是廠商的調查，大家參考就好喔。",
+   "lint": {
+    "chars": 262,
+    "precise_numbers": [
+     "百分之十一"
+    ],
+    "enumerations": [
+     "第一",
+     "第三",
+     "第四",
+     "第五"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 22.8,
+    "max_sentence_len": 51,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "二〇二五年開始，這些廠商突然都改口了。<short pause>\n大家都在名字前面，掛上 agent 的編排層。\n但說穿了，骨子裡的帳本一本都沒換過喔。\n所以要幫公司挑工具的時候，要怎麼選？\n你只要先問自己一句話就好。\n你想想看，你的 agent 最怕丟哪一本帳？\n怕丟掉誰核准過的紀錄，就去看第一本。\n再來，怕跑一半要整個重來，就選第三本。\n那要是怕餵給 agent 的資料過期呢？\n其實這是資料問題，換框架也解決不了啦。<short pause>\n話說回來，廠商的調查也滿有意思的。\n有七成多的公司說自己在用 agent，\n但過去一年真正進到正式環境的，只有百分之十一。",
+   "lint": {
+    "chars": 242,
+    "precise_numbers": [
+     "百分之十一"
+    ],
+    "enumerations": [
+     "第一",
+     "第三"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 19.2,
+    "max_sentence_len": 40,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "這些廠商突然都改口了。",
+   "to": "這幾本帳的主人，幾乎同時改口了。",
+   "reason": "照原文"
+  },
+  {
+   "from": "一本都沒換過喔。",
+   "to": "一本都沒換過。",
+   "reason": "語助詞減量"
+  },
+  {
+   "from": "就選第三本。",
+   "to": "就看第三本。",
+   "reason": "不給選購建議"
+  },
+  {
+   "from": "其實這是資料問題，換框架也解決不了啦。",
+   "to": "那其實是第四、第五本帳的問題，換一個 agent 框架也解決不了。",
+   "reason": "照原稿"
+  },
+  {
+   "from": "話說回來，廠商的調查也滿有意思的。有七成多的公司說自己在用 agent，但過去一年真正進到正式環境的，只有百分之十一。",
+   "to": "順帶一提，Camunda 自己的調查說，七成多的組織有在用 agent。但過去一年，真正進到正式環境的用例，只有百分之十一。這是廠商做的調查。",
+   "reason": "11% 是用例不是公司；標明廠商調查"
+  }
+ ]
+}

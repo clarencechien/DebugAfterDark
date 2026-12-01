@@ -1,0 +1,7 @@
+第三回 · 2010–2025
+同一批人把圖改成程式，記一本執行歷史帳
+第三本帳的故事有兩個主角。Maxim Fateev 是 Amazon Simple Workflow Service（SWF）公開版的技術負責人，Samar Abbas 是同一個團隊的成員，SWF 在 2012 年初對外推出。之後 Abbas 回到微軟 Azure，主導 Durable Task Framework，這套框架後來成了 Azure Durable Functions 的底層。兩人在 Uber 重逢，2017 年開源 Cadence。2019 年 10 月，他們離開 Uber 創立 Temporal。
+同一個想法，跟著兩個人換了三家公司
+實線是有血緣的傳承，虛線框是各家雲端自己做的同類產品
+放大圖 ⤢
+這一派的轉折，是把流程從圖改成程式碼。流程就是一段普通的函式：先做 A，等審核，再做 B。引擎在背後把每一步的結果記成事件歷史。機器當掉之後，新的 worker 從頭重新執行這段函式，碰到歷史裡已經有結果的步驟，就直接拿結果、不再真的執行，一路快轉回中斷點。

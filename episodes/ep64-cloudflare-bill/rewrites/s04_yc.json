@@ -1,0 +1,133 @@
+{
+ "segment": "s04_yc",
+ "position": "第 5 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "d47bb1e4fd00ff1e1fbff0efd8d4d9f83899998f437684c1ef102fbc4f59a2ed",
+ "previous_context": "其實所謂的八成不會錯。只是把前兩類加在一起算而已喔。",
+ "original": {
+  "text": "分母用的是 YC 的公開公司名錄。YC 是美國最有名的新創加速器，名錄裡有六千三百多家公司，每一家都有 YC 自己標的產業。作者先照產業給每家一個預設類別，再看每家公司的一句話介紹做修正，例如提到 GPU、模型訓練的，改成形狀不對。他也承認一定有誤判，所以每個結果都給一個寬鬆版、一個嚴格版，用範圍來講。他還特別說，這份名錄偏給企業用的軟體、偏美國公司，代表不了台灣。",
+  "lint": {
+   "chars": 178,
+   "precise_numbers": [
+    "六千三百"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 34.6,
+   "max_sentence_len": 52,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那算這筆帳的分母是哪裡來的？\n作者用的是 YC 的公開名錄。<short pause>\n名錄裡有六千三百多家公司。\n每家都有自己標好的產業類別喔。\n那作者要怎麼分？\n他先照產業給每家一個預設分類。\n然後看每家公司的一句話介紹。\n像是有提到 GPU 或是模型訓練的。\n就直接改分到形狀不對。\n不過挑關鍵字難免會有誤判嘛。\n所以每個算出來的結果。\n他都給了寬鬆跟嚴格兩種版本。\n用範圍來說話。\n作者也有特別提醒喔。\nYC 的名錄偏向美國跟企業軟體。\n不能直接代表台灣的生態啦。",
+   "lint": {
+    "chars": 203,
+    "precise_numbers": [
+     "六千三百"
+    ],
+    "enumerations": [],
+    "sentences": 16,
+    "avg_sentence_len": 11.7,
+    "max_sentence_len": 15,
+    "sentences_over_20": 0,
+    "particles_per_100": 2.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那這個比例的分母到底是怎麼來的？\n作者用的是 YC 的公開名錄。\nYC 就是美國很有名的新創加速器嘛。<short pause>\n裡面總共有六千三百六十家公司。\n每家公司都有官方標好的產業。\n作者先幫每個產業給一個預設類別。\n然後再看公司的一句話簡介做修正。\n比方說看到 GPU 或是模型訓練。\n就直接改成形狀不對。\n你想想看，只抓關鍵字一定會有誤判吧？\n所以他同時給了寬鬆跟嚴格兩個版本。\n用一個範圍來說話啦。\n不過這份資料偏向美國的企業軟體。\n其實代表不了台灣的 app 生態喔。",
+   "lint": {
+    "chars": 209,
+    "precise_numbers": [
+     "六千三百六十"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 13.9,
+    "max_sentence_len": 17,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那這個比例的分母，是怎麼算出來的？\n其實作者用的是 YC 的公開名錄喔。<short pause>\n裡面有六千三百六十家新創公司。\n每家公司都有標記自己的產業類別。\n做法很簡單，先照產業分好預設類別。\n然後看公司的一句話簡介做修正。\n像是提到 GPU 的，就改歸類到形狀不對。\n作者也知道關鍵字一定會誤判，對吧？\n所以每個結果，都有寬鬆跟嚴格兩個版本。\n用一個範圍來說話，這樣比較客觀。\n不過這份名錄偏向 B2B，也偏美國。\n說穿了，它沒辦法直接代表台灣的生態啦。",
+   "lint": {
+    "chars": 203,
+    "precise_numbers": [
+     "六千三百六十",
+     "2"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 15.9,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "每家都有自己標好的產業類別喔。",
+   "to": "每家都有 YC 標好的產業類別。",
+   "reason": "語助詞；誰標的"
+  },
+  {
+   "from": "不過挑關鍵字難免會有誤判嘛。",
+   "to": "作者也承認，一定會有誤判。",
+   "reason": "語助詞；照原文"
+  },
+  {
+   "from": "作者也有特別提醒喔。YC 的名錄偏向美國跟企業軟體。不能直接代表台灣的生態啦。",
+   "to": "他還特別提醒，YC 的名錄偏向美國跟企業軟體，代表不了台灣。",
+   "reason": "語助詞太多"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+第六回 · 2025–2026
+大家都說自己是 agent 的編排層
+2025 年起，這幾本帳的主人幾乎同時改了口。
+誰
+現在怎麼說
+實際記的是
+Camunda
+agentic orchestration：agent、人、系統放進同一張 BPMN
+第一本：誰核准過、流程走到哪
+n8n
+原生 AI 能力，拖拉就能做出 agent 流程
+第二本：每次執行的快照
+Temporal
+OpenAI Agents SDK 跑在 workflow 裡，每次模型呼叫都是一個步驟
+第三本：agent loop 跑到第幾輪
+Lambda durable functions
+明講適用於 agentic AI 應用
+第三本
+Cloudflare Workflows
+用 waitForEvent 讓 agent 動手前先等人核准
+第三本
+Airflow 3
+為 AI 時代重新設計資料編排
+第四本
+Fivetran + dbt Labs
+給 AI agent 的資料基礎設施
+第五本
+名字都掛上了 agent，帳本一本也沒換。所以挑 agent 的編排工具，先問一句：你的 agent 最怕丟哪一本帳？怕丟稽核軌跡，看第一本。怕 loop 跑到一半要整個重來，看第三本。怕餵給 agent 的資料過期，那其實是第四、五本的問題，換一個 agent 框架也解決不了。
+這股熱潮的溫度也要一併記下。Camunda 自己的 2026 年調查說，71% 的組織表示有在用 AI agent，但過去一年只有 11% 的 agentic 用例真正進到正式環境。這是廠商做的調查，數字照廠商說法。

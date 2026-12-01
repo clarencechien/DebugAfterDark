@@ -1,0 +1,126 @@
+{
+ "segment": "s12_outro",
+ "position": "第 13 段，共 13 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "a649ba14d81af161f90ca479f892992c4d961c5bd67aa6fa975ce4b8200be983",
+ "previous_context": "這時候你其實已經在手刻第三本帳了啦。所以換成現成的工具，通常比較划算。",
+ "original": {
+  "text": "好，今晚的 breakpoint。第一，每一種 workflow 工具都在替你記一本帳，分辨它們只要問兩件事：它記住什麼，出事從哪裡重來。第二，名字都掛上了 agent，帳本一本也沒換，先想清楚你最怕丟哪一本。第三，事情只發生一次這件事，沒有人替你保證，帳本的邊界上要自己帶號碼牌。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 174,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 23.9,
+   "max_sentence_len": 49,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一是，流程工具其實都在幫你記帳。\n想分清楚，只要看它記住什麼。\n還有出事之後從哪裡重來，對吧？\n再來，就算現在都掛上 agent 的名字，\n核心的帳本其實一本也沒換啦。\n所以先想清楚，你最怕搞丟哪一本帳。\n最後，沒有工具能保證事情只跑一次喔。\n在系統邊界上，記得要自己帶號碼牌防重。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 186,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 15.9,
+    "max_sentence_len": 32,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，workflow 工具都在幫你記帳啦。\n挑工具時，就看它記什麼、出事怎麼重來。\n第二，就算掛上 agent，帳本其實也沒換嘛。\n你想想看，你最怕丟掉的到底是哪一本？\n第三，沒有人能保證事情只發生一次。\n所以跨出帳本邊界，號碼牌要自己帶好喔。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 169,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 15.9,
+    "max_sentence_len": 21,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，挑工具其實就是挑帳本。\n你只要問它到底記住什麼？\n還有出事的時候從哪裡重來？\n然後，現在大家都在講 agent。\n可是底層的帳本其實根本沒換。\n你要先想清楚自己最怕丟哪一本。\n再來，工具只管得到自己家門內，對吧？\n事情真的只發生一次，沒人會替你保證。\n跨出帳本邊界，號碼牌還是要自己帶好啦。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 192,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 13.8,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "好，今晚的 breakpoint。<short pause>第一，挑工具其實就是挑帳本。你只要問它到底記住什麼？還有出事的時候從哪裡重來？然後，現在大家都在講 agent。可是底層的帳本其實根本沒換。你要先想清楚自己最怕丟哪一本。再來，工具只管得到自己家門內，對吧？事情真的只發生一次，沒人會替你保證。跨出帳本邊界，號碼牌還是要自己帶好啦。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。<short pause>第一，每一種 workflow 工具，都在替你記一本帳。分辨它們只要問兩件事：它記住什麼？出事的時候，從哪裡重來？第二，名字都掛上了 agent，帳本一本也沒換。先想清楚，你最怕丟哪一本。第三，事情只發生一次這件事，沒有人替你保證。帳本的邊界上，號碼牌要自己帶。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "整段換回原稿三點結構，刪「對吧」「啦」"
+  }
+ ]
+}

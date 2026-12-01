@@ -1,0 +1,135 @@
+{
+ "segment": "s09_agent",
+ "position": "第 10 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "a1f3cd41853ae87d88b7f6f1f6cb749ada1b5603bfc8277daa1360aa7624ebe4",
+ "previous_context": "講白了，它拿走了帳單上的名字。但維護的責任，依然留在原廠身上嘛。",
+ "original": {
+  "text": "再看 AI 產品。報告假設這個 app 加上 agent 功能，每個月跑三萬個任務。平台那一層，像沙箱、瀏覽器、流程這些，Cloudflare 便宜三到四倍。可是大頭是模型的 token，一個月七千多美元，在哪個平台都是原價。所以整張帳單只差百分之五到八。還有一件事要注意：Cloudflare 這邊沒有硬上限，預算警示預設只會寄信，而且用量一天才結算一次，警示隔天才到。所以每個使用者的額度、全站一天的預算這種保險絲，要自己在程式裡裝。",
+  "lint": {
+   "chars": 210,
+   "precise_numbers": [
+    "三萬",
+    "七千",
+    "百分之五"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 29.0,
+   "max_sentence_len": 56,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "接著看 AI 產品。\n如果你的 app 加上 agent 功能，\n每個月跑三萬個任務。\n算下來，它的平台層便宜了三四倍。\n像是沙箱跟瀏覽器，都省很多。\n但你知道大頭在哪裡嗎？<short pause>\n其實是模型的 token。\n不管在哪個平台，token 都是原價轉手。\n光是模型費用，一個月就要七千多美金。\n所以算到最後，整張帳單只差了百分之五。\n忙了半天，結果差不到一成，對吧？\n然後還有一點要注意喔。\nCloudflare 基礎設施沒有硬上限。\n預算警示預設只會寄信。\n而且它一天結算一次，隔天才會收到。\n所以每人額度跟日預算這種保險絲，\n你一定要自己在程式裡裝好啦。",
+   "lint": {
+    "chars": 250,
+    "precise_numbers": [
+     "三萬",
+     "七千",
+     "百分之五"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.7,
+    "max_sentence_len": 29,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接著來看 AI 產品。<short pause> 如果你的 app 加上了 agent 功能，每個月跑幾萬個任務，帳單會變怎樣？其實平台層像是沙箱跟流程，Cloudflare 便宜了三四倍喔。但真正的花費大頭，是模型的 token。不管你在哪家買，token 都是原價。所以整張帳單算下來，其實只差百分之五。很驚訝對吧？還有一點要特別注意，Cloudflare 預設不會直接擋下請求。它的預算警示只會寄信，隔天才收到。你想想看，萬一 agent 自己繞圈子，成本跑得比營收還快。<short pause> 所以每人配額跟每日預算這種保險絲，你一定要自己在程式裡裝好啦。",
+   "lint": {
+    "chars": 244,
+    "precise_numbers": [
+     "萬",
+     "百分之五",
+     "萬一"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 21.2,
+    "max_sentence_len": 34,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接著來看 AI 產品的部分。如果給 app 加上 agent 功能，一個月跑幾萬個任務，你想想看，帳單會變怎樣？平台層的沙箱或流程，Cloudflare 確實便宜三四倍。可是真正的開銷，其實在模型吃掉的 token 耶。光是 token，一個月就要七千多美元，在哪個平台買都是原價。所以整張帳單算下來，其實只差了百分之五左右。<short pause>然後還有一個地方要小心。Cloudflare 這邊沒有預算硬上限。它的警示信一天才結算一次，隔天才寄到，對吧？要是 agent 在那邊繞圈子，成本會跑得比營收還快。所以使用者的配額跟保險絲，你得自己寫進程式裡啦。",
+   "lint": {
+    "chars": 256,
+    "precise_numbers": [
+     "萬",
+     "七千",
+     "百分之五"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 22.3,
+    "max_sentence_len": 37,
+    "sentences_over_20": 8,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "所以算到最後，整張帳單只差了百分之五。忙了半天，結果差不到一成，對吧？",
+   "to": "所以算到最後，整張帳單只差了百分之五到八。",
+   "reason": "照原文；「忙了半天」是加的評語"
+  },
+  {
+   "from": "然後還有一點要注意喔。",
+   "to": "然後還有一點要注意。",
+   "reason": "語助詞太多"
+  }
+ ]
+}

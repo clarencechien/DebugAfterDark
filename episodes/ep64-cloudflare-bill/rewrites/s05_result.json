@@ -1,0 +1,133 @@
+{
+ "segment": "s05_result",
+ "position": "第 6 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "66d25506e414a8f9fe5804c8db6715759bedeaf0e26a956451de21ea87c9ac01",
+ "previous_context": "YC 的名錄偏向美國跟企業軟體。不能直接代表台灣的生態啦。",
+ "original": {
+  "text": "結果是這樣。看二〇二四年以後成立的新公司，扣掉無關的，不吃虧的比例寬鬆算八成五，嚴格算，把金融和醫療都算成形狀不對，也還有七成一。所以「八成不會錯」站得住，大概落在七成到八成半。可是「八成最省」不成立。真的省很多的，新公司裡最多一成二，請另一個模型盲評，數字更低，報告估實際大約一成上下。作者也提醒，同一套標準他沒有拿去量別的平台，照規則看，其他平台在一般企業軟體上多半也算不吃虧。所以八成說的是 Cloudflare 沒有被扣分，還談不上加分。",
+  "lint": {
+   "chars": 221,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 30.6,
+   "max_sentence_len": 58,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "不過整理出來的結果，還是很有意思。\n看二〇二四年以後的新公司。\n扣掉無關的項目之後。\n大概有七成到八成半都不吃虧。\n什麼叫不吃虧？\n就是放得上去，價錢也合理。\n就像去熱炒店，不一定驚豔但能吃飽。\n所以八成不會錯，其實站得住腳喔。<short pause>\n可是八成最省就完全不成立了。\n真正能省很多的，上限只有百分之十二點六。\n這份報告推算，實際大概只有一成上下。\n那其他平台呢？\n其實照這套標準來看。\n別家在一般企業軟體上，也算不吃虧啦。\n所以這八成，只是代表它沒被扣分。\n還完全談不上加分呢。",
+   "lint": {
+    "chars": 220,
+    "precise_numbers": [
+     "百分之十二點六"
+    ],
+    "enumerations": [],
+    "sentences": 16,
+    "avg_sentence_len": 12.8,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "不過看算出來的結果，其實蠻有意思的。\n你看二〇二四年之後的新公司，\n扣掉跟雲端沒什麼關係的，\n選 Cloudflare 不吃虧的大概有八成半。\n就算標準拉嚴格，把金融醫療拿掉，\n也還有七成多。\n所以說八成不會錯，這句話算站得住腳。\n那是不是代表選它最省錢？<short pause>\n其實不是喔。\n真的省到錢的比例，上限大概才一成多。\n這份報告也提醒，這套標準沒拿去測別家。\n一般的企業軟體放其他平台，多半也不會吃虧。\n所以這個八成，講白了只是沒被扣分，\n還談不上加分啦。",
+   "lint": {
+    "chars": 208,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 19.8,
+    "max_sentence_len": 47,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "不過光看這批名單，數字就很有意思了。看二〇二四年以後的新公司。扣掉無關的之後呢？不吃虧的比例，大概落在七成到八成半。所以說八成不會錯，其實站得住腳喔。那八成最省成立嗎？完全不成立。<short pause>真的能省大錢的，最多只有百分之十二點六。算下來大概十家才一家，其實很少耶。這就像大家都能及格，但拿高分的不多。而且照同樣標準看，別的平台多半也不吃虧。所以這八成只是沒被扣分，還談不上加分啦。",
+   "lint": {
+    "chars": 185,
+    "precise_numbers": [
+     "百分之十二點六"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 14.4,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "就算標準拉嚴格，把金融醫療拿掉，也還有七成多。",
+   "to": "就算標準拉嚴格，把金融和醫療都算成形狀不對，也還有七成多。",
+   "reason": "照原文：不是拿掉，是改算形狀不對"
+  },
+  {
+   "from": "真的省到錢的比例，上限大概才一成多。",
+   "to": "真的省到錢的比例，上限大概一成二。另外請一個模型盲評，數字更低，報告估實際大約一成上下。",
+   "reason": "補原文的盲評與估計"
+  },
+  {
+   "from": "其實不是喔。",
+   "to": "其實不是。",
+   "reason": "語助詞太多"
+  },
+  {
+   "from": "報告估實際大約一成上下",
+   "to": "報告估實際大概一成上下",
+   "reason": "音檔唸成「大概」，稿子跟著改（同義）"
+  }
+ ]
+}

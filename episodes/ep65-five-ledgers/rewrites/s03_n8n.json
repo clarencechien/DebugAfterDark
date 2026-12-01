@@ -1,0 +1,135 @@
+{
+ "segment": "s03_n8n",
+ "position": "第 4 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "a05aa8adb6992738fa530af61faf2c439b81ea82f927a0f9e60f8ccc66573d14",
+ "previous_context": "就是不寫程式的人也看得懂、改得動。這張圖就像業務跟工程師之間的合約。",
+ "original": {
+  "text": "第二本帳是給一般人用的，像 Zapier、n8n。業務、行銷自己拖拉幾個節點，就能把表單和通訊軟體串起來：來了新訂單，寫進試算表，再發一則通知。這本帳很直白：每跑一次，就把進來的資料和每個節點的輸出整份存下來。所以重試的時候，已經成功的節點保留結果，失敗的那個節點把整批資料再做一次。回到開頭那十則通知：這本帳記得哪個節點失敗了，可是沒記住這個節點做到第幾筆，所以前兩則又發了一次。",
+  "lint": {
+   "chars": 190,
+   "precise_numbers": [
+    "8"
+   ],
+   "enumerations": [
+    "第二"
+   ],
+   "sentences": 5,
+   "avg_sentence_len": 37.0,
+   "max_sentence_len": 48,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "到了第二代，換成業務和行銷自己畫流程。\n像是 Zapier 或 n8n 這類工具。\n大家自己拉節點，把表單跟通訊軟體串起來。\n新訂單寫進試算表，再發個通知，很方便對吧？\n這本帳的做法其實很直白。<short pause>\n每跑一次，它就把每個節點的資料整份存下來。\n可是你想想看，如果跑失敗了怎麼辦？\n按重試的時候，成功的節點會保留結果，\n但失敗的節點，整批資料會再做一次。\n假設要發十則訊息，發到第三則卡住，\n按重試，前兩則其實又會被多發一次。<sigh>\n因為它只記得哪個節點失敗，\n沒記住節點裡面做到第幾筆啦。",
+   "lint": {
+    "chars": 223,
+    "precise_numbers": [
+     "8"
+    ],
+    "enumerations": [
+     "第二",
+     "第三"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 21.3,
+    "max_sentence_len": 34,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "後來大家不用等合約了。<short pause>\n像 Zapier 或 n8n 這類工具，\n業務自己拉節點就能串好。\n新訂單進來，寫進試算表再發通知。\n其實這本帳的記法很直白。\n每跑一次，就把節點的輸出整份存下來。\n那出錯要重跑的時候呢？你想想看。<short pause>\n它保留成功的步驟，壞掉那步整批重做。\n假設這步要發十筆訊息，發到一半斷線，\n你按重試，前面發過的又會再發一次喔。\n因為它只記哪一步失敗，\n根本沒記住做到第幾筆嘛。",
+   "lint": {
+    "chars": 178,
+    "precise_numbers": [
+     "8"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 16.8,
+    "max_sentence_len": 35,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以到了第二本帳，換成一般人自己畫流程。像 Zapier 或是 n8n 這類工具。業務自己拉幾個節點，就能把流程串起來。比方說收到新訂單，寫進試算表，再發通知。它的記帳方式其實很直白喔。每跑一次，就把每個節點的資料整份存下來。就像替每個步驟拍一張快照。<short pause>那要是中途出錯了呢？按下重試，成功的節點不用動。但是失敗的節點，會把整批資料全部重做。你想想看，如果這個節點要發十則訊息，發到第三則掛掉了。這時候重試會怎樣？前面兩則就會再發一次。因為這本帳只記得哪個節點失敗了，根本沒記住裡面做到第幾筆啦。",
+   "lint": {
+    "chars": 242,
+    "precise_numbers": [
+     "8"
+    ],
+    "enumerations": [
+     "第二",
+     "第三"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 16.3,
+    "max_sentence_len": 29,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "其實很直白喔。",
+   "to": "其實很直白。",
+   "reason": "語助詞減量"
+  },
+  {
+   "from": "根本沒記住裡面做到第幾筆啦。",
+   "to": "沒記住裡面做到第幾筆。",
+   "reason": "語助詞減量、刪加強語氣"
+  }
+ ]
+}

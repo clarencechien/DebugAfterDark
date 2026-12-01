@@ -1,0 +1,135 @@
+{
+ "segment": "s01_two",
+ "position": "第 2 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "1d2fcc2ae78c52ad8638c018f9f1184a361e532bb67f35fc44348960349222d2",
+ "previous_context": "這集我們就來看，工具到底幫你記了什麼。還有哪一件事，是完全沒人幫你記的。",
+ "original": {
+  "text": "故事從一則留言開始。今年十一月，Medium 上有一篇文章介紹 Temporal 這類工具，底下只有一則留言：這不就是 Airflow 嗎？這問題不算離譜，它們都叫自己 workflow，都會重試、都能排程，畫出來都是方塊加箭頭。報告說，要分辨任何一個 workflow 工具，只要問兩個問題：第一，它替你記住了什麼；第二，出事之後，翻哪一本帳、從哪裡接著做。帳上記的大概分兩種：一種記「這件事走到哪一步」，一種記「這批資料處理到哪裡」。",
+  "lint": {
+   "chars": 211,
+   "precise_numbers": [
+    "十一"
+   ],
+   "enumerations": [
+    "第一",
+    "第二"
+   ],
+   "sentences": 5,
+   "avg_sentence_len": 41.2,
+   "max_sentence_len": 62,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "事情要從 Medium 上的一篇文章講起。有人介紹 Temporal 這類工具，底下只有一則留言問說，這不就是 Airflow 嗎？<short pause>老實說，這問題問得很合理。它們都叫 workflow，都能排程跟重試，畫出來也都是方塊加箭頭，對吧？其實真正的差別，藏在看不見的帳本裡。要分辨工具差在哪，你想想看，只要問兩個問題就好。第一，它替你記住了什麼？第二，出事之後，翻哪一本帳接著做？帳本大致分成兩種。一種是流程帳，記這件事走到哪一步了。然後另一種是資料帳，記這批資料處理到了哪一筆。",
+   "lint": {
+    "chars": 230,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 19.9,
+    "max_sentence_len": 40,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "故事其實來自一則留言。<short pause>\n十一月有篇文章，介紹 Temporal 這類工具。\n底下只有一則留言問說：\n這不就是 Airflow 嗎？\n其實這個問題問得很合理，對吧？\n因為它們都叫自己 workflow，\n都會自動重試，也都能排程，\n畫成圖也都是方塊加箭頭。\n那差別到底在哪裡？\n說穿了，只要問兩個問題。\n第一，它到底替你記住了什麼？\n第二，出事之後，要翻哪一本帳接著做？\n工具替你記的帳，主要分兩種。\n一種是流程帳，記這件事走到哪一步。\n另一種是資料帳，記資料處理到哪一筆了。",
+   "lint": {
+    "chars": 218,
+    "precise_numbers": [
+     "十一"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 17.2,
+    "max_sentence_len": 41,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 5,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "故事要從一則留言講起。\n有篇文章介紹 Temporal 這類工具。\n底下只有一則留言。\n問說，這不就是 Airflow 嗎？\n其實這個問題問得滿合理的。<short pause>\n你想想看，它們都叫 workflow，對吧？\n兩個都會自動重試，也都能排程。\n畫成圖，看起來都是方塊加箭頭。\n但差別就在，它們記的帳完全不同。\n所以要搞懂它們，只要問兩個問題。\n第一，它到底幫你記住了什麼？\n第二，出事之後，要翻哪本帳接著做？\n工具記的帳，大概分成兩種啦。\n一種是這件事走到哪一步。\n另一種是這批資料處理到哪裡了。",
+   "lint": {
+    "chars": 223,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 13.9,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "其實這個問題問得滿合理的。",
+   "to": "",
+   "reason": "主持人評論，原文無"
+  },
+  {
+   "from": "大概分成兩種啦。",
+   "to": "大概分成兩種。",
+   "reason": "語助詞減量"
+  }
+ ]
+}

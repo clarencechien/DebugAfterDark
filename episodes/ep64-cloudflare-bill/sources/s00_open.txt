@@ -1,0 +1,4 @@
+8 成不會錯，
+1 成真的省
+我原本要驗的是「選 Cloudflare，8 成是最省的」。拿 6,360 家 YC 公司算完，這句話不成立。真的省很多的，在 2024 年以後的新公司裡約一成。有 8 成的只是不吃虧，落在 71% 到 85%。它便宜的地方，是你用到它本來就要蓋的網路。要它另外買硬體的地方，它照行情收。
+2026 年 10 月底有一張清單被大量轉存：Next.js 換 TanStack Start 或 vinext，Vercel 換 Workers，Supabase 拆成四塊，資料庫換 D1，登入換 Better Auth，檔案換 R2，即時功能換 Durable Objects，Redis 換 KV，背景工作換 Queues，結論是「一個 Worker、一張帳單、每月約 5 美元」。Santhanavanich 讀完官方價目，替兩個範例 app 算了帳。小型 app 落在 Workers Paid 的內含額度裡，月費 $5。同樣的 app 放在 Vercel Pro、Supabase Pro 和 Upstash 上是 $45。成長型 app（兩位開發者、每月 3,000 萬次動態請求、1 TB 檔案下載）在 Cloudflare 約 $70.20，對照組約 $192.83。

@@ -1,0 +1,124 @@
+{
+ "segment": "s01_recap",
+ "position": "第 2 段，共 13 段",
+ "avoid": [],
+ "recap": "EP51〈AI 幫你按下購買，帳單上寫的是誰？〉：EP51 說 agent 搶走的是廣告和比價，帳單上印名字、出事要負責的那一層它拿不走。這集從帳單本身看 Cloudflare：它把別家的服務收進自己的帳單，名字和責任被拆開。",
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "8b766ac3f1f704e02411378a6dbfa322d91357307b9b4a7df664c232ce5eff5d",
+ "previous_context": "那它到底便宜在哪裡？什麼樣的產品搬過去，才真的有省到錢？",
+ "original": {
+  "text": "AI 平台地形上一集，EP51，講的是 agent 幫你按下購買之後，帳單上印誰的名字：印名字的那一層，也是出事要負責的那一層。這集是番外，換一個角度，從帳單本身看 Cloudflare。先說它是誰：它原本是做網路的公司，幫網站擋攻擊、加速，後來也讓開發者把程式直接放在它全世界的機器上跑。今晚講三件事：那張清單算對了沒有、「八成」到底是哪一種八成、它為什麼能這麼便宜。",
+  "lint": {
+   "chars": 181,
+   "precise_numbers": [
+    "51"
+   ],
+   "enumerations": [],
+   "sentences": 4,
+   "avg_sentence_len": 44.2,
+   "max_sentence_len": 60,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "上一集 EP51 我們聊到，<short pause> agent 就算再聰明，帳單上印名字、要負責的那一層它拿不走。那如果換成雲端平台呢？其實 Cloudflare 就把這兩件事拆開了。它把別人的服務收進自己的帳單，出事卻還是原廠要負責，對吧？這集我們就從帳單來看 Cloudflare。它原本是幫網站擋攻擊跟加速的，後來全世界的機器都能跑你的程式。今天就來看那張清單到底算對了沒有，還有它到底為什麼可以這麼便宜。",
+   "lint": {
+    "chars": 188,
+    "precise_numbers": [
+     "51"
+    ],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 25.9,
+    "max_sentence_len": 41,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集第五十一集講到，agent 搶走的是廣告跟比價。但帳單上印名字、出事要負責的那一層，它是拿不走的。這集換個角度，從帳單來看 Cloudflare。它把別人的服務收進自己的帳單，直接把名字跟責任拆開了。<short pause>你想想看，帳單上印的是 Cloudflare，但資料庫出事，還是原廠要負責，對吧？所以這集接著看，清單到底算對了沒有、八成到底是哪一種八成，還有它為什麼能這麼便宜啦。",
+   "lint": {
+    "chars": 183,
+    "precise_numbers": [
+     "五十一"
+    ],
+    "enumerations": [
+     "第五十一"
+    ],
+    "sentences": 6,
+    "avg_sentence_len": 29.5,
+    "max_sentence_len": 41,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集我們聊到 EP五十一。那時候說，出事要負責的人，名字才會印在帳單上。其實這集換個角度，直接來看 Cloudflare。你知道它做了什麼嗎？它把帳單上的名字跟責任拆開了。這就像去買 PlanetScale，帳單上面雖然印 Cloudflare，但資料庫出事，還是原廠要去扛，對吧？<short pause>等於它拿走帳單上的名字，責任卻留給原廠。所以我們接著看，那張清單到底算對了沒有，還有它到底為什麼能這麼便宜啦。",
+   "lint": {
+    "chars": 193,
+    "precise_numbers": [
+     "五十一"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 23.1,
+    "max_sentence_len": 52,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "上一集我們聊到 EP五十一。那時候說，出事要負責的人，名字才會印在帳單上。其實這集換個角度，直接來看 Cloudflare。你知道它做了什麼嗎？它把帳單上的名字跟責任拆開了。這就像去買 PlanetScale，帳單上面雖然印 Cloudflare，但資料庫出事，還是原廠要去扛，對吧？<short pause>等於它拿走帳單上的名字，責任卻留給原廠。所以我們接著看，那張清單到底算對了沒有，還有它到底為什麼能這麼便宜啦。",
+   "to": "AI 平台地形上一集，第五十一集，講的是 agent 幫你按下購買之後，帳單上印誰的名字。印名字的那一層，也是出事要負責的那一層。這集是番外，換個角度，從帳單本身來看 Cloudflare。先講它是誰。它原本是做網路的公司，幫網站擋攻擊、加速。後來也讓工程師把程式，直接放在它全世界的機器上跑。<short pause>今晚講三件事。那張清單算對了沒有，「八成」到底是哪一種八成，還有它為什麼能這麼便宜。",
+   "reason": "改寫把 s08 的內容（PlanetScale、名字和責任拆開）搬進回顧，還把 EP51 念成「EP五十一」、漏了 Cloudflare 是誰；照草稿重寫"
+  }
+ ]
+}

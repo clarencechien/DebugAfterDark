@@ -1,0 +1,132 @@
+{
+ "segment": "s09_refund",
+ "position": "第 10 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "73a9ec9bb8eaf6842fdc3cd13830f67e95a150ce95d46a4df4fe406c179f260d",
+ "previous_context": "業務想自己看、自己改，帳就記在第一本。交給工程團隊維護的話，記在第三本就夠了。",
+ "original": {
+  "text": "電商有另一個故事。下單的時候，系統先扣庫存、扣款，再建立出貨單。出貨單失敗了，就要放回庫存、退款。可是補償沒辦法倒帶，款已經扣了，退款是一筆新的動作，有自己的紀錄。也因為扣款可能被重試，付款的 API 都要帶一個 idempotency key，中文叫冪等鍵，就像一張號碼牌：同一張號碼牌送兩次，只算一次。Stripe 收到同一把 key 的第二個請求，會直接回傳第一次的結果，不會再扣一次。",
+  "lint": {
+   "chars": 189,
+   "precise_numbers": [],
+   "enumerations": [
+    "第二",
+    "第一"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 30.5,
+   "max_sentence_len": 66,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實電商流程也有類似的事。\n像下單時，系統先扣庫存跟款項，再建出貨單。\n如果出貨單建立失敗了，怎麼辦？\n這時候就得放回庫存，然後退款。\n這種做到一半要補償的流程叫 saga。<short pause>\n可是這種補償沒辦法直接倒帶喔。\n款已經扣了，退款是一筆全新的動作。\n而且扣款可能會重試，對吧？\n所以付款 API 都要帶 idempotency key。\n這就像去抽號碼牌一樣。\nStripe 收到同一把 key，會回傳第一次的結果。\n完全不會再扣一次錢啦。\n這把 key 至少會保留二十四小時。",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [
+     "二十四"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 15.5,
+    "max_sentence_len": 24,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說到記帳，其實電商下單也是類似的邏輯。系統會先扣庫存跟扣款，再去生出貨單。如果出貨單失敗了怎麼辦？那就得把庫存放回去，然後退款。這種做到一半要補償的流程，就叫 saga。但補償是不能倒帶的喔。<short pause>錢都扣了，退款其實是一筆全新的動作。你應該也遇過扣款被重試的情況，對吧？所以付款 API 都要帶 idempotency key。這就像號碼牌，同一張牌送兩次只算一次。Stripe 看到同一把 key，只會回第一次結果。而且這把 key 至少要保留二十四小時。",
+   "lint": {
+    "chars": 217,
+    "precise_numbers": [
+     "二十四"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 17.1,
+    "max_sentence_len": 24,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果是電商的下單流程呢？\n買東西的時候，系統會先扣庫存、扣款，\n最後才去建立出貨單。\n那要是出貨單建立失敗了怎麼辦？\n這時候就要把庫存加回去，然後退款。\n這種做到一半要補償的流程叫 saga。\n<short pause>\n可是補償沒辦法直接倒帶啊。\n錢都已經扣走了嘛，\n退款其實是一筆全新的動作。\n而且扣款很有可能會重試，對吧？\n所以付款 API 都要帶 idempotency key。\n這就像抽號碼牌一樣，\nStripe 收到同一把 key 的話，\n就只會回傳第一次的結果，\n完全不會再扣一次錢喔。",
+   "lint": {
+    "chars": 216,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 20.6,
+    "max_sentence_len": 49,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "錢都已經扣走了嘛，",
+   "to": "錢都已經扣走了，",
+   "reason": "語助詞減量"
+  },
+  {
+   "from": "完全不會再扣一次錢喔。",
+   "to": "不會再扣一次錢。",
+   "reason": "語助詞減量"
+  }
+ ]
+}

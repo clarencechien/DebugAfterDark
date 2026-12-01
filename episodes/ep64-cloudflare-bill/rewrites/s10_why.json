@@ -1,0 +1,139 @@
+{
+ "segment": "s10_why",
+ "position": "第 11 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "d82aeb6d730bf30b0bea03ee70e0d273c9ce7b999ffd31803de6a857f7fbdde6",
+ "previous_context": "而且它一天結算一次，隔天才會收到。所以每人額度跟日預算這種保險絲，你一定要自己在程式裡裝好啦。",
+ "original": {
+  "text": "算完之後，作者問了一個問題：它為什麼能這麼便宜？中文工程師圈給 Cloudflare 取了一個外號，叫賽博菩薩，因為免費方案很大方。報告找到幾個結構上的原因。第一，它每座城市的每台機器都跑每一種服務，開發者平台用的是為網路和資安蓋好的機器，跑在離峰的空檔上。第二，它跟各地的網路業者直接交換流量，規模越大，頻寬越便宜。第三，它跑程式的方式比一般的容器輕很多，同樣一段程式，記憶體只要十分之一左右。商業上的原因在財報裡：年付超過十萬美元的大客戶有五千多家，貢獻了七成五的營收。開發者平台，是一個不太需要業務去跑的入口。",
+  "lint": {
+   "chars": 256,
+   "precise_numbers": [
+    "十萬",
+    "五千"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 31.0,
+   "max_sentence_len": 49,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "算完之後，你有沒有想過一件事？\nCloudflare 到底為什麼能這麼便宜呢？\n很多人叫它賽博菩薩，因為免費額度給超大方。<laugh>\n其實這背後是有原因的。\n它每台伺服器都在跑每一種服務。\n開發者用的運算，是塞在離峰的空檔裡喔。\n再來，它跟各家網路業者直接互連。\n規模越大，頻寬成本就壓得越低。\n還有，它跑程式的架構比一般容器輕巧。\n同樣的工作，記憶體只要大概十分之一。\n那錢到底誰在出？你想想看。<short pause>\n所以財報裡寫得很清楚。\n五千多家大客戶，貢獻了七成五的營收。\n開發者平台就像免費入口，\n幫它省下一大筆業務推銷的費用啦。",
+   "lint": {
+    "chars": 240,
+    "precise_numbers": [
+     "五千"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.0,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "講到這裡，你可能也會好奇，它到底為什麼能這麼便宜？很多工程師甚至叫它賽博菩薩，就是因為免費額度給得很大方嘛。<short pause>其實這背後有幾個原因。第一，它每台伺服器都跑所有服務，開發者平台用的，只是離峰時段的空檔。然後，它直接跟網路業者交換流量，大家越常用，頻寬成本反而越便宜。再來是它跑程式的架構很輕，記憶體只要一般容器的十分之一。那錢到底從哪裡來呢？答案其實在財報裡。它有七成五的營收，都來自少數那幾千家大客戶。講白了，香油錢由大客戶在出，開發者平台就是個不用業務去跑的入口啦。",
+   "lint": {
+    "chars": 233,
+    "precise_numbers": [
+     "千"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 22.3,
+    "max_sentence_len": 33,
+    "sentences_over_20": 7,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "講到算帳，你可能會好奇。\nCloudflare 到底為什麼能這麼便宜？\n網路上很多人叫它賽博菩薩，\n因為免費方案真的很大方。<short pause>\n其實背後有結構上的原因啦。\n首先，它每台機器都跑所有服務。\n開發者平台只是用離峰的空檔，\n就像公車離峰順便送快遞一樣。\n然後，它跟各地網路業者直接互連，\n使用者越多，頻寬成本就越低。\n再來是架構，\n它跑程式不用傳統容器，\n記憶體只要大約十分之一。\n那錢到底從哪裡來？\n財報裡面有答案。\n五千多家年付超高的大客戶，\n就貢獻了七成五的營收。\n所以開發者平台，\n就是一個不用業務去跑的入口喔。",
+   "lint": {
+    "chars": 237,
+    "precise_numbers": [
+     "五千"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 18.8,
+    "max_sentence_len": 29,
+    "sentences_over_20": 6,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "因為免費額度給超大方。<laugh>其實這背後是有原因的。",
+   "to": "因為免費額度給得很大方。其實這背後是有原因的。",
+   "reason": "拿掉笑聲（主持人情緒）"
+  },
+  {
+   "from": "開發者用的運算，是塞在離峰的空檔裡喔。",
+   "to": "官方也說，免費的流量用的是離峰的空檔。",
+   "reason": "照原文：是官方部落格說的免費流量"
+  },
+  {
+   "from": "開發者平台就像免費入口，幫它省下一大筆業務推銷的費用啦。",
+   "to": "開發者平台，是一個不太需要業務去跑的入口。",
+   "reason": "照原文"
+  }
+ ]
+}

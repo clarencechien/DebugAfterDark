@@ -1,0 +1,131 @@
+{
+ "segment": "s03_shape",
+ "position": "第 4 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "74c7fb982a3e62ab1b6dac9e1a74bc12a3741fb9210a6c0f5e32fd186fc1d1f9",
+ "previous_context": "其實沒有喔。他只是挑了一種特定的產品形狀，剛好都是讀取多、下載多的服務啦。",
+ "original": {
+  "text": "所以「選 Cloudflare 八成是對的」，可以讀成兩句話。第一句是八成的產品選了不吃虧，價格不會比別家貴，產品也放得上去。第二句是八成的產品選了會省很多，帳單上看得出差別。差別在產品的形狀：下載多不多，是不是整個月不停在跑，資料是不是很大、很複雜的那種資料庫。報告把公司分成四類：真省，像內容、社群、教育這種下載多的；不吃虧，像一般給企業用的軟體；形狀不對，像要用 GPU 訓練模型、或資料一定要放在自己機房的；還有無關，像賣新藥、做硬體，本來就不太靠雲端。",
+  "lint": {
+   "chars": 227,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二"
+   ],
+   "sentences": 5,
+   "avg_sentence_len": 44.4,
+   "max_sentence_len": 96,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以常聽人說選 Cloudflare 八成是對的。但這句話其實有兩種意思喔。第一種是選了不吃虧。也就是東西放得上去，價格也不會比較貴。第二種是選了真的會省很多。省到你願意為了它去改架構。那差別到底在哪裡？說穿了，要看你的工作長什麼形狀嘛。報告裡把產品分成四類。像真省這類，就是社群或下載多的網站。再來是不吃虧，像一般賣給企業的軟體。然後是形狀不對，像是要用 GPU 跑模型。最後一種是無關，像做硬體的公司。<short pause>選了不吃虧跟真的省，其實差很多對吧？",
+   "lint": {
+    "chars": 217,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 14.5,
+    "max_sentence_len": 22,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以大家常說選 Cloudflare 八成是對的。\n這句話其實有兩種意思喔。\n第一句是選了不吃虧。\n東西放得上去，價格也不會比較貴。\n第二句是選了真的省超多。\n值得你為了它大改架構。\n那這兩種到底差在哪？\n說穿了，就是看你家產品的形狀啦。<short pause>\n這份報告把公司分成四類。\n最適合的叫真省。\n像是下載特別多的社群網站。\n再來是不吃虧，像是給企業用的軟體。\n然後是形狀不對，像要跑 GPU 訓練模型。\n還有跟雲端無關的，像是做硬體或賣新藥。\n其實所謂的八成不會錯。\n只是把前兩類加在一起算而已喔。",
+   "lint": {
+    "chars": 224,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 16,
+    "avg_sentence_len": 13.0,
+    "max_sentence_len": 22,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以說，選 Cloudflare 八成是對的。<short pause>\n這句話其實可以分成兩種意思喔。\n第一種是選了不吃虧。\n也就是東西放得上去，也不會比較貴。\n第二種是選了真的省很多，<short pause>\n帳單差很多，值得你為它改架構。\n這兩者的差別在哪裡？\n講白了，就是看產品形狀啦。\n看你的下載多不多、連線會不會跑整個月。\n報告裡把公司分成四種形狀。\n像社群、做內容的，叫作真省，\n因為他們下載量很大。\n一般做軟體賣給企業的，算不吃虧，\n因為成本大頭都在資料庫和人力嘛。\n然後像要跑 GPU 或一定要放地端的，\n就是形狀不對，放上去反而吃虧。\n至於做硬體或新藥的，就完全無關。",
+   "lint": {
+    "chars": 249,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 31,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "第二句是選了真的省超多。",
+   "to": "第二句是選了會省很多。",
+   "reason": "去掉加強語氣"
+  },
+  {
+   "from": "只是把前兩類加在一起算而已喔。",
+   "to": "是把前兩類加在一起算的。",
+   "reason": "語助詞太多"
+  }
+ ]
+}
