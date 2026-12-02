@@ -1,0 +1,278 @@
+{
+ "report_label": "〈一筆被騙的錢，經過幾隻手〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "八成四的詐騙在 Meta？",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "Meta 旗下平台涉及的詐騙占了八成四",
+     "top": "今年前四個月・打詐指揮中心",
+     "value": "Meta 占八成四",
+     "label": "媒體標題：八成四的詐騙案都在 Meta",
+     "source": "打詐指揮中心新聞稿"
+    },
+    {
+     "type": "number",
+     "anchor": "新聞稿其實沒有說分母",
+     "top": "八成四，是除以什麼？",
+     "value": "沒有寫分母",
+     "label": "換個角度：跟著一筆錢往回走",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "那這筆錢真正被拿走，到底是在哪一手",
+     "top": "一筆被騙的錢",
+     "value": "經過幾隻手？",
+     "label": "每一手是誰收了錢",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_stamps",
+   "chapter": "三種章：已核、待證、反推",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "這份報告在每個數字後面，都蓋了章",
+     "top": "每個數字都蓋章",
+     "value": "已核・待證・反推",
+     "label": "官方統計／訴狀與內部文件／作者自己算",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_denominator",
+   "chapter": "八成四的分母",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "如果用除法倒回去推算，分母其實只有一萬六千多件",
+     "top": "用除法倒推：四個月",
+     "value": "一萬六千多件",
+     "label": "全台一個月受理就有一萬多件",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "最常滑到的，跟賠掉最多錢的",
+     "image": "visuals/chart-avg.png",
+     "caption": "平均一件賠多少：最常滑到的和賠最多的，是兩種詐騙",
+     "source": "打詐儀錶板；報告反推"
+    }
+   ]
+  },
+  {
+   "id": "s03_door",
+   "chapter": "門口和拿錢是兩回事",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "像英國官方統計過轉帳詐騙",
+     "image": "visuals/chart-uk.png",
+     "caption": "英國：一半以上的案子從 Meta 開始，金額不到兩成",
+     "source": "英國支付系統監管機構 PSR"
+    },
+    {
+     "type": "number",
+     "anchor": "在把人帶進門這一步，Meta 幾乎沒有對手",
+     "top": "Meta 是御用工具？",
+     "value": "只對了前半段",
+     "label": "帶人進門幾乎沒對手；錢在後面幾步被拿走",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_trend",
+   "chapter": "詐騙真的變多了嗎",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "今年七月一個月被騙走的錢，少了七成",
+     "top": "跟打詐指揮中心成立時比",
+     "value": "被騙金額少了七成",
+     "label": "今年七月，單月",
+     "source": "打詐儀錶板"
+    },
+    {
+     "type": "number",
+     "anchor": "像是網路貼文跟一頁式購物，件數多了五成多",
+     "top": "網路貼文、一頁式購物",
+     "value": "件數多了五成多",
+     "label": "大案變少，滑得到的小案變多",
+     "source": "打詐儀錶板"
+    }
+   ]
+  },
+  {
+   "id": "s05_two_doors",
+   "chapter": "廣告和貼文是兩扇門",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "其實 Meta 平台上有兩扇門",
+     "top": "詐騙怎麼進門",
+     "value": "兩扇門",
+     "label": "付費廣告／一般貼文",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "數發部說，之後投資詐騙廣告少了九成多",
+     "top": "詐防條例：廣告主要實名",
+     "value": "投資詐騙廣告少九成多",
+     "label": "付錢的門關小了，貼文的門還開著",
+     "source": "數發部"
+    }
+   ]
+  },
+  {
+   "id": "s06_room",
+   "chapter": "房間：台灣是 LINE",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "看完廣告被帶去 LINE 的，大概有九成喔",
+     "top": "日本官方統計：看完廣告",
+     "value": "九成被帶去 LINE",
+     "label": "門口在 Meta，房間在別家",
+     "source": "日本警察廳"
+    }
+   ]
+  },
+  {
+   "id": "s07_adfee",
+   "chapter": "Meta 的廣告跟別家一樣嗎",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "像 Google 說，它去年擋下或移除了六億多則詐騙相關的廣告",
+     "top": "Google 去年",
+     "value": "擋下六億多則",
+     "label": "詐騙相關的廣告",
+     "source": "Google 廣告安全報告"
+    },
+    {
+     "type": "number",
+     "anchor": "文件說，系統要有九成五的把握才封鎖廣告主",
+     "top": "待證・路透社看到的內部文件",
+     "value": "九成五把握才封鎖",
+     "label": "不夠把握的，改收較高的廣告費",
+     "source": "路透社報導的 Meta 內部文件"
+    },
+    {
+     "type": "number",
+     "anchor": "而且它去年移除了一億多則詐騙廣告",
+     "top": "Meta 說：去年",
+     "value": "移除一億多則",
+     "label": "移除很多和收入很多，可以同時成立",
+     "source": "Meta"
+    }
+   ]
+  },
+  {
+   "id": "s08_funnel",
+   "chapter": "精準行銷，換一個廣告主",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "但廣告主換成詐騙，同一套漏斗照樣跑喔",
+     "image": "visuals/chart-funnel.png",
+     "caption": "同一套漏斗，換一個廣告主",
+     "source": "報告圖「行銷漏斗，換一個廣告主」"
+    }
+   ]
+  },
+  {
+   "id": "s09_lawsuits",
+   "chapter": "罰款的量級與訴訟進度",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "台灣今年八月一天開給 Meta 兩張罰單",
+     "top": "今年八月・一天兩張罰單",
+     "value": "一千萬台幣",
+     "label": "約等於 Meta 五十秒的營收",
+     "source": "數發部；報告反推"
+    },
+    {
+     "type": "number",
+     "anchor": "日本判出來的兩件，結果都是 Meta 贏喔",
+     "top": "日本判出來的兩件",
+     "value": "都是 Meta 贏",
+     "label": "美歐的訴訟還沒有實體判決",
+     "source": "橫濱地院、東京地院"
+    }
+   ]
+  },
+  {
+   "id": "s10_others",
+   "chapter": "只有台灣這麼慘嗎",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "台灣、新加坡跟香港算同等級",
+     "top": "通報損失 ÷ 人口",
+     "value": "每人一百多美元",
+     "label": "台灣、新加坡、香港；都開始下降",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "檢方查出大約一百億台幣在台灣洗過",
+     "top": "太子集團案",
+     "value": "約一百億台幣",
+     "label": "在台灣洗過",
+     "source": "檢方起訴"
+    }
+   ]
+  },
+  {
+   "id": "s11_hands",
+   "chapter": "一筆錢經過的五隻手",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "其實中間一共會經過五隻手",
+     "image": "visuals/chart-hands.png",
+     "caption": "倒著查：一筆錢底下的五隻手",
+     "source": "報告圖「把漏斗倒過來」"
+    },
+    {
+     "type": "number",
+     "anchor": "而真正收到整筆錢的，是最遠的第五手啦",
+     "top": "真正收到整筆錢的",
+     "value": "最遠的第五手",
+     "label": "地下匯兌和境外園區",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s12_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，八成四是進門的比例，不是錢的數字",
+     "top": "今晚的 breakpoint",
+     "value": "八成四是進門的比例",
+     "label": "不是錢的數字；錢多半在別處被拿走",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "_note": "EP67 畫面設定（docs/video-web.md「每集的配方」）。錢的新集，12/9 12:00 影片版，開場 A。",
+ "figures_note": "圖表用報告數字重畫成深色：video/charts.json → tools/webvideo/make_charts.py"
+}

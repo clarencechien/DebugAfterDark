@@ -267,7 +267,7 @@ def repo_section(root, source, with_prs=True):
         made.update(prog.get("also_reports", []))
     exps = [{k: x.get(k) for k in ("id", "name", "status", "change_date", "next_review")}
             for x in load_json(root, "youtube/experiments.json", "experiments")]
-    todo = [{k: t.get(k) for k in ("text", "owner", "due", "status", "done_on")}
+    todo = [{k: t.get(k) for k in ("text", "owner", "due", "status", "done_on", "kind", "url")}
             for t in load_json(root, "youtube/todo.json", "todo")]
     return {"generated": now_iso(), "source": source, "episodes": episodes(root, now), "next": next_batch(root, made),
             "tentative": tentative(root, now.year), "video": video_line(root, now.year),

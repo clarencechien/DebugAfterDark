@@ -53,6 +53,9 @@ table.split th{white-space:nowrap}table.split th,table.split td{padding:5px 4px}
 .chip.gpt{background:#e6f4f1;color:#0f6b5c}
 :root[data-theme="dark"] .chip.gpt{background:#16332d;color:#7fd8c4}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip.gpt{background:#16332d;color:#7fd8c4}}
+.chip.src-me{background:#e8eefc;color:#2f5fd0}.chip.src-auto{background:#f1ebfb;color:#6b46c1}
+:root[data-theme="dark"] .chip.src-me{background:#1f2a44;color:#8fb0ff}:root[data-theme="dark"] .chip.src-auto{background:#2c2240;color:#c4a8f5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip.src-me{background:#1f2a44;color:#8fb0ff}:root:not([data-theme="light"]) .chip.src-auto{background:#2c2240;color:#c4a8f5}}
 .chip.bad{background:var(--bad-bg);color:var(--bad)}
 .day{font-size:12px;font-weight:600;color:var(--ink3);margin:10px 0 0;letter-spacing:.02em}
 .day.today{color:var(--accent)}
@@ -236,6 +239,12 @@ function _render(d){
   var isGpt = function(x){ return /GPT\s*初稿/i.test(x.status || "") || !!gptMap[x.id] || !!gptDraft[x.id]; };
   var waitGpt = function(x){ return isGpt(x) && !gptDraft[x.id]; };
   // GPT 初稿的信任等級（狀態欄「・信任 A／B／C」，Clarence 11/30）：A＝達標直接交 Fable，B＝Fable 多補一輪，C＝要先補查
+  // 題目來源標籤：你投稿的、每日自動找題收進來的、建題庫時的種子題
+  var srcMap = (rs && rs.sources) || {};
+  var SRC = {"Clarence 投稿": ["你投稿", "src-me"], "自動找題": ["自動找題", "src-auto"], "初始題庫": ["初始題庫", ""]};
+  var srcOf = function(x){ var s = srcMap[x.id]; return s ? s.source : /^C\d/i.test(x.id || "") ? "自動找題" : null; };
+  var srcChip = function(x){ var s = srcOf(x), m = s && SRC[s]; if(!m) return "";
+    var why = srcMap[x.id] && srcMap[x.id].why; return '<span'+(why ? ' title="'+esc(why)+'"' : "")+'>'+chip(m[0], m[1])+'</span>'; };
   var trust = function(x){ var m = /信任\s*([ABC])/.exec(x.status || ""); return m ? m[1] : null; };
   var TRUST = {A: ["good", "達標，直接交 Fable"], B: ["warn", "勉強，Fable 多補一輪"], C: ["bad", "不過，要先補查"]};
   var queuedAll = byState["排隊"].sort(function(a,b){ return prio(a) - prio(b); });
@@ -332,7 +341,12 @@ function _render(d){
   if(acts.length){ var a0 = acts[0].text, ci = a0.search(/[：:]/), rest = acts.length > 1 ? "還有 "+(acts.length-1)+" 條在成效那格。" : "";
     todo.push({k: "成效建議", t: ci > 0 ? a0.slice(0, ci) : a0.split("。")[0], s: (ci > 0 ? a0.slice(ci+1).split("。")[0]+"。" : "")+rest, jump: "pline-5", tag: "成效"}); }
   var today = dayKey(new Date());
-  ((repo && repo.todo) || []).filter(function(i){ return i.owner === "Clarence" && i.status === "open"; })
+  var tmr = dayKey(new Date(Date.now()+864e5));
+  ((repo && repo.todo) || []).filter(function(i){ return i.kind === "short-related" && i.status === "open" && i.due && i.due <= tmr; })
+    .sort(function(a,b){ return a.due < b.due ? 1 : -1; }).forEach(function(i){
+      todo.unshift({k: i.due < today ? "過期" : i.due === today ? "今天" : "明天", t: i.text, s: "在工作室打開這支 Short，相關影片選影片版；做完跟我說一聲", url: i.url, tag: "Studio", late: i.due <= today});
+    });
+  ((repo && repo.todo) || []).filter(function(i){ return i.owner === "Clarence" && i.status === "open" && i.kind !== "short-related"; })
     .sort(function(a,b){ return (a.due||"9") < (b.due||"9") ? -1 : 1; }).slice(0,2).forEach(function(i){
       todo.push({k: i.due && i.due <= today ? "到期" : "待辦", t: i.text, s: i.due ? "期限 "+i.due.slice(5).replace("-","/") : "", tag: "待辦", late: i.due && i.due < today});
     });
@@ -461,9 +475,9 @@ function _render(d){
     var ob = openButtons(it);
     if(extra) ob = ob ? ob.replace('</div>', extra+'</div>') : '<div class="opens">'+extra+'</div>';
     return '<li><div class="when">'+esc(x.id)+'</div><div class="body"><div class="t">'+(x.url ? link(x.q, x.url) : esc(x.q))+'</div>'+
-      chip(label, RKIND[x.rstate])+(isGpt(x) ? chip(waitGpt(x) ? "等 GPT 初稿" : "GPT 初稿", "gpt")+(trust(x) ? '<span title="'+esc(TRUST[trust(x)][1])+'">'+chip("信任 "+trust(x), TRUST[trust(x)][0])+'</span>' : "") : chip("Opus 初稿"))+dots(it)+(it.at ? '<span class="muted">'+esc(ago(new Date(it.at).toISOString()))+'</span>' : "")+ob+'</div></li>';
+      chip(label, RKIND[x.rstate])+srcChip(x)+(isGpt(x) ? chip(waitGpt(x) ? "等 GPT 初稿" : "GPT 初稿", "gpt")+(trust(x) ? '<span title="'+esc(TRUST[trust(x)][1])+'">'+chip("信任 "+trust(x), TRUST[trust(x)][0])+'</span>' : "") : chip("Opus 初稿"))+dots(it)+(it.at ? '<span class="muted">'+esc(ago(new Date(it.at).toISOString()))+'</span>' : "")+ob+'</div></li>';
   };
-  var qRow = function(x, extra){ return '<li><div class="when">'+esc(x.id)+'</div><div class="body"><div class="t">'+esc(x.q)+'</div>'+(x.group ? chip(x.group, /錢/.test(x.group) ? "warn" : "") : "")+(extra||"")+'</div></li>'; };
+  var qRow = function(x, extra){ return '<li><div class="when">'+esc(x.id)+'</div><div class="body"><div class="t">'+esc(x.q)+'</div>'+(x.group ? chip(x.group, /錢/.test(x.group) ? "warn" : "") : "")+srcChip(x)+(extra||"")+'</div></li>'; };
   var flowHtml = !rs ? "" : flow("rline", [
     {label: "候選", count: pending.length, body: rowsOf(pending, function(x){ return qRow(x, (gptMap[x.id] ? chip("轉 GPT 初稿","gpt") : "")+(x.added ? '<span class="muted">'+esc(x.added)+' 加入</span>' : "")); }), hot: pending.length > 0},
     {label: "排隊", count: queuedAll.length, hint: "可以跑 "+queued.length+"・等 GPT "+gptQueued.length,
@@ -482,6 +496,10 @@ function _render(d){
     var srow = function(name, o){ var tot = RS2.reduce(function(a,w){ return a + (o[w]||0); }, 0); return '<tr><td>'+esc(name)+'</td>'+RS2.map(function(w){ return '<td class="num">'+esc(o[w]||0)+'</td>'; }).join("")+'<td class="num"><b>'+tot+'</b></td></tr>'; };
     rl += '<div class="scroll"><table class="split"><thead><tr><th>初稿</th>'+RS2.map(function(w){ return '<th class="num">'+w+'</th>'; }).join("")+'<th class="num">合計</th></tr></thead><tbody>'+
       srow("Opus", split.opus)+srow("GPT", split.gpt)+'</tbody></table></div>';
+    // 來源統計：還沒上線的（排隊、研究中、等你看）和全部
+    var sc = {}, scOpen = {}; allQ.forEach(function(x){ var s = srcOf(x); if(!s || x.rstate === "不收") return; sc[s] = (sc[s]||0) + 1; if(x.rstate !== "已上線") scOpen[s] = (scOpen[s]||0) + 1; });
+    if(Object.keys(sc).length) rl += '<div class="sub">題目來源（還沒上線／全部）：'+Object.keys(SRC).filter(function(s){ return sc[s]; }).map(function(s){
+      return chip(SRC[s][0], SRC[s][1])+'<span class="muted">'+esc((scOpen[s]||0)+"／"+sc[s])+'</span>'; }).join(" ")+'</div>';
     var tq = {}; allQ.forEach(function(x){ var g = isGpt(x) && x.rstate === "排隊" && trust(x); if(g) (tq[g] = tq[g] || []).push(x.id); });
     if(Object.keys(tq).length) rl += '<div class="sub">GPT 初稿信任等級：'+["A","B","C"].filter(function(g){ return tq[g]; }).map(function(g){
       return chip("信任 "+g+" · "+tq[g].length, TRUST[g][0])+'<span class="muted">'+esc(TRUST[g][1])+'：'+esc(tq[g].join("、"))+'</span>'; }).join("<br>")+'</div>'+
@@ -560,7 +578,7 @@ function _render(d){
     return '<li><div class="when">'+esc(e.next_review ? e.next_review.slice(5).replace("-","/") : "—")+'</div><div class="body"><div class="t">'+esc(e.name)+'</div>'+(late ? chip("該判讀了","bad") : chip({running:"進行中",planned:"準備中",paused:"暫停"}[e.status] || e.status))+'</div></li>';
   })+'<h3>待辦</h3>'+rowsOf(allTodo, function(i){
     var late = i.due && i.due < today;
-    return '<li><div class="when">'+esc(i.due ? i.due.slice(5).replace("-","/") : "—")+'</div><div class="body"><div class="t">'+esc(i.text)+'</div>'+chip(i.owner, i.owner === "Clarence" ? "warn" : "")+(i.status === "waiting" ? chip("等回覆") : "")+(late ? chip("過期","bad") : "")+'</div></li>';
+    return '<li><div class="when">'+esc(i.due ? i.due.slice(5).replace("-","/") : "—")+'</div><div class="body"><div class="t">'+(i.url ? link(i.text, i.url) : esc(i.text))+'</div>'+chip(i.owner, i.owner === "Clarence" ? "warn" : "")+(i.status === "waiting" ? chip("等回覆") : "")+(late ? chip("過期","bad") : "")+'</div></li>';
   })+'</details>';
   var led = ((rs && rs.ledger) || []).filter(function(x){return !/已對帳/.test(x.status);}).sort(function(a,b){return a.due < b.due ? -1 : 1;});
   if(led.length) o += '<details><summary>對帳簿（'+esc(led.length)+'，下一個 '+esc(led[0].due)+'）</summary>'+rowsOf(led, function(x){
@@ -589,6 +607,9 @@ function _render(d){
     var sh = shorts.filter(function(x){ return x.published && dayKey(new Date(x.published)) === k; })[0], sv = "";
     if(sh) sv = cell("ok", sh.ep, (v && v.ep === sh.ep ? vTitle(v) : String(sh.title || "").slice(0, 40)));
     else if(v && v.kind === "錢") sv = cell(v.short ? "warn" : i >= 0 && i <= 2 ? "bad" : "todo", v.ep, vTitle(v)+(v.short ? "（做好未排）" : "（還沒做）"));
+    // Short 的相關影片要在工作室手動改（youtube/todo.json kind=short-related），到那天就標在 Short 格
+    ((repo && repo.todo) || []).filter(function(t){ return t.kind === "short-related" && t.status === "open" && t.due === k; }).forEach(function(t){
+      sv += cell(k <= todayK ? "bad" : "warn", (/EP\d+/.exec(t.text) || [""])[0], "工作室設相關影片"); });
     var none = '<div class="wi none">—</div>';
     return {pod: pod || none, vid: vid || none, sv: sv || none};
   };
@@ -748,6 +769,8 @@ function loadResearch(){
     });
   });
   // 上限以 api_draft.py 的 MONTHLY_CAP_USD 為準（讀不到就用 90）
+  // 每題的來源（Clarence 投稿／自動找題／初始題庫）：auto-research thread 收題時寫進 research/question-sources.json
+  var srcs = readJson("research/question-sources.json").then(function(j){ res.sources = (j && j.questions) || {}; }).catch(function(){ res.sources = {}; });
   var cap = readText("research/api_draft.py").then(function(t){ var m = /^MONTHLY_CAP_USD\s*=\s*([\d.]+)/m.exec(t); if(m) res.cost.cap = Number(m[1]); }).catch(function(){});
   var cost = readText("research/runs/cost.log").then(function(t){
     t.split("\n").forEach(function(line){
@@ -778,7 +801,7 @@ function loadResearch(){
     var f = (es||[]).filter(function(e){ return !e.isDirectory && /gpt-drafts-readiness-[\d-]+\.md$/.test(e.path); }).map(function(e){ return e.path; }).sort().pop();
     if(f) res.readiness = f;
   }).catch(function(){});
-  return Promise.all([q, runs, cost, remake, cap, gpt]).then(function(){
+  return Promise.all([q, runs, cost, remake, cap, gpt, srcs]).then(function(){
     res.generated = newest ? new Date(newest).toISOString() : new Date().toISOString();
     return res;
   });

@@ -1,0 +1,473 @@
+{
+ "episode": "ep67-scam-money-hands",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 43.71,
+   "gap_silence": null,
+   "error_s": 0.01
+  },
+  {
+   "id": "ident",
+   "start": 44.31,
+   "end": 53.43,
+   "method": "cross-correlation, peak ratio 10.9",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_stamps",
+   "start": 54.03,
+   "fit": 54.03,
+   "end": 107.51,
+   "gap_silence": [
+    53.08,
+    54.34
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_denominator",
+   "start": 108.11,
+   "fit": 108.14,
+   "end": 158.92,
+   "gap_silence": [
+    107.0,
+    108.11
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_door",
+   "start": 159.52,
+   "fit": 159.55,
+   "end": 196.13,
+   "gap_silence": [
+    158.67,
+    159.52
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_trend",
+   "start": 196.73,
+   "fit": 196.77,
+   "end": 238.83,
+   "gap_silence": [
+    195.63,
+    196.73
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_two_doors",
+   "start": 239.43,
+   "fit": 239.43,
+   "end": 292.65,
+   "gap_silence": [
+    238.72,
+    239.61
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_room",
+   "start": 293.25,
+   "fit": 293.26,
+   "end": 338.19,
+   "gap_silence": [
+    291.91,
+    293.25
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_adfee",
+   "start": 338.79,
+   "fit": 338.82,
+   "end": 392.16,
+   "gap_silence": [
+    337.71,
+    338.79
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_funnel",
+   "start": 392.76,
+   "fit": 392.79,
+   "end": 440.54,
+   "gap_silence": [
+    392.04,
+    392.76
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_lawsuits",
+   "start": 441.14,
+   "fit": 441.18,
+   "end": 488.17,
+   "gap_silence": null,
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_others",
+   "start": 488.77,
+   "fit": 488.79,
+   "end": 540.3,
+   "gap_silence": [
+    487.88,
+    488.77
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_hands",
+   "start": 540.9,
+   "fit": 540.93,
+   "end": 591.61,
+   "gap_silence": [
+    539.58,
+    540.9
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_outro",
+   "start": 592.21,
+   "fit": 592.25,
+   "end": 631.69,
+   "gap_silence": [
+    590.97,
+    592.21
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.01,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你滑臉書或 IG／應該常看到詐騙廣告吧？",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.02,
+     "error_s": 0.02
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 627.51,
+     "speech_onset_video_t": 627.3,
+     "error_s": 0.21
+    },
+    {
+     "point": "數字句",
+     "cue": "如果用除法倒回去推算／分母其實只有一萬六千多件",
+     "video_t": 116.63,
+     "speech_onset_video_t": 116.68,
+     "error_s": 0.05
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "要看這筆錢怎麼跑／得先講個前提喔",
+     "video_t": 50.43,
+     "speech_onset_video_t": 50.74,
+     "error_s": 0.31
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "還有／一筆被騙的錢會經過五隻手",
+     "video_t": 610.61,
+     "speech_onset_video_t": 610.7,
+     "error_s": 0.09
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 165,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 13,
+   "shortest_s": 37.2,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 20,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s02_denominator",
+     "figure": "visuals/chart-avg.png",
+     "t": 149.47,
+     "source": "打詐儀錶板；報告反推",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_door",
+     "figure": "visuals/chart-uk.png",
+     "t": 159.14,
+     "source": "英國支付系統監管機構 PSR",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_funnel",
+     "figure": "visuals/chart-funnel.png",
+     "t": 407.04,
+     "source": "報告圖「行銷漏斗，換一個廣告主」",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_hands",
+     "figure": "visuals/chart-hands.png",
+     "t": 541.38,
+     "source": "報告圖「把漏斗倒過來」",
+     "scale": 1.075
+    }
+   ],
+   "note": "圖表用報告數字重畫成深色：video/charts.json → tools/webvideo/make_charts.py"
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "Meta 占八成四",
+   "t": 9.52,
+   "source": "打詐指揮中心新聞稿",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "沒有寫分母",
+   "t": 23.64,
+   "source": "〈一筆被騙的錢，經過幾隻手〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "經過幾隻手？",
+   "t": 35.96,
+   "source": "〈一筆被騙的錢，經過幾隻手〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_stamps",
+   "value": "已核・待證・反推",
+   "t": 68.35,
+   "source": "〈一筆被騙的錢，經過幾隻手〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_denominator",
+   "value": "一萬六千多件",
+   "t": 116.63,
+   "source": "〈一筆被騙的錢，經過幾隻手〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_denominator",
+   "figure": "visuals/chart-avg.png",
+   "t": 149.47,
+   "source": "打詐儀錶板；報告反推",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_door",
+   "figure": "visuals/chart-uk.png",
+   "t": 159.14,
+   "source": "英國支付系統監管機構 PSR",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_door",
+   "value": "只對了前半段",
+   "t": 180.48,
+   "source": "〈一筆被騙的錢，經過幾隻手〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_trend",
+   "value": "被騙金額少了七成",
+   "t": 205.29,
+   "source": "打詐儀錶板",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_trend",
+   "value": "件數多了五成多",
+   "t": 219.25,
+   "source": "打詐儀錶板",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_two_doors",
+   "value": "兩扇門",
+   "t": 238.75,
+   "source": "〈一筆被騙的錢，經過幾隻手〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_two_doors",
+   "value": "投資詐騙廣告少九成多",
+   "t": 274.91,
+   "source": "數發部",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_room",
+   "value": "九成被帶去 LINE",
+   "t": 312.33,
+   "source": "日本警察廳",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_adfee",
+   "value": "擋下六億多則",
+   "t": 346.07,
+   "source": "Google 廣告安全報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_adfee",
+   "value": "九成五把握才封鎖",
+   "t": 361.23,
+   "source": "路透社報導的 Meta 內部文件",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_adfee",
+   "value": "移除一億多則",
+   "t": 378.75,
+   "source": "Meta",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_funnel",
+   "figure": "visuals/chart-funnel.png",
+   "t": 407.04,
+   "source": "報告圖「行銷漏斗，換一個廣告主」",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_lawsuits",
+   "value": "一千萬台幣",
+   "t": 440.76,
+   "source": "數發部；報告反推",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_lawsuits",
+   "value": "都是 Meta 贏",
+   "t": 457.86,
+   "source": "橫濱地院、東京地院",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_others",
+   "value": "每人一百多美元",
+   "t": 496.53,
+   "source": "〈一筆被騙的錢，經過幾隻手〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_others",
+   "value": "約一百億台幣",
+   "t": 529.45,
+   "source": "檢方起訴",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_hands",
+   "figure": "visuals/chart-hands.png",
+   "t": 541.38,
+   "source": "報告圖「把漏斗倒過來」",
+   "scale": 1.075
+  },
+  {
+   "seg": "s11_hands",
+   "value": "最遠的第五手",
+   "t": 583.9,
+   "source": "〈一筆被騙的錢，經過幾隻手〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "八成四是進門的比例",
+   "t": 591.45,
+   "source": "〈一筆被騙的錢，經過幾隻手〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "八成四的詐騙在 Meta？"
+  },
+  {
+   "t": 40.71,
+   "name": "三種章：已核、待證、反推"
+  },
+  {
+   "t": 104.51,
+   "name": "八成四的分母"
+  },
+  {
+   "t": 155.92,
+   "name": "門口和拿錢是兩回事"
+  },
+  {
+   "t": 193.13,
+   "name": "詐騙真的變多了嗎"
+  },
+  {
+   "t": 235.83,
+   "name": "廣告和貼文是兩扇門"
+  },
+  {
+   "t": 289.65,
+   "name": "房間：台灣是 LINE"
+  },
+  {
+   "t": 335.19,
+   "name": "Meta 的廣告跟別家一樣嗎"
+  },
+  {
+   "t": 389.16,
+   "name": "精準行銷，換一個廣告主"
+  },
+  {
+   "t": 437.54,
+   "name": "罰款的量級與訴訟進度"
+  },
+  {
+   "t": 485.17,
+   "name": "只有台灣這麼慘嗎"
+  },
+  {
+   "t": 537.3,
+   "name": "一筆錢經過的五隻手"
+  },
+  {
+   "t": 588.61,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}
