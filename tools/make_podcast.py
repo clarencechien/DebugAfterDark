@@ -426,6 +426,19 @@ def cmd_master(a):
     # 0.6 s gap between segments. In ttspoc these two lines sat inside the match-eq block, after the loop, so no gap
     # was ever inserted (found 2026-11-04, episodes/ep00-intro/review/README.md).
     body = seq[2:]; seq = seq[:2]
+    stem = Path(a.script).parent.name if a.script else "ep01"
+    gap_log = []
+    def gap():
+        # --gap-range（Clarence 12/2）：段落之間的停頓不要每次都 0.6 秒，照集數固定亂數，重跑一樣
+        if not a.gap_range:
+            return m / "gap.wav"
+        lo, hi = (float(v) for v in a.gap_range.split(","))
+        sec = round(gap_rnd.uniform(lo, hi), 2); gap_log.append(sec)
+        g = m / f"gap_{sec:.2f}.wav"
+        if not g.exists():
+            silence(g, sec)
+        return g
+    import random as _random; gap_rnd = _random.Random(stem)
     for k, x in enumerate(body):
         seq.append(x)
         if k == 0 and a.ident:
@@ -434,16 +447,25 @@ def cmd_master(a):
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(a.ident), "-af", f"volume={a.seg_lufs - lv:.2f}dB",
                             "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", str(ident)], check=True)
             seq += [m / "gap.wav", ident]
-        if k < len(body) - 1: seq.append(m / "gap.wav")
+        if k < len(body) - 1: seq.append(gap())
     seq += [m / "lead.wav", m / "outro.wav"]
     if levels:
         (norm_dir / "levels.json").write_text(json.dumps(levels, ensure_ascii=False, indent=1))
         print("segment loudness before:", " ".join(f"{x['lufs_before']}" for x in levels), f"-> all {a.seg_lufs} LUFS")
     lst = m / f"concat_{name}.txt"
     lst.write_text("".join(f"file '{p.resolve()}'\n" for p in seq))
-    stem = Path(a.script).parent.name if a.script else "ep01"
     raw = m / f"{stem}_{name}_raw.wav"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(raw)], check=True)
+    if gap_log:
+        print("gaps between segments (s):", " ".join(f"{g:.2f}" for g in gap_log))
+    if a.room_wet == a.room_wet:   # 小房間空間感（Clarence 12/2）：在環境音之前加，環境音本身就是房間錄音
+        sys.path.insert(0, str(Path(__file__).parent)); import ambience
+        wet = m / f"{stem}_{name}_room.wav"; ambience.room(raw, wet, a.room_wet); raw = wet
+    if a.ambience:   # 環境音（Clarence 12/2）：底噪＋停頓裡偶爾的鍵盤、杯子聲，在整集 loudnorm 之前混進去，見 docs/ambience.md
+        sys.path.insert(0, str(Path(__file__).parent)); import ambience
+        amb = m / f"{stem}_{name}_amb.wav"
+        ambience.mix(raw, amb, a.ambience, seed=stem, log=Path(a.script).parent / "qa" / "ambience.json" if a.script else None)
+        raw = amb
     mp3 = Path(a.out) if a.out else OUT / f"{stem}_{name}.mp3"; mp3.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
                     "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=10:release=200,loudnorm=I=-16:TP=-1.5:LRA=11",
@@ -465,6 +487,9 @@ if __name__ == "__main__":
     p = sub.add_parser("episode"); p.add_argument("--voice", required=True); p.add_argument("--retries", type=int, default=2); p.add_argument("--force", action="store_true"); p.add_argument("--only", default="", help="comma-separated segment ids to regenerate"); p.add_argument("--script", required=True, help="episodes/<ep>/script.json"); p.add_argument("--tag", default="", help="suffix for the segments folder and output, e.g. tw"); p.add_argument("--takes", type=int, default=1, help="takes per segment; keeps the one with fewest long pauses"); p.add_argument("--parallel", type=int, default=6, help="TTS calls in flight at once"); p.add_argument("--model", default="", help="TTS model for this run, e.g. gemini-3.8-flash-lite-tts (cost experiment, docs/cost.md); default TTS_MODEL"); p.add_argument("--batch", action="store_true", help="first pass through the Batch API (cheaper, asynchronous); failed takes are redone synchronously"); p.add_argument("--add-takes", type=int, default=0, help="with --only: render N more takes after the existing ones, leaving them untouched"); p.add_argument("--style", choices=["v1", "v2", "v3", "v4", "v5"], default="v5", help="v5 (default) = Taiwan Mandarin traits, amateur feel, clear tones; v2 = confident and rhythmic but drifts toward a broadcast accent; v3 = rhythmic and Taiwanese-leaning; v4 = v3 plus explicit Taiwan Mandarin phonetic traits and an amateur feel; v5 = v4 plus clear tones (in ep01_tw.json)")
     p = sub.add_parser("master"); p.add_argument("--voice", required=True); p.add_argument("--script", required=True); p.add_argument("--tag", default="")
     p.add_argument("--ident", help="fixed ident audio inserted after the first segment (show/ident/ident.flac)")
+    p.add_argument("--gap-range", default="", help="random pause between segments, e.g. 0.4,1.2 (default fixed 0.6 s); seeded by episode")
+    p.add_argument("--room-wet", type=float, default=float("nan"), help="small-room reverb level in dB relative to dry, e.g. -20 (default off); docs/ambience.md")
+    p.add_argument("--ambience", default="", help="ambience asset folder (show/ambience): room tone + a few keyboard/cup sounds in pauses; docs/ambience.md")
     p.add_argument("--out", help="output mp3, default out/<episode>_<voice>_<tag>.mp3")
     p.add_argument("--seg-lufs", type=float, default=-20.0, help="bring every segment to this loudness before joining; pass nan to skip")
     p.add_argument("--match-eq", action="store_true", help="tonal matching: EQ each segment toward the episode's median spectrum")

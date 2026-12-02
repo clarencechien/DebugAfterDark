@@ -264,14 +264,16 @@ beam 只影響解碼），但 9 段裡有 3 段選中的不同，單次錯誤率
 
 ```bash
 python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep>/script.json --match-eq \
-  --ident show/ident/ident.flac --out episodes/<ep>/<ep>.mp3
+  --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience \
+  --out episodes/<ep>/<ep>.mp3
 ```
 
 1. 每段調到 -20 LUFS（各段音量會差 4 到 6 dB）。
 2. `--match-eq` 音色匹配：每段頻譜往整集中位數拉 80%，每頻帶最多 ±6 dB，再調回 -20 LUFS。
 3. 順序：片頭音效 → 第一段（cold open）→ **固定開場**（`show/ident/ident.flac`，每集同一個音檔，不做音色匹配）→ 其餘各段 → 片尾音效，
-   段與段之間 0.6 秒（ttspoc 版的這個停頓從來沒插進去，這裡已修）。
-4. 整集：高通、輕壓縮、-16 LUFS、128 kbps 單聲道 mp3，ID3 寫上 AI 合成聲音的揭露。
+   段與段之間 0.6 秒（ttspoc 版的這個停頓從來沒插進去，這裡已修）；EP66 起 `--gap-range 0.4,1.2`，每次換段停 0.4 到 1.2 秒，照集數固定亂數。
+4. 空間感與環境音（EP66 起，`--room-wet -20`、`--ambience`）：先加一點小房間殘響，再鋪很小聲的房間底噪，加上 4 次停頓裡的鍵盤或杯子聲，見 [`docs/ambience.md`](ambience.md)。
+5. 整集：高通、輕壓縮、-16 LUFS、128 kbps 單聲道 mp3，ID3 寫上 AI 合成聲音的揭露。
 
 ## 7. 驗收
 
