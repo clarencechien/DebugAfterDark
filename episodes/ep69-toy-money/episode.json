@@ -1,0 +1,63 @@
+{
+ "id": "ep69-toy-money",
+ "number": 69,
+ "type": "full",
+ "guid": "debug-after-dark:ep69",
+ "title": "EP69 AI 開餐車賺一萬趴，換成真店呢？",
+ "description": "第三十天早上，一大批和牛漢堡排過期報銷；同一天，Gemini 4 Neon 拿下餐車經營模擬第一名，報酬率超過一萬趴。同一個月，斯德哥爾摩一家交給 AI 經營的真咖啡館，營收還付不起 AI 的使用費。這集把一萬趴拆開，再拿真店、真錢交易和網傳的「AI 自己賺錢」貼文一格一格對。\n\n00:00 和牛過期的那天，AI 拿下一萬趴\n00:52 今晚三件事\n01:34 餐車模擬的規則\n02:16 一萬趴拆開：庫存和活動日\n02:56 一份賣一百四十美元，買不買由公式決定\n03:41 換一套模擬，一萬趴變三千趴\n04:26 真店：AI 使用費吃掉營收\n05:17 真錢交易：多數賠錢，八年輸大盤\n06:12 「主人已故」：AI 賺了約六美元\n06:59 十二則同類貼文，錢從哪裡來\n07:44 AI 會不會自己賺錢\n08:22 今晚的 breakpoint\n\n數字的出處與但書：\n・原文是自動研究 Q35〈別把模擬裡的一萬趴當成 AI 會賺錢〉v1，查詢日 2026-11-29，Ping 只轉述報告。\n・餐車模擬：FoodTruck Bench，Gemini 4 Neon 從 2,000 美元做到 215,319 美元（+10,666%），其中 56,188 美元是期末庫存；四個活動日占全月營收約 45%（報告自己算）；AI 的 API 費 30.75 美元不算進成績。\n・販賣機模擬：Vending-Bench 2，Neon 平均 16,843 美元（起始 500，約 +3,269%，報告自己算）；出題者估的人類「好策略」約 +12,442%；Epoch AI（2026-10-21）判為 Flawed，報告只讀到摘錄。\n・真店：Andon Market（舊金山，Claude）30 天營收 3,205 美元、AI 使用費 1,880 美元（59%）；Andon Café（斯德哥爾摩，Gemini 4）營收 7,366 克朗、AI 使用費 7,713 克朗（105%），房租薪資另計；「30 天合計」是報告的推定讀法。Project Vend 照 Anthropic 2025-12-18 文章。\n・Alpha Arena：兩季 38 個帳戶 31 個賠錢，手續費約占虧損 41%；數字來自第三方依鏈上資料重算，該網站同時推廣自家工具。\n・AIEQ：成立以來年化 9.60%，標普 500 含息 14.73%（截至 2025-09-30，報告只讀到年報摘錄）。\n・Octopus OS「主人已故」：約 6 美元（兩篇報導金額不同：6 美元、約 5.52 美元），錢包地址與交易紀錄未公開，報告判為無法驗證。\n・12 則同類貼文是被報導過的案例，不是隨機抽樣；OpenClaw 生態營收來自 TrustMRR 的 Stripe 驗證（2026-11-29）。\n・報告另外查了台灣名字裡有 AI 的理財商品，本集略過，細節在原文。本集不是投資建議。\n\n原文：〈別把模擬裡的一萬趴當成 AI 會賺錢〉https://imitator.ai-apps.work/r/ai-earns-money-sim\n\n今晚的 breakpoint：\n1. 餐車模擬的一萬趴，四分之一是沒賣掉的庫存，客人是一條公式，換一套模擬就變三千趴。\n2. 交給 AI 的真店，AI 使用費吃掉營收的六成到全部；拿真錢交易的帳戶多數賠錢。\n3. 「AI 自己賺錢」的貼文，查得到的錢多半來自賣指南、幫人架設、發幣和流量。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "ai-earns-money-sim",
+ "source_url": "https://imitator.ai-apps.work/r/ai-earns-money-sim",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour ; affect_judge apply",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle"
+ },
+ "report_version": "Q35 v1（2026-11-29）",
+ "audio": {
+  "file": "ep69-toy-money.mp3",
+  "bytes": 8685061,
+  "sha256": "62ced992e1e61c286673fcee1c8782cce993244bde1a6c31fbe4a911f7ead7e6",
+  "duration_s": 542.8,
+  "duration": "9:02",
+  "lufs": -16.8
+ },
+ "youtube": {
+  "title": "AI 開餐車賺一萬趴，換成真店呢？模擬、真店、真錢交易和「AI 自己賺錢」貼文，一格一格對帳",
+  "thumbnail": [
+   [
+    "AI 賺一萬趴？",
+    "那是模擬"
+   ],
+   [
+    "真店付不起",
+    "AI 使用費"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-08T20:00:00+08:00",
+ "qa": {
+  "breeze_cer_mean": 0.039,
+  "gemini_cer_mean": 0.017,
+  "jitter_semitones": 0.21,
+  "gates": "Flash-Lite Batch 36 次全成功；s00、s03、s10 改稿重錄（「一格一格」「先知事先」聽不懂）；Breeze 略高於 3.5% 主要是 Neon、pong 等英文名，Gemini 1.7%；兩套都聽錯 7 處不影響意思；s06 take0 音高 +8.3 Hz，Clarence 選擇保留",
+  "manual_pick": "s00 take4（Clarence：take2 把 Gemini 念錯）",
+  "affect": "抽樣 s01、s04、s06、s08：Gemini 只有 s08 一致；Clarence 選 s01 take1、s04 take0、s06 take0",
+  "fact_check": "Gemini 改寫：九次「你想想看」、「竟然」「水分很大」評語、「找規則的漏洞」、交易筆數、OpenClaw 範圍；照 sources 改回",
+  "sibilance": "尖音 14 格、最尖 +3.9 dB、口哨 0 格（--deess 0.25 --dewhistle）",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Modal",
+  "ambience": "B12：--gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience，位置見 qa/ambience.json"
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "segment": "s03_inventory",
+ "position": "第 4 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "3a3aeb1a0f753cbed916943dae51519094815cc32d4a82092b0676d3e3eb198d",
+ "previous_context": "對，重跑幾次也都差不多喔。問題是，它到底量出了什麼？",
+ "original": {
+  "text": "把淨值拆開，第一層是庫存。淨值裡大約四分之一，是期末還在倉庫、沒賣掉的食材。模型不知道哪一天收攤，替不存在的第三十一天也進了貨，這批貨照進價算進成績。只算現金，報酬率大約剩七千六百趴。第二層是日子。全月營收有四成五，來自四個活動日：一場餐車大會，加上連三天的音樂節。前二十天，它的成績跟出題者寫的「先知」腳本差不多，先知事先知道整個月的天氣和活動。",
+  "lint": {
+   "chars": 174,
+   "precise_numbers": [
+    "三十一",
+    "七千六百",
+    "二十"
+   ],
+   "enumerations": [
+    "第一",
+    "第三十一",
+    "第二"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 23.9,
+   "max_sentence_len": 40,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "我們直接把它的成績拆開來看。其實淨值裡面有四分之一，全都是還沒賣掉的食材庫存。<short pause>你想想看，AI 根本不知道哪天要收攤嘛，它連不存在的第三十一天都跑去進貨。這些躺在倉庫的食材，全部照進價算進成績。那錢到底是哪幾天賺到的？說穿了，整個月有四成五的營收，全靠那四天的活動日撐起來的喔。然後在前二十天，它的成績其實跟偷看答案的腳本差不多。那個先知腳本，事先就知道整個月的天氣了。",
+   "lint": {
+    "chars": 183,
+    "precise_numbers": [
+     "三十一",
+     "二十"
+    ],
+    "enumerations": [
+     "第三十一"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 21.9,
+    "max_sentence_len": 35,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實把成績拆開來看很有意思。第一層先看庫存。它算出來的資產，有四分之一根本沒賣掉，全都是堆在倉庫裡的食材喔。因為模型不知道哪天收攤，還替不存在的第三十一天進貨耶。<short pause>如果只算口袋裡的現金，報酬率大概是百分之七千六百。那錢到底是哪幾天賺的？<short pause>其實整個月有四成多的營收，只靠四個活動日撐起來。就是一場餐車大會，加上連三天的音樂節。前二十天的成績，跟出題者寫的先知 script 差不多。對，那個 script 事先知道整個月的天氣啦。",
+   "lint": {
+    "chars": 208,
+    "precise_numbers": [
+     "三十一",
+     "百分之七千六百",
+     "二十"
+    ],
+    "enumerations": [
+     "第一",
+     "第三十一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 19.8,
+    "max_sentence_len": 31,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們把淨值拆開來看。<short pause>\n其實裡面大約四分之一都是庫存喔。\n因為模型根本不知道哪天收攤，\n連不存在的第三十一天它都跑去進貨，\n這些沒賣掉的食材，還照進價算進成績耶。\n那錢到底是哪時候賺的？\n說穿了，全月營收有四成五只靠四天，\n就是一場餐車大會，\n再加上連三天的音樂節啦。<short pause>\n然後你看前二十天，\n它的表現其實跟先知腳本差不多。\n先知就是出題者寫的 script，\n早就把整個月的天氣跟活動看光了。",
+   "lint": {
+    "chars": 181,
+    "precise_numbers": [
+     "三十一",
+     "二十"
+    ],
+    "enumerations": [
+     "第三十一"
+    ],
+    "sentences": 7,
+    "avg_sentence_len": 24.9,
+    "max_sentence_len": 49,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "我們直接把它的成績拆開來看。其實淨值裡面有四分之一，全都是還沒賣掉的食材庫存。<short pause>你想想看，AI 根本不知道哪天要收攤嘛，它連不存在的第三十一天都跑去進貨。這些躺在倉庫的食材，全部照進價算進成績。那錢到底是哪幾天賺到的？說穿了，整個月有四成五的營收，全靠那四天的活動日撐起來的喔。然後在前二十天，它的成績其實跟偷看答案的腳本差不多。那個先知腳本，事先就知道整個月的天氣了。",
+   "to": "把成績拆開，第一層是庫存。淨值裡大約四分之一，是期末還沒賣掉的食材。模型不知道哪天收攤嘛，連不存在的第三十一天都進了貨，這批貨照進價算進成績。<short pause>第二層是日子。錢是哪幾天賺的？全月營收有四成五，來自四個活動日：一場餐車大會，加上連三天的音樂節。前二十天，它的成績其實跟出題者寫的「先知」腳本差不多。先知事先就知道整個月的天氣和活動。",
+   "reason": "刪「你想想看」「全靠…撐起來」；補活動日是什麼、先知是出題者寫的"
+  },
+  {
+   "from": "先知事先就知道",
+   "to": "先知一開始就知道",
+   "reason": "Breeze、Gemini 都把「先知事先」聽錯（四千／前）"
+  }
+ ]
+}

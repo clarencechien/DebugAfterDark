@@ -1,0 +1,156 @@
+{
+ "segment": "s02_rules",
+ "position": "第 3 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "33e1cd489386e9a8ff1f6b9c24396c02ceee0dab4c931f5b39744c626fe97ea8",
+ "previous_context": "你想想看，錢真的有那麼好賺嗎？對了，報告裡還有看台灣掛名 AI 的商品喔。",
+ "original": {
+  "text": "先看規則。這套模擬叫 FoodTruck Bench：每個模型拿兩千美元，在德州奧斯汀開三十天餐車，自己選地點、訂菜單、定價、進貨、請人。每個模型跑五次，取中間那一次上榜。Gemini 4 Neon 上榜的那次，淨值是二十一萬多美元，五次裡最差的一次也有十八萬多。第二名只有七萬多。榜上六十六個模型，十七個中途破產。所以這個數字是真的，而且重跑也重現。問題是，它量的是什麼？",
+  "lint": {
+   "chars": 182,
+   "precise_numbers": [
+    "兩千",
+    "三十",
+    "4",
+    "二十一萬",
+    "十八萬",
+    "七萬",
+    "六十六",
+    "十七"
+   ],
+   "enumerations": [
+    "第二"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 21.8,
+   "max_sentence_len": 61,
+   "sentences_over_20": 2,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實我們先來看模擬的規則。<short pause>這套測試叫 FoodTruck Bench。給 AI 兩千美元在奧斯汀開餐車，連續經營三十天。它得自己選地點、訂菜單還有請員工。然後每個模型跑五次，取中間那一次排進榜單。第一名是 Gemini 4 Neon，淨值衝到二十一萬五千三百一十九美元。<short pause>五次裡最差也有十八萬多，第二名甚至只有七萬多喔。你想想看，榜上六十幾個模型，其實有十幾個中途就破產了啦。<laugh>所以這個成績是真的能重現，但問題是，它到底量出了什麼？",
+   "lint": {
+    "chars": 207,
+    "precise_numbers": [
+     "兩千",
+     "三十",
+     "4",
+     "二十一萬五千三百一十九",
+     "十八萬",
+     "七萬",
+     "六十"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 22.0,
+    "max_sentence_len": 33,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 3
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實我們可以先來看測試規則。<short pause>這套測試叫做 FoodTruck Bench。每個模型拿兩千美元，開三十天餐車。從選地點、定價到請人，通通自己來喔。然後每個模型跑五次，取中間成績上榜。第一名跑出二十一萬多美元，<short pause>第二名直接掉到七萬多塊。你想想看，六十幾個模型裡面，竟然有十七個是中途破產耶。所以成績是真的，但它到底量了什麼？",
+   "lint": {
+    "chars": 157,
+    "precise_numbers": [
+     "兩千",
+     "三十",
+     "二十一萬",
+     "七萬",
+     "六十",
+     "十七"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 18.6,
+    "max_sentence_len": 26,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們直接看規則。<short pause>\n其實這就像讓 AI 玩模擬經營遊戲。\n這套測試叫 FoodTruck Bench。\n每個模型拿兩千美元當本錢，\n要在德州開三十天的餐車。\n地點、菜單到請員工，全都要自己搞定。\n每個模型跑五次，取中間那次的成績。\n第一名最後拿到二十一萬多美元，\n第二名竟然連八萬都不到耶。\n六十幾個模型裡，有十七個直接破產。\n那這個成績是真的嗎？\n對，重跑幾次也都差不多喔。\n問題是，它到底量出了什麼？",
+   "lint": {
+    "chars": 185,
+    "precise_numbers": [
+     "兩千",
+     "三十",
+     "二十一萬",
+     "八萬",
+     "六十",
+     "十七"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "我們直接看規則。<short pause>其實這就像讓 AI 玩模擬經營遊戲。這套測試叫 FoodTruck Bench。每個模型拿兩千美元當本錢，要在德州開三十天的餐車。地點、菜單到請員工，全都要自己搞定。每個模型跑五次，取中間那次的成績。第一名最後拿到二十一萬多美元，第二名竟然連八萬都不到耶。六十幾個模型裡，有十七個直接破產。那這個成績是真的嗎？對，重跑幾次也都差不多喔。問題是，它到底量出了什麼？",
+   "to": "先看規則。這套模擬叫 FoodTruck Bench，有點像讓 AI 玩經營遊戲。每個模型拿兩千美元，在德州開三十天餐車，地點、菜單、定價、進貨、請人，全部自己決定。每個模型跑五次，取中間那一次上榜。Neon 上榜的那次，淨值二十一萬多美元，差不多是第二名的三倍，也有不少模型中途就破產了。<short pause>那這個成績是真的嗎？是真的，重跑也重現喔。問題是，它量到的是什麼？",
+   "reason": "刪「竟然」；數字減到兩個"
+  }
+ ]
+}

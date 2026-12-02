@@ -1,0 +1,132 @@
+{
+ "segment": "s06_curve",
+ "position": "第 7 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "fd290cb4886e164b964f2e63dbeb98e0aca658905ba98ca2cbc98861451e8666",
+ "previous_context": "錢會流去算力、資料和使用者入口。然後還有一個最容易被忽略的，就是誰能定義安全，這叫正當性。",
+ "original": {
+  "text": "那 Nadella 和 Thompson 誰說對？報告說，這不是兩場辯論，是在同一條 S 曲線的兩端對賭。DeepMind 論文裡順口提了一個還沒有答案的問題：算力再多一千倍，還能買到多少新能力？如果報酬很早就轉平，模型很快變成大家都有的商品，分散的生態是自然結果，Nadella 贏。如果報酬一直很陡，最前面的模型越拉越開，集中就會自己成真，Thompson 描述的圈地也就名正言順。作者說，我們現在還在轉折點之前，沒人知道曲線在哪裡彎。",
+  "lint": {
+   "chars": 211,
+   "precise_numbers": [
+    "一千"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 34.2,
+   "max_sentence_len": 48,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那 Nadella 跟 Thompson 到底誰對？\n其實這不是兩種看法。\n這份報告說，他們是在同一條線上對賭。\n那條線就是所謂的 S 曲線。\n就像開車爬坡，衝了一陣子最後會變平。<short pause>\n裁判是 DeepMind 提的一個問題。\n算力再多一千倍，還能換到多少新能力？\n如果進步很早變平，模型就變大宗商品，\n那 Nadella 的分散劇本就贏了。\n但如果曲線一直很陡，前幾名越拉越開呢？\n市場就會集中，Thompson 的圈地就成真了。\n所以其實我們現在還在轉折點前面，\n根本沒人知道它到底哪時候會彎啦。",
+   "lint": {
+    "chars": 225,
+    "precise_numbers": [
+     "一千"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 19.5,
+    "max_sentence_len": 34,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那 Nadella 和 Thompson 到底誰會對？\n這份報告說，這不是兩場辯論。<short pause>\n他們其實是在賭同一條 S 曲線的折點。\nDeepMind 提過一個開放問題。\n算力再多一千倍，還能換到多少新能力？\n你想想看，如果回報很早就變平，\n模型很快變成大家都有的日常用品，\n那 Nadella 說的分散生態就贏了嘛。\n但如果這條線一直很陡，\n最厲害的模型越跑越快，\nThompson 說的圈地就會成真。\n我們現在其實還走在折點的前面，\n誰也不知道曲線會在哪裡彎下去喔。",
+   "lint": {
+    "chars": 209,
+    "precise_numbers": [
+     "一千"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 25.1,
+    "max_sentence_len": 49,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那 Nadella 跟 Thompson 到底誰說得對？\n其實這不是兩種看法，\n而是在對賭同一條技術成長的曲線。\n這就像爬山一樣。<short pause>\n一開始進步很快，後面一定會慢慢變平嘛。\n問題是，什麼時候會變平？\n這份報告說，真正的裁判只有一個。\n就是算力再多一千倍，\n到底還能買到多少新能力？\n如果進步很早就慢下來，\n模型很快變成到處都有的普通商品。\n那分散的生態就會成真，Nadella 對了。\n但要是技術能一直往上衝，\n最強的模型就會把對手越甩越遠，\n市場就會完全被少數人圈走。\n所以你想想看，\n我們現在根本還在轉折點之前對吧？\n沒人知道這條線到底會在哪裡變平啦。",
+   "lint": {
+    "chars": 255,
+    "precise_numbers": [
+     "一千"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 20.2,
+    "max_sentence_len": 39,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "那 Nadella 跟 Thompson 到底誰對？其實這不是兩種看法。這份報告說，他們是在同一條線上對賭。那條線就是所謂的 S 曲線。就像開車爬坡，衝了一陣子最後會變平。<short pause>裁判是 DeepMind 提的一個問題。算力再多一千倍，還能換到多少新能力？如果進步很早變平，模型就變大宗商品，那 Nadella 的分散劇本就贏了。但如果曲線一直很陡，前幾名越拉越開呢？市場就會集中，Thompson 的圈地就成真了。所以其實我們現在還在轉折點前面，根本沒人知道它到底哪時候會彎啦。",
+   "to": "那 Nadella 跟 Thompson 到底誰對？報告說，這不是兩場辯論，是在同一條 S 曲線的兩端對賭。<short pause>裁判是 DeepMind 順口提的一個問題：算力再多一千倍，還能換到多少新能力？如果報酬很早就變平，模型很快變成大家都有的商品，分散的生態是自然結果，Nadella 贏。如果曲線一直很陡，最前面的模型越拉越開，集中就會自己成真，Thompson 描述的圈地也就名正言順。作者說，我們現在還在轉折點前面，沒人知道曲線會在哪裡彎啦。",
+   "reason": "刪自加的開車爬坡比喻（S 曲線形狀不對）；「大宗商品」改白話"
+  },
+  {
+   "from": "誰對？報告說，這不",
+   "to": "誰對？這份報告說，這不",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  },
+  {
+   "from": "一個問題：算力",
+   "to": "一個問題，算力",
+   "reason": "twtone 結論提示冒號"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "segment": "s05_vending",
+ "position": "第 6 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0f8c517434847bea80db40f411af495d0b7959254ed63f8683d215d0bf6ea4d6",
+ "previous_context": "這筆費用根本沒算進餐車成本裡喔。就像規則頁上寫的，這是模擬，不是現實。",
+ "original": {
+  "text": "如果一萬趴代表會賺錢的程度，換一套模擬應該差不多吧？報告找了另一套販賣機模擬，Vending-Bench 2：模型拿五百美元，經營一台販賣機一年。同一個 Neon 也是第一名，換成報酬率大約三千兩百趴，差了三倍。出題者還替一個會議價、會看銷售資料的人估過，一年報酬大約一萬兩千趴。他們說，這套模擬刻意設計成沒有上限。研究機構 Epoch AI 也把它判成有實質瑕疵。報告的結論是：模擬分數適合回答模型比上一代強多少，不適合回答它能賺多少。",
+  "lint": {
+   "chars": 213,
+   "precise_numbers": [
+    "一萬",
+    "2",
+    "五百",
+    "三千兩百",
+    "一萬兩千"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 29.4,
+   "max_sentence_len": 45,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.5,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以換一套模擬會怎樣？\n你想想看嘛。\n如果一萬趴代表模型很會賺錢，\n換個題目應該也差不多吧？\n其實差很多喔。<short pause>\n這份報告看了另一套販賣機模擬，\n名字叫 Vending-Bench 2。\n規則是給模型五百塊，經營一年。\n同一個模型雖然還是第一名，\n但報酬率直接掉到三千趴，\n整整差了三倍。<short pause>\n出題者甚至說，\n這套模擬刻意設計成沒有上限。\n連研究機構 Epoch AI，\n都判定這套模擬有實質瑕疵。\n所以你看，規則一換，\n算出來的數字就完全不同，\n就像不同裁判在打分數一樣。\n這種模擬分數，\n適合回答模型比上一代進步多少，\n但不適合回答它能賺多少錢。",
+   "lint": {
+    "chars": 247,
+    "precise_numbers": [
+     "一萬",
+     "2",
+     "五百",
+     "三千"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 21.5,
+    "max_sentence_len": 34,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那換一套模擬來玩，結果會怎樣？\n報告裡找了另一套販賣機模擬。<short pause>\n給模型五百塊美金，經營販賣機一年。\n其實同一個模型又是第一名喔。\n不過報酬率掉到百分之三千兩百六十九。\n直接縮水了三倍。<short pause>\n出題者還算過，厲害的人能賺到一萬多趴。\n因為這套題目設計成沒有上限嘛。\n然後有機構指出，這套模擬其實有瑕疵。\n所以你想想看，這種分數能代表什麼？\n它適合回答模型比上一代進步多少。\n但沒辦法回答，它在現實能賺多少錢啦。",
+   "lint": {
+    "chars": 189,
+    "precise_numbers": [
+     "五百",
+     "百分之三千兩百六十九",
+     "一萬"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實如果換一套模擬，結果會怎樣？\n這份報告看了另一套販賣機模擬。<short pause>\n模型拿五百塊當本金，經營一年販賣機。\n同一個模型還是拿第一名喔。\n可是算出來的報酬率，直接縮水了三倍。\n出題者甚至估過，厲害的人類來玩，\n報酬率可以衝到一萬兩千趴。\n你想想看，這代表什麼？\n出題者自己說，規則本來就沒設上限啦。\n連研究機構都判定，這個模擬有瑕疵。\n所以說，這種模擬的分數，\n適合拿來看模型比上一代進步多少，\n但不能代表它真的能賺多少錢。",
+   "lint": {
+    "chars": 197,
+    "precise_numbers": [
+     "五百",
+     "一萬兩千"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 18.7,
+    "max_sentence_len": 41,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "其實如果換一套模擬，結果會怎樣？這份報告看了另一套販賣機模擬。<short pause>模型拿五百塊當本金，經營一年販賣機。同一個模型還是拿第一名喔。可是算出來的報酬率，直接縮水了三倍。出題者甚至估過，厲害的人類來玩，報酬率可以衝到一萬兩千趴。你想想看，這代表什麼？出題者自己說，規則本來就沒設上限啦。連研究機構都判定，這個模擬有瑕疵。所以說，這種模擬的分數，適合拿來看模型比上一代進步多少，但不能代表它真的能賺多少錢。",
+   "to": "那換一套模擬，結果會差不多嗎？報告看了另一套販賣機模擬，模型拿五百美元，經營一台販賣機一年。同一個 Neon 還是第一名，可是報酬率大約三千兩百趴，差了三倍喔。<short pause>出題者還替一個會議價、會看銷售資料的人估過，一年報酬大約一萬兩千趴。他們說，這套模擬刻意設計成沒有上限。研究機構 Epoch AI 也把它判成有實質瑕疵。所以報告說，模擬的分數適合回答模型比上一代強多少，不適合回答它能賺多少錢。",
+   "reason": "「五百塊」改五百美元；「厲害的人類來玩」改照素材；刪「你想想看」；補機構名"
+  },
+  {
+   "from": "報告看了另一套",
+   "to": "這份報告看了另一套",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  }
+ ]
+}

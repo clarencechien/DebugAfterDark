@@ -1,0 +1,114 @@
+{
+ "segment": "s08_practice",
+ "position": "第 9 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "50db64ab591fc8e16eec9c0ed08d44269c318c744088a79307afc8feedcc04a0",
+ "previous_context": "能定義安全的人，對整套技術都有否決權。所以作者說，該追蹤的不是能力有多強，而是安全怎麼從一個研究題目，變成一種主權啦。",
+ "original": {
+  "text": "作者自己在做製造業的 AI 助手，所以他最後寫了實務上的結論。護城河不在你接哪一家模型，在能不能把產線上那位老師傅的判斷，存成一個跟模型分開、換引擎也不會失憶的學習迴圈。這就是 Nadella 那個測試的工程版。但他也引了 Thompson 和 VentureBeat 的提醒：平台很少忍得住，不去拿走流過它的價值。所以要自己握著迴圈、讓模型可以換。最後他把 DeepMind 提的「只回答、不自己追目標」的 AI 拿來對照，說把判斷留在人這一邊，既是安全的選擇，也是商業的護城河。",
+  "lint": {
+   "chars": 229,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 37.2,
+   "max_sentence_len": 61,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "講到主權，落到工程實務上要怎麼做？作者自己在做製造業的 copilot。他的結論其實很乾脆。護城河不在於你接哪一家的模型。而是能不能把產線老師傅的經驗留下來。把那些隱性判斷，做成獨立的學習迴圈。<short pause>就算底層引擎換掉，專家記憶也不會丟。這就是工程版本的主權測試，對吧？然後，他也提醒大家一件事。大平台看到流過身邊的價值，很少忍得住不抓。所以讓模型隨時能換，才是唯一的防禦。這跟 DeepMind 提的想法很像喔。做那種只回答問題、不自己追目標的系統。把最終判斷留在人這一邊。這既是安全考量，也是你的商業護城河。說穿了，就是好好當副駕駛就行了嘛。",
+   "lint": {
+    "chars": 266,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 16,
+    "avg_sentence_len": 15.6,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說到主權，這在工程上要怎麼看？\n作者平常在做製造業的 copilot。\n他的結論其實非常務實。\n你想想看，做產品的護城河到底在哪？\n說穿了，不在你接了哪一家的大模型喔。\n關鍵在產線上老師傅的那些經驗。\n你能不能把他的判斷，做成獨立的學習迴圈？\n就算底下的模型換掉，專家記憶也還在。<short pause>\n這就是微軟執行長講的主權測試，工程版。\n因為大平台很難忍住不去吃掉上面的價值。\n所以唯一的防守，就是讓模型隨時能換掉。\nDeepMind 也有一個很像的說法。\n他們很看好只回答問題的 AI。\n它不會自己去追目標，只把建議交給你。\n對，把最後判斷留給人，既是安全的選擇，\n也是你在商業上的護城河啦。\n這跟只當副駕駛、不放手全自動，\n講的其實是同一件事嘛。",
+   "lint": {
+    "chars": 297,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 16,
+    "avg_sentence_len": 17.6,
+    "max_sentence_len": 31,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "講到主權，這在實務上到底長怎樣？\n作者自己在做製造業的 AI 助手。\n他的結論其實非常務實喔。\n真正的護城河，不在你串哪一家模型。<short pause>\n你想想看，模型隨時能換，對吧？\n關鍵其實在工廠老師傅的經驗。\n能不能把老員工的直覺判斷留下來？\n做成一個跟模型分開的學習迴圈。\n就算換了引擎，專家的記憶也不會丟。\n所以一定要把這個迴圈握在自己手裡。\n因為平台方很難忍住不去搶這些價值。\n再來，DeepMind 也提過類似的概念。\n就是讓 AI 只負責回答，不自己做決定。\n講白了，把最後的判斷留在人這一邊。\n這不只是安全選擇，也是你的護城河啦。",
+   "lint": {
+    "chars": 244,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.3,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "講到主權，這在實務上到底長怎樣？作者自己在做製造業的 AI 助手。他的結論其實非常務實喔。真正的護城河，不在你串哪一家模型。<short pause>你想想看，模型隨時能換，對吧？關鍵其實在工廠老師傅的經驗。能不能把老員工的直覺判斷留下來？做成一個跟模型分開的學習迴圈。就算換了引擎，專家的記憶也不會丟。所以一定要把這個迴圈握在自己手裡。因為平台方很難忍住不去搶這些價值。再來，DeepMind 也提過類似的概念。就是讓 AI 只負責回答，不自己做決定。講白了，把最後的判斷留在人這一邊。這不只是安全選擇，也是你的護城河啦。",
+   "to": "講到主權，落到實務上長什麼樣子？作者自己在做製造業的 AI 助手，所以他最後寫了一段實務上的結論。護城河不在你接哪一家模型，而在能不能把產線老師傅的判斷留下來，做成一個跟模型分開的學習迴圈，換了引擎也不會失憶。這就是 Nadella 那個測試的工程版。<short pause>可是他也提醒，平台很少忍得住，不去拿走流過它的價值，所以迴圈要握在自己手裡，模型要能換喔。最後他對照 DeepMind 提的一種 AI：只回答，不自己去追目標。把判斷留在人這一邊，既是安全的選擇，也是商業的護城河。",
+   "reason": "「不自己做決定」改回「不自行追目標」；刪「你想想看，模型隨時能換」；補 Nadella 測試的連結"
+  }
+ ]
+}

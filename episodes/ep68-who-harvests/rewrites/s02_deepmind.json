@@ -1,0 +1,141 @@
+{
+ "segment": "s02_deepmind",
+ "position": "第 3 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "17fb10c6686bda9eae719a4e32e4665858e9567e02eba39276f5375089cc0247",
+ "previous_context": "那勝負到底在哪裡？其實就藏在 DeepMind 提過的一條曲線裡喔。",
+ "original": {
+  "text": "先看技術層。DeepMind 這篇列了四條通往超級智慧的路，報告說對全局最關鍵的是三件事。第一，數位的腦有人類沒有的優勢：跑得快、可以無損複製、彼此分享很快，而且會跟著算力放大。第二，有效算力大約每年成長十倍。第三，超級智慧很強，但有上限，受光速、熱力學這些物理和數學的限制，不是萬能的精靈。還有一個括號要記住：論文把「AI 跟人類的目標對齊」直接假設成已經解決，只是為了劃定範圍。那份草稿把它讀成奇點快到了、控制可能全部失效。報告說剛好相反，這篇是在替「炒作或末日」降溫。",
+  "lint": {
+   "chars": 235,
+   "precise_numbers": [
+    "萬"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 28.4,
+   "max_sentence_len": 43,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "先來看技術層面。\nDeepMind 列了四條通往 ASI 的路徑。\n報告裡說，對全局最關鍵的是三件事。\n第一是數位大腦的優勢，\n跑得快、可以無損複製，還能高速共享。\n然後有效算力大概每年成長十倍。\n再來，超智慧再強也是有極限的喔。\n你想想看，光速跟物理定律擺在那邊，對吧？\n它不可能變成無所不能的萬能精靈。<short pause>\n還有一個要記住的括號，\n這份報告直接把安全對齊假設成已經解決，\n講白了只是為了界定討論範圍啦。\n所以自我改進這件事，\n更可能走那種會慢慢變平的 S 曲線，\n而不是失控衝上去的奇點。\n報告其實是在替炒作跟末日論降溫呢。",
+   "lint": {
+    "chars": 242,
+    "precise_numbers": [
+     "萬"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 21.0,
+    "max_sentence_len": 44,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 1,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先看技術層面。\nDeepMind 列了四條通往超級人工智慧的路。\n但報告裡說，最關鍵的其實只有三件事。\n第一是數位腦袋的優勢。\n像是複製不用成本，還能高速互相交流。\n這些優勢會隨算力越變越強，對吧？\n第二是算力大約每年會成長十倍。\n再來呢，超級智慧雖然很強，但不是萬能的。\n它一樣會被光速還有物理定律卡住。\n這就像再厲害的跑車，也快不過物理極限嘛。<short pause>\n然後還有一個很重要的前提。\n這份報告把對齊問題先假設成已經解決了。\n這只是為了界定討論範圍喔。\n有人以為這代表奇點快到了、世界要末日了。\n其實報告剛好相反，它是在幫末日論降溫啦。\n它認為自我進步最後會走平，變成一條 S 曲線。",
+   "lint": {
+    "chars": 272,
+    "precise_numbers": [
+     "萬"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 16,
+    "avg_sentence_len": 16.0,
+    "max_sentence_len": 22,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先來看技術層面。\nDeepMind 列了四條走向超級智慧的路。\n其實最關鍵的只有三件事。\n第一，數位大腦跑得快，還能無損複製。\n這些優勢會隨著算力越變越強。\n再來，有效算力每年大概會成長十倍。\n最後一件事，是超級智慧其實有天花板喔。\n它還是受限於光速跟熱力學。\n就像跑步再快，也超不過物理極限嘛。\n那自我改進會不會失控暴衝？\n報告裡說，在有限資源下它會轉平。\n比較像平緩的 S 曲線。\n不會無休止一直飆上去。<short pause>\n所以這份報告其實在幫末日論降溫啦。\n另外，還有一個前提要特別注意。\n這份報告把安全對齊直接假設成已解決。\n這只是為了先圈出討論範圍，對吧？\n可不是說控制問題真的搞定了喔。",
+   "lint": {
+    "chars": 270,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 18,
+    "avg_sentence_len": 14.0,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "先來看技術層面。DeepMind 列了四條走向超級智慧的路。其實最關鍵的只有三件事。第一，數位大腦跑得快，還能無損複製。這些優勢會隨著算力越變越強。再來，有效算力每年大概會成長十倍。最後一件事，是超級智慧其實有天花板喔。它還是受限於光速跟熱力學。就像跑步再快，也超不過物理極限嘛。那自我改進會不會失控暴衝？報告裡說，在有限資源下它會轉平。比較像平緩的 S 曲線。不會無休止一直飆上去。<short pause>所以這份報告其實在幫末日論降溫啦。另外，還有一個前提要特別注意。這份報告把安全對齊直接假設成已解決。這只是為了先圈出討論範圍，對吧？可不是說控制問題真的搞定了喔。",
+   "to": "先看技術層。DeepMind 列了四條走向超級智慧的路，報告說對全局最關鍵的是三件事。第一，數位的腦跑得快、能無損複製、彼此分享也快，這些優勢會跟著算力放大。第二，有效算力大約每年成長十倍。第三，超級智慧很強，但有上限喔，它還是受光速、熱力學這些限制，不是萬能的精靈。<short pause>那份草稿把這篇讀成奇點快到了，控制可能全部失效。報告說剛好相反：AI 改進自己，在資源有限下比較可能走一條會轉平的 S 曲線，這篇是在替炒作和末日降溫。另外有一個括號要記住：論文把「AI 跟人類目標對齊」直接假設成已經解決，只是為了圈出討論範圍，不是說問題搞定了。",
+   "reason": "補回草稿讀反的那一處（ERRATA-03）；刪自加的跑步比喻；「報告把對齊假設」改成論文"
+  },
+  {
+   "from": "路，報告說對全局",
+   "to": "路，這份報告說，對全局",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  },
+  {
+   "from": "失效。報告說剛好",
+   "to": "失效。報告裡說剛好",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  }
+ ]
+}

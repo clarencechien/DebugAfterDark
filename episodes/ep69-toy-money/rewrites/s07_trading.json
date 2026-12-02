@@ -1,0 +1,139 @@
+{
+ "segment": "s07_trading",
+ "position": "第 8 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "bbaba987676e42f500c2cd9104bac76eab8d155e2a822804e533d8112210d12a",
+ "previous_context": "後來換了新模型，賠錢的週數大致消失了。但其實還是要靠很多人力在旁邊幫忙啦。",
+ "original": {
+  "text": "開店要房租，交易不用，那拿真錢交易總該看得到吧？有一個實盤比賽叫 Alpha Arena，每個帳戶放一萬美元真錢，讓 AI 自己做高槓桿的合約交易。兩季加起來三十八個帳戶，賠錢的有三十一個，虧損裡大約四成是手續費。第一季的冠軍，到了下一季也賠錢。時間拉長看，美國有一檔讓 AI 選股的 ETF 已經掛牌八年，它是賺的，但每年大約落後大盤五個百分點。所以真錢這邊要換個問法：扣掉費用之後，有沒有贏過什麼都不選、直接買大盤。八年的紀錄是沒有。",
+  "lint": {
+   "chars": 211,
+   "precise_numbers": [
+    "一萬",
+    "三十八",
+    "三十一",
+    "百"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 29.1,
+   "max_sentence_len": 46,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.5,
+   "written_words": [],
+   "jargon": [
+    "Alpha"
+   ],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那如果完全不靠人，讓 AI 拿真錢交易呢？其實有人辦過這種比賽，叫 Alpha Arena。他們給帳戶放真錢，讓模型自己去開槓桿。結果快四十個帳戶裡面，有八成都在賠。而且看那個虧損，大約四成都是手續費。<short pause>連第一季賺錢的冠軍，下一季也賠回去了。那如果把時間拉長看呢？美國有一檔 AI 選股的 ETF，掛牌八年了。它其實有賺錢喔，只是每年落後大盤大概五個百分點。所以說穿了，扣掉手續費之後，有沒有贏過什麼都不管、直接買大盤？八年下來的紀錄是沒有啦。",
+   "lint": {
+    "chars": 214,
+    "precise_numbers": [
+     "四十",
+     "百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 18.5,
+    "max_sentence_len": 30,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [
+     "Alpha"
+    ],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果完全放手，讓 AI 拿真錢去交易呢？\n有個比賽給每個 AI 帳戶一萬美元操作。\n結果快四十個帳戶，絕大多數都在賠錢。<short pause>\n而且虧損裡面，有四成全被手續費吃掉了。\n連上一季拿冠軍的模型，下一季也跟著大賠。\n那把時間拉長來看呢？\n美國有一檔 AI 選股 ETF，已經掛牌八年。\n它其實有賺錢喔，只是漲得比整個市場慢。\n算下來，每年落後大盤五個百分點。\n所以扣掉費用之後，真的有贏過買大盤嗎？\n八年累積下來的答案是沒有啦。",
+   "lint": {
+    "chars": 192,
+    "precise_numbers": [
+     "一萬",
+     "四十",
+     "百"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 16.5,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果完全放手，讓 AI 拿真錢交易呢？\n有個實盤比賽叫 Alpha Arena。<short pause>\n主辦方給模型一筆錢，讓它自己去操盤。\n結果快四十個帳戶，絕大多數都在賠錢。\n而且虧損裡面，其實有四成都是手續費啦。\n那如果把時間拉長看呢？\n美國有一檔 AI 選股的 ETF。\n它在市場上已經跑了八年。\n它這段時間確實有賺錢喔。\n但每年落後大盤大約五個百分點。\n所以扣掉手續費，真的有贏過買大盤嗎？\n八年的答案其實是沒有。",
+   "lint": {
+    "chars": 184,
+    "precise_numbers": [
+     "四十",
+     "百"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 14.3,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [
+     "Alpha"
+    ],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "那如果完全放手，讓 AI 拿真錢交易呢？有個實盤比賽叫 Alpha Arena。<short pause>主辦方給模型一筆錢，讓它自己去操盤。結果快四十個帳戶，絕大多數都在賠錢。而且虧損裡面，其實有四成都是手續費啦。那如果把時間拉長看呢？美國有一檔 AI 選股的 ETF。它在市場上已經跑了八年。它這段時間確實有賺錢喔。但每年落後大盤大約五個百分點。所以扣掉手續費，真的有贏過買大盤嗎？八年的答案其實是沒有。",
+   "to": "開店要房租，那拿真錢交易總該看得到吧？有一個實盤比賽叫 Alpha Arena，每個帳戶放一萬美元真錢，讓 AI 自己做高槓桿的交易。兩季下來，將近四十個帳戶，賠錢的超過八成，虧損裡大約四成是手續費。第一季的冠軍，到下一季也賠錢。<short pause>時間拉長看呢？美國有一檔讓 AI 選股的 ETF，已經掛牌八年。它是賺的喔，但每年大約落後大盤五個百分點。所以真錢這邊要換個問法：扣掉費用，有沒有贏過什麼都不選、直接買大盤？八年的紀錄是沒有。",
+   "reason": "「絕大多數」改成 31/38 的約略說法；補冠軍沒連莊；比較對象補回「什麼都不選」"
+  }
+ ]
+}

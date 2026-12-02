@@ -1,0 +1,63 @@
+{
+ "id": "ep68-who-harvests",
+ "number": 68,
+ "type": "full",
+ "guid": "debug-after-dark:ep68",
+ "title": "EP68 AI 變便宜以後，錢流到誰手上？",
+ "description": "一份 Gemini 寫的綜合草稿，把 DeepMind、Ben Thompson、Nadella 三篇文章整理成一座漂亮的技術塔。報告作者對過原文，發現三篇各讀反了一處：三個人其實在爭同一件事，當 AI 變便宜，錢和權力最後流到誰手上。\n\n00:00 一份 AI 草稿，三篇各讀反一處\n00:52 三篇文章：不是誰最強，是誰收割\n01:39 DeepMind：強大但有上限\n02:41 Thompson：安全是一張許可證\n03:33 Nadella：別把學習外包出去\n04:26 智慧變便宜，錢流向稀缺的配套\n05:13 決定勝負的 S 曲線\n06:01 被括起來的假設：安全變成主權\n06:48 落地：自己握著學習迴圈\n07:36 今晚的 breakpoint\n\n出處與但書：\n・原文是〈前沿與生態之間，藏著一條沒人標出來的曲線〉（2026-06，整理＋校正草稿），Ping 只轉述報告。「稀缺互補品」「S 曲線是裁判」「安全從研究變成主權」是報告作者的綜合判斷，不是三篇原文的說法。\n・三篇主來源：Google DeepMind〈From AGI to ASI〉（arXiv:2606.12683，2026-06-10）；Ben Thompson〈Anthropic's Safety Superpower〉（Stratechery，2026-06-15）；Satya Nadella〈A frontier without an ecosystem is not stable〉（X，2026-06-14）。\n・「有效算力每年約十倍」「強大但有界」「對齊假設已解決」照報告對 DeepMind 論文的整理；「瀏覽逾四千萬次」照報告。\n・Anthropic 三張許可證（取代軟體、企業方案改保留資料 30 天、用於前沿模型開發會降低效能）是 Thompson 的描述，照報告轉述。\n・報告另外引了 VentureBeat、Tech Times 的轉述與 Thompson 2026-03 的〈Anthropic and Alignment〉，本集只用到結論。\n\n原文：〈前沿與生態之間，藏著一條沒人標出來的曲線〉https://imitator.ai-apps.work/r/frontier-vs-ecosystem\n\n今晚的 breakpoint：\n1. 這三篇不是一座互相支撐的塔，是同一場「錢和權力流向誰」的爭奪。\n2. 智慧有上限又能複製，會變便宜；收割的是算力、資料、使用者入口，還有定義安全的權力。\n3. 誰贏，看算力再多一千倍還能買到多少能力，那條曲線在哪裡轉平。\n\n延伸收聽：EP66 沒人想填的 CRM，AI 拆掉了哪一半？（也談到 Nadella 說業務邏輯會搬到 agent 那一層）\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "frontier-vs-ecosystem",
+ "source_url": "https://imitator.ai-apps.work/r/frontier-vs-ecosystem",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour ; affect_judge apply",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle"
+ },
+ "report_version": "2026-06（imitator 2026-06-16）",
+ "audio": {
+  "file": "ep68-who-harvests.mp3",
+  "bytes": 8009639,
+  "sha256": "d79e67838a866f9f24ad67d834fea65247435aeb2fb2ae7b5661858d0bede62c",
+  "duration_s": 500.6,
+  "duration": "8:20",
+  "lufs": -16.9
+ },
+ "youtube": {
+  "title": "AI 變便宜以後，錢流到誰手上？DeepMind、Thompson、Nadella 三篇，一份 AI 草稿讀反了三處",
+  "thumbnail": [
+   [
+    "AI 變便宜以後",
+    "錢流到誰手上？"
+   ],
+   [
+    "AI 草稿讀反三處",
+    "誰在收割"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-07T20:00:00+08:00",
+ "qa": {
+  "breeze_cer_mean": 0.03,
+  "gemini_cer_mean": 0.007,
+  "jitter_semitones": 0.225,
+  "gates": "Flash-Lite Batch 30 次全成功；s01、s05、s07 各補 3 次；兩套都聽錯 0 處；s05 take5 音高 +9.2 Hz，Clarence 選擇保留",
+  "manual_pick": "s07 手動 take3（音高）",
+  "affect": "抽樣 s00、s05、s08、s09：Gemini 3/4 一致（s08 不一致，Clarence 選 take2）",
+  "fact_check": "Gemini 改寫：自加評語、六次「你想想看」、「剛出爐」、「不自行追目標」寫成「不自己做決定」、breakpoint 漏正當性；整段照 sources 改回",
+  "sibilance": "尖音 73 格、最尖 +4.7 dB、口哨 3 格（--deess 0.25 --dewhistle）",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Modal",
+  "ambience": "B12：--gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience，位置見 qa/ambience.json"
+ }
+}

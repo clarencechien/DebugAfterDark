@@ -1,0 +1,129 @@
+{
+ "segment": "s04_nadella",
+ "position": "第 5 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "01f7581c4a7ced2e7824794e4c0ae2c4130e931f1a14e714ae29024fea2c951f",
+ "previous_context": "草稿原本把這篇讀成加分的商業規格。其實原文完全是在警惕，不是在背書喔。",
+ "original": {
+  "text": "第三篇是 Nadella。他把人力資本和 token 資本分開講，token 是 AI 處理文字的計費單位。他說優勢不在選到最強的模型，而在能不能讓人和 agent 每天學到的東西累積起來。他還給了一個測試：把底下的模型換掉，公司裡那位老鳥的專業還在不在。他那篇貼文有一句「你永遠不能把學習外包出去」，瀏覽超過四千萬次。草稿把他的「生態」讀成微軟用 OpenAI 技術築起來的鎖定，換起來越麻煩越穩定。報告說方向正好相反：他講的是價值要分散到各行各業，不然社會不會容忍，比較像一則反壟斷的警告。",
+  "lint": {
+   "chars": 237,
+   "precise_numbers": [
+    "四千萬"
+   ],
+   "enumerations": [
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 32.9,
+   "max_sentence_len": 45,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "接著看 Nadella 這一篇。<short pause>\n他把人力資本跟 token 資本分開看。\ntoken 就是 AI 算錢的基本單位。\n他說真正的優勢，\n不在於你選了多強的模型。\n而在於能不能把學到的經驗累積起來，\n讓人和 agent 的學習像複利一樣。\n他提出一個測試，你想想看喔。\n如果今天把底下的模型換掉，\n公司老鳥累積的專業還在不在？\n他有一句貼文看過的人超過四千萬次。\n他說你永遠不能把學習外包出去。\n其實草稿原本以為他在替自家壁壘背書，\n以為把客戶鎖得越死就越穩定。\n這份報告說方向正好相反啦。<short pause>\nNadella 其實是在發出反壟斷警告。\n價值要是只被少數模型吸走，\n社會最後根本不會容許，對吧？",
+   "lint": {
+    "chars": 267,
+    "precise_numbers": [
+     "四千萬"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 19.5,
+    "max_sentence_len": 33,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接續來看 Nadella 的文章。\n其實他也提出類似的反思喔。\n他把人力資本跟 token 資本分開來看。\ntoken 就是模型算錢的基本單位嘛。\n他說真正的優勢，不在選到最強的 API。\n你想想看，底層模型天天在換，對吧？\n關鍵是人和 agent 學到的東西能不能累積。\n也就是換掉模型，老員工的專業還留著嗎？\n他那句別把學習外包出去，瀏覽超過四千萬次。\n草稿原本以為，他在幫微軟的鎖定壁壘講話。\n<short pause>\n報告裡說，方向正好完全相反。\n他其實是在發出一則反壟斷警告。\n要是價值都被少數模型吸走，社會不會容忍喔。",
+   "lint": {
+    "chars": 232,
+    "precise_numbers": [
+     "四千萬"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 16.8,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接著來看微軟 Nadella 講的這篇。\n他也提出了一個很不一樣的觀點。\n他把人力跟 token 資本分開來看。<short pause>\ntoken 就是 AI 算文字的計費單位嘛。\n他說真正的優勢不是拿到最強的模型。\n而是你跟 agent 每天累積的經驗。\n他甚至丟出了一個測試喔。\n你想想看，如果今天把底層模型換掉，\n你家工程老鳥的專業還在嗎？\n他說你永遠不能把學習外包出去。<short pause>\n這句話在網路上被看超過四千萬次。\n結果之前的草稿又讀反了。\n草稿以為他在講微軟怎麼把客戶綁死。\n但這份報告說，方向其實正好相反。\n他是在警告少數模型不要把價值吸光，\n要分散給各行各業，社會才容得下啦。",
+   "lint": {
+    "chars": 255,
+    "precise_numbers": [
+     "四千萬"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 17.2,
+    "max_sentence_len": 33,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "接續來看 Nadella 的文章。其實他也提出類似的反思喔。他把人力資本跟 token 資本分開來看。token 就是模型算錢的基本單位嘛。他說真正的優勢，不在選到最強的 API。你想想看，底層模型天天在換，對吧？關鍵是人和 agent 學到的東西能不能累積。也就是換掉模型，老員工的專業還留著嗎？他那句別把學習外包出去，瀏覽超過四千萬次。草稿原本以為，他在幫微軟的鎖定壁壘講話。<short pause>報告裡說，方向正好完全相反。他其實是在發出一則反壟斷警告。要是價值都被少數模型吸走，社會不會容忍喔。",
+   "to": "第三篇是 Nadella。他把人力資本跟 token 資本分開講，token 就是 AI 處理文字的計費單位嘛。他說優勢不在選到最強的模型，而在人和 agent 每天學到的東西，能不能一直累積下去。他還給了一個測試：把底下的模型換掉，公司裡那位老鳥的專業還在不在？他那篇貼文有一句「你永遠不能把學習外包出去」，瀏覽超過四千萬次。<short pause>草稿把他的「生態」讀成微軟的鎖定壁壘，換起來越麻煩越穩。報告說方向正好相反：他講的是價值要分散到各行各業，要是全被少數模型吸走，社會不會容忍。比較像一則反壟斷的警告。",
+   "reason": "「他也提出類似的反思」無出處，刪；刪「你想想看，底層模型天天在換」（自加）；瀏覽數照素材是那篇貼文"
+  },
+  {
+   "from": "越穩。報告說方向",
+   "to": "越穩。報告裡說，方向",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  }
+ ]
+}

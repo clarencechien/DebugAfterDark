@@ -1,0 +1,154 @@
+{
+ "limits": {
+  "neighbour_sim": 0.93,
+  "pitch_hz": 6.0,
+  "centroid_hz": 350.0,
+  "lufs_db": 1.0,
+  "seam_hz": 400.0,
+  "pace": 0.1
+ },
+ "segments": [
+  {
+   "id": "s00_open",
+   "start": "0:03",
+   "pitch_hz": 96.0,
+   "centroid_hz": 2595,
+   "lufs": -20.0,
+   "sim_prev": null,
+   "sim_next": 0.979,
+   "sim_episode": 0.993,
+   "seam_hz": null,
+   "chars_per_s": 3.98,
+   "issues": []
+  },
+  {
+   "id": "s01_map",
+   "start": "0:41",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2567,
+   "lufs": -20.0,
+   "sim_prev": 0.979,
+   "sim_next": 0.975,
+   "sim_episode": 0.987,
+   "seam_hz": 703,
+   "chars_per_s": 4.05,
+   "issues": [
+    "接縫亮度跳 +703 Hz"
+   ]
+  },
+  {
+   "id": "s02_deepmind",
+   "start": "1:29",
+   "pitch_hz": 94.9,
+   "centroid_hz": 2588,
+   "lufs": -20.0,
+   "sim_prev": 0.975,
+   "sim_next": 0.965,
+   "sim_episode": 0.989,
+   "seam_hz": 873,
+   "chars_per_s": 3.88,
+   "issues": [
+    "接縫亮度跳 +873 Hz"
+   ]
+  },
+  {
+   "id": "s03_thompson",
+   "start": "2:30",
+   "pitch_hz": 93.8,
+   "centroid_hz": 2292,
+   "lufs": -20.0,
+   "sim_prev": 0.965,
+   "sim_next": 0.961,
+   "sim_episode": 0.984,
+   "seam_hz": 72,
+   "chars_per_s": 4.11,
+   "issues": []
+  },
+  {
+   "id": "s04_nadella",
+   "start": "3:22",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2492,
+   "lufs": -20.0,
+   "sim_prev": 0.961,
+   "sim_next": 0.969,
+   "sim_episode": 0.986,
+   "seam_hz": -698,
+   "chars_per_s": 4.19,
+   "issues": [
+    "接縫亮度跳 -698 Hz"
+   ]
+  },
+  {
+   "id": "s05_harvest",
+   "start": "4:15",
+   "pitch_hz": 104.8,
+   "centroid_hz": 2798,
+   "lufs": -20.0,
+   "sim_prev": 0.969,
+   "sim_next": 0.956,
+   "sim_episode": 0.982,
+   "seam_hz": -377,
+   "chars_per_s": 3.79,
+   "issues": [
+    "音高偏 +9.2 Hz"
+   ]
+  },
+  {
+   "id": "s06_curve",
+   "start": "5:01",
+   "pitch_hz": 91.6,
+   "centroid_hz": 2423,
+   "lufs": -20.0,
+   "sim_prev": 0.956,
+   "sim_next": 0.951,
+   "sim_episode": 0.978,
+   "seam_hz": -386,
+   "chars_per_s": 4.06,
+   "issues": []
+  },
+  {
+   "id": "s07_bracket",
+   "start": "5:49",
+   "pitch_hz": 95.2,
+   "centroid_hz": 2649,
+   "lufs": -20.0,
+   "sim_prev": 0.951,
+   "sim_next": 0.98,
+   "sim_episode": 0.985,
+   "seam_hz": -1267,
+   "chars_per_s": 4.13,
+   "issues": [
+    "接縫亮度跳 -1267 Hz"
+   ]
+  },
+  {
+   "id": "s08_practice",
+   "start": "6:36",
+   "pitch_hz": 95.2,
+   "centroid_hz": 2601,
+   "lufs": -20.0,
+   "sim_prev": 0.98,
+   "sim_next": 0.956,
+   "sim_episode": 0.986,
+   "seam_hz": 226,
+   "chars_per_s": 4.34,
+   "issues": []
+  },
+  {
+   "id": "s09_outro",
+   "start": "7:24",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2722,
+   "lufs": -20.0,
+   "sim_prev": 0.956,
+   "sim_next": null,
+   "sim_episode": 0.975,
+   "seam_hz": -867,
+   "chars_per_s": 4.16,
+   "issues": [
+    "接縫亮度跳 -867 Hz"
+   ]
+  }
+ ]
+}
