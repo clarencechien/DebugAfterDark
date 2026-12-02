@@ -188,7 +188,7 @@ def remake_pool(root):
 def video_line(root, year):
     """影片版線：照實驗的播出順序（錢、其他輪流），每集從檔案推出走到哪一步。
     製作中＝有 video/visuals.json；已錄好＝有 video/render_log.json（還沒 commit 的，儀表板另外看專案檔案 video/ 裡的 mp4）；
-    已上傳＝實驗的 videos 有 videoId；Short＝有 short.json（只有錢的題目做）。日期＝開始日＋第幾集（一天一集）。"""
+    已上傳＝實驗的 videos 有 videoId；Short＝有 short.json（12/2 起每支影片版都做；11/29–12/1 只有錢的題目做）。日期＝開始日＋第幾集（一天一集）。"""
     exp = next((x for x in load_json(root, "youtube/experiments.json", "experiments") if x.get("id") == VIDEO_EXP), None)
     if not exp:
         return None

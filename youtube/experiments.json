@@ -289,6 +289,22 @@
    "change_date": "2026-11-30",
    "status": "running",
    "next_review": "2026-12-14"
+  },
+  {
+   "id": "shorts-every-video",
+   "kind": "shorts",
+   "name": "Shorts：每支影片版都配一支（錢＋非錢）",
+   "tests": "Short 跟影片版連動（不只錢題）能不能多帶訂閱和點進影片版的觀看；錢題和非錢題分開看",
+   "baseline": "11/29–12/1 規則：只做錢題、每 5 天一支；非錢舊 Short（11/20–24）300 到 1,400 觀看、帶去長片接近 0",
+   "metrics": [
+    "每支 Short 帶來的訂閱（錢／非錢分開）",
+    "從 Short 點進影片版的自然觀看（流量來源 Shorts／相關影片）",
+    "Short 觀看、滑走率（只在 Studio）"
+   ],
+   "change_date": "2026-12-02",
+   "status": "running",
+   "next_review": "2026-12-16",
+   "note": "Clarence 12/2：只看自然流量；已有舊 Short 的集數（EP24–27、EP37）不重做，只改相關影片。"
   }
  ]
 }
