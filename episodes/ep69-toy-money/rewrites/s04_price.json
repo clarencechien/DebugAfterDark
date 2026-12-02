@@ -1,0 +1,149 @@
+{
+ "segment": "s04_price",
+ "position": "第 5 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "ab774c0ec957e2e8ffc4632dd17aa740f5a57691b2d9856c49eccbf06d41ce64",
+ "previous_context": "然後在前二十天，它的成績其實跟偷看答案的腳本差不多。那個先知腳本，事先就知道整個月的天氣了。",
+ "original": {
+  "text": "第三層是價格。Neon 從第十八天起每天加一道自創菜，收攤時一份平均賣一百四十幾美元，最貴的拼盤一份兩百六。其他模型一份賣十塊美元上下。出題者在文章裡說，自創菜和議價這兩個工具是他刻意留的門，先知只照標準菜單賣。客人則是一條公式，十二個因子相乘，係數不公開。還有一筆不在帳上：跑完三十天要付三十美元左右的 AI 費用，不從餐車的帳扣。規則頁自己寫了：這是模擬，不是現實。",
+  "lint": {
+   "chars": 182,
+   "precise_numbers": [
+    "十八",
+    "一百四十",
+    "兩百六",
+    "十二",
+    "三十",
+    "三十"
+   ],
+   "enumerations": [
+    "第三",
+    "第十八"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 25.0,
+   "max_sentence_len": 45,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那 Neon 到底怎麼贏過先知的？\n關鍵在價格。<short pause>\n它從第十八天開始自己加新菜，\n最貴的拼盤一份兩百五十九點九九美元。\n其他模型一份才賣十塊美元上下耶。\n餐車賣這麼貴，真的有人買嗎？\n其實買單的客人，說穿了只是一條公式。\n作者也說，自創菜是他刻意留的門。\n先知只賣原本菜單，Neon 卻跑出去了。\n然後還有一筆三十美元的 API 成本，\n這筆錢完全不用餐車自己出喔。\n所以作者在規則頁直接寫得很白，\n這是模擬，不是現實啦。<short pause>",
+   "lint": {
+    "chars": 193,
+    "precise_numbers": [
+     "十八",
+     "兩百五十九點九九",
+     "三十"
+    ],
+    "enumerations": [
+     "第十八"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 18.3,
+    "max_sentence_len": 31,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "再來看看價格，這差得更多啦。\nNeon 後期每天加自創菜色。\n收攤的時候，一份平均賣一百四十幾美元。\n最貴的拼盤甚至賣到兩百六十美元。\n你想想看，路邊餐車賣這麼貴合理嗎？\n其實現場根本沒有真人客人。\n買不買全靠背後一條公式在算。\n作者說自創菜是他刻意留的門。<short pause>\n對，先知只照標準菜單賣，才會被超車。\n然後 AI 自己跑了一個月，也要三十幾美元。\n這筆費用根本沒算進餐車成本裡喔。\n就像規則頁上寫的，這是模擬，不是現實。",
+   "lint": {
+    "chars": 194,
+    "precise_numbers": [
+     "一百四十",
+     "兩百六十",
+     "三十"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 15.2,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那 Neon 後來是怎麼超車的？\n其實關鍵在定價。\n它中後期開始狂推自創菜，\n最後一份平均賣到一百四十幾美元。\n最貴的拼盤甚至要兩百六十美元。\n其他模型一份才賣十塊錢左右耶。\n出題者說，自創菜跟殺價是他刻意留的門。\n先知腳本只會照原本的菜單賣，對吧？\n而且系統裡的客人只是一條公式，\n它用十二個數字相乘算出來。<short pause>\n再來，跑模型要付大約三十美元的 API 費。\n這筆錢根本沒算進餐車的帳裡。\n規則頁自己寫了，這是模擬，不是現實啦。",
+   "lint": {
+    "chars": 197,
+    "precise_numbers": [
+     "一百四十",
+     "兩百六十",
+     "十二",
+     "三十"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 16.9,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "再來看看價格，這差得更多啦。Neon 後期每天加自創菜色。收攤的時候，一份平均賣一百四十幾美元。最貴的拼盤甚至賣到兩百六十美元。你想想看，路邊餐車賣這麼貴合理嗎？其實現場根本沒有真人客人。買不買全靠背後一條公式在算。作者說自創菜是他刻意留的門。<short pause>對，先知只照標準菜單賣，才會被超車。然後 AI 自己跑了一個月，也要三十幾美元。這筆費用根本沒算進餐車成本裡喔。就像規則頁上寫的，這是模擬，不是現實。",
+   "to": "第三層是價格。Neon 從第十八天起，每天加一道自創菜，收攤時一份平均賣一百四十幾美元，其他模型一份大概十塊美元上下。路邊餐車賣這麼貴，有人買嗎？在這套模擬裡，買不買是一條公式算的，十二個因子相乘，係數不公開。<short pause>出題者也說，自創菜和議價是他刻意留的門，先知只照標準菜單賣。還有一筆不在帳上：跑完這三十天，AI 自己的費用大約三十美元，不從餐車的帳扣。規則頁自己寫了：這是模擬，不是現實。",
+   "reason": "「三十幾美元」改「大約三十美元」（30.75）；「現場根本沒有真人客人」改成照素材的公式說法；刪「你想想看」"
+  },
+  {
+   "from": "Neon 從第十八天起，每天加一道自創菜",
+   "to": "Neon 後半個月每天加一道自創菜",
+   "reason": "每段數字太多，鉤子之外改約略說法"
+  },
+  {
+   "from": "十二個因子相乘",
+   "to": "很多因子相乘",
+   "reason": "每段數字太多，鉤子之外改約略說法"
+  }
+ ]
+}

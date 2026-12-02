@@ -1,0 +1,137 @@
+{
+ "segment": "s09_posts",
+ "position": "第 10 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "11a59dab0a8393ec321977b4a728b7ba1a2f04c695bc2ee82fbe6d09995b8d98",
+ "previous_context": "所以這份報告說，這件事不是捏造。但也還不能算是真正的證據啦。",
+ "original": {
+  "text": "報告又找了十二則同類的「AI 自己賺錢」貼文去對。九則拿不出賺錢的證據，或結果是賠。三則帳上查得到錢，但來源很微妙：一則賣的是教人養 AI 員工的指南，一則是預測市場帳戶，查不到真的是 AI 在操作，一則的錢是別人送的。在一個代理軟體的生態裡，經過驗證的營收有七成多，進了幫人架設的三家公司。報告給了一個看貼文的方法：先找有沒有能查的帳，再看文末要你買什麼。",
+  "lint": {
+   "chars": 174,
+   "precise_numbers": [
+    "十二"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 33.8,
+   "max_sentence_len": 63,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "這份報告接著去查了十二則類似的貼文。<short pause>結果發現，大部分都拿不出賺錢證據，有的甚至根本賠錢。那真的有賺到錢的呢？其實只有少數幾則帳上有錢，但來源都很微妙。有的是賣指南教人養 AI，有的錢根本是別人送的。還有一個帳號，沒辦法證明真的是 AI 做的。然後在一個代理軟體的圈子裡，七成多的錢，全進了幫人架設的公司。<short pause>所以下次看到這種貼文，你要看什麼？先看有沒有公開帳目，再看文末是不是在叫你買東西嘛。",
+   "lint": {
+    "chars": 191,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 20.2,
+    "max_sentence_len": 30,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接著看其他案例。\n這份報告另外找了十二則類似的貼文。<short pause>\n結果大半拿不出賺錢證據，有的還賠錢。\n剩下少數帳上有錢的，其實都很微妙。\n有一則是靠賣指南教大家養 AI。\n有一則是別人直接送錢給它。\n還有一個根本沒辦法證明是 AI 操作。\n那錢到底被誰賺走了？\n報告裡發現，驗證過的營收，\n有七成多都進了幫人架設的公司。<short pause>\n這就像去淘金，結果賣鏟子的賺最多嘛。\n所以看到這種貼文，先看能不能查帳，\n再看文末到底要賣你什麼囉。",
+   "lint": {
+    "chars": 191,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 16.4,
+    "max_sentence_len": 29,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份報告後來找了十二則類似的貼文來對。結果大部分根本拿不出證明，或者是賠錢的。只有少數帳上有錢，但來源其實很微妙喔。有一則是賣教學指南，有一則是別人送的贊助。還有個賺錢帳號，根本查不出是不是 AI 在跑。<short pause>那錢都去哪了？其實大筆收入，都被幫忙架系統的公司賺走了。下次看到這種貼文，你想想看。先找有沒有能查的帳，再看文末在賣什麼對吧？",
+   "lint": {
+    "chars": 163,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 17.1,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "這份報告後來找了十二則類似的貼文來對。結果大部分根本拿不出證明，或者是賠錢的。只有少數帳上有錢，但來源其實很微妙喔。有一則是賣教學指南，有一則是別人送的贊助。還有個賺錢帳號，根本查不出是不是 AI 在跑。<short pause>那錢都去哪了？其實大筆收入，都被幫忙架系統的公司賺走了。下次看到這種貼文，你想想看。先找有沒有能查的帳，再看文末在賣什麼對吧？",
+   "to": "報告又找了十二則同類的「AI 自己賺錢」貼文去對。九則拿不出賺錢的證據，或結果是賠。三則帳上查得到錢，但來源不太一樣：一則賣的是教人養 AI 員工的指南，一則是預測市場帳戶，有賺錢，可是查不到真的是 AI 在操作，還有一則的錢是別人送的。<short pause>在其中一套代理軟體的生態裡，經過驗證的營收有七成多，進了幫人架設的三家公司。那看到這種貼文怎麼辦？報告給了兩步：先找有沒有能查的帳，再看文末要你買什麼。",
+   "reason": "「大筆收入都被…賺走」限定到 OpenClaw 生態、驗證營收；刪「你想想看」"
+  },
+  {
+   "from": "報告又找了",
+   "to": "這份報告又找了",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  },
+  {
+   "from": "報告給了兩步",
+   "to": "報告裡給了兩步",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  },
+  {
+   "from": "在其中一套代理軟體",
+   "to": "在一套代理軟體",
+   "reason": "書面詞「其中」"
+  }
+ ]
+}

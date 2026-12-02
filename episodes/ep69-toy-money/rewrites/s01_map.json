@@ -1,0 +1,137 @@
+{
+ "segment": "s01_map",
+ "position": "第 2 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "c26f02fcc3497da7a44a5ee3ebce265f3d85d30711fa8ad4363d4370c1f1ee7c",
+ "previous_context": "那它到底算不算會做生意？我們今天就把這個成績拆開，拿開真店、拿真錢交易的紀錄對對看啦。",
+ "original": {
+  "text": "這份是自動研究系列的報告，題目是「別把模擬裡的一萬趴當成 AI 會賺錢」，查到今年十一月底。今晚講三件事。第一，一萬趴是怎麼算出來的，它量到的到底是什麼。第二，同一類 AI 去開真的店、拿真錢交易，帳長什麼樣子。第三，網路上那則「主人死了，AI 自己賺錢養活自己」的故事，還有一整串類似的貼文，錢到底從哪裡來。報告另外查了台灣名字裡有 AI 的理財商品，細節在原文。",
+  "lint": {
+   "chars": 176,
+   "precise_numbers": [
+    "一萬",
+    "十一",
+    "一萬"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 28.3,
+   "max_sentence_len": 47,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實這份報告是自動研究系列。<short pause>題目叫別把模擬裡的一萬趴當成 AI 會賺錢。所以我們今晚主要看三件事。第一，那一萬趴到底是怎麼算出來的？它量到的到底是什麼？然後，同一類 AI 真的拿錢去開店，帳本攤開來看，到底長什麼樣子？最後，網路上傳說 AI 自己賺錢養活自己，那些錢到底從哪裡來的？你想想看，錢真的有那麼好賺嗎？對了，報告裡還有看台灣掛名 AI 的商品喔。",
+   "lint": {
+    "chars": 170,
+    "precise_numbers": [
+     "一萬",
+     "一萬"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 17.9,
+    "max_sentence_len": 30,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 5,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實這份報告的題目很直接啦，<short pause>叫做別把模擬裡的一萬趴，當成 AI 真的會賺錢。資料查到今年底。所以我們今晚來看三件事。第一，那一萬趴到底是怎麼算出來的？它量到的到底是什麼？就像在遊戲裡刷金幣，能算真的賺錢嗎？再來，同一類 AI 跑去開真店、拿真錢交易，帳面到底長什麼樣子？還有網路上說主人過世、AI 自己賺錢養自己，那些貼文裡的錢到底從哪裡來？報告裡另外查了台灣掛著 AI 的理財商品，細節就放在原文囉。",
+   "lint": {
+    "chars": 194,
+    "precise_numbers": [
+     "一萬",
+     "一萬"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 20.6,
+    "max_sentence_len": 35,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 5,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份報告的題目很直接。<short pause>它說別把模擬裡的一萬趴，當成 AI 真的會賺錢啦。其實今晚我們主要看三件事。第一，那一萬趴到底怎麼算出來的？它量到的到底是什麼，對吧？再來，同一類 AI 真的拿錢去開店，帳面上到底長什麼樣子。還有一個，就是主人過世、AI 自己賺錢的故事。那些進帳到底是哪裡來的？報告裡也順便看了台灣相關的理財商品喔。",
+   "lint": {
+    "chars": 156,
+    "precise_numbers": [
+     "一萬",
+     "一萬"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 16.3,
+    "max_sentence_len": 26,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "其實這份報告是自動研究系列。<short pause>題目叫別把模擬裡的一萬趴當成 AI 會賺錢。所以我們今晚主要看三件事。第一，那一萬趴到底是怎麼算出來的？它量到的到底是什麼？然後，同一類 AI 真的拿錢去開店，帳本攤開來看，到底長什麼樣子？最後，網路上傳說 AI 自己賺錢養活自己，那些錢到底從哪裡來的？你想想看，錢真的有那麼好賺嗎？對了，報告裡還有看台灣掛名 AI 的商品喔。",
+   "to": "這份是自動研究系列的報告，題目叫「別把模擬裡的一萬趴當成 AI 會賺錢」，查到今年十一月底。今晚講三件事。第一，一萬趴是怎麼算出來的，它量到的到底是什麼？第二，同一類 AI 真的去開店、拿真錢交易，帳攤開來長什麼樣子？第三，網路上那則「主人死了，AI 自己賺錢養活自己」的故事，還有一整串類似的貼文，錢到底從哪裡來？<short pause>報告另外查了台灣名字裡有 AI 的理財商品，細節在原文喔。",
+   "reason": "刪「你想想看，錢真的有那麼好賺嗎」；補查詢日"
+  }
+ ]
+}

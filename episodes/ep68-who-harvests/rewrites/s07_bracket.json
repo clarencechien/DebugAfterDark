@@ -1,0 +1,124 @@
+{
+ "segment": "s07_bracket",
+ "position": "第 8 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "13807e4815d66f3d2e14bed93282a7915cfadff90a1a041110a5ab6dbcf71f5e",
+ "previous_context": "市場就會集中，Thompson 的圈地就成真了。所以其實我們現在還在轉折點前面，根本沒人知道它到底哪時候會彎啦。",
+ "original": {
+  "text": "還記得那個括號嗎？DeepMind 為了把圖畫乾淨，把「對齊已經解決」括起來。報告說，Thompson 整篇講的，就是這個變數一旦上線、而且可以被搶的時候會發生什麼事。在現實裡，安全不是一個已經完成的技術狀態，是一個主張：誰握著筆，誰就定義什麼叫安全。能定義安全的人，等於對整個技術堆疊有否決權。所以作者說，該追蹤的不是 AI 從通用到超級的能力有多強，是安全從一個研究題目，變成一種主權。",
+  "lint": {
+   "chars": 191,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 30.8,
+   "max_sentence_len": 44,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "然後<short pause>，最關鍵的地方其實藏在那個括號裡。你還記得 DeepMind 為了把圖畫乾淨，把模型對齊已經解決這件事先括起來嗎？這份報告說，這篇就在看這個假設要是真的上線，大家開始爭奪的時候會發生什麼事。其實在現實裡，安全不是一個已經完成的技術狀態。說穿了，誰握著筆，誰就能定義什麼叫安全，對吧？能定義安全的人，等於對整個架構有一票否決權。所以真正該看的，不是 AI 能力變得多強，而是安全怎麼從一個研究題目，變成大家都在搶的主權喔。",
+   "lint": {
+    "chars": 208,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 28.7,
+    "max_sentence_len": 44,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那最危險的地方在哪裡？\n還記得前面被括起來的那個假設嗎？\nDeepMind 為了把圖畫得好看，\n把模型對齊已經解決這件事括起來。<short pause>\n但這份報告裡說，\nThompson 講的就是這個假設一旦放進現實，\n大家搶著要的時候會怎樣。\n其實在現實世界，\n安全不是一個已經做完的技術狀態。\n你想想看，誰手上有筆，\n誰就能定義什麼才算安全，對吧？\n能定義安全的人，\n就等於握有全盤否決的權力。<short pause>\n所以真正該追蹤的，\n不是 AI 的能力變得多強，\n而是安全這件事，\n怎麼從實驗室裡的研究，\n變成誰說了算的主權爭奪啦。",
+   "lint": {
+    "chars": 227,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 27.4,
+    "max_sentence_len": 52,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說到這裡，你有注意到那個括號嗎？DeepMind 為了把圖畫乾淨，把對齊已經解決這件事括起來。這篇報告說，Thompson 整篇在看的，就是這個假設一旦上線，大家開始爭奪的現場。<short pause>你想想看，安全真的已經搞定了嗎？其實在現實裡，安全不是一種技術狀態。對吧？講白了，誰手裡握著筆，誰就能定義什麼叫安全。這就像發建照，他說不合格，你整棟樓就不能蓋。能定義安全的人，對整套技術都有否決權。所以作者說，該追蹤的不是能力有多強，而是安全怎麼從一個研究題目，變成一種主權啦。",
+   "lint": {
+    "chars": 227,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 21.7,
+    "max_sentence_len": 40,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "說到這裡，你有注意到那個括號嗎？DeepMind 為了把圖畫乾淨，把對齊已經解決這件事括起來。這篇報告說，Thompson 整篇在看的，就是這個假設一旦上線，大家開始爭奪的現場。<short pause>你想想看，安全真的已經搞定了嗎？其實在現實裡，安全不是一種技術狀態。對吧？講白了，誰手裡握著筆，誰就能定義什麼叫安全。這就像發建照，他說不合格，你整棟樓就不能蓋。能定義安全的人，對整套技術都有否決權。所以作者說，該追蹤的不是能力有多強，而是安全怎麼從一個研究題目，變成一種主權啦。",
+   "to": "說到這裡，還記得那個括號嗎？DeepMind 為了把圖畫乾淨，把「對齊已經解決」括起來。報告說，Thompson 整篇講的，就是這個假設一旦上線、大家開始搶的時候，會發生什麼事。<short pause>在現實裡，安全不是一個已經完成的技術狀態，是一個主張。誰手裡握著筆，誰就能定義什麼叫安全。這有點像發建照的人，他說不合格，整棟樓就不能蓋嘛。所以作者說，能定義安全的人，對整套技術都有否決權。該追蹤的不是能力有多強，是安全怎麼從一個研究題目，變成一種主權。",
+   "reason": "刪「你想想看，安全真的已經搞定了嗎」；判斷歸屬作者"
+  },
+  {
+   "from": "括起來。報告說，Thompson",
+   "to": "括起來。報告裡說，Thompson",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  },
+  {
+   "from": "該追蹤的不是能力有多強，是安全怎麼從一個研究題目，變成一種主權。",
+   "to": "比起能力有多強，更該追蹤的是安全怎麼從一個研究題目，變成一種主權。",
+   "reason": "twtone 對舉超標，同段連用兩次"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "agree": 1,
+ "segments_n": 4,
+ "select_takes_agree": 1,
+ "segments": {
+  "s01_map": {
+   "gemini": null,
+   "clarence": "s01_map.take1.wav",
+   "agree": 0,
+   "select_takes": "s01_map.take1.wav"
+  },
+  "s04_price": {
+   "gemini": null,
+   "clarence": "s04_price.take0.wav",
+   "agree": 0,
+   "select_takes": "s04_price.take1.wav"
+  },
+  "s06_stores": {
+   "gemini": null,
+   "clarence": "s06_stores.take0.wav",
+   "agree": 0,
+   "select_takes": "s06_stores.take2.wav"
+  },
+  "s08_octopus": {
+   "gemini": "s08_octopus.take2.wav",
+   "clarence": "s08_octopus.take2.wav",
+   "agree": 1,
+   "select_takes": "s08_octopus.take0.wav"
+  }
+ }
+}

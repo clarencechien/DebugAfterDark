@@ -1,0 +1,31 @@
+{
+ "agree": 3,
+ "segments_n": 4,
+ "select_takes_agree": 0,
+ "segments": {
+  "s00_open": {
+   "gemini": "s00_open.take1.wav",
+   "clarence": "s00_open.take1.wav",
+   "agree": 1,
+   "select_takes": "s00_open.take2.wav"
+  },
+  "s05_harvest": {
+   "gemini": "s05_harvest.take5.wav",
+   "clarence": "s05_harvest.take5.wav",
+   "agree": 1,
+   "select_takes": "s05_harvest.take3.wav"
+  },
+  "s08_practice": {
+   "gemini": null,
+   "clarence": "s08_practice.take2.wav",
+   "agree": 0,
+   "select_takes": "s08_practice.take0.wav"
+  },
+  "s09_outro": {
+   "gemini": "s09_outro.take2.wav",
+   "clarence": "s09_outro.take2.wav",
+   "agree": 1,
+   "select_takes": "s09_outro.take0.wav"
+  }
+ }
+}

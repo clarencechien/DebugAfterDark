@@ -1,0 +1,114 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 10 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "8a9b22906286905905f897578779c107b8bc6018b3a84d76470d44db855782e4",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "報告作者拿到一份 Gemini 寫的綜合草稿，把三篇文章整理成一座很漂亮的技術堆疊：底下是 DeepMind 的技術，中間是 Anthropic 的安全，上面是微軟的生態。讀起來很順。作者拿去對原文，發現三篇各讀反了一處。而且讀反的方向都一樣：把三個人在吵的架，整理成彼此支撐的一座塔。他們到底在吵什麼？這集回答這一題：當 AI 變便宜，錢最後會流到誰手上。",
+  "lint": {
+   "chars": 171,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 27.5,
+   "max_sentence_len": 79,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "你應該也看過 AI 整理的架構。\n看起來超級完整，對吧？\n其實它只是把吵架的人硬湊成一桌。<short pause>\n這份報告提到一份 Gemini 寫的草稿。\n草稿把三篇分析整理成一座漂亮的技術塔。\n底層是技術，中間是安全，上面是微軟。\n整份讀起來其實非常順。\n然後作者去對原文，發現三篇各讀反了一處。\n它把大家搶地盤的爭奪，寫成互相幫忙。\n那他們到底在爭什麼？\n講白了，就是當 AI 變便宜，錢會流到誰手上啦。",
+   "lint": {
+    "chars": 178,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 15.2,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你有沒有看過那種 AI 整理的筆記？\n讀起來非常順，結構也超漂亮。<short pause>\n這份報告裡提到一份 Gemini 寫的草稿。\n它把 DeepMind 跟微軟整理成一座塔。\n看起來大家都在分工合作，對吧？\n其實作者對了原文才發現，完全不是這樣。<short pause>\n這三方其實在爭奪權力，方向各偏了一處。\n草稿卻把明明在吵架的人，寫成彼此支撐。\n所以他們到底在爭什麼？\n講白了，就是當 AI 變得愈來愈便宜，\n錢最後到底會流到誰手上啦。",
+   "lint": {
+    "chars": 183,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 29,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "如果叫 AI 幫你做總結，<short pause>它很可能會把所有人寫成好朋友。像這份報告裡有一份 Gemini 寫的草稿。它把 DeepMind 跟微軟的文章疊在一起。讀起來結構超漂亮，對吧？結果作者去對原文，發現三篇文章各讀反了一處。AI 把大家正在爭奪利益的場面，整合成一座互相支撐的塔耶。<short pause>那他們到底在吵什麼？說穿了，就是當 AI 變便宜，錢最後會流到誰手上啦。",
+   "lint": {
+    "chars": 163,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 19.4,
+    "max_sentence_len": 27,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "你應該也看過 AI 整理的架構。看起來超級完整，對吧？其實它只是把吵架的人硬湊成一桌。<short pause>這份報告提到一份 Gemini 寫的草稿。草稿把三篇分析整理成一座漂亮的技術塔。底層是技術，中間是安全，上面是微軟。整份讀起來其實非常順。然後作者去對原文，發現三篇各讀反了一處。它把大家搶地盤的爭奪，寫成互相幫忙。那他們到底在爭什麼？講白了，就是當 AI 變便宜，錢會流到誰手上啦。",
+   "to": "有一份 Gemini 寫的綜合草稿，把三篇文章整理成一座很漂亮的技術塔。底層是 DeepMind 的技術，中間是 Anthropic 的安全，最上面是微軟的生態。整份讀起來很順。<short pause>這份報告的作者拿去對原文，發現三篇各讀反了一處。而且方向都一樣：把三個人在爭的事，寫成互相支撐。那他們到底在爭什麼？這集就來回答：當 AI 變便宜，錢最後會流到誰手上。",
+   "reason": "刪掉自加的「你應該也看過」「硬湊成一桌」評語；照素材交代草稿的三層；鉤子收在 s06 回答"
+  }
+ ]
+}

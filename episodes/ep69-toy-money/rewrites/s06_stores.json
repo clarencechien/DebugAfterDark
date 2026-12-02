@@ -1,0 +1,126 @@
+{
+ "segment": "s06_stores",
+ "position": "第 7 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "b5c0ff3766a5c6ab580b3fbed924a6c0acf8630d806423d0123f64202ae7f201",
+ "previous_context": "連研究機構都判定，這個模擬有瑕疵。所以說，這種模擬的分數，適合拿來看模型比上一代進步多少，但不能代表它真的能賺多少錢。",
+ "original": {
+  "text": "把同一類 AI 放進沒有公式的地方呢？Andon Labs 開了兩家真店，儀表板公開。舊金山的選物店由 Claude 經營，最近三十天營收三千多美元，AI 使用費就占了快六成，房租和薪資還沒算，店家自己寫「這家店沒有獲利」。斯德哥爾摩的咖啡館用 Gemini 4，AI 使用費比營收還多一點。原因看得出來：真店的 AI 整天在讀信、排班、回客人、看監視器，一直在計費，交易一天卻只有兩到四筆。Anthropic 辦公室那台真販賣機倒是有改善，賠錢的週數大致消失，但還需要很多人力幫忙。",
+  "lint": {
+   "chars": 229,
+   "precise_numbers": [
+    "三十",
+    "三千",
+    "4"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 37.2,
+   "max_sentence_len": 65,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "模擬不能代表賺錢，那如果放進真實世界呢？\nAndon Labs 開了兩家店，數據全公開。\n舊金山的選物店，是交給 Claude 在管。\n結果 AI 費用，就占了營收的百分之五十九。<short pause>\n這還沒算店面的房租跟真人的薪水喔。\n店家自己都寫，這家店根本沒有獲利。\n斯德哥爾摩那間咖啡館，AI 費比營收還要多。\n為什麼會差這麼多？\n其實你想想看，AI 就像計程車在跳表嘛。\n它整天都在讀信、排班、看監視器畫面。\n所以不管有沒有客人，費用都在一直燒。\n但整天下來，交易可能才兩三筆而已。\nAnthropic 辦公室那台販賣機也是這樣。\n後來換了新模型，賠錢的週數大致消失了。\n但其實還是要靠很多人力在旁邊幫忙啦。",
+   "lint": {
+    "chars": 276,
+    "precise_numbers": [
+     "百分之五十九"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 17.4,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果把 AI 放進真實世界的店裡呢？\n\n有團隊開了兩家真店。營運數據都直接公開在網路上。\n\n舊金山有一家選物店，是用 Claude 經營。最近一個月的營收有三千多美元。光是 AI 費用，就占了百分之五十九。這都還沒算房租跟店員薪水喔。店家自己在網頁上寫，這家店沒有獲利。\n\n另一家咖啡館是用 Gemini 經營。AI 的費用，甚至比賺進來的錢還要多。\n\n<short pause> 你想想看，為什麼會這樣？\n\n其實很簡單，真實世界沒有暫停鍵。AI 整天都在讀信、排班、看監視器。系統隨時都在計費，一天卻只有幾筆交易。賺進來的錢，根本不夠付這些費用啦。<sigh>\n\n還有 Anthropic 辦公室的販賣機。雖然虧損大致消失，但還是要靠很多人幫忙。",
+   "lint": {
+    "chars": 281,
+    "precise_numbers": [
+     "三千",
+     "百分之五十九"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 15.5,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果不要模擬，真的去開一家店呢？\n其實 Andon Labs 真的開了兩家真店。<short pause>\n舊金山有一家選物店，讓 Claude 當店長。\n最近一個月的營收有三千多美元。\n結果光是 AI 費用，就佔了百分之五十九。<short pause>\n這都還沒算店租跟店員薪水耶。\n官方頁面直接寫著，這家店沒有獲利。\n另一家咖啡館的 AI 費用，甚至比營收還多。\n你可能會想，錢到底花去哪裡了？\n因為真店的 AI 整天在讀信跟排班。\n它連看監視器畫面都在跳表計費。\n但店裡一天只有兩到四筆交易。\n所以這就像計程車停在路邊等客人。\n車子沒跑，油錢跟冷氣還是一直燒嘛。\n雖然 Anthropic 辦公室的販賣機有改善，\n但官方也說，還是需要大量人力在旁邊幫忙啦。",
+   "lint": {
+    "chars": 279,
+    "precise_numbers": [
+     "三千",
+     "百分之五十九"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 17.6,
+    "max_sentence_len": 42,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "模擬不能代表賺錢，那如果放進真實世界呢？Andon Labs 開了兩家店，數據全公開。舊金山的選物店，是交給 Claude 在管。結果 AI 費用，就占了營收的百分之五十九。<short pause>這還沒算店面的房租跟真人的薪水喔。店家自己都寫，這家店根本沒有獲利。斯德哥爾摩那間咖啡館，AI 費比營收還要多。為什麼會差這麼多？其實你想想看，AI 就像計程車在跳表嘛。它整天都在讀信、排班、看監視器畫面。所以不管有沒有客人，費用都在一直燒。但整天下來，交易可能才兩三筆而已。Anthropic 辦公室那台販賣機也是這樣。後來換了新模型，賠錢的週數大致消失了。但其實還是要靠很多人力在旁邊幫忙啦。",
+   "to": "把同一類 AI 放進真實世界呢？Andon Labs 開了兩家真店，儀表板公開。舊金山的選物店交給 Claude 經營，最近三十天，AI 使用費就占了營收快六成，房租和店員薪水還沒算。店家自己寫：這家店沒有獲利。斯德哥爾摩那家咖啡館，AI 費比營收還多一點。<short pause>為什麼差這麼多？AI 有點像計程車在跳表，它整天讀信、排班、回客人、看監視器，一直在計費，交易一天卻只有兩到四筆。Anthropic 辦公室那台真販賣機倒是有改善，賠錢的週數大致消失了，不過還是要靠很多人力幫忙啦。",
+   "reason": "精確百分比改約略說法；交易「兩三筆」改回兩到四筆；刪「你想想看」；縮短"
+  }
+ ]
+}

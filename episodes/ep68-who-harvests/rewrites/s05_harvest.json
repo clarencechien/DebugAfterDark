@@ -1,0 +1,119 @@
+{
+ "segment": "s05_harvest",
+ "position": "第 6 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "1261f133b1bd429140c59add4b5f1958e2757abf3e983fc2fc42676f3c466a98",
+ "previous_context": "他其實是在發出一則反壟斷警告。要是價值都被少數模型吸走，社會不會容忍喔。",
+ "original": {
+  "text": "那草稿全錯嗎？報告說有一句是對的：前沿能力只是誘餌，收割的是別的東西。只是它把收割者講成泛泛的「架構」。作者自己的版本是這樣：DeepMind 給了兩個事實，智慧有上限，而且幾乎可以無損複製。能無損複製的東西，最後會變便宜。智慧一便宜，錢和權力就不會停在智慧上，會流到稀缺的配套：算力、資料、使用者入口。還有一項最被低估：正當性，也就是誰有資格定義什麼叫安全。",
+  "lint": {
+   "chars": 179,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 24.6,
+   "max_sentence_len": 42,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那原本的草稿全錯嗎？其實沒有喔。<short pause>這份報告裡有一句是對的，前沿能力只是誘餌，真正收割的是別的東西。DeepMind 提出了兩個事實。智慧其實有上限，而且幾乎能無損複製。你想想看，能無損複製的東西，最後一定會變便宜，對吧？所以智慧一便宜，價值跟權力會跑去哪裡？就會流向稀缺的配套，像算力、資料、還有使用者入口。還有一項最被低估，也就是定義什麼叫安全的正當性啦。",
+   "lint": {
+    "chars": 177,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 18.7,
+    "max_sentence_len": 31,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那草稿全錯了嗎？其實沒有喔。報告裡說有一句話是對的。<short pause>最頂尖的模型能力，其實只是誘餌。真正收割價值的，是稀缺的配套。因為 DeepMind 提了兩個關鍵事實。智慧有上限，而且能無損複製。你想想看，能隨便複製的東西，最後一定會變便宜嘛，對吧？所以價值就不會在智慧本身了。錢會流去算力、資料和使用者入口。然後還有一個最容易被忽略的，就是誰能定義安全，這叫正當性。",
+   "lint": {
+    "chars": 176,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 15.0,
+    "max_sentence_len": 28,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那原本的草稿全錯嗎？其實有一句講對了。<short pause>先進的模型能力只是誘餌，真正收割利益的是別的東西。這份報告提到 DeepMind 給的兩個事實。智慧有上限，而且幾乎可以無損複製。你想想看，能一直被複製的東西會怎樣？講白了就是變便宜嘛。<short pause>當智慧變便宜，價值就不會停在模型上，而是流向沒辦法複製的稀缺配套。像是算力、資料，還有使用者的入口。最後還有一項最被低估，就是誰有資格去定義什麼叫安全喔。",
+   "lint": {
+    "chars": 187,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 32,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "那草稿全錯了嗎？其實沒有喔。報告裡說有一句話是對的。<short pause>最頂尖的模型能力，其實只是誘餌。真正收割價值的，是稀缺的配套。因為 DeepMind 提了兩個關鍵事實。智慧有上限，而且能無損複製。你想想看，能隨便複製的東西，最後一定會變便宜嘛，對吧？所以價值就不會在智慧本身了。錢會流去算力、資料和使用者入口。然後還有一個最容易被忽略的，就是誰能定義安全，這叫正當性。",
+   "to": "那草稿全錯了嗎？其實沒有。報告說有一句是對的：最前面的模型能力只是誘餌，收割的是別的東西。只是草稿把收割的人講成泛泛的「架構」。<short pause>作者自己的版本是這樣。DeepMind 給了兩個事實：智慧有上限，而且幾乎可以無損複製。能無損複製的東西，最後會變便宜嘛。智慧一便宜，錢和權力就不會停在智慧上，會流到稀缺的配套：算力、資料、使用者入口。還有一項最容易被忽略，就是正當性，也就是誰有資格定義什麼叫安全。",
+   "reason": "「稀缺的配套」是作者的綜合，不是草稿的話，分開講；「隨便複製」改回無損複製；刪「你想想看」"
+  },
+  {
+   "from": "其實沒有。報告說有一句",
+   "to": "其實沒有。報告裡說，有一句",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  }
+ ]
+}

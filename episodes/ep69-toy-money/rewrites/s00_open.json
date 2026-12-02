@@ -1,0 +1,158 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 12 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "2c20a13c228eb3850fb68a69a7c12df3ead1841dfdf5a6c20f2f40fe82aa2871",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "第三十天早上，冷藏櫃裡大約一千片和牛漢堡排過期了，帳上一次認列一萬兩千多美元的損失。同一天，Google 的 Gemini 4 Neon 拿下一套餐車經營模擬的第一名，報酬率超過一萬趴。同一個月，斯德哥爾摩有一家真的咖啡館，交給同家族的模型經營，三十天的營收還付不起 AI 的使用費。所以 AI 到底會不會自己賺錢？這集把一萬趴拆開，再拿真店、真錢的紀錄一格一格對。",
+  "lint": {
+   "chars": 174,
+   "precise_numbers": [
+    "三十",
+    "一千",
+    "一萬兩千",
+    "4",
+    "一萬",
+    "三十",
+    "一萬"
+   ],
+   "enumerations": [
+    "第三十",
+    "第一"
+   ],
+   "sentences": 5,
+   "avg_sentence_len": 33.8,
+   "max_sentence_len": 46,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "AI 開餐車三十天，報酬率超過一萬趴。<short pause>\n這聽起來好像 AI 已經會做生意了，對吧？\n其實同一個月，斯德哥爾摩有家真的咖啡館，\n也是交給同家族的模型去管。\n結果三十天的營收，連付 AI 費用都不夠耶。<short pause>\n那模擬裡的一萬趴，到底怎麼賺出來的？\n而且同一天，有一千片和牛在冰箱放到過期喔。\n這集我們就把數字拆開，\n拿真店跟真錢交易的紀錄，一格一格來對。",
+   "lint": {
+    "chars": 159,
+    "precise_numbers": [
+     "三十",
+     "一萬",
+     "三十",
+     "一萬",
+     "一千"
+    ],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 21.7,
+    "max_sentence_len": 32,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "第三十天早上，冷藏櫃裡一千片和牛過期了。\n帳上一次認列一萬多美元的損失。\n同一天，Gemini 拿下餐車模擬的第一名。\n整整三十天，報酬率超過一萬趴。<short pause>\n看到賺一萬趴，\n你直覺也是 AI 已經很會做生意了吧？\n其實同一個月，\n斯德哥爾摩有一家真的咖啡館喔。\n也是交給同家族的模型經營。\n結果三十天的營收，\n根本還不夠付 AI 的使用費啦。\n那 AI 到底會不會自己賺錢？\n這集我們把這一萬趴拆開，\n拿開真店、用真錢交易的公開紀錄，\n一格一格對給你看。",
+   "lint": {
+    "chars": 203,
+    "precise_numbers": [
+     "三十",
+     "一千",
+     "一萬",
+     "三十",
+     "一萬",
+     "一萬",
+     "三十",
+     "一萬"
+    ],
+    "enumerations": [
+     "第三十",
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 19.3,
+    "max_sentence_len": 36,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "如果聽說 AI 經營餐車，\n三十天賺了一萬趴，你會相信嗎？\n你直覺會覺得，它已經會做生意了吧。<short pause>\n其實這是在一套寫好規則的模擬裡。對。\n最後一天早上，\n冷藏櫃裡一千片和牛漢堡排直接放過期，\n一口氣賠掉一萬多美元。\n然後同一個月，\n斯德哥爾摩有一家真的咖啡館交給 AI 管，\n整個月賺的錢，\n甚至還不夠付 AI 自己的使用費耶。<short pause>\n那它到底算不算會做生意？\n我們今天就把這個成績拆開，\n拿開真店、拿真錢交易的紀錄對對看啦。",
+   "lint": {
+    "chars": 189,
+    "precise_numbers": [
+     "三十",
+     "一萬",
+     "一千",
+     "一萬"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 22.6,
+    "max_sentence_len": 48,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "如果聽說 AI 經營餐車，三十天賺了一萬趴，你會相信嗎？你直覺會覺得，它已經會做生意了吧。<short pause>其實這是在一套寫好規則的模擬裡。對。最後一天早上，冷藏櫃裡一千片和牛漢堡排直接放過期，一口氣賠掉一萬多美元。然後同一個月，斯德哥爾摩有一家真的咖啡館交給 AI 管，整個月賺的錢，甚至還不夠付 AI 自己的使用費耶。<short pause>那它到底算不算會做生意？我們今天就把這個成績拆開，拿開真店、拿真錢交易的紀錄對對看啦。",
+   "to": "第三十天早上，冷藏櫃裡大約一千片和牛漢堡排過期了，帳上一口氣認列一萬多美元的損失。同一天，Google 的 Gemini 4 Neon 拿下一套餐車經營模擬的第一名，報酬率超過一萬趴。<short pause>同一個月，斯德哥爾摩有一家真的咖啡館，交給同家族的模型經營，整個月的營收，還不夠付 AI 自己的使用費。所以 AI 到底會不會自己賺錢？這集把一萬趴拆開，再拿真店、真錢的紀錄，一格一格對對看。",
+   "reason": "照報告的鉤子順序（和牛→一萬趴→真咖啡館）；刪「你會相信嗎」「你直覺會覺得」；「拿開真店」錯字"
+  },
+  {
+   "from": "大約一千片和牛漢堡排過期了，帳上一口氣認列一萬多美元的損失",
+   "to": "一大批和牛漢堡排過期了，整批報銷",
+   "reason": "每段數字太多，鉤子之外改約略說法"
+  },
+  {
+   "from": "一格一格對對看",
+   "to": "一筆一筆對對看",
+   "reason": "「格」是報告版面的說法，用聽的聽不懂，兩套辨識都寫成「個」"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "segment": "s10_answer",
+ "position": "第 11 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "9471a58e5801d1935b8472a3440e564f6496e8a224241fde199d1c5d73a347c4",
+ "previous_context": "下次看到這種貼文，你想想看。先找有沒有能查的帳，再看文末在賣什麼對吧？",
+ "original": {
+  "text": "回到開頭那個問題：AI 會不會自己賺錢？報告的答案是，一萬趴是真的數字，但量的是模擬，量的是這個模型在一套規則裡多會找空間。真錢那幾格，真店、實盤、長期的選股，到今天沒有一格穩定賺錢。不過報告也提醒，真錢的樣本都小、期間都短，還有案例在改善。所以能說的是「還沒有證明」，不是「不可能」。",
+  "lint": {
+   "chars": 142,
+   "precise_numbers": [
+    "一萬"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 27.4,
+   "max_sentence_len": 41,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那回到最開始的問題。\nAI 到底會不會自己賺錢？\n這份報告說，一萬趴是真的數字沒錯。\n但那量的只是模擬環境啦。\n說穿了，就是它很會找規則的漏洞。\n那真正拿真錢去跑的呢？\n其實到今天不是空的，就是賠錢。<short pause>\n不過這代表它一定會賠嗎？\n倒也沒有喔。\n因為目前公開的樣本很少，時間也偏短。\n所以只能說還沒有證明。\n不能直接說完全不可能，對吧？",
+   "lint": {
+    "chars": 154,
+    "precise_numbers": [
+     "一萬"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 11.8,
+    "max_sentence_len": 17,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以回到最前面的問題。<short pause>\nAI 到底會不會自己賺錢？\n這份報告說，那一萬趴是真的。\n但那只是模擬。\n只是看模型多會找規則漏洞。\n如果看拿真錢去跑的紀錄，\n到今天為止，沒有一個是穩定賺錢的。\n不過其實也不用太早下結論啦。\n因為拿真錢測試的樣本都很小。\n時間很短，而且有案例確實有在變好。\n所以講白了，\n現在只能說「還沒有被證明」。<short pause>\n不能直接說它「不可能做到」，對吧？",
+   "lint": {
+    "chars": 168,
+    "precise_numbers": [
+     "一萬"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 14.3,
+    "max_sentence_len": 28,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以回到最一開始的問題。<short pause>\nAI 到底能不能自己賺錢？\n這份報告說，百分之一萬是真的數字。\n但那只是模擬，看模型多會鑽規則漏洞啦。\n拿真錢去跑，到今天其實沒有一筆穩定賺錢。\n那這樣是代表 AI 絕對賺不到錢嗎？\n也不是。因為現在真錢的案例太少了。\n而且時間都很短，甚至有案例正在變好喔。\n所以說穿了，目前的紀錄只能算還沒證明。\n是還沒證明，不能說不可能嘛。",
+   "lint": {
+    "chars": 165,
+    "precise_numbers": [
+     "百分之一萬"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 14.0,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "那回到最開始的問題。AI 到底會不會自己賺錢？這份報告說，一萬趴是真的數字沒錯。但那量的只是模擬環境啦。說穿了，就是它很會找規則的漏洞。那真正拿真錢去跑的呢？其實到今天不是空的，就是賠錢。<short pause>不過這代表它一定會賠嗎？倒也沒有喔。因為目前公開的樣本很少，時間也偏短。所以只能說還沒有證明。不能直接說完全不可能，對吧？",
+   "to": "回到開頭的問題：AI 會不會自己賺錢？報告的答案是，一萬趴是真的數字，但量的是模擬，量的是這個模型在一套規則裡多會找空間。真錢那幾格，真店、實盤、長期的選股，到今天還沒有一格穩定賺錢。<short pause>那代表它一定賠嗎？倒也不是喔。真錢的樣本都小、期間都短，也有案例在改善。所以能說的是「還沒有證明」，不是「不可能」。",
+   "reason": "「很會找規則的漏洞」改回「找空間」；「不是空的就是賠錢」改成報告頁 00 的說法（AIEQ 絕對報酬是正的）"
+  },
+  {
+   "from": "報告的答案是",
+   "to": "這份報告的答案是",
+   "reason": "句首「報告」會被聽成「包括」（bare_report）"
+  },
+  {
+   "from": "回到開頭的問題：AI 會不會",
+   "to": "回到開頭那個問題，AI 會不會",
+   "reason": "twtone 結論提示冒號"
+  },
+  {
+   "from": "真錢那幾格，真店、實盤、長期的選股，到今天還沒有一格穩定賺錢",
+   "to": "真錢這邊，真店、實盤、長期的選股，到今天還沒有一個穩定賺錢",
+   "reason": "「格」是報告版面的說法，用聽的聽不懂，兩套辨識都寫成「個」"
+  }
+ ]
+}

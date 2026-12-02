@@ -1,0 +1,128 @@
+{
+ "segment": "s11_outro",
+ "position": "第 12 段，共 12 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "05324da9ee8e01b1e82c89e5a78d8ed39cecc86932f16c68a427f27bca7331be",
+ "previous_context": "所以只能說還沒有證明。不能直接說完全不可能，對吧？",
+ "original": {
+  "text": "今晚的 breakpoint。第一，餐車模擬的一萬趴，四分之一是沒賣掉的庫存，客人是一條公式，換一套模擬就變三千趴。第二，交給 AI 的真店，AI 使用費吃掉營收的六成到全部；拿真錢交易的帳戶多數賠錢。第三，「AI 自己賺錢」的貼文，查得到的錢多半來自賣指南、幫人架設、發幣和流量。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 173,
+   "precise_numbers": [
+    "一萬",
+    "三千"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 23.7,
+   "max_sentence_len": 42,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，餐車模擬的超高報酬水分很大。\n你想想看，四分之一根本是沒賣掉的庫存。\n然後，那交給 AI 經營真的能賺錢嗎？\n光是模型的使用費，就吃掉大半營收了。\n拿真錢做交易的帳戶，多數也都在賠錢。\n再來，那些說 AI 自己賺大錢的貼文呢？\n講白了，那些錢多半來自賣指南跟流量啦。<short pause>\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 179,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 15.3,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，模擬跑出來的成績，其實很多都是庫存。換個測試環境，數字就縮水非常多。\n再來，交給 AI 管的實體店，到現在都還沒賺錢。光是模型使用費，就吃掉營收的六成以上。真錢交易的帳戶，多數也都在賠錢，對吧？\n最後，那些靠 AI 自己賺錢的貼文，查得到金流的，多半只是在賣指南或賺流量啦。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 187,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 36,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，餐車的高獲利，很多只是沒賣掉的庫存啦。\n再來，AI 真實開店，使用費就吃掉大半營收。\n第三，說 AI 賺錢的貼文，多半是在賣指南。\n那下次看到這種貼文，到底要先看什麼？\n先看有沒有能查的帳目。\n還有文末要你買什麼，對吧？<short pause>\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 158,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第三"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 21,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "好，今晚的 breakpoint。<short pause>第一，餐車模擬的超高報酬水分很大。你想想看，四分之一根本是沒賣掉的庫存。然後，那交給 AI 經營真的能賺錢嗎？光是模型的使用費，就吃掉大半營收了。拿真錢做交易的帳戶，多數也都在賠錢。再來，那些說 AI 自己賺大錢的貼文呢？講白了，那些錢多半來自賣指南跟流量啦。<short pause>原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。<short pause>第一，餐車模擬的一萬趴，四分之一是沒賣掉的庫存，客人是一條公式，換一套模擬就變三千趴。第二，交給 AI 的真店，AI 使用費吃掉營收的六成到全部，拿真錢交易的帳戶也多數賠錢。第三，「AI 自己賺錢」的貼文，查得到的錢多半來自賣指南、幫人架設、發幣和流量。<short pause>原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "刪「水分很大」評語、「你想想看」；三點照前面講過的"
+  }
+ ]
+}
