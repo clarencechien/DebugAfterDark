@@ -264,7 +264,7 @@ beam 只影響解碼），但 9 段裡有 3 段選中的不同，單次錯誤率
 
 ```bash
 python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep>/script.json --match-eq \
-  --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience \
+  --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle \
   --out episodes/<ep>/<ep>.mp3
 ```
 
@@ -274,6 +274,7 @@ python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep
    段與段之間 0.6 秒（ttspoc 版的這個停頓從來沒插進去，這裡已修）；EP66 起 `--gap-range 0.4,1.2`，每次換段停 0.4 到 1.2 秒，照集數固定亂數。
 4. 空間感與環境音（EP66 起，`--room-wet -20`、`--ambience`）：先加一點小房間殘響，再鋪很小聲的房間底噪，加上 4 次停頓裡的鍵盤或杯子聲，見 [`docs/ambience.md`](ambience.md)。
 5. 整集：高通、輕壓縮、-16 LUFS、128 kbps 單聲道 mp3，ID3 寫上 AI 合成聲音的揭露。
+6. 去齒音、削口哨（EP68 起，`--deess 0.25 --dewhistle`）：ㄙㄘㄕ 太尖的地方 loudnorm 之後輕輕壓一下；ㄕ、ㄙ 裡像吹口哨的窄頻單音（2.9–4.5 kHz）在最後削掉，寫 `qa/dewhistle.json`。見 [`docs/ambience.md`](ambience.md)「尖音、口哨與其他怪音」。
 
 ## 7. 驗收
 
@@ -283,12 +284,14 @@ python3 tools/stt_check.py --asr breeze-cloud --from-select --script episodes/<e
 python3 tools/consistency_check.py --script episodes/<ep>/script.json \
   --segments out/master/norm_D1_<ep> --out episodes/<ep>/qa/consistency.json
 python3 tools/measures.py wobble episodes/<ep>/<ep>.mp3 --skip 3.6 --tail 3.6
+python3 tools/sibilance.py episodes/<ep>/<ep>.mp3 --out episodes/<ep>/qa/sibilance.json
+python3 tools/artifact_check.py out/segments/D1_<ep> --out episodes/<ep>/qa/artifacts.json
 python3 tools/gemini_check.py terms --segments out/segments/D1_<ep> --script episodes/<ep>/script.json --terms Ping,pong
 ```
 
 - `--from-select`：Breeze 那一半直接沿用第 5 步存下的選中那次的轉寫，不再轉寫一次；只有 Gemini 那一半要跑。
   Gemini 轉寫各段同時送（6 個），每段最多重試 3 次，回空白就記成 `"empty": true` 繼續（EP10 的 oh F moment 那段三次都回空白），不會讓整個檢查中斷。
-- 四個檢查彼此獨立，可以同時跑。EP11 的驗收 85 秒（EP10 本機約 9 分鐘）。
+- 六個檢查彼此獨立，可以同時跑。EP11 的驗收 85 秒（EP10 本機約 9 分鐘）。
 
 | 檢查 | 通過 |
 |---|---|
@@ -296,6 +299,8 @@ python3 tools/gemini_check.py terms --segments out/segments/D1_<ep> --script epi
 | 兩套辨識都聽錯的內容詞 | 0 處 |
 | `consistency_check.py` | 全部段落在範圍內：相鄰段聲紋 ≥ 0.93、音高 ±6 Hz、音色重心 ±350 Hz、響度 ±1 dB、**接縫亮度 ±400 Hz、語速 ±10%** |
 | 整集音高跳動 | 0.23 半音以下（EP00 定稿 0.20；聽起來抖的那版 0.26） |
+| 尖音、口哨（`sibilance.py`，成品） | 沒有警告：尖度 > +3 dB 的格數 ≤ 200、最尖 ≤ +9 dB、口哨 ≤ 10 格、0 個削峰、true peak ≤ -1.0 dBFS（EP66 加 `--deess --dewhistle` 後 20 格、+4.3、口哨 0）。有警告就到列出的時間點聽 |
+| 怪音（`artifact_check.py`，各段） | 沒有段被標：持續單音（金屬聲）≤ 12 dB、停頓嘶嘶聲 ≤ -45 dB、段尾雜音 ≤ 15 dB。口哨 > 12 格只是提醒（master 會削），其他三種被標就換 take 或重念那段 |
 | Ping／pong | `gemini_check.py terms` 判為英文念法（粗篩，人耳為準） |
 
 - **兩邊都錯**：念不清楚或用字有問題，回第 3 步改稿或第 4 步重念。
