@@ -160,7 +160,7 @@ A 和 B 只差 cold open 那約 40 秒，開機封面、標題、縮圖版型、
   也分開看錢和其他：如果真的是一類適合 A、一類適合 B，再改成按類型固定。
 - **檢查點**：12/19 第一次看（兩類各前 4 集到第 7 天），12/31 全部 20 集到第 7 天後定案。
 - **舊集的限制**：題目可能過時（例如 EP45 講台股跌 28%），所以不跟 EP36 這種新集直接比，只比同一批的 A 和 B。
-- **要人工的**：EP24–27 的 Short「相關影片」要在工作室改連到新的影片版。字幕用 API（`captions.insert`）上傳：
+- **要人工的**：每支 Short 的「相關影片」要在工作室改連到影片版（API 沒有這個欄位），在影片版 12:00 公開那天做。上傳 Short（或做影片版的那集已經有舊 Short）時，在 `youtube/todo.json` 加一條 `kind: "short-related"`、`owner: Clarence`、`due` 是影片版公開日、`url` 是那支 Short 的工作室編輯頁；儀表板會在前一天把它放到「你下一步」最上面，總覽的 Short 格也會標出來。Clarence 說改好了就把 status 改成 done。字幕用 API（`captions.insert`）上傳：
   11/27 重新授權加了 `youtube.force-ssl`，雲端環境驗證通過（repo secret 給 Action 用的那份還沒驗）。
 - 實驗記錄在 `youtube/experiments.json` 的 `video-version-old-nonai`，上傳後把 videoId 填進 `videos`。
 

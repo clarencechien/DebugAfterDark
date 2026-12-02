@@ -332,7 +332,12 @@ function _render(d){
   if(acts.length){ var a0 = acts[0].text, ci = a0.search(/[：:]/), rest = acts.length > 1 ? "還有 "+(acts.length-1)+" 條在成效那格。" : "";
     todo.push({k: "成效建議", t: ci > 0 ? a0.slice(0, ci) : a0.split("。")[0], s: (ci > 0 ? a0.slice(ci+1).split("。")[0]+"。" : "")+rest, jump: "pline-5", tag: "成效"}); }
   var today = dayKey(new Date());
-  ((repo && repo.todo) || []).filter(function(i){ return i.owner === "Clarence" && i.status === "open"; })
+  var tmr = dayKey(new Date(Date.now()+864e5));
+  ((repo && repo.todo) || []).filter(function(i){ return i.kind === "short-related" && i.status === "open" && i.due && i.due <= tmr; })
+    .sort(function(a,b){ return a.due < b.due ? 1 : -1; }).forEach(function(i){
+      todo.unshift({k: i.due < today ? "過期" : i.due === today ? "今天" : "明天", t: i.text, s: "在工作室打開這支 Short，相關影片選影片版；做完跟我說一聲", url: i.url, tag: "Studio", late: i.due <= today});
+    });
+  ((repo && repo.todo) || []).filter(function(i){ return i.owner === "Clarence" && i.status === "open" && i.kind !== "short-related"; })
     .sort(function(a,b){ return (a.due||"9") < (b.due||"9") ? -1 : 1; }).slice(0,2).forEach(function(i){
       todo.push({k: i.due && i.due <= today ? "到期" : "待辦", t: i.text, s: i.due ? "期限 "+i.due.slice(5).replace("-","/") : "", tag: "待辦", late: i.due && i.due < today});
     });
@@ -560,7 +565,7 @@ function _render(d){
     return '<li><div class="when">'+esc(e.next_review ? e.next_review.slice(5).replace("-","/") : "—")+'</div><div class="body"><div class="t">'+esc(e.name)+'</div>'+(late ? chip("該判讀了","bad") : chip({running:"進行中",planned:"準備中",paused:"暫停"}[e.status] || e.status))+'</div></li>';
   })+'<h3>待辦</h3>'+rowsOf(allTodo, function(i){
     var late = i.due && i.due < today;
-    return '<li><div class="when">'+esc(i.due ? i.due.slice(5).replace("-","/") : "—")+'</div><div class="body"><div class="t">'+esc(i.text)+'</div>'+chip(i.owner, i.owner === "Clarence" ? "warn" : "")+(i.status === "waiting" ? chip("等回覆") : "")+(late ? chip("過期","bad") : "")+'</div></li>';
+    return '<li><div class="when">'+esc(i.due ? i.due.slice(5).replace("-","/") : "—")+'</div><div class="body"><div class="t">'+(i.url ? link(i.text, i.url) : esc(i.text))+'</div>'+chip(i.owner, i.owner === "Clarence" ? "warn" : "")+(i.status === "waiting" ? chip("等回覆") : "")+(late ? chip("過期","bad") : "")+'</div></li>';
   })+'</details>';
   var led = ((rs && rs.ledger) || []).filter(function(x){return !/已對帳/.test(x.status);}).sort(function(a,b){return a.due < b.due ? -1 : 1;});
   if(led.length) o += '<details><summary>對帳簿（'+esc(led.length)+'，下一個 '+esc(led[0].due)+'）</summary>'+rowsOf(led, function(x){
@@ -589,6 +594,9 @@ function _render(d){
     var sh = shorts.filter(function(x){ return x.published && dayKey(new Date(x.published)) === k; })[0], sv = "";
     if(sh) sv = cell("ok", sh.ep, (v && v.ep === sh.ep ? vTitle(v) : String(sh.title || "").slice(0, 40)));
     else if(v && v.kind === "錢") sv = cell(v.short ? "warn" : i >= 0 && i <= 2 ? "bad" : "todo", v.ep, vTitle(v)+(v.short ? "（做好未排）" : "（還沒做）"));
+    // Short 的相關影片要在工作室手動改（youtube/todo.json kind=short-related），到那天就標在 Short 格
+    ((repo && repo.todo) || []).filter(function(t){ return t.kind === "short-related" && t.status === "open" && t.due === k; }).forEach(function(t){
+      sv += cell(k <= todayK ? "bad" : "warn", (/EP\d+/.exec(t.text) || [""])[0], "工作室設相關影片"); });
     var none = '<div class="wi none">—</div>';
     return {pod: pod || none, vid: vid || none, sv: sv || none};
   };
