@@ -33,7 +33,7 @@ STUDIO_BASELINE = ("2026-11-04 到 11-18（Studio 匯出）：曝光 21,736、�
 TZ = ZoneInfo("Asia/Taipei")
 SOURCE_ZH = {"RELATED_VIDEO": "推薦影片", "SUBSCRIBER": "訂閱內容／首頁動態", "YT_CHANNEL": "頻道頁",
              "YT_SEARCH": "YouTube 搜尋", "YT_OTHER_PAGE": "其他 YouTube 頁面", "NO_LINK_OTHER": "直接或不明",
-             "PLAYLIST": "播放清單", "EXT_URL": "外部網站", "NOTIFICATION": "通知", "SHORTS": "Shorts 動態",
+             "PLAYLIST": "播放清單", "EXT_URL": "外部網站", "NOTIFICATION": "通知", "SHORTS": "Shorts 動態", "SHORTS_CONTENT_LINKS": "Short 上的相關影片連結",
              "END_SCREEN": "片尾畫面", "HASHTAGS": "主題標籤", "ANNOTATION": "資訊卡", "CAMPAIGN_CARD": "活動卡",
              "VIDEO_REMIXES": "混剪", "SOUND_PAGE": "音訊頁", "IMMERSIVE_LIVE": "直播", "PRODUCT_PAGE": "產品頁"}
 
@@ -354,6 +354,49 @@ def ctr_txt(imp, ctr):
     return f"{ctr:.2f}%（{imp:,.0f} 曝光）" if ctr is not None else "—"
 
 
+# Short 帶進影片版的流量來源：Shorts 動態、Short 上的相關影片連結
+SHORT_TO_LONG = ("SHORTS", "SHORTS_CONTENT_LINKS")
+
+
+def shorts_program_metrics(x, A):
+    """整組 Short 實驗（例如「每支影片版都配一支 Short」）：沒有單一 video，
+    改成抓 change_date 之後上架的所有 Shorts，照 arms_from 那個實驗的 money／other 分成「錢」「其他」兩組。
+    指標都只算自然流量：Short 觀看、Short 帶來的訂閱、影片版從 Short 來的觀看。"""
+    ch = x.get("change_date") or "0000"
+    src = next((e for e in load_experiments() if e.get("id") == x.get("arms_from")), {})
+    arms = src.get("arms") or {}
+    money = {n for n, _ in arms.get("money", [])} | {v[0] for v in (src.get("inserts") or {}).values()}
+    vids = {int(k): v for k, v in {**(src.get("videos") or {}), **(src.get("inserts_videos") or {})}.items()}
+    by_id = {r["id"]: r for r in A["rows"]}
+    shorts = sorted((r for r in A["rows"] if r["style"] == "short" and r["published"] >= ch),
+                    key=lambda r: r["published"])
+    groups = {"錢": [], "其他": []}
+    trs = []
+    for r in shorts:
+        g = "錢" if r["ep"] in money else "其他"
+        lv = by_id.get(vids.get(r["ep"]))
+        to_long = sum(lv["sources"].get(k, 0) for k in SHORT_TO_LONG) if lv else None
+        groups[g].append((r, to_long))
+        trs.append([f"EP{r['ep']:02d}" if r["ep"] is not None else "—", g, r["published"][5:].replace("-", "/"),
+                    fmt(r["org_views"]), fmt(r["subs"]),
+                    fmt(to_long) if to_long is not None else "影片版還沒上"])
+    m = []
+    for g, xs in groups.items():
+        if not xs:
+            m.append((f"{g}：Short", "還沒有資料（上架後約 2–3 天才進 Analytics）"))
+            continue
+        v = sum(r["org_views"] for r, _ in xs); s_ = sum(r["subs"] for r, _ in xs)
+        tl = sum(t for _, t in xs if t is not None)
+        m.append((f"{g}：Short {len(xs)} 支", f"自然觀看 {fmt(v)}（每支中位數 {fmt(median([r['org_views'] for r, _ in xs]))}）"))
+        m.append((f"{g}：Short 帶來的訂閱", f"{fmt(s_)}（每千次觀看 {s_ / v * 1000:.1f}）" if v else fmt(s_)))
+        m.append((f"{g}：影片版從 Short 來的自然觀看",
+                  fmt(tl) if any(t is not None for _, t in xs) else "影片版還沒上"))
+    if x.get("note"):
+        m.append(("注意", x["note"]))
+    extra = table(["集", "組", "Short 上架", "Short 自然觀看", "Short 帶來的訂閱", "影片版從 Short 來的觀看"], trs) if trs else ""
+    return m, extra
+
+
 def experiment_metrics(x, snap, A, reach):
     """回傳 [(標籤, 值)] 與可選的表格 HTML。"""
     by_ep = {r["ep"]: r for r in A["rows"] if r["ep"] is not None and r["style"] != "short"}
@@ -380,8 +423,10 @@ def experiment_metrics(x, snap, A, reach):
         m.append(("集數", "、".join(f"EP{e:02d}" for e in x["eps"])))
         m.append(("改標題日期", ch or "還沒改"))
         extra = table(["集", "目前標題", "改前點閱率", "改後點閱率", "自然觀看（累計）"], trs)
+    elif x["kind"] == "shorts_program":
+        m, extra = shorts_program_metrics(x, A)
     elif x["kind"] == "shorts":
-        r = by_id.get(x["video"])
+        r = by_id.get(x.get("video"))
         lr = by_ep.get(x.get("long_ep"))
         if r:
             m.append(("Short 自然觀看", fmt(r["org_views"])))
