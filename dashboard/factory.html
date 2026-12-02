@@ -544,7 +544,7 @@ function _render(d){
     if(r.videoId) b += '<a class="btn" href="https://youtu.be/'+encodeURIComponent(r.videoId)+'" target="_blank" rel="noopener">YouTube</a>';
     return '<li><div class="when">'+(t ? esc(fmtDay.format(new Date(t)))+'<br>'+esc(vtime) : "—")+'</div><div class="body"><div class="t"><span class="ep">'+esc(r.ep)+'</span> '+esc((r.title||"").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,""))+'</div>'+
       chip(r.stage, VCH[r.stage])+chip("開場 "+r.opening)+(r.kind === "錢" ? chip("錢","warn") : "")+
-      (sh ? chip("Short "+fmtDay.format(new Date(sh.published))+" "+fmtTime.format(new Date(sh.published))) : r.short && r.kind === "錢" && !shortAt[r.n] ? chip("Short 做好了") : "")+
+      (sh ? chip("Short "+fmtDay.format(new Date(sh.published))+" "+fmtTime.format(new Date(sh.published))) : r.short && !shortAt[r.n] ? chip("Short 做好了") : shortAt[r.n] ? chip("舊 Short，改相關影片") : !r.short ? chip("Short 還沒做") : "")+
       (b ? '<div class="opens">'+b+'</div>' : "")+'</div></li>';
   };
   var vBy = function(st){ return vrows.filter(function(r){ return r.stage === st; }); };
@@ -606,7 +606,8 @@ function _render(d){
     if(v){ var vc = v.stage === "已上傳" || v.stage === "已上線" ? "ok" : v.stage === "已錄好" ? "warn" : i >= 0 && i <= 2 ? "bad" : "todo"; if(vc === "bad" && i >= 0) risk.push(mdOf(k)+" 影片版 "+v.ep+" 還沒錄好"); vid = cell(vc, v.ep, vTitle(v)+"（開場 "+v.opening+"）"); }
     var sh = shorts.filter(function(x){ return x.published && dayKey(new Date(x.published)) === k; })[0], sv = "";
     if(sh) sv = cell("ok", sh.ep, (v && v.ep === sh.ep ? vTitle(v) : String(sh.title || "").slice(0, 40)));
-    else if(v && v.kind === "錢") sv = cell(v.short ? "warn" : i >= 0 && i <= 2 ? "bad" : "todo", v.ep, vTitle(v)+(v.short ? "（做好未排）" : "（還沒做）"));
+    else if(v && shortAt[v.n] && pubT(shortAt[v.n]) < vAt(v) - DAY) sv = cell("ok", v.ep, "舊 Short（早先上過），改相關影片");
+    else if(v) sv = cell(v.short ? "warn" : i >= 0 && i <= 2 ? "bad" : "todo", v.ep, vTitle(v)+(v.short ? "（做好未排）" : "（還沒做）"));
     // Short 的相關影片要在工作室手動改（youtube/todo.json kind=short-related），到那天就標在 Short 格
     ((repo && repo.todo) || []).filter(function(t){ return t.kind === "short-related" && t.status === "open" && t.due === k; }).forEach(function(t){
       sv += cell(k <= todayK ? "bad" : "warn", (/EP\d+/.exec(t.text) || [""])[0], "工作室設相關影片"); });
@@ -630,7 +631,7 @@ function _render(d){
   var dash = '<section id="dash"><div class="sh"><h2>總覽</h2></div><div class="tiles">'+
     tile("Podcast 已排程", '<span class="'+(podStock < 4 ? "stale" : "")+'">'+esc(podStock)+'</span>', "門檻 4 集"+(listening.length + merging.length ? "；另有 "+(listening.length + merging.length)+" 集等試聽或合併" : ""))+
     tile("影片版庫存", '<span class="'+(vStock < 4 ? "stale" : "")+'">'+esc(vStock)+'</span>', "門檻 4 集；已上傳 "+vBy("已上傳").length)+
-    tile("Short 已排程", esc(shorts.filter(function(x){ return pubT(x) > now; }).length), "錢的影片版那天 20:00")+
+    tile("Short 已排程", esc(shorts.filter(function(x){ return pubT(x) > now; }).length), "每支影片版那天 20:00")+
     tile("研究等你看", '<span class="'+(toReview.length ? "stale" : "")+'">'+esc(toReview.length)+'</span>', "排隊 "+queued.length+" 題・等 GPT "+gptQueued.length)+'</div>'+
     (risk.length ? '<div class="err">⚠ '+esc(risk.slice(0,4).join("；"))+'</div>' : "")+
     '<div class="week">'+wkHtml+'</div><div class="muted">綠＝已排程或已上傳，黃＝做好或做到一半，灰＝還沒做，紅＝快到了還沒好。</div>'+

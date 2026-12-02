@@ -1,0 +1,39 @@
+{
+ "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the video version's srt. Long lines re-split to <=13 chars. Cue text = script.json s00. Audio is remuxed from the dewhistled mp3 after rendering (12/2).",
+ "label": "EP30",
+ "audio": {"start": 3.6, "end": 51.5},
+ "endcard_s": 2.0,
+ "cue_end": 47.82,
+ "cards": [
+  {"at": 0.0, "type": "number", "top": "今年一月立的", "box": "新年新希望", "label": "現在還剩幾個？"},
+  {"at": 4.96, "type": "number", "top": "網路上的說法", "box": "8 到 9 成會失敗", "label": "新年新希望"},
+  {"at": 9.64, "type": "number", "top": "心理學家追蹤半年", "box": "每 1 到 2 週打電話", "label": "問你還在不在做"},
+  {"at": 16.36, "type": "number", "top": "六個月後", "box": "46% 還撐著", "label": "沒有傳得那麼慘", "source": "資料：Norcross 追蹤研究"},
+  {"at": 22.4, "type": "number", "top": "〈一天修好人生〉", "box": "X 上 2 億多次", "label": "今年 1 月的長文", "source": "引用：〈這帖藥，有效成分三樣：讀 Dan Koe《一天修好人生》〉"},
+  {"at": 30.4, "type": "number", "top": "拆開成分表", "box": "有效成分只有 3 樣", "label": "有研究撐腰、值得帶走的", "source": "引用：〈這帖藥，有效成分三樣：讀 Dan Koe《一天修好人生》〉"},
+  {"at": 38.56, "type": "number", "top": "最紅的那一樣", "box": "可能是反效果", "label": "對某些人"},
+  {"at": 43.08, "type": "number", "top": "寫明年的計畫之前", "box": "哪 3 樣？", "label": "答案在完整版"}
+ ],
+ "cues": [
+  [0.0, "你今年一月立的\n新年新希望，現在還剩幾個？"],
+  [4.96, "網路上都在傳\n八到九成的人最後會失敗"],
+  [9.64, "可是真的有心理學家\n做過追蹤，連續半年"],
+  [13.729, "每一兩週打一次電話"],
+  [16.36, "六個月後\n還有四成六的人撐著"],
+  [20.24, "所以沒有傳得那麼慘嘛"],
+  [22.4, "今年一月有一篇\n叫〈一天修好人生〉的長文"],
+  [27.24, "在 X 上\n被看了兩億多次"],
+  [30.4, "這份報告把它當成一帖藥\n拆開成分表來看"],
+  [34.4, "有研究撐腰、值得帶走的\n只有三樣"],
+  [38.56, "而且最紅的那一樣\n對某些人可能是反效果"],
+  [43.08, "年底又要到了\n寫明年的計畫之前"],
+  [46.4, "先來聽這一集"]
+ ],
+ "end": {
+  "title": "答案在完整版",
+  "box": "EP30・10 分鐘",
+  "lines": ["一天修好人生？", "研究撐腰的只有 3 樣"],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {"1.5": "01-resolution", "6.0": "02-fail", "12.0": "03-track", "18.0": "04-46", "25.0": "05-x", "33.0": "06-three", "40.0": "07-backfire", "45.0": "08-question"}
+}
