@@ -300,7 +300,7 @@ python3 tools/gemini_check.py terms --segments out/segments/D1_<ep> --script epi
 | `consistency_check.py` | 全部段落在範圍內：相鄰段聲紋 ≥ 0.93、音高 ±6 Hz、音色重心 ±350 Hz、響度 ±1 dB、**接縫亮度 ±400 Hz、語速 ±10%** |
 | 整集音高跳動 | 0.23 半音以下（EP00 定稿 0.20；聽起來抖的那版 0.26） |
 | 尖音、口哨（`sibilance.py`，成品） | 沒有警告：尖度 > +3 dB 的格數 ≤ 200、最尖 ≤ +9 dB、口哨 ≤ 10 格、0 個削峰、true peak ≤ -1.0 dBFS（EP66 加 `--deess --dewhistle` 後 20 格、+4.3、口哨 0）。有警告就到列出的時間點聽 |
-| 怪音（`artifact_check.py`，各段） | 沒有段被標：持續單音（金屬聲）≤ 12 dB、停頓嘶嘶聲 ≤ -45 dB、段尾雜音 ≤ 15 dB。口哨 > 12 格只是提醒（master 會削），其他三種被標就換 take 或重念那段 |
+| 怪音（`artifact_check.py`，各段） | 沒有段被標：持續單音（金屬聲）≤ 12 dB、停頓嘶嘶聲 ≤ -45 dB、段尾雜音 ≤ 15 dB。口哨只記格數不標：master `--dewhistle` 每次都削，不用為口哨換 take 或重念；成品再由 `sibilance.py` 確認 ≤ 10 格。其他三種被標就換 take 或重念那段 |
 | Ping／pong | `gemini_check.py terms` 判為英文念法（粗篩，人耳為準） |
 
 - **兩邊都錯**：念不清楚或用字有問題，回第 3 步改稿或第 4 步重念。

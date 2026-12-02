@@ -6,13 +6,13 @@
 逐段量「選中的那次」（<段>.wav，沒加任何後製），有問題的段可以換 take 或重念，比事後修音自然。
 四種怪音，都是 Gemini TTS 論壇上有人回報過的（見 docs/ambience.md「怪音」）：
 
-1. 口哨：ㄕ、ㄙ 裡的窄頻單音（偵測同 tools/dewhistle.py）。master --dewhistle 會削掉，這裡只是記錄哪段最多。
+1. 口哨：ㄕ、ㄙ 裡的窄頻單音（偵測同 tools/dewhistle.py）。只記格數、不標：master --dewhistle 每次都削，不用為它換 take 或重念（Clarence 12/2）。
 2. 金屬聲／持續單音：整段平均頻譜裡，某個頻率比左右 ±150 Hz 的中位數高出很多，而且一半以上的時間都在
    （人聲的泛音會跟著音高移動，平均起來是平的；固定不動的單音才會留下一根尖刺）。
 3. 嘶嘶聲：段內停頓（說話主體低 35 dB 以下的格子）裡 4–12 kHz 的底噪，比說話主體低多少 dB。越接近 0 越吵。
 4. 段尾雜音：最後一個字念完、安靜下來之後，又冒出比底噪高 15 dB 以上的短聲音（靜電、刮擦、喀一聲）。
 
-門檻是 12/2 用 EP62–67 的 70 段定的，列在 LIMITS；超過的段列在 "flags"，到那一段聽。
+門檻是 12/2 用 EP62–67 的 77 段定的，列在 LIMITS；超過的段列在 "flags"，到那一段聽。
 """
 import argparse, json, subprocess, sys
 from pathlib import Path
@@ -20,7 +20,7 @@ from pathlib import Path
 import numpy as np
 
 SR = 44100
-LIMITS = {"whistle_frames": 12, "tone_db": 12.0, "hiss_db": -45.0, "tail_db": 15.0}
+LIMITS = {"tone_db": 12.0, "hiss_db": -45.0, "tail_db": 15.0}   # 口哨不列：master --dewhistle 每次都削，不用換 take（Clarence 12/2）
 
 
 def read(path):
@@ -79,7 +79,7 @@ if __name__ == "__main__":
     a = ap.parse_args()
     segs = sorted(p for p in Path(a.segments).glob("s*.wav") if ".take" not in p.name)
     rows = [segment(p) for p in segs]
-    names = {"whistle_frames": "口哨", "tone_db": "持續單音", "hiss_db": "嘶嘶聲", "tail_db": "段尾雜音"}
+    names = {"tone_db": "持續單音", "hiss_db": "嘶嘶聲", "tail_db": "段尾雜音"}
     for r in rows:
         print(f"{r['segment']:18} 口哨 {r['whistle_frames']:3} 格  持續單音 {r['tone_db']:5}{'' if not r['tone_hz'] else ' @' + str(r['tone_hz'])}  "
               f"嘶嘶 {r['hiss_db']}  段尾 {r['tail_db']:5}" + (f" @{r['tail_at']}s" if r['tail_db'] > LIMITS['tail_db'] else "") +
