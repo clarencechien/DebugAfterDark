@@ -222,7 +222,7 @@ def video_line(root, year):
             merged.append((inserts[k][0], inserts[k][1], "錢・新集"))
             dates.append(k.isoformat())
     order = merged
-    vids = exp.get("videos") or {}
+    vids = {**(exp.get("videos") or {}), **(exp.get("inserts_videos") or {})}
     rows = []
     for i, (n, arm, kind) in enumerate(order):
         d = next(iter(sorted(root.glob(f"episodes/ep{n:02d}-*"))), None)
