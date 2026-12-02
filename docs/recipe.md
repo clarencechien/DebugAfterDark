@@ -315,7 +315,7 @@ python3 tools/select_takes.py --script episodes/<ep>/script.json --segments out/
 
 ## 8. 交付
 
-把 `select_log.json`、`out/master/norm_D1_<ep>/levels.json`、`match_eq.json` 複製到 `episodes/<ep>/qa/`，`out/segments/D1_<ep>/log.json` 複製成 `episodes/<ep>/qa/tts_log.json`，然後：
+把 `select_log.json`、`out/master/norm_D1_<ep>/levels.json`、`match_eq.json`、`gaps.json`（換段停頓，`chapters.py` 會讀）複製到 `episodes/<ep>/qa/`，`out/segments/D1_<ep>/log.json` 複製成 `episodes/<ep>/qa/tts_log.json`，然後：
 
 ```bash
 python3 tools/package_episode.py episodes/<ep>

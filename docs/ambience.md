@@ -28,6 +28,10 @@ Clarence 2026-12-01 想加一點「人味」：很小聲的環境聲。先試程
 
 環境音不影響第 7 步的檢查：`stt_check`、`consistency_check` 用的是各段乾淨的音檔；`measures.py wobble` 在 EP65 加了環境音前後 0.223 → 0.222，再加 B12 是 0.223；整集響度一樣 -16 LUFS（loudnorm 在後面）。
 
+聲紋追蹤（`match_voice.py track`）例外：殘響和環境音會讓相似度掉約 0.03（EP67 0.895 → 0.863），會被誤標「voice changed?」。
+所以 master 加了效果時另存一份同樣後製、沒加效果的 `out/master/<ep>_D1_<ep>_dry.mp3`，有 `qa/ambience.json` 的集數 track 改量這份；
+這個檔只在做那集的機器上，之後沒有就保留原本的紀錄。
+
 ## 素材
 
 來源、授權與切的範圍見 [`show/ambience/README.md`](../show/ambience/README.md)。試聽檔在專案資料夾 `episodes/ambience-demo/`（合成版、真實錄音 A／B 版）。
