@@ -1,0 +1,134 @@
+{
+ "segment": "s11_outro",
+ "position": "第 12 段，共 12 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "fae15f69e2170b781fe1a97c42590a56aff93d709e6ecd116903f928be24b1f4",
+ "previous_context": "Moore 在十五年前就寫過，數位世界每次互動都會留下痕跡。他當時把這當成問題，現在反而變成答案啦。",
+ "original": {
+  "text": "今晚的 breakpoint。第一，紀錄系統、互動系統這幾個詞，不是同一套架構，是不同的人在不同年份貼上去的標籤，而且通常晚了三到八年才取名。第二，AI 拆掉的是紀錄系統「逼人輸入」的那一半，紀錄本身還在。第三，紀錄的工作變成證明誰開始、誰看過、誰負責；介面也從人待著的地方，變成把人叫回來的地方。",
+  "lint": {
+   "chars": 147,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 4,
+   "avg_sentence_len": 35.8,
+   "max_sentence_len": 55,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n今天三個點可以帶走，對吧？\n第一，紀錄跟互動系統不是同套架構。\n它們只是不同年代貼的標籤。\n第二，AI 拆掉的是逼人輸入。\n但紀錄這件事本身其實一直都在。\n再來，未來的介面也變了。\n它不再讓人一直待著，\n而是關鍵時刻把人叫回來做決定。\n原文連結在節目資訊欄。\n我是 Ping，有收到的話，回我一個 pong。\n下次見。",
+   "lint": {
+    "chars": 162,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 13.7,
+    "max_sentence_len": 24,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n這集聽下來，你抓到核心了吧？\n其實有三個重點可以帶走喔。\n第一，這兩套系統只是不同年份貼的標籤。\n第二，AI 拆掉逼人輸入，但紀錄還在啦。\n所以第三，介面是把人叫回來負責的地方。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 137,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 14.2,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n聊了這麼多，要帶走什麼？\n其實就三件事啦。\n第一，紀錄跟互動系統，只是不同年份貼的標籤。\n第二，AI 拆掉手動輸入的麻煩，但紀錄一直都在。\n這就像帳本還在，只是不用你一筆筆抄了。\n第三，介面不再讓人待著，是把人叫回來對吧？<short pause>\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 158,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 22,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "<short pause>這集聽下來，你抓到核心了吧？其實有三個重點可以帶走喔。第一，這兩套系統只是不同年份貼的標籤。第二，AI 拆掉逼人輸入，但紀錄還在啦。所以第三，介面是把人叫回來負責的地方。",
+   "to": "<short pause>第一，紀錄系統、互動系統這些詞，不是同一套架構，是不同的人在不同年份貼上去的標籤。第二，AI 拆掉的是逼人輸入的那一半，紀錄本身還在喔。第三，紀錄變成證明誰開始、誰看過、誰負責；介面也變成把人叫回來的地方。",
+   "reason": "breakpoint 被壓縮到意思走樣，換回草稿"
+  },
+  {
+   "from": "不是同一套架構，是不同的人在不同年份貼上去的標籤。",
+   "to": "其實是不同的人在不同年份貼上去的標籤，排在一起才像一套架構。",
+   "reason": "twtone 對舉"
+  }
+ ]
+}

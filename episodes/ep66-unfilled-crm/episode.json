@@ -1,0 +1,64 @@
+{
+ "id": "ep66-unfilled-crm",
+ "number": 66,
+ "type": "full",
+ "guid": "debug-after-dark:ep66",
+ "title": "EP66 沒人想填的 CRM，AI 拆掉了哪一半？",
+ "description": "「沒有人上班時會說，今天終於可以把業務紀錄打進 Salesforce 了。」這份報告說，紀錄系統之所以值錢，一半靠它是公司公認的那份正確資料，一半靠人被迫把工作寫進去；AI 動到的正好是後面那一半。這集講紀錄系統、互動系統這些詞是誰取的，AI 動到哪一層，以及人不用填了以後，紀錄變成什麼。\n\n00:00 沒有人想填 Salesforce\n00:49 四個詞不是同一套架構\n01:33 2011 年 Moore 的互動系統\n02:22 協作系統這一層不該存在\n02:56 命名總是晚三到八年\n03:43 AI 動到的是誘因\n04:31 業務邏輯往上搬，紀錄留在別人家\n05:19 保存期：短暫變成必須留存\n06:01 in the loop、on the loop：看誰負責\n06:51 介面變成把人叫回來的地方\n07:36 紀錄還需要嗎：system of evidence\n08:21 今晚的 breakpoint\n\n數字的出處與但書：\n・原文是〈分層融化〉番外篇 v3（2026-09），Ping 只轉述報告。\n・開頭那句話是報告引用的讀者留言。\n・「紀錄一半靠真相來源、一半靠被迫輸入」「命名不是預測，是收拾」「system of evidence」都是報告作者的判讀，不是業界用語。\n・Moore 的白皮書：Systems of Engagement and The Future of Enterprise IT（AIIM，2011），報告對過全文，對照表為節選中譯。\n・system of collaboration 查無原始出處，報告結案為不存在；Slack、Teams、Zoom 這類工具在 Moore 的定義裡本來就屬於互動系統。\n・Foundation Capital（2024-10）、Nadella（BG2 podcast，2024-12，他同時在賣 Dynamics 365）、Bret Taylor（Sierra，2026）的說法照報告轉述。\n・歐盟 AI 法第 12 條（紀錄保存）、第 14 條（人類監督）；Digital Omnibus on AI（Regulation (EU) 2026/1744）把 Annex III 高風險義務延到 2027-12-02。\n・報告另外談了 Gartner pace layering、三個 I、computer use 對 RPA（OSWorld、UiPath），本集略過，細節在原文。\n\n原文：〈分層融化：四個詞、兩根軸、一個迴圈〉https://imitator.ai-apps.work/r/layers-melting\n\n今晚的 breakpoint：\n1. 紀錄系統、互動系統這些詞不是同一套架構，是不同的人在不同年份貼上去的標籤，通常晚三到八年才取名。\n2. AI 拆掉的是紀錄系統「逼人輸入」的那一半，紀錄本身還在。\n3. 紀錄變成證明誰開始、誰看過、誰負責；介面變成把人叫回來的地方。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "layers-melting",
+ "source_url": "https://imitator.ai-apps.work/r/layers-melting",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour ; affect_judge apply",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience"
+ },
+ "report_version": "2026-09 v3",
+ "audio": {
+  "file": "ep66-unfilled-crm.mp3",
+  "bytes": 8625290,
+  "sha256": "1774b9de824a0378877670b73e24ec354b436d5b3bd2ed37f16d091cce9abb05",
+  "duration_s": 539.0,
+  "duration": "8:59",
+  "lufs": -16.6
+ },
+ "youtube": {
+  "title": "沒人想填的 CRM，AI 拆掉了哪一半？紀錄系統、互動系統的來歷，和 AI 之後紀錄變成什麼",
+  "thumbnail": [
+   [
+    "沒人想填的 CRM",
+    "AI 拆了哪一半？"
+   ],
+   [
+    "紀錄還需要嗎",
+    "變成證據"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-05T20:00:00+08:00",
+ "qa": {
+  "breeze_cer_mean": 0.034,
+  "gemini_cer_mean": 0.021,
+  "jitter_semitones": 0.223,
+  "gates": "Flash-Lite Batch 36 次全成功；s07 補 3 次；兩套都聽錯 4 處（又→也、取了→取的、Moore 兩次寫成中文譯名），不影響意思，不重錄",
+  "manual_pick": "steady_pick；s07 手動改 take5（音高）",
+  "affect": "抽樣 s01、s04、s05、s06：Gemini 只有 s04 一致（take0，Clarence 沒改）；Clarence 選 s01 take2、s05 take0（+8.7 Hz，照他的選擇）、s06 take2",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Colab",
+  "fact_check": "Gemini 改寫：<laugh>、七次「你想想看」、作者判讀講成事實、「寫得很老實」評語、縮寫 SoE/SoC 用聽的聽不懂、breakpoint 壓到走樣；25 處照 sources 改回",
+  "voice_drift": 0.871,
+  "voice_drift_note": "B12 環境音與殘響造成成品聲紋偏低，不是聲音改變（EP67 不加 B12 0.895）",
+  "ambience": "B12：--gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience，位置見 qa/ambience.json"
+ }
+}

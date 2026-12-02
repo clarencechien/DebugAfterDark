@@ -1,0 +1,132 @@
+{
+ "segment": "s08_loop",
+ "position": "第 9 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "a7ded548cb4e9ab5b57169dc0e90b03a6bcbde088f594269842eb20b1cf74343",
+ "previous_context": "你想想看，對吧？以前被當成拋棄式的互動過程，現在反而被法律規定，必須留存下來喔。",
+ "original": {
+  "text": "這裡有兩個詞：human in the loop，人參與大部分決定；human on the loop，人在旁邊監督，系統平常自己跑。報告說，判斷是哪一種，看的不是 AI 多自主，是出事時誰負責。Karpathy 的說法比二分法好用：自主程度像一條滑桿，可以慢慢往上推，重點是讓人能很快檢查。歐盟的第 14 條也寫得很像：監督的強度要跟風險和自主程度相稱。不過歐盟今年把高風險系統的義務延到 2027 年 12 月。報告的解讀是，責任還沒真正落地，所以現在還是演進，不是革命。",
+  "lint": {
+   "chars": 223,
+   "precise_numbers": [
+    "14",
+    "2027",
+    "12"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 36.2,
+   "max_sentence_len": 60,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "講到這裡，其實有兩個詞常被拿出來比。一個叫 human in the loop，就是人全程參與做決定。另一個叫 human on the loop，人變成在旁邊看，系統平常自己跑。那這兩個差別在哪裡？<short pause>報告裡說，關鍵不是 AI 多厲害，而是出事的時候誰要負責。Karpathy 就覺得，自主性不該像開關，它比較像滑桿，重點是讓人能一眼檢查完。其實歐盟的法規也是醬寫的喔。監督的強度，要跟自主程度相稱。不過歐盟最近把高風險系統的義務延後了，直接往後推了十六個月。你想想看，這代表什麼？講白了，就是責任還沒真正落地嘛。所以現在依然是慢慢演進，不是革命啦。",
+   "lint": {
+    "chars": 263,
+    "precise_numbers": [
+     "十六"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 20.9,
+    "max_sentence_len": 39,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這其實牽涉到兩個常見的詞。\n一個叫 human in the loop，人全程做決策。\n另一個叫 human on the loop，人只在旁邊看。\n系統平常會自己跑。\n那這兩種到底怎麼分？<short pause>\n這份報告說，關鍵不是 AI 多自主。\n而是出事的時候誰要負責。\nKarpathy 提過一個很貼切的說法。\n自主性不是開關，而是一條滑桿。\n重點是讓人能用最短時間檢查完。\n歐盟的法規，其實也是這個概念喔。\n監督的強度，要隨自主程度調整。\n不過歐盟把高風險系統的要求延期了。\n直接往後推到二〇二七年底。\n既然責任都還沒有真正移轉，\n現在就只能算是演進，還稱不上革命啦。",
+   "lint": {
+    "chars": 252,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 30,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "留存紀錄的背後，其實牽涉到責任問題。\n業界常講 human in the loop。\n這代表人在裡面，全程參與決策。\n另一個叫 human on the loop。\n這時候人只在旁邊看，系統自己跑。\n那到底該怎麼區分？\n這份報告說，關鍵不在 AI 多聰明。\n真正的差別是，出事時到底誰要賠，對吧？\n專家 Karpathy 提過一個很好的說法。\n他覺得這不是開關，比較像一條滑桿。\n推到哪裡，就看人類驗證的速度有多快。\n歐盟法規也是這個邏輯。\n規定監督的強度，要跟著自主程度去調整。\n不過歐盟最近把高風險系統的生效日延期了。\n直接往後推到二零二七年十二月。<short pause>\n所以你看，責任還沒有真正移轉嘛。\n現在這波浪潮，說穿了是演進，不是革命啦。",
+   "lint": {
+    "chars": 287,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 15.9,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "人全程做決策",
+   "to": "人參與大部分的決定",
+   "reason": "照素材"
+  },
+  {
+   "from": "人只在旁邊看。系統平常會自己跑。",
+   "to": "人在旁邊監督，系統平常自己跑。",
+   "reason": "照素材"
+  },
+  {
+   "from": "直接往後推到二〇二七年底。",
+   "to": "延到明年年底。",
+   "reason": "避免念年份"
+  }
+ ]
+}

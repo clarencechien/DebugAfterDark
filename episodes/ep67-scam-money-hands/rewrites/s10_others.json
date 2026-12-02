@@ -1,0 +1,149 @@
+{
+ "segment": "s10_others",
+ "position": "第 11 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "e6343496467f173bd84082af8b18a357b1f538e76048e8f225d0baa417491c91",
+ "previous_context": "還有它自己系統做的事。講白了，就是想繞開免責條款啦。",
+ "original": {
+  "text": "那只有台灣這麼慘嗎？報告把各地 2025 年的通報損失除以人口：台灣、新加坡、香港，每人每年都是一百多美元，同一個等級，而且三地都開始下降。日本和美國每人少一截，但還在往上。各地的定義差很多，作者說這張表不能拿來排名。台灣比較特別的有兩點。一是台灣是少數真的對 Meta 開罰、Meta 也照做的地方。二是台灣也出現在鏈條的後段：太子集團案，檢方查出大約一百億台幣在台灣洗過。台灣人被騙，台灣也被拿來放錢。",
+  "lint": {
+   "chars": 198,
+   "precise_numbers": [
+    "2025",
+    "一百",
+    "一百"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 23.8,
+   "max_sentence_len": 57,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那只有台灣這麼嚴重嗎？其實看其他地方就知道。<short pause>這份資料把各地通報的損失除以人口，台灣、新加坡跟香港落在同一級。平均每人每年是一百多美元。而且這三個地方的數字都開始下降喔。日本跟美國每人的金額低很多，但那邊的數字還在往上走。不過各地的算法差很多，這張表不能拿來排名啦。然後台灣有兩個地方滿特別的。一個是台灣真的對 Meta 開罰，罰完之後對方也照做。再來是台灣出現在鏈條的後段。<short pause>像之前的太子集團案，檢方查出大概一百億在台灣洗過。所以台灣不只是大家被騙，這裡也被拿來放錢，對吧？",
+   "lint": {
+    "chars": 234,
+    "precise_numbers": [
+     "一百",
+     "一百"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 18.5,
+    "max_sentence_len": 31,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那只有台灣被騙得這麼慘嗎？\n其實大家都在賠，對吧？\n這份報告把損失除以各地人口。\n台灣、新加坡跟香港落在同一個等級。\n每人每年都被騙一百多美元。\n而且這三地的數字都開始下降了。\n日本跟美國每人的金額少了一截。\n可是方向還在往上走。<short pause>\n不過各地的統計定義差很多。\n所以這張表不能拿來排名啦。\n台灣比較特別的地方有兩個。\n第一是台灣真的對 Meta 開罰。\n而且 Meta 真的照做去驗證廣告。\n再來是台灣出現在鏈條的後段。\n像太子集團案有一百億在台灣洗過。\n台灣人不只被騙，這裡也被拿來放錢。",
+   "lint": {
+    "chars": 225,
+    "precise_numbers": [
+     "一百",
+     "一百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 16,
+    "avg_sentence_len": 13.1,
+    "max_sentence_len": 16,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那只有台灣被騙得這麼慘嗎？\n<short pause>\n其實看別人的存摺就知道了。\n如果把官方損失除以人口。\n台灣、新加坡跟香港算同等級。\n每人每年大約一百多美元。\n而且這三個地方都開始下降了。\n反而是美國跟日本的數字還在往上走喔。\n當然啦，各地的統計定義差很多。\n所以這不能拿來排名。\n那台灣特別在哪裡？\n一個是台灣真的罰了 Meta，對方也照做。\n再來是台灣也出現在洗錢後段。\n像之前的太子集團案。\n就有大約一百億台幣在台灣洗過。\n你想想看，台灣人不只被騙。\n台灣還被拿來放錢耶。",
+   "lint": {
+    "chars": 212,
+    "precise_numbers": [
+     "一百",
+     "一百"
+    ],
+    "enumerations": [],
+    "sentences": 16,
+    "avg_sentence_len": 12.2,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "如果把官方損失除以人口。",
+   "to": "報告把各地 2025 年的通報損失，除以人口。",
+   "reason": "照素材"
+  },
+  {
+   "from": "反而是美國跟日本的數字還在往上走喔。",
+   "to": "美國跟日本每人少一截，但還在往上走喔。",
+   "reason": "照素材"
+  },
+  {
+   "from": "所以這不能拿來排名。",
+   "to": "作者說，這張表不能拿來排名。",
+   "reason": "歸屬"
+  },
+  {
+   "from": "再來是台灣也出現在洗錢後段。像之前的太子集團案。就有大約一百億台幣在台灣洗過。你想想看，台灣人不只被騙。台灣還被拿來放錢耶。",
+   "to": "再來是台灣也出現在鏈條的後段。像太子集團案，檢方查出大約一百億台幣在台灣洗過。台灣人被騙，台灣也被拿來放錢。",
+   "reason": "照素材；你想想看太多"
+  },
+  {
+   "from": "報告把各地 2025 年的通報損失",
+   "to": "報告把各地去年的通報損失",
+   "reason": "少念年份"
+  }
+ ]
+}

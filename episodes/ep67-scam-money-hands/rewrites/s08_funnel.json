@@ -1,0 +1,119 @@
+{
+ "segment": "s08_funnel",
+ "position": "第 9 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "f177d6fda3734f836f66641b9bb0137d97cb0a2bb23849e243c540e96eda586b",
+ "previous_context": "你想想看，刪很多跟賺很多，有衝突嗎？其實這兩件事完全可以同時成立喔。",
+ "original": {
+  "text": "報告作者再加了一層自己的讀法。動態牆上的廣告，是系統替廣告主找人：誰最可能點、最可能留下資料。對正常商家，這叫精準行銷。廣告主換成詐騙集團，同一套漏斗照樣運作。系統沒有「容易被騙」這個欄位，它只知道誰對哪一種廣告有反應，然後把同一種廣告再送給同一種人。內部文件也寫到，點過詐騙廣告的人會被推更多類似的廣告，這一條同樣是待證。作者的說法是：精準行銷沒有壞掉，它照設計在運作，問題是它替誰運作。",
+  "lint": {
+   "chars": 195,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 26.9,
+   "max_sentence_len": 45,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "這份報告裡有做一個對比。<short pause>你在滑動態牆的時候，廣告是系統在替商家找人。誰最可能點進去、留下資料，系統就推給誰。對一般店家來說，這叫做精準行銷。但如果把店家換成詐騙集團呢？其實整套流程完全一模一樣喔。系統裡面可沒有容易被騙這個欄位，對吧？它只認得誰對這類內容有反應。然後呢，它就會把類似的廣告再送給同一群人。內部文件也有提到這件事，點過的人會看到更多，不過這點目前還算是待證啦。所以說穿了，精準行銷這套機制根本沒有壞掉。它完全照著原本的設計在跑。真正的問題，只是它到底在替誰工作而已。",
+   "lint": {
+    "chars": 240,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 17.5,
+    "max_sentence_len": 34,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "動態牆的廣告，其實是系統在替廣告主找人。\n看誰最可能點、最可能留資料，就推給誰。\n對正常的商家來說，這叫精準行銷，對吧？\n但廣告主換成詐騙，同一套漏斗照樣跑喔。\n系統裡面，根本沒有容易被騙這種欄位。\n它只知道誰有反應，再把廣告丟給同一種人。\n所以點過詐騙廣告的人，後面就會看到更多。\n這份報告說，內部文件的這項說法還在待證。<short pause>\n說穿了，精準行銷本身沒有壞掉。\n它完全照著設計跑，問題只在它替誰運作啦。",
+   "lint": {
+    "chars": 190,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 18.0,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實這跟廣告系統的運作很有關係。你平常在動態牆看到的廣告，是系統在替廣告主找人。誰最容易點進去留資料，系統就推給誰。對一般商家來說，這叫精準行銷嘛。<short pause>但如果廣告主換成詐騙集團呢？整套流程完全照樣運作喔。你想想看，系統知道那是詐騙嗎？它不知道，也沒有容易被騙這個欄位。系統只知道你對這種內容有反應，然後回頭再送更多類似的廣告給你。內部文件也有寫到這個狀況，不過目前一樣是待證實。說穿了，精準行銷這套技術沒有壞掉。它完全照設計在跑，問題只是它在替誰運作。",
+   "lint": {
+    "chars": 224,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 30,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "動態牆的廣告，其實是系統在替廣告主找人。",
+   "to": "報告作者加了一層自己的讀法。動態牆的廣告，其實是系統在替廣告主找人。",
+   "reason": "歸屬作者"
+  },
+  {
+   "from": "這份報告說，內部文件的這項說法還在待證。",
+   "to": "這一條出自內部文件，同樣是待證。",
+   "reason": "照素材"
+  }
+ ]
+}

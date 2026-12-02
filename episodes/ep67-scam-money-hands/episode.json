@@ -1,0 +1,64 @@
+{
+ "id": "ep67-scam-money-hands",
+ "number": 67,
+ "type": "full",
+ "guid": "debug-after-dark:ep67",
+ "title": "EP67 你被騙的錢，經過哪幾隻手？",
+ "description": "打詐指揮中心說，今年一到四月 Meta 旗下平台涉及的詐騙占八成四，有媒體下標「八成四的詐騙案都在 Meta」。可是新聞稿沒有寫分母。這份報告換個問法：跟著一筆被騙的錢往回走，看它經過幾隻手、每一手是誰、誰收了錢。本集是解說，不是投資建議，也不是法律意見；相關訴訟都還沒判決。\n\n00:00 八成四的詐騙在 Meta？\n00:54 三種章：已核、待證、反推\n01:48 八成四的分母\n02:39 門口和拿錢是兩回事\n03:16 詐騙真的變多了嗎\n03:59 廣告和貼文是兩扇門\n04:53 房間：台灣是 LINE\n05:38 Meta 的廣告跟別家一樣嗎\n06:32 精準行銷，換一個廣告主\n07:21 罰款的量級與訴訟進度\n08:08 只有台灣這麼慘嗎\n09:00 一筆錢經過的五隻手\n09:52 今晚的 breakpoint\n\n數字的出處與但書：\n・原文是〈一筆被騙的錢，經過幾隻手〉上篇 v0.4（2026-11-21），資料截至 165 打詐儀錶板 10 月。Ping 只轉述報告，本集不是投資建議或法律意見。\n・84.31%（1 萬 4,073 件、財損 13.6 億元）出自打詐指揮中心 2026-05-20 新聞稿；分母約 1.67 萬件是作者反推，新聞稿沒有寫。\n・平均一件約 9.7 萬元是反推；假投資平均一件 123 萬元是 6 月儀錶板數字。\n・英國 PSR 2023：授權轉帳詐騙 54% 的案件從 Meta 系開始，金額占 18%。\n・財損少 71%（2026 年 7 月對 2024 年 8 月）、網路貼文及一頁式購物件數多 56%，出自打詐指揮中心兩週年統計。\n・投資詐騙廣告少 96% 是數發部的說法；日本「看到廣告後被帶去 LINE 約九成」出自日本警察廳。\n・95% 才封鎖、改收較高廣告費、點過詐騙廣告會被推更多：出自路透社看到的 Meta 內部文件，屬「待證」，Meta 不同意或另有解釋，法院尚未認定。Meta 說 2025 年移除 1.59 億則詐騙廣告；Google 說 2025 年擋下或移除 6.02 億則。\n・兩張罰單合計 1,000 萬元約等於 Meta 50 秒營收，是作者用 Meta 2025 年營收 2,009.7 億美元、1 美元兌 31 元反推。\n・訴訟：美歐尚無實體判決；日本兩件判 Meta 勝（原告表示上訴或考慮上訴）；2026 年 3 月加州一件依通訊端正法第 230 條駁回，可修改再提。\n・各地每人通報損失（台灣約 124、新加坡 115、香港 138、美國 47、日本 18 美元）只看量級，定義不同，不能排名。\n・太子集團案約 107 億台幣在台灣洗過，出自台北地檢署偵結。\n・「只有廣告這一手照量收錢」是報告作者的解讀。\n\n原文：〈一筆被騙的錢，經過幾隻手〉https://imitator.ai-apps.work/r/meta-lawsuit-1\n\nMeta 詐騙系列上篇；責任怎麼分見同作者下篇〈知道這一批有假的，算不算知道〉https://imitator.ai-apps.work/r/meta-lawsuit-2\n\n今晚的 breakpoint：\n1. 八成四是門口的數字，不是錢的數字：把人帶進門這一步 Meta 幾乎包辦，錢多半在別處被拿走。\n2. 廣告和貼文是兩扇門，台灣的法律目前只關小了要付錢的那一扇。\n3. 一筆被騙的錢經過五隻手，前四手都是合法生意；平台算不算幫兇，訴訟還沒有定論。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "meta-lawsuit-1",
+ "source_url": "https://imitator.ai-apps.work/r/meta-lawsuit-1",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour ; affect_judge apply",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience"
+ },
+ "report_version": "2026-11-21 v0.4",
+ "audio": {
+  "file": "ep67-scam-money-hands.mp3",
+  "bytes": 10165881,
+  "sha256": "75a3943de35ef0d4976d5677206687c107e95dcc0a8b1492e6b5d910c8e8a5c5",
+  "duration_s": 635.3,
+  "duration": "10:35",
+  "lufs": -16.8
+ },
+ "youtube": {
+  "title": "你被騙的錢，經過哪幾隻手？84% 詐騙在 Meta 是什麼意思｜Meta 詐騙 上篇",
+  "thumbnail": [
+   [
+    "84% 詐騙在 Meta？",
+    "那是門口的數字"
+   ],
+   [
+    "被騙的錢",
+    "經過五隻手"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-06T20:00:00+08:00",
+ "qa": {
+  "breeze_cer_mean": 0.019,
+  "gemini_cer_mean": 0.01,
+  "jitter_semitones": 0.216,
+  "gates": "Flash-Lite Batch 39 次全成功；s00、s02 音高偏高各補 3 次；兩套都聽錯 2 處（在→是、後段→後端），不影響意思，不重錄",
+  "manual_pick": "steady_pick（s00、s02 音高）",
+  "affect": "抽樣 s03、s04、s06、s08：Gemini 四段都不一致；Clarence 選 s03 take1、s04 take0、s06 take1、s08 take1",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Colab",
+  "fact_check": "錢的集數只解說；訴訟未判，已核/待證/反推照報告標。Gemini 改寫：罰款「痛感非常低」、「很妙」、Meta 比成發傳單的人、作者解讀講成事實、九成六沒歸屬數發部、50 秒寫成不到一分鐘、breakpoint 漏前四手合法；37 處照 sources 改回",
+  "voice_drift": 0.861,
+  "voice_drift_note": "B12 環境音與殘響造成成品聲紋偏低；不加 B12 0.895，聲音沒變",
+  "ambience": "B12：--gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience，位置見 qa/ambience.json"
+ }
+}

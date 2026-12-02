@@ -1,0 +1,131 @@
+{
+ "segment": "s01_stamps",
+ "position": "第 2 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "630b9d77e2112c8f3da900a442e90965b597e16f8e4c9af9c1a6f29466cd07db",
+ "previous_context": "跟著一筆被騙的錢往回走，看它經過幾隻手、每一手又是誰收了錢。那這筆錢真正被拿走，到底是在哪一手？",
+ "original": {
+  "text": "先講清楚，這集是解說，不是投資建議，也不是法律意見。Meta 被告的案子大多還沒判，報告在每個數字後面蓋一個章：「已核」是官方統計或財報；「待證」出自訴狀或路透社看到的 Meta 內部文件，Meta 有不同說法，法院還沒認定；「反推」是作者用公開數字自己算的。這集照這三個章講。路線是：門口、兩扇門、房間、廣告費，最後把錢經過的五隻手排一次。",
+  "lint": {
+   "chars": 167,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 4,
+   "avg_sentence_len": 40.8,
+   "max_sentence_len": 99,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "在看這筆錢之前，先把遊戲規則講清楚。\n這集只是解說，不是法律或投資建議喔。\n其實 Meta 被告的案子，大部分都還沒判。\n所以原作者給每個數字，都蓋了來源章。\n第一個叫已核，就是官方或財報的資料。\n再來是待證，也就是訴狀或內部文件。\n這部分 Meta 有不同說法，法院還沒定案。\n還有一個叫反推，是作者自己算出來的。\n那今天到底要怎麼追？<short pause>\n我們會從門口一路看到房間，算算廣告費。\n最後把錢經過的五隻手，全部排給你看啦。",
+   "lint": {
+    "chars": 195,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 16.7,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "先講好喔，今天這集只是解說。<short pause>\n這不是投資建議，也不是法律意見啦。\n其實 Meta 被告的案子，大部分都還沒判。\n所以這份報告給每個數字都蓋了一個章。\n像官方統計或財報，就標記成已核。\n訴狀或內部文件因為法院還沒認定，\n就叫待證。<short pause>\n最後是作者自己算出來的反推。\n這三個章就像數字的身分證，對吧？\n今天我們就照這個標準，一關一關拆解。\n從門口、兩扇門一路看到廣告費，\n最後把錢經過的五隻手排出來。",
+   "lint": {
+    "chars": 183,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 28,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "要看這筆錢怎麼跑，得先講個前提喔。<short pause>\n這集只是解說，不是法律意見啦。\n其實 Meta 被告的案子，大部分都還沒判。\n那報告裡的數字，到底是哪來的？\n這份報告在每個數字後面，都蓋了章。\n已核就是官方統計，或者公司財報。\n再來是待證，出自訴狀或內部文件。\nMeta 對這點有不同說法，法院還沒認定喔。\n最後一個是反推，是用公開數字自己算的。\n所以我們今天就照這三個章來看。\n路線會先看門口跟房間，接著看廣告費。\n最後把錢經過的五隻手排一次，對吧？",
+   "lint": {
+    "chars": 206,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 16.2,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "這集只是解說，不是法律意見啦。",
+   "to": "這集只是解說，不是投資建議，也不是法律意見啦。",
+   "reason": "錢的集數要說明"
+  },
+  {
+   "from": "出自訴狀或內部文件。",
+   "to": "出自訴狀，或路透社看到的 Meta 內部文件。",
+   "reason": "照素材"
+  },
+  {
+   "from": "是用公開數字自己算的。",
+   "to": "是作者用公開數字自己算的。",
+   "reason": "歸屬"
+  },
+  {
+   "from": "最後把錢經過的五隻手排一次，對吧？",
+   "to": "最後把錢經過的五隻手排一次。",
+   "reason": "贅字"
+  }
+ ]
+}

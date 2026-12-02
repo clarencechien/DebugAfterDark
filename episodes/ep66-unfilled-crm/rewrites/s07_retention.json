@@ -1,0 +1,134 @@
+{
+ "segment": "s07_retention",
+ "position": "第 8 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "54e343eb0c568456230f7c5f9bf3ce9bfcaeabee1c2187ccd6c5aafe9c98daf9",
+ "previous_context": "說穿了，大家預言介面會消失，但後端的紀錄可沒那麼容易死掉喔。做 agent 的人，還是得把資料留在別人家。",
+ "original": {
+  "text": "白皮書裡有一張對照表，報告說其中一行在今天讀起來完全變了意思：保存期。紀錄系統是永久的，互動系統是短暫的。Moore 當年甚至建議，會議錄影只留一段時間、不能複製、到期永久刪除。理由很實際：互動留下的痕跡，對法務是負擔。十五年後反過來了。歐盟 AI 法第 12 條要求高風險的 AI 系統，在整個使用期間自動記錄事件，有些系統還要記下是哪個人參與確認結果。被設計成拋棄式的那一層，變成必須留下來的那一層。",
+  "lint": {
+   "chars": 195,
+   "precise_numbers": [
+    "十五",
+    "12"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 26.9,
+   "max_sentence_len": 52,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [
+    "其中"
+   ],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實這份報告裡有一張十幾年前的對照表。裡面有一行專門比對保存期。紀錄系統要永久留著，互動系統則是短暫的。當年甚至建議會議錄影要限期刪掉。就像你隨手傳的訊息，聊完就丟嘛。<short pause>但十五年後，這件事完全反過來了。歐盟的 AI 法規要求高風險系統要留下記錄。像是每次使用的時間，還有到底是哪個人確認過結果。你想想看，對吧？以前被當成拋棄式的互動過程，現在反而被法律規定，必須留存下來喔。",
+   "lint": {
+    "chars": 184,
+    "precise_numbers": [
+     "十五"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 17.4,
+    "max_sentence_len": 31,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "講到留資料，其實白皮書裡有一張表。\n裡面有一行寫著保存期限。\n當年作者認為，互動這層只是短暫的。<short pause>\n像是會議錄影，時間到就要刪掉，\n就像免洗餐具一樣用完就丟。\n可是你看現在呢？\n情況完全反過來了，對吧？\n歐盟法規第十二條就規定，\n高風險系統在使用時，\n必須全程自動留下紀錄。\n而且連是誰確認過結果，\n都要清清楚楚記下來。\n以前被當成用完就丟的互動過程，\n現在反而變成法律規定必須留底的東西啦。",
+   "lint": {
+    "chars": 182,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [
+     "第十二"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 19.2,
+    "max_sentence_len": 33,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "而且這件事其實很有意思喔。當年那份白皮書裡有一張對照表，裡面有一行是講資料的保存期。那時候作者覺得，互動系統是短暫的，會議錄影甚至留一段時間就要刪掉。就像免洗餐具一樣，用完就該丟嘛。<short pause>但現在是怎樣？歐盟直接把這件事寫進法律了。他們的 AI 法第十二條規定，高風險系統在運作時，都要自動留下紀錄。你想想看，連最後是誰看過並確認結果，都要記下來耶。以前被當成用完就丟的互動過程，現在反而變成法律規定一定要留下來的東西。",
+   "lint": {
+    "chars": 204,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [
+     "第十二"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 21.7,
+    "max_sentence_len": 34,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "當年甚至建議",
+   "to": "Moore 當年甚至建議",
+   "reason": "歸屬"
+  },
+  {
+   "from": "歐盟的 AI 法規要求高風險系統要留下記錄。像是每次使用的時間，還有到底是哪個人確認過結果。你想想看，對吧？",
+   "to": "歐盟 AI 法第十二條要求高風險的 AI 系統，自動留下紀錄。有些系統還要記下每次使用的時間，還有是哪個人確認過結果。",
+   "reason": "照素材（只限部分系統）；你想想看太多"
+  }
+ ]
+}

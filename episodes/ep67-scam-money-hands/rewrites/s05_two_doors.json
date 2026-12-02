@@ -1,0 +1,143 @@
+{
+ "segment": "s05_two_doors",
+ "position": "第 6 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "7e1afadad5e32976e1a84aecb2e6a79abdc3df40e4fa18106f33147b6090d735",
+ "previous_context": "對吧？所以這兩件事其實是同時成立的。",
+ "original": {
+  "text": "Meta 上的詐騙有兩扇門。第一扇是付費廣告，詐騙集團出錢買曝光，Meta 直接收到廣告費。第二扇是一般貼文，像「大學生試種酪梨，五斤兩百」，一毛錢都不付，靠演算法推給會停下來看的人；Meta 收到的是你的使用時間。台灣 2024 年的詐欺犯罪危害防制條例，管的是第一扇：廣告主要實名。數發部說，投資詐騙廣告之後少了九成多。然後詐騙集團就改發貼文。法律把要付錢的那扇門關小了，不用付錢的那扇還開著。",
+  "lint": {
+   "chars": 194,
+   "precise_numbers": [
+    "兩百",
+    "2024"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第一"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 26.7,
+   "max_sentence_len": 60,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實 Meta 上的詐騙有兩扇門。\n第一扇是付費廣告。\n詐騙集團花錢買曝光，Meta 直接收廣告費。\n第二扇是一般貼文。\n像是有人貼文假裝便宜賣酪梨。\n他們一毛錢都不付，靠演算法推給你看。\nMeta 沒拿到錢，但賺到了你的使用時間。<short pause>\n那法律管哪一邊呢？\n台灣的法規管第一扇門，要求廣告要實名。\n主管機關說，投資詐騙廣告少了百分之九十六。\n所以詐騙集團就換招了嘛。\n廣告要實名，他們就不買廣告，改發貼文啦。\n講白了，要付錢的那扇門被關小了。\n不用付錢的那扇門，其實還開著喔。",
+   "lint": {
+    "chars": 219,
+    "precise_numbers": [
+     "百分之九十六"
+    ],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第一"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 14.6,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那詐騙到底是怎麼進門的？\n其實 Meta 平台上有兩扇門。\n第一種是付費廣告。\n詐騙集團出錢買曝光，\nMeta 直接收走廣告費。\n第二種是一般貼文，\n像那種賣超便宜酪梨的文。\n一毛廣告費都不用付喔，\n演算法會自動推給停下來看的人。\nMeta 沒收錢，但賺到了你的使用時間。<short pause>\n那台灣法律管哪一邊？\n其實只管要付錢的廣告啦。\n廣告要實名之後，\n投資詐騙廣告一口氣少了九成多。\n然後詐騙集團就換一扇門，改發貼文。\n講白了，要付錢的門被關小了，\n不用付錢的門其實還大開著嘛。",
+   "lint": {
+    "chars": 213,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 16.8,
+    "max_sentence_len": 27,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實在 Meta 平台上面，詐騙有兩種進門方式。\n第一種是付費廣告。\n詐騙集團花錢買曝光，Meta 直接賺到廣告費。\n第二種是一般貼文。\n像是寫個學生在賣酪梨，一毛廣告費都不付。\n靠演算法推給會停下來看的人，\nMeta 賺到的就是你的停留時間。<short pause>\n那你覺得法律管了哪一邊？\n其實法規主要是管付費廣告，\n要求廣告主必須實名認證。\n數發部說，投資詐騙廣告後來少了九成多喔。\n然後呢？詐騙集團就改發一般貼文。\n這就像把要買票的門關小了，\n不用買票的那扇門，\n其實還大開著啦。",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 16.9,
+    "max_sentence_len": 29,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "Meta 沒收錢，",
+   "to": "Meta 沒從這篇收到錢，",
+   "reason": "照素材"
+  },
+  {
+   "from": "其實只管要付錢的廣告啦。廣告要實名之後，投資詐騙廣告一口氣少了九成多。",
+   "to": "2024 年的詐欺犯罪危害防制條例，管的是要付錢的廣告，廣告主要實名。數發部說，之後投資詐騙廣告少了九成多。",
+   "reason": "照素材、歸屬數發部"
+  },
+  {
+   "from": "其實還大開著嘛。",
+   "to": "還開著嘛。",
+   "reason": "照素材"
+  }
+ ]
+}

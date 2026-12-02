@@ -1,0 +1,133 @@
+{
+ "segment": "s09_ui",
+ "position": "第 10 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "dcc807f0ac87dab61138a25d4829ae511d4683b6abc27eab9fa09bb83e20f6f5",
+ "previous_context": "直接往後推到二〇二七年底。既然責任都還沒有真正移轉，現在就只能算是演進，還稱不上革命啦。",
+ "original": {
+  "text": "那還需要介面嗎？報告說需要，但介面的工作換了。填表單、輸入欄位這一塊，真的在消失，因為沒有人想填。可是檢查 agent 做了什麼的需求變多：agent 一次做的事越多，做錯越貴，人要能一眼看完、快速喊停。還有一種全新的介面：決定什麼時候該把人叫回來、讓人批准、留下是誰批的。歐盟第 14 條把「適當的人機介面工具」直接寫進高風險系統的設計要求。報告的說法是：介面從人待著的地方，變成人被叫回來的地方。",
+  "lint": {
+   "chars": 195,
+   "precise_numbers": [
+    "14"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 26.9,
+   "max_sentence_len": 49,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那這樣講起來，我們還需要 UI 嗎？\n答案是需要，但它的任務換了。\n其實要填很多欄位的表單，真的在消失，\n畢竟沒有人想填嘛。<short pause>\n可是檢查 agent 做了什麼，需求反而暴增喔。\n因為它一次做的事變多，做錯代價超貴，\n你必須能一眼看懂，然後快速喊停。\n再來還有一種全新的介面，\n專門決定什麼時候把人叫回來批准。\n這份報告提到，\n歐盟第十四條甚至把它寫進法律了。\n所以說穿了，UI 不再是人一直待著的地方，\n而是你被叫回來的地方啦。",
+   "lint": {
+    "chars": 196,
+    "precise_numbers": [
+     "十四"
+    ],
+    "enumerations": [
+     "第十四"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 23.5,
+    "max_sentence_len": 33,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那你可能會想，以後還需要 UI 嗎？<short pause>\n其實還是需要，只是 UI 的工作整個換了。\n像以前要填一堆表單跟欄位，\n這部分真的在消失，因為根本沒人想填嘛。\n可是檢查的需求反而變超多。\n你想想看，agent 一次做越多事，\n要是搞錯了，代價就更貴，對吧？\n所以人必須能一眼看懂，快速喊停。\n再來還有授權介面，\n就是決定什麼時候該把人叫回來批准。\n像歐盟法規第十四條，\n就把這種人機介面直接寫進法條裡。\n說穿了，UI 已經從你一直待著的地方，\n變成有事才把你叫回來的地方啦。",
+   "lint": {
+    "chars": 213,
+    "precise_numbers": [
+     "十四"
+    ],
+    "enumerations": [
+     "第十四"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 22.7,
+    "max_sentence_len": 32,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "既然責任還沒移轉，那還需要 UI 嗎？這份報告說其實需要，只是 UI 的工作換了。像填表單、打字那些欄位，真的在消失，畢竟本來就沒人想填嘛。可是檢查 agent 做了什麼，需求反而變超大。<short pause>你想想看，agent 一次做越多事，做錯就越貴。所以人要能一眼看懂，然後快速按暫停。再來還有一種全新的介面，專門決定什麼時候把人叫回來批准。歐盟 AI 法第十四條，甚至直接規定要有這種人機介面喔。說穿了，UI 已經從大家待著的地方，變成把你叫回來的地方啦。",
+   "lint": {
+    "chars": 212,
+    "precise_numbers": [
+     "十四"
+    ],
+    "enumerations": [
+     "第十四"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 22.6,
+    "max_sentence_len": 28,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "你想想看，agent 一次做越多事",
+   "to": "agent 一次做越多事",
+   "reason": "你想想看太多"
+  },
+  {
+   "from": "直接寫進法條裡",
+   "to": "直接寫進高風險系統的設計要求裡",
+   "reason": "照素材"
+  }
+ ]
+}

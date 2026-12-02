@@ -1,0 +1,126 @@
+{
+ "segment": "s04_late",
+ "position": "第 5 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "b613c67af260a5d59b7dff1dba78b56a4370cf6ca3b07527d68bd6940aa3f954",
+ "previous_context": "廠商把它們單獨拆開來叫 SoC，其實只是在做自己的產品定位喔。這中間可沒有真的多出新的一層。",
+ "original": {
+  "text": "報告還發現一個規律：每個詞都是在那個時代已經跑了三到八年之後，才被取名字。Moore 寫互動系統的 2011 年，iPhone 已經四歲，Facebook 七歲。所以作者說，命名不是預測，是收拾。另外「system of 什麼」這個句型太好用，後來又有人提 system of action、system of execution、system of agents。作者的看法是：當取名變得很便宜，通常代表沒有人真的知道正在發生什麼。AI 時代的那個詞，現在還在搶。",
+  "lint": {
+   "chars": 218,
+   "precise_numbers": [
+    "2011"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 35.3,
+   "max_sentence_len": 75,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "說穿了，大家都很愛用這個句型造詞。後面只要換個名詞，就好像是個新產品。像是後來又有人跑出來講 agent、講執行。\n\n可是你想想看，當取名變便宜代表什麼？其實就代表，大家根本還搞不清楚狀況嘛。\n\n這份報告還整理出一個很有趣的規律。每個詞都是技術跑了三到八年，才被命名的。當年提出新名詞時，iPhone 早就賣好多年了。這就像車子都上路了，才回頭立標誌。<short pause> 所以說，命名不是預測未來，是在收拾現場。\n\n那 AI 時代的詞呢？對，現在各大創投跟廠商，都還在搶著定義。之後回頭看，才會知道哪個詞留了下來啦。",
+   "lint": {
+    "chars": 238,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 22,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說到這種命名，其實報告裡提到一個現象。大家超愛用 System of 什麼這種句型。隨便塞個名詞，聽起來就很像全新發明。<short pause>你想想看，為什麼大家都在搶著取名字？說穿了，當取名變便宜，通常代表大家還沒搞懂到底在發生什麼事啦。而且歷史上有個規律很妙喔，每個詞都是技術跑了幾年之後才被叫出來的。像當初提出互動系統的時候，智慧型手機早就滿街跑好幾年了。這就像看後照鏡開車，也就是事情發生了，才回頭幫它收拾。<short pause>命名從來不是預測，而是在收拾現場嘛。所以 AI 時代的名詞，現在大家還在搶呢。",
+   "lint": {
+    "chars": 231,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 22.1,
+    "max_sentence_len": 32,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說穿了，大家都在搶話語權啦。\n這份報告還整理出一個很有趣的規律。\n技術其實早就跑了好幾年，\n那些好聽的名詞才會被發明出來。<short pause>\n像智慧型手機跟社群，\n都是紅了很久才被大家歸類。\n你想想看，命名根本不是在做預測。\n那只是大家在事後幫忙收拾而已，對吧？\n就像客廳已經玩亂了，才開始分類貼標籤。\n而且 System of 什麼的這個句型太好用了。\n後來大家狂加新字，像 action 或是 agents。\n講白了，當取名這件事變得很便宜，\n通常就代表根本沒人搞懂現在的狀況。\n所以 AI 時代最後會叫什麼？\n大家現在其實都還在搶著下定義喔。",
+   "lint": {
+    "chars": 243,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 19.2,
+    "max_sentence_len": 32,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "說穿了，大家都很愛用這個句型造詞。後面只要換個名詞，就好像是個新產品。像是後來又有人跑出來講 agent、講執行。可是你想想看，當取名變便宜代表什麼？其實就代表，大家根本還搞不清楚狀況嘛。",
+   "to": "「system of 什麼」這個句型很好用，換一個名詞，就好像多了一個新品類。後來又有人講 system of action、system of agents。報告作者的看法是，取名變得很便宜，通常代表沒有人真的知道正在發生什麼。",
+   "reason": "「這個句型」沒交代；歸屬作者"
+  },
+  {
+   "from": "當年提出新名詞時，iPhone 早就賣好多年了。",
+   "to": "Moore 提出互動系統的時候，iPhone 已經四歲了。",
+   "reason": "照素材"
+  },
+  {
+   "from": "那 AI 時代的詞呢？對，現在",
+   "to": "那 AI 時代的詞呢？現在",
+   "reason": "贅字"
+  }
+ ]
+}

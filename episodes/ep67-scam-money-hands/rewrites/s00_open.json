@@ -1,0 +1,127 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 13 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "67eaf91e54bf0e9fc46557060d5571aad0c3faae00fb8e9204ba387f6902566b",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "今年五月，打詐指揮中心發了一份新聞稿：今年一到四月，Meta 旗下社群平台涉及的詐騙，占了百分之八十四。有媒體的標題直接寫「今年八成四的詐騙案都在 Meta」。可是新聞稿沒有寫，這個八成四是除以什麼。這份報告換了一個問法：跟著一筆被騙的錢往回走，看它經過幾隻手、每一手是誰、誰收了錢。這集最後會回答：這筆錢真正被拿走，是在哪一手？",
+  "lint": {
+   "chars": 163,
+   "precise_numbers": [
+    "百分之八十四"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 31.6,
+   "max_sentence_len": 50,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "你在網路上一定看過這種新聞標題，說八成以上的詐騙，全都在 Meta 平台。<short pause>官方新聞稿也說，相關的案件占了百分之八十四。可是這個數字到底是怎麼算出來的？其實新聞稿根本沒寫分母是什麼。<short pause>那如果我們換個問法呢？我們跟著一筆被騙走的錢往回走，去看它到底經過幾隻手、每一手是誰。然後看誰拿了錢，對吧？這集最後就要來回答，錢真正被拿走，到底是在哪一手？",
+   "lint": {
+    "chars": 167,
+    "precise_numbers": [
+     "百分之八十四"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 19.9,
+    "max_sentence_len": 34,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你滑臉書或 IG，應該常看到詐騙廣告吧？\n官方新聞稿說，超過八成詐騙都在 Meta。\n媒體甚至直接寫，八成詐騙案都在他們平台。\n但你有沒有想過，這個數字是怎麼算的？\n新聞稿其實沒有說分母。<short pause>\n就只丟出百分之八十四這個數字。\n所以我們換個角度看。\n跟著一筆被騙的錢往回走，\n看它經過幾隻手、每一手又是誰收了錢。\n那這筆錢真正被拿走，到底是在哪一手？",
+   "lint": {
+    "chars": 161,
+    "precise_numbers": [
+     "百分之八十四"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 16.9,
+    "max_sentence_len": 29,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "新聞常說八成詐騙都在臉書。但你有沒有想過，這個數字到底是怎麼算出來的？今年五月官方發了一份新聞稿，說前幾個月 Meta 占了百分之八十四。媒體就直接寫，八成詐騙都在那裡啦。可是新聞稿其實沒有寫，這個比例的分母到底是什麼喔。<short pause>所以這份報告換了一個問法。直接跟著一筆被騙的錢一路往回走，看它轉了幾手、每一手是誰收了錢。你想想看，這筆錢真正被拿走，到底是在哪一手？",
+   "lint": {
+    "chars": 176,
+    "precise_numbers": [
+     "百分之八十四"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 21.0,
+    "max_sentence_len": 31,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "官方新聞稿說，超過八成詐騙都在 Meta。媒體甚至直接寫，八成詐騙案都在他們平台。",
+   "to": "打詐指揮中心的新聞稿說，今年前四個月，Meta 旗下平台涉及的詐騙占了八成四。有媒體的標題直接寫：八成四的詐騙案都在 Meta。",
+   "reason": "照素材"
+  },
+  {
+   "from": "新聞稿其實沒有說分母。<short pause>就只丟出百分之八十四這個數字。所以",
+   "to": "新聞稿其實沒有說分母。<short pause>所以",
+   "reason": "重複"
+  }
+ ]
+}

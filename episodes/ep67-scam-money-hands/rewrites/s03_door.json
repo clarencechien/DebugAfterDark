@@ -1,0 +1,130 @@
+{
+ "segment": "s03_door",
+ "position": "第 4 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "11bbe37d35a24ede6fb2d9b2da9e7d67ec8c487b24128c249402b8d99ea1e3f0",
+ "previous_context": "你想想看，對吧？最常滑到的，跟賠掉最多錢的，其實根本是兩種不同的詐騙啦。",
+ "original": {
+  "text": "英國的數字長得很像。英國支付系統的監理機關統計 2023 年的轉帳詐騙，一半以上的案件是從 Facebook、Instagram、WhatsApp 開始的，可是金額只占不到兩成。所以說 Meta 是詐騙集團的「御用工具」，報告說只對了前半段：在把人引進門這一步，Meta 幾乎沒有對手。錢被拿走，多半是後面幾步的事，那幾步大多不在 Meta 的 app 裡。",
+  "lint": {
+   "chars": 168,
+   "precise_numbers": [
+    "2023"
+   ],
+   "enumerations": [],
+   "sentences": 4,
+   "avg_sentence_len": 41.0,
+   "max_sentence_len": 74,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實不只台灣醬子，英國那邊的統計也長得很像喔。你看英國的轉帳詐騙，超過一半的案子，都是從 Facebook 還有 WhatsApp 開始。可是最後被騙走的金額呢？其實只占了百分之十八。<short pause>所以說 Meta 是詐騙集團的御用工具，報告裡說，這只講對了前半段。在把人引進門這一步，Meta 幾乎沒有對手。但錢真正被拿走，多半是後面幾步的事。那些操作，通常都不在 Meta 的 app 裡啦。",
+   "lint": {
+    "chars": 180,
+    "precise_numbers": [
+     "百分之十八"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 21.5,
+    "max_sentence_len": 41,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實國外的狀況也差不多喔。<short pause>\n英國官方統計兩千零二十三年的轉帳詐騙，\n超過一半的案件，\n都是從臉書或 Instagram 開始的。\n可是最後賠掉的金額，\n其實還不到兩成耶。\n為什麼會差這麼多？\n講白了，\n社群平台就像詐騙集團的大門。<short pause>\n它只負責把人引進門。\n真正要把錢轉走，\n多半是後面幾步的事了。\n你看，對吧？\n那些付錢的步驟，\n大多早就離開 Meta 的 app 啦。",
+   "lint": {
+    "chars": 164,
+    "precise_numbers": [
+     "兩千零二十三"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 17.2,
+    "max_sentence_len": 45,
+    "sentences_over_20": 2,
+    "particles_per_100": 2.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實國外的數字也是這樣喔。<short pause>\n像英國官方統計過轉帳詐騙。\n超過一半的案子，\n都是從臉書或 IG 開始的。\n可是最後損失的金額，只占不到兩成。\n很妙對吧？\n所以說 Meta 是詐騙集團的工具，\n這份報告裡說，其實只講對了前半段。\n在把人帶進門這一步，Meta 確實沒有對手，\n就像站在門口發傳單的人一樣。\n但錢最後是在哪裡被掏走的？\n那都是後面幾步的事了，\n而且多半不在 Meta 的 app 裡面啦。",
+   "lint": {
+    "chars": 178,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 18.8,
+    "max_sentence_len": 34,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "都是從臉書或 IG 開始的。",
+   "to": "都是從臉書、IG 或 WhatsApp 開始的。",
+   "reason": "照素材"
+  },
+  {
+   "from": "只占不到兩成。很妙對吧？所以說 Meta 是詐騙集團的工具",
+   "to": "只占不到兩成。所以說 Meta 是詐騙集團的「御用工具」",
+   "reason": "拿掉評語"
+  },
+  {
+   "from": "Meta 確實沒有對手，就像站在門口發傳單的人一樣。",
+   "to": "Meta 幾乎沒有對手。",
+   "reason": "照素材；比喻對被告方不中性"
+  }
+ ]
+}

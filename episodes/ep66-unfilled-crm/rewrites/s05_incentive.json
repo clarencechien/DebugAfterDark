@@ -1,0 +1,119 @@
+{
+ "segment": "s05_incentive",
+ "position": "第 6 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "b2363c12f8dd672b2179d93d2293c1eeef79531f163e5c013c984dc05449db94",
+ "previous_context": "對，現在各大創投跟廠商，都還在搶著定義。之後回頭看，才會知道哪個詞留了下來啦。",
+ "original": {
+  "text": "那 AI 到底動了什麼？報告說，動到的不是介面，是誘因。創投 Foundation Capital 拿 Salesforce 舉例：業務忙著賣東西，不會花時間更新客戶管理系統；就算更新，寫進去的也偏樂觀；真正的來龍去脈留在信件、通話和會議裡。AI 把流程從「先紀錄、再行動」，變成「先行動，紀錄自然產生」。紀錄可以由 agent 從對話和文件裡自動整理出來，那「逼人輸入」那一半的價值就沒了。",
+  "lint": {
+   "chars": 186,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 36.2,
+   "max_sentence_len": 87,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那 AI 到底動到了什麼？\n其實動到的不是介面。\n動到的是大家做事的誘因。<short pause>\n創投 Foundation Capital 拿 Salesforce 舉例。\n你想想看，業務整天忙著跑客戶。\n誰有空回系統慢慢填資料啊？\n而且就算填了，內容往往都偏樂觀。\n真正關鍵的細節，其實都留在信件跟會議裡面。\n現在有了 agent，整個流程完全反過來。\n以前是先填紀錄才能做事。\n現在變成先做事，紀錄讓 AI 自動抓。\n既然不用逼人手動輸入。\n傳統系統一半的價值，不就直接沒了嗎？",
+   "lint": {
+    "chars": 209,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 15.1,
+    "max_sentence_len": 32,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那 AI 到底動到了什麼？\n這份報告裡說，動到的不是介面，是誘因。\n你想想看，業務整天忙著跑客戶，\n哪有時間慢慢更新 CRM 系統？\n就算真的去填，內容通常也偏樂觀，對吧？\n真正的來龍去脈，其實都留在信件跟會議裡。\n<short pause>\n創投 Foundation Capital 就說，\n以前的流程是先紀錄、再行動。\n現在變成先行動，紀錄自然就會發生。\n因為 agent 會自動從對話跟文件抓資料。\n這樣一來，系統逼大家手動輸入的價值，\n說穿了就直接歸零啦。",
+   "lint": {
+    "chars": 199,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 21.1,
+    "max_sentence_len": 35,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那 AI 到底動了什麼？\n其實動到的不是介面，是誘因。<short pause>\n有家創投拿 Salesforce 當例子。\n你看業務忙著跑客戶，誰有空更新 CRM？\n就算填了，通常也寫得太樂觀，對吧？\n真正的細節，其實都在通話跟信件裡。<short pause>\n以前是先記錄再行動，現在剛好反過來。\n變成先行動，紀錄自然會產生。\n如果 agent 能自動從對話整理出紀錄，\n那系統逼大家輸入的價值，就直接歸零了啦。",
+   "lint": {
+    "chars": 167,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 17.6,
+    "max_sentence_len": 38,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "你想想看，業務整天忙著跑客戶。",
+   "to": "業務整天忙著跑客戶，",
+   "reason": "你想想看太多"
+  },
+  {
+   "from": "紀錄讓 AI 自動抓。既然不用逼人手動輸入。傳統系統一半的價值，不就直接沒了嗎？",
+   "to": "紀錄由 agent 從對話和文件裡自動整理。既然不用逼人輸入，紀錄系統靠逼人輸入的那一半價值，不就沒了嗎？",
+   "reason": "照素材"
+  }
+ ]
+}

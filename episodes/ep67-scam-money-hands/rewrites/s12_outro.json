@@ -1,0 +1,134 @@
+{
+ "segment": "s12_outro",
+ "position": "第 13 段，共 13 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "479108b2596f6a56df7dc296d6040e797401fd5b40ef8cb90e29743831ed60cd",
+ "previous_context": "所以大家才會把焦點都放在平台身上。不過真正把整筆錢拿走的，是最後那隻手啦。",
+ "original": {
+  "text": "今晚的 breakpoint。第一，那個八成四是門口的數字，不是錢的數字：把人引進門這一步 Meta 幾乎包辦，錢多半是在別處被拿走的。第二，廣告和貼文是兩扇門，台灣的法律目前只關小了要付錢的那一扇。第三，一筆被騙的錢經過五隻手，前四手都是合法生意，只有廣告那一手是照量收錢；Meta 到底算不算幫兇，訴訟還沒判，作者另外寫在下篇。",
+  "lint": {
+   "chars": 162,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 4,
+   "avg_sentence_len": 39.5,
+   "max_sentence_len": 64,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一個，百分之八十四只是進門的人數喔。\n錢多半是在別的地方被拿走的。\n帶人進門跟拿走錢，是兩回事對吧？\n第二個，廣告跟一般貼文就像兩扇門。\n現在法規只管了要付錢的那一扇。\n再來，一筆錢出境前會經過五隻手。\n前面其實都是合法生意喔。\n只有廣告那一手，是照著流量在收錢啦。\n原文連結在節目資訊欄。\n我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 180,
+    "precise_numbers": [
+     "百分之八十四"
+    ],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 14.0,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，那個百分之八十四只是進門的人數。\n你想想看，錢去哪裡了？\n對，多半是在別的地方被拿走的喔。\n再來，廣告跟一般貼文就像是兩扇門。\n所以法規目前只關小了要付錢的那一扇。\n最後，一筆錢出境其實要經過五隻手。\n平台算不算幫兇，訴訟結果也還沒判啦。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。<short pause>下次見。",
+   "lint": {
+    "chars": 169,
+    "precise_numbers": [
+     "百分之八十四"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 14.4,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。\n\n第一，八成四是進門的比例，不是錢的數字。Meta 把人帶進來，但錢是在別處被拿走的。\n\n再來，廣告跟一般貼文是兩扇門對吧？現在法規其實只管要付錢的那一扇喔。\n\n還有，一筆被騙的錢會經過五隻手，平台到底算不算幫兇，訴訟還沒有定論。\n\n<short pause>\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 162,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 17.0,
+    "max_sentence_len": 33,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "Meta 把人帶進來，但錢是在別處被拿走的。",
+   "to": "把人帶進門這一步 Meta 幾乎包辦，但錢多半是在別處被拿走的。",
+   "reason": "照素材"
+  },
+  {
+   "from": "一筆被騙的錢會經過五隻手，平台",
+   "to": "一筆被騙的錢會經過五隻手，前四手都是合法生意；平台",
+   "reason": "補回重點"
+  }
+ ]
+}

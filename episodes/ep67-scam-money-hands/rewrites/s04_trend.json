@@ -1,0 +1,126 @@
+{
+ "segment": "s04_trend",
+ "position": "第 5 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "227721ffc5e6edf4c67924f84a8824b5cf735484ce8d5b0c6aaa1f3db4783353",
+ "previous_context": "但錢最後是在哪裡被掏走的？那都是後面幾步的事了，而且多半不在 Meta 的 app 裡面啦。",
+ "original": {
+  "text": "那你會問，最近詐騙是不是真的變多了？官方的總數其實在往下走。跟 2024 年打詐指揮中心成立的時候比，今年七月每個月的財損少了七成。往上走的，是會出現在動態牆上的那幾種，像網路貼文和一頁式購物，件數多了五成多。大錢的案子變少，金額小、數量多、每天都滑得到的案子變多，所以體感當然越來越多。兩件事同時成立。",
+  "lint": {
+   "chars": 150,
+   "precise_numbers": [
+    "2024"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 24.0,
+   "max_sentence_len": 38,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那你可能會好奇，<short pause> 最近詐騙真的有變多嗎？\n其實看官方統計，總金額是在往下走的喔。\n跟打詐指揮中心剛成立時比，\n每個月的損失少了大約七成。\n那為什麼大家還是覺得很多？\n因為往上走的，\n都是會出現在動態牆上的那些啦。\n像是網路貼文還有一頁式購物，\n案件數量就多了五成多。\n騙大錢的案子變少了，\n但每天滑得到的小案子變多。\n所以你的體感跟官方數據，\n其實是同時成立的喔。",
+   "lint": {
+    "chars": 169,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 20.1,
+    "max_sentence_len": 25,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那你可能會想，最近詐騙真的有變多嗎？\n其實官方統計的總數一直在往下走喔。\n跟打詐指揮中心成立的時候比，\n每個月被騙走的錢少了整整七成。<short pause>\n那為什麼我們每天滑手機還是常常看到？\n因為往上走的，都是動態牆上常見的那幾種。\n像是網路貼文跟一頁式購物，件數多了五成。\n講白了，大筆金額的案子變少了，\n但金額小、每天滑得到的案子變多啦。對吧？\n所以這兩件事其實是同時成立的。",
+   "lint": {
+    "chars": 172,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 18.1,
+    "max_sentence_len": 31,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那你可能會問，\n最近詐騙是真的有變多嗎？\n其實看官方統計，\n總金額反而是往下走的喔。\n跟打詐中心剛成立的時候比，\n七月的每月財損少了七成。<short pause>\n那為什麼大家還是覺得變多？\n因為往上衝的，\n剛好都是你動態牆上滑得到的。\n像是網路貼文跟一頁式購物，\n件數就多了五成多。\n大額的案子變少，\n每天看得到的小案子變多，\n體感上當然就覺得變多了嘛。\n所以這兩件事其實是同時成立的。",
+   "lint": {
+    "chars": 168,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 20.0,
+    "max_sentence_len": 32,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "每個月被騙走的錢少了整整七成。",
+   "to": "今年七月一個月被騙走的錢，少了七成。",
+   "reason": "照素材"
+  },
+  {
+   "from": "件數多了五成。",
+   "to": "件數多了五成多。",
+   "reason": "照素材"
+  },
+  {
+   "from": "啦。對吧？所以",
+   "to": "啦。所以",
+   "reason": "贅字"
+  }
+ ]
+}

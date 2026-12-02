@@ -1,0 +1,120 @@
+{
+ "segment": "s06_nadella",
+ "position": "第 7 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "4b420af5b8e34bed5241758ef9167d7739b8b6ad80492c64bdce20ec13461370",
+ "previous_context": "既然不用逼人手動輸入。傳統系統一半的價值，不就直接沒了嗎？",
+ "original": {
+  "text": "第二個改動是業務邏輯往上搬。微軟執行長 Nadella 2024 年底在 podcast 上說，商業軟體本質上就是一個資料庫加一堆業務規則，規則會整個搬到 agent 那一層。報告提醒要打折：他自己也在賣同類產品。Sierra 的執行長 Bret Taylor 說，點按鈕的時代會結束，可是 Sierra 自己的產品介紹寫的還是「在你的紀錄系統上採取行動」。報告的讀法是：他預言介面會死，沒預言紀錄會死。押注 agent 的人，都還把紀錄留在別人家。",
+  "lint": {
+   "chars": 210,
+   "precise_numbers": [
+    "2024"
+   ],
+   "enumerations": [
+    "第二"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 34.0,
+   "max_sentence_len": 66,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "再來就是業務邏輯被往上搬。\n微軟執行長 Nadella 就說過，\n商業軟體說穿了，\n就是資料庫加上一堆業務規則。\n這些規則以後都會跑到 agent 身上。<short pause>\n不過這份報告也提醒，\n他自己也在賣這類產品，話要打個折啦。\n另外做 AI 的 Bret Taylor 說過，\n大家點按鈕的時代要結束了。\n但他自己的產品，\n其實還是連著原本的紀錄系統在跑，對吧？\n你看，這些押注新介面的人，\n底層紀錄依然留在別人家。\n也就是說，介面可能會消失，\n但存資料的系統還活得好好的喔。",
+   "lint": {
+    "chars": 209,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 25.1,
+    "max_sentence_len": 37,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "再來，裡面的業務邏輯也跟著往上搬了。<short pause>微軟執行長 Nadella 在訪談裡說過，商業軟體其實就是資料庫加一堆規則嘛。以後這些規則，都會全部搬去給 agent 跑。不過這份報告提醒大家要打個折，因為微軟自己也還在賣這類系統啊。<short pause>然後，操作介面也變了。新創 Sierra 說，點按鈕的時代要結束了。但你想想看，按鈕沒了，資料要放哪裡？他們的產品介紹寫得很老實，還是要在原本的紀錄系統上做事。說穿了，大家預言介面會消失，但後端的紀錄可沒那麼容易死掉喔。做 agent 的人，還是得把資料留在別人家。",
+   "lint": {
+    "chars": 236,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 22.6,
+    "max_sentence_len": 36,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接著來看第二個變化。\n其實就是軟體的規矩要往上搬了。\n微軟執行長 Nadella 就說過，\n商業軟體本質上就是資料庫加上一堆規則。<short pause>\n這些規則以後會全部搬去給 agent 管。\n不過這份報告也提醒，這話要打個折，\n因為微軟自己就在賣這類軟體嘛。\n然後 Sierra 的創辦人也說，\n大家以後不用再點按鈕了。\n可是你看他們的產品介紹，\n還是寫著要在既有的系統裡面執行動作。\n你想想看，這代表什麼？\n說穿了，他只敢說介面會死，\n可沒說後面的資料庫會死喔。<short pause>\n現在押注 agent 的人，\n其實都還是把最重要的紀錄留在別人家啦。",
+   "lint": {
+    "chars": 236,
+    "precise_numbers": [],
+    "enumerations": [
+     "第二"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 22.6,
+    "max_sentence_len": 34,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "然後，操作介面也變了。新創 Sierra 說，點按鈕的時代要結束了。但你想想看，按鈕沒了，資料要放哪裡？他們的產品介紹寫得很老實，還是要在原本的紀錄系統上做事。",
+   "to": "然後是介面。Sierra 的執行長 Bret Taylor 說，點按鈕的時代會結束。可是按鈕沒了，資料放哪裡？Sierra 自己的產品介紹寫的，還是在原本的紀錄系統上做事。",
+   "reason": "歸屬 Bret Taylor；拿掉評語「很老實」"
+  }
+ ]
+}
