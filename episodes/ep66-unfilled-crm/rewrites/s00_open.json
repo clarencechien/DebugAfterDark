@@ -1,0 +1,119 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 12 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "3951037d3e523a33cf6127d91e1863a8bb3d80fdb8ce7ac2324491a421912f44",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "報告開頭引了一則讀者留言：「沒有人上班時會對自己說，今天終於可以把業務活動輸入 Salesforce 了。」Salesforce 是很多公司用的客戶管理系統，業務要把每通電話、每次拜訪打進去。報告作者說，這種紀錄系統之所以值錢，一半靠它是公司公認的那份正確資料，另一半靠人被迫把工作寫進去。而 AI 動到的，正好是後面那一半。那人不用填了以後，紀錄還需要嗎？這集回答這一題。",
+  "lint": {
+   "chars": 182,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 29.3,
+   "max_sentence_len": 50,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "你應該沒聽過有人上班會說，<short pause> 今天終於可以把資料 key 進系統了吧？像 Salesforce 這種客戶管理系統，業務每天都要把拜訪紀錄打進去喔。說穿了，這種系統之所以值錢，一半是因為它留著最正確的資料。另一半，其實是靠大家被迫花時間填表單嘛。但你想想看，現在 AI 動到的，剛好就是後面那一半。如果大家以後都不用手動填資料了，那這套系統還剩下多少價值？對吧？這集我們就來把這件事拆開來看。",
+   "lint": {
+    "chars": 187,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 22.4,
+    "max_sentence_len": 35,
+    "sentences_over_20": 5,
+    "particles_per_100": 2.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你有聽過哪位業務，會很期待填報表嗎？\n應該沒有吧。<laugh>\n有一位讀者就說過，\n沒有人上班會跟自己說，\n今天終於可以填 Salesforce 了。\nSalesforce 就是公司管客戶資料的軟體。\n其實這類系統之所以這麼值錢，\n一半是因為它是公認的真相來源，\n另一半是員工被迫把工作打進去嘛。<short pause>\n然後現在 AI 動到的，\n剛好就是後面那一半。\n你想想看，\n要是大家都不用手動填了，\n那原本的紀錄系統還剩下什麼？\n這集我們就來把這件事講清楚。",
+   "lint": {
+    "chars": 196,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 23.5,
+    "max_sentence_len": 44,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你身邊應該沒有人上班會說，今天好想把拜訪紀錄打進系統喔。<laugh>很多公司在用的 Salesforce，就是這種專門存客戶資料的紀錄系統。其實這類紀錄系統之所以值錢，一半是大家公認資料以它為準，另一半是員工每天被迫把工作寫進去。那如果 AI 幫大家把這些事都做完了呢？這套系統還會這麼值錢嗎？對，AI 動到的正好就是後面這一半啦。這集我們就來看懂背後的邏輯。<short pause>",
+   "lint": {
+    "chars": 170,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 23.3,
+    "max_sentence_len": 44,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "你身邊應該沒有人上班會說，今天好想把拜訪紀錄打進系統喔。<laugh>很多公司在用的 Salesforce，就是這種專門存客戶資料的紀錄系統。",
+   "to": "這份報告開頭引了一則留言：沒有人上班時會說，今天終於可以把業務紀錄打進 Salesforce 了。Salesforce 是很多公司在用的客戶管理系統，就是一種紀錄系統。",
+   "reason": "去掉 <laugh>；照素材交代是讀者留言"
+  },
+  {
+   "from": "那如果 AI 幫大家把這些事都做完了呢？這套系統還會這麼值錢嗎？對，AI 動到的正好就是後面這一半啦。這集我們就來看懂背後的邏輯。",
+   "to": "而 AI 動到的，正好是後面這一半。那人不用填了以後，紀錄還需要嗎？這集就來回答這一題。",
+   "reason": "鉤子收在 s10 回答的問題"
+  }
+ ]
+}

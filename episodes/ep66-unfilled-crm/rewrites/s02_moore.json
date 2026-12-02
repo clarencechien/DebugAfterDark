@@ -1,0 +1,123 @@
+{
+ "segment": "s02_moore",
+ "position": "第 3 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "fa0a7440c108c97b76e897bcf76bd8a559d3efc671b352c331de3f7c776e50ef",
+ "previous_context": "最後來看紀錄系統之後會變成什麼樣子。報告裡提到的其他架構，細節都在原文裡喔。",
+ "original": {
+  "text": "互動系統這個詞來自 2011 年，寫《跨越鴻溝》的 Geoffrey Moore 替內容管理產業協會 AIIM 寫的白皮書。他說 IT 的重心要從「交易」移到「互動」。他給的理由不是介面難用，而是做生意本身變得更需要協作：一筆交易常牽涉好幾家公司，供應鏈、夥伴都要串起來。至於紀錄系統，他下的判斷很硬：大公司裡這些系統基本上已經蓋完，只是做生意的必要條件，不再是競爭優勢。他比喻成高速公路網，大興土木的時代結束，接下來是維護。",
+  "lint": {
+   "chars": 204,
+   "precise_numbers": [
+    "2011"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 39.8,
+   "max_sentence_len": 54,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "說到紀錄系統，其實二〇一一年就有個說法。\n寫《跨越鴻溝》的 Moore，打了個比方。\n他說這就像高速公路網，基本上都蓋好了。\n它不再是競爭優勢，只是做生意的門檻。<short pause>\n大興土木的時代過去了，再來就是維護嘛。\n那新的重心在哪裡？\n他說會從單純的交易，移到人跟人的互動。\n這也就是所謂的互動系統。<short pause>\n你想想看，現在做生意哪有只靠一家公司的？\n供應鏈跟夥伴生態，全都要串在一起對吧？\n所以關鍵不是介面好不好看。\n而是商業本身，變得更需要跨公司協作了喔。",
+   "lint": {
+    "chars": 208,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 16.3,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實這整套架構，可以追溯到二零一一年。那時候寫跨越鴻溝的 Geoffrey Moore，替產業協會寫了一份白皮書。\n\n他提出 IT 的重心，要從交易轉到互動。為什麼會醬？不是因為以前的介面難用喔。而是現在做生意，夥伴跟供應鏈都要串起來。\n\n那原本的紀錄系統呢？<short pause> 他說大公司基本上早就蓋完了啦。這就像高速公路，大興土木的時代結束了。接下來只剩維護而已，對吧？它不再是競爭優勢，只是做生意的基本門檻。",
+   "lint": {
+    "chars": 189,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 16.2,
+    "max_sentence_len": 35,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實紀錄系統這個概念，很早以前就有了。\n把它當成其中一層，是二零一一年後的事喔。\n那時候有份白皮書提到，\n大企業的紀錄系統其實早就蓋完了。\n這就像高速公路網，\n大興土木的時代結束了，剩下維護而已。\n所以做生意的重心，開始移到互動系統上面。<short pause>\n為什麼要轉移呢？\n你想想看，\n現在很少有交易，只牽涉到一家公司對吧？\n供應鏈跟合作夥伴，全部都要串在一起。\n所以重點不是介面好不好看，\n而是系統能不能跟大家一起協作啦。",
+   "lint": {
+    "chars": 192,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 20.3,
+    "max_sentence_len": 28,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.6,
+    "written_words": [
+     "其中"
+    ],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "其實二〇一一年就有個說法。",
+   "to": "2011 年就有個說法。",
+   "reason": "去掉其實"
+  },
+  {
+   "from": "你想想看，現在做生意",
+   "to": "現在做生意",
+   "reason": "你想想看太多"
+  }
+ ]
+}

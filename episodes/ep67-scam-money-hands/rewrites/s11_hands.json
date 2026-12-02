@@ -1,0 +1,132 @@
+{
+ "segment": "s11_hands",
+ "position": "第 12 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "8a2065635a168fc1e4be37bff6bb108c3154497421c4c4d94ba71fdb6ad51f5c",
+ "previous_context": "你想想看，台灣人不只被騙。台灣還被拿來放錢耶。",
+ "original": {
+  "text": "最後把這筆錢倒著登一次摺，經過五隻手。第一手是門號和帳號，電信業者和通訊軟體。第二手是被看見，廣告系統和推薦演算法。第三手是被說服，LINE 群組、假投資 app。第四手是付款，人頭帳戶所在的銀行、超商代碼、虛擬貨幣業者。第五手是出境，地下匯兌和境外園區。前四手都是合法生意。作者的解讀是：只有第二手是照曝光量收錢，量越大收越多，這能解釋為什麼爭議集中在 Meta，但不代表其他幾手沒有責任。而金額最大的，是最遠的第五手。",
+  "lint": {
+   "chars": 208,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三",
+    "第四",
+    "第五",
+    "第二",
+    "第五"
+   ],
+   "sentences": 9,
+   "avg_sentence_len": 22.1,
+   "max_sentence_len": 56,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "如果我們把這筆錢倒著查回去呢？\n其實中間一共會經過五隻手。<short pause>\n最底層是門號跟帳號。\n然後是被看見，也就是廣告系統跟演算法。\n再來是受害者被說服的假群組跟假 app。\n接著是付款，像是人頭戶還有超商代碼。\n最後一手就是出境，整筆錢被地下匯兌洗走。\n你看前面幾手，其實大多是合法生意吧？\n但只有廣告是曝光越多、收越多錢。\n所以大家才會把焦點都放在平台身上。\n不過真正把整筆錢拿走的，是最後那隻手啦。",
+   "lint": {
+    "chars": 185,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以如果把這筆錢倒著查，\n它到底經過了哪些地方？\n這就像把存摺倒著登一次一樣。<short pause>\n算一算，中間總共會經過五隻手。\n第一手是電信門號跟通訊帳號。\n再來是被看見，\n也就是社群廣告跟演算法。\n然後是被說服，\n像是 LINE 群組或是假投資 app。\n接著看第四手付款，\n像是超商代碼或是銀行的人頭帳戶。\n最後才是地下匯兌把整筆錢洗去境外園區。\n你想想看，\n前面幾手其實都是合法生意對吧？\n只有廣告系統是看曝光量收錢。\n但真正拿走整筆大錢的，\n其實是躲在最後面的境外園區啦。",
+   "lint": {
+    "chars": 213,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第四"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 18.4,
+    "max_sentence_len": 25,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "如果把這筆錢倒過來查，會發生什麼事？\n就像倒著登存摺一樣。<short pause>\n一筆錢出境之前，其實被五隻手撐著。\n第一是門號跟通訊軟體帳號。\n再來是被你看見，也就是廣告演算法。\n然後是在群組或假 app 裡面被說服。\n接著是去付款，像是超商代碼或人頭帳戶。\n最後一手就是出境，進到境外園區。對吧？\n你仔細看，前面四手很多都是合法生意耶。\n只有廣告這手是照曝光量收錢。\n曝光越多賺越多，所以爭議都集中在它身上。\n不過，真正把整筆錢全部拿走的，\n其實是最後面離我們最遠的那隻手喔。",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 15.5,
+    "max_sentence_len": 31,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "最底層是門號跟帳號。",
+   "to": "最底層是門號跟帳號，電信業者和通訊軟體。",
+   "reason": "照素材"
+  },
+  {
+   "from": "像是人頭戶還有超商代碼。最後一手就是出境，整筆錢被地下匯兌洗走。你看前面幾手，其實大多是合法生意吧？但只有廣告是曝光越多、收越多錢。所以大家才會把焦點都放在平台身上。不過真正把整筆錢拿走的，是最後那隻手啦。",
+   "to": "像是人頭帳戶所在的銀行、超商代碼、虛擬貨幣業者。最後一手是出境，地下匯兌和境外園區。前四手都是合法生意。作者的解讀是，只有廣告這一手照曝光量收錢，量越大收越多，這能解釋爭議為什麼集中在 Meta，但不代表其他幾手沒有責任。而真正收到整筆錢的，是最遠的第五手啦。",
+   "reason": "照素材；作者解讀要標"
+  }
+ ]
+}

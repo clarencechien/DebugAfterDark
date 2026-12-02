@@ -1,0 +1,135 @@
+{
+ "segment": "s09_lawsuits",
+ "position": "第 10 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "6f715e411f65c6c4730985a8a59cd64e687f322b7d110b1f11ba0adf124047e6",
+ "previous_context": "說穿了，精準行銷本身沒有壞掉。它完全照著設計跑，問題只在它替誰運作啦。",
+ "original": {
+  "text": "量級可以這樣抓。台灣今年八月一天開給 Meta 兩張罰單，加起來一千萬台幣，報告換算下來，大約是 Meta 五十秒的營收。那告到哪裡了？美國和歐洲有好幾件，到今天都還沒有實體判決。日本判了兩件，都是 Meta 勝。美國三月有一件被駁回，法官認為原告沒有主張 Meta 參與製作廣告，平台對別人貼的內容還是可以免責。所以加州聖塔克拉拉郡告的，是 Meta 自己說過的話和它自己系統做的事。",
+  "lint": {
+   "chars": 183,
+   "precise_numbers": [
+    "一千萬",
+    "五十"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 25.1,
+   "max_sentence_len": 48,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實罰款對他們來說，痛感非常低。像台灣之前一天開罰一千萬台幣。<short pause>換算下來，大概只有它不到一分鐘的營收。那大家到底告得成嗎？美歐有好幾件訴訟，到現在都還沒判決。日本判出來的兩件，結果都是 Meta 贏喔。美國三月也有一件被法院駁回。因為原告沒主張 Meta 參與製作廣告。既然內容是別人貼的，平台就可以免責。所以加州那邊換了個策略。他們改告 Meta 自己對外說過的保證。還有它自己系統做的事。講白了，就是想繞開免責條款啦。",
+   "lint": {
+    "chars": 204,
+    "precise_numbers": [
+     "一千萬"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 14.7,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那大家去告 Meta，\n現在告到哪裡了？\n其實台灣開過上千萬罰單。\n聽起來很多對吧？\n換算下來，\n大概只是 Meta 五十秒的營收啦。<short pause>\n這點錢對他們就像掉根毫毛。\n那法院那邊呢？\n日本判了兩起受害人的訴訟，\n結果都是 Meta 贏了。<short pause>\n歐美其實有好幾件案子，\n到現在都還沒有實體判決。\n美國之前有一件被駁回，\n因為法律原本讓平台免責，\n別人貼詐騙，平台不用負責。\n所以加州的地方檢察官換了招式。\n改告 Meta 自己說要打詐的承諾，\n還有推薦系統自己做的事喔。",
+   "lint": {
+    "chars": 206,
+    "precise_numbers": [
+     "千萬",
+     "五十"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 35,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那罰錢有用嗎？<short pause>其實金額差很多。像台灣之前一天罰了一千萬台幣，換算下來，大概是 Meta 五十秒的營收。就像蚊子叮大象一樣啦。那全世界告到哪裡了？美國跟歐洲有好幾件案子，到現在都還沒有實體判決。日本判了兩件，結果都是 Meta 贏。美國之前有一件被駁回，法官覺得原告沒主張 Meta 參與製作廣告，平台就不用替別人的內容負責。所以加州的案子換了方向，專門告 Meta 自己說過的話，還有它系統做的事喔。",
+   "lint": {
+    "chars": 192,
+    "precise_numbers": [
+     "一千萬",
+     "五十"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 20.3,
+    "max_sentence_len": 44,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "其實罰款對他們來說，痛感非常低。像台灣之前一天開罰一千萬台幣。<short pause>換算下來，大概只有它不到一分鐘的營收。",
+   "to": "罰款的量級可以這樣抓。台灣今年八月一天開給 Meta 兩張罰單，加起來一千萬台幣。<short pause>報告換算下來，大約是 Meta 五十秒的營收。",
+   "reason": "拿掉評語，照素材"
+  },
+  {
+   "from": "到現在都還沒判決。",
+   "to": "到現在都還沒有實體判決。",
+   "reason": "照素材"
+  },
+  {
+   "from": "講白了，就是想繞開免責條款啦。",
+   "to": "報告作者的解讀是，這種寫法就是為了繞開免責那一條。",
+   "reason": "歸屬作者"
+  }
+ ]
+}

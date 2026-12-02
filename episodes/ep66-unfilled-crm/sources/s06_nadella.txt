@@ -1,0 +1,7 @@
+二 · 業務邏輯上移
+Nadella 2024 年 12 月在 BG2 的說法是最乾脆的版本：業務應用本質是 CRUD 資料庫加一堆業務邏輯；邏輯會全部搬到 agent，而 agent 是 multi-repo CRUD，不在乎後端是誰；一旦邏輯都住在 AI tier，人就會開始換掉後端。
+要打的折：他同時在賣 Dynamics 365，而 Dynamics 每季仍以約兩成成長被拿出來報。預言家的利益衝突，第 11 節統一處理。
+三 · 介面鬆綁
+Bret Taylor 2026 年講 agent 是新的 digital front door，把客戶互動統一到單一智慧介面；更早他直接說點按鈕的時代會結束。但要注意——Sierra 自己的產品描述仍然是「在你的 systems of record 上採取行動」。
+他預言 UI 死，沒預言 SoR 死。目前所有押注 agent 前端的人，都還把紀錄留在別人家。
+所以「四層融化」其實不是一鍋化開，是各層被不同人搬走：SoE 被 agent 前門吃掉，SoI 被模型本身吃掉，SoC 從來就不存在，SoR 剩下資料與治理。

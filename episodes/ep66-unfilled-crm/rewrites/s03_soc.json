@@ -1,0 +1,129 @@
+{
+ "segment": "s03_soc",
+ "position": "第 4 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "d79a7aae7ae479e10eedde7c242973e0ec228f85745358cf1638530ee2d26375",
+ "previous_context": "所以關鍵不是介面好不好看。而是商業本身，變得更需要跨公司協作了喔。",
+ "original": {
+  "text": "那 system of collaboration，協作系統呢？報告對過 2011 年的原文，結論是這一層不該存在。Moore 本來就把協作寫進互動系統的定義裡，他點名的工具就是 wiki、聊天、網路會議、視訊會議。換句話說，Slack、Teams、Zoom 從第一天就在互動系統裡面。把它們拆出來叫協作系統，是廠商在做品類定位，不是有人發現了新的一層。",
+  "lint": {
+   "chars": 169,
+   "precise_numbers": [
+    "2011"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 5,
+   "avg_sentence_len": 32.8,
+   "max_sentence_len": 47,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那大家常聽到的協作系統呢？\n其實這份報告去翻了原文。<short pause>\n發現協作系統根本不該獨立出來。\n你想想看，為什麼？\n因為原作者本來就把協作寫進 SoE 裡面了。\n像是大家常用的聊天工具，還有視訊會議。\n所以像 Slack 還有 Zoom，\n從第一天開始就已經在 SoE 裡面啦。\n廠商把它們單獨拆開來叫 SoC，\n其實只是在做自己的產品定位喔。\n這中間可沒有真的多出新的一層。",
+   "lint": {
+    "chars": 165,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 31,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "既然講到協作，那所謂的協作系統呢？\n其實這份報告去對了原文，\n結論是，這一層本來就不該存在喔。\n因為原作者早就把協作，算進互動系統裡了。\n像視訊會議或是聊天工具，本來都在這層。\n所以 Slack 跟 Zoom，第一天就在裡面了嘛。\n那為什麼後來會多出這一格？\n講白了，只是廠商想做品類定位啦。<short pause>\n並不是真的有人發現了新的架構喔。",
+   "lint": {
+    "chars": 152,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 18.0,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 2.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "講到協作，那你可能聽過協作系統這個詞。\n真的有這一層嗎？\n其實翻開十幾年前的原文，答案是沒有。\n原作者定義互動系統時，\n早就把協作放進去了。\n像是聊天工具、視訊會議，本來都在裡面喔。<short pause>\n所以像 Slack 還有 Teams，\n第一天就屬於互動系統啦。\n把它另外獨立出來，\n只是軟體廠商想做品類定位，對吧？\n系統架構上，其實根本沒有多出這一層。",
+   "lint": {
+    "chars": 157,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 18.6,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "其實這份報告去翻了原文。<short pause>發現協作系統根本不該獨立出來。你想想看，為什麼？因為原作者本來就把協作寫進 SoE 裡面了。",
+   "to": "這份報告去對了 2011 年的原文。<short pause>結論是協作系統這一層不該存在。為什麼？因為 Moore 本來就把協作寫進互動系統的定義裡了。",
+   "reason": "照素材；縮寫換中文"
+  },
+  {
+   "from": "從第一天開始就已經在 SoE 裡面啦。廠商把它們單獨拆開來叫 SoC，其實只是在做自己的產品定位喔。",
+   "to": "從第一天開始就已經在互動系統裡面啦。把它們拆出來叫協作系統，是廠商在做品類定位喔。",
+   "reason": "縮寫換中文；照素材"
+  }
+ ]
+}

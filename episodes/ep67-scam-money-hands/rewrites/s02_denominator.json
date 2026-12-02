@@ -1,0 +1,146 @@
+{
+ "segment": "s02_denominator",
+ "position": "第 3 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "c8f2abfc3465c97b5089fa49834d00716c719fde74037af4dd6d3e8c010f42dd",
+ "previous_context": "路線會先看門口跟房間，接著看廣告費。最後把錢經過的五隻手排一次，對吧？",
+ "original": {
+  "text": "先看那個八成四。報告用除法倒回去，分母大約是一萬六千多件，這是四個月的量。可是全台每個月受理的詐騙就有一萬多件。分母小得多，大小比較像「網路購物詐騙」那一類，新聞稿通篇談的也是貼文購物。再看金額：這一萬四千件，平均一件賠不到十萬。同一個儀錶板上，假投資詐騙平均一件賠一百多萬。最常滑到的那一種，跟賠掉最多錢的那一種，是兩種不同的詐騙。",
+  "lint": {
+   "chars": 167,
+   "precise_numbers": [
+    "一萬六千",
+    "一萬",
+    "一萬四千",
+    "十萬",
+    "一百",
+    "萬"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 22.9,
+   "max_sentence_len": 36,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以我們就先來看門口。新聞稿說百分之八十四的詐騙都在 Meta。<short pause>可是你倒回去算算看，對吧？這四個月加起來只有一萬六千件。全台每個月受理就有一萬多件耶。其實這比較像只有算到網路購物啦。再來看看被騙走的金額。新聞稿裡每件平均賠不到十萬。可是假投資平均一件就賠一百多萬喔。你想想看，最常滑到的那種，跟賠掉最多錢的，根本是兩回事。",
+   "lint": {
+    "chars": 160,
+    "precise_numbers": [
+     "百分之八十四",
+     "一萬六千",
+     "一萬",
+     "十萬",
+     "一百",
+     "萬"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 15.0,
+    "max_sentence_len": 27,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先從官方說的數字看起。<short pause>新聞常說百分之八十四的詐騙都在臉書。可是你把分母倒推回去，其實很有趣。四個月加起來，才一萬六千多件，對吧？可是全台灣每個月，就有一萬多件詐騙耶。所以這個分母，大小比較像網路購物那一類。然後來看金額。平均一件賠不到十萬。可是假投資詐騙，一件就賠一百多萬喔。講白了，你最常滑到跟賠掉最多錢的，其實是兩種完全不同的詐騙啦。",
+   "lint": {
+    "chars": 171,
+    "precise_numbers": [
+     "百分之八十四",
+     "一萬六千",
+     "一萬",
+     "十萬",
+     "一百",
+     "萬"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 30,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先從官方說的新聞看起。\n新聞稿說 Meta 佔了八成四的詐騙案。\n但這個數字是怎麼算出來的？\n如果用除法倒回去推算，\n分母其實只有一萬六千多件。<short pause>\n而且這是一次算了四個月喔。\n可是全台灣光是一個月，\n受理的詐騙就有一萬多件耶。\n所以新聞稿算的分母其實小很多。\n講白了，比較像網路購物詐騙那一類。\n然後我們接著看金額。\n這批案件平均一件賠不到十萬塊。\n但是假投資詐騙，平均一件是一百多萬。\n你想想看，對吧？<short pause>\n最常滑到的，跟賠掉最多錢的，\n其實根本是兩種不同的詐騙啦。",
+   "lint": {
+    "chars": 216,
+    "precise_numbers": [
+     "一萬六千",
+     "一萬",
+     "十萬",
+     "一百",
+     "萬"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 15.6,
+    "max_sentence_len": 27,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "所以新聞稿算的分母其實小很多。",
+   "to": "所以倒推出來的分母小很多。",
+   "reason": "這是反推"
+  },
+  {
+   "from": "你想想看，對吧？<short pause>",
+   "to": "<short pause>",
+   "reason": "你想想看太多"
+  }
+ ]
+}

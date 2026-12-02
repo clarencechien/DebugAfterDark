@@ -1,0 +1,141 @@
+{
+ "segment": "s07_adfee",
+ "position": "第 8 段，共 13 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "acb10355ea169ca05b0acca7368fa34398a5a32957cd3d455fab06483e03af06",
+ "previous_context": "房間那家不知道人是看哪則廣告來的。每一家都只看得到一小段，就很難抓啦。",
+ "original": {
+  "text": "那 Meta 的廣告跟別家一樣嗎？生意模式一樣，都是自助式的競價廣告，刷卡就能開戶，機器審核。Google 說它 2025 年擋下或移除了六億多則詐騙相關廣告。不一樣的地方，寫在路透社看到的 Meta 內部文件裡，這些都是待證：文件說，系統要有九成五的把握才會封鎖廣告主，把握不夠、但研判可能是詐騙的，改收比較高的廣告費。Meta 的回應是，加價是為了勸退可疑的廣告主，也說文件被選擇性呈現。Meta 說它 2025 年移除了一億多則詐騙廣告。移除很多跟收入很多，可以同時成立。",
+  "lint": {
+   "chars": 228,
+   "precise_numbers": [
+    "2025",
+    "2025"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 31.6,
+   "max_sentence_len": 78,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那 Meta 的廣告跟別家一樣嗎？\n其實大家的商業模式差不多。\n都是線上刷卡開戶，交給機器審核。\n就像自動販賣機，誰投幣就賣給誰。\nGoogle 說他們一年擋了六億多則。\n差別在路透社報出的內部文件。\n不過這些內容，法院都還沒認定喔。\n文件說，把握要到百分之九十五才會封鎖。<short pause>\n如果只是懷疑，就改收比較貴的費用。\nMeta 解釋說，加價是為了勸退對方啦。\n然後說那些文件是被選擇性呈現。\n官方說他們一年移除了上億則廣告。\n你想想看，這兩件事其實不衝突吧？\n移除量很大，跟賺很多錢，可以同時為真。",
+   "lint": {
+    "chars": 229,
+    "precise_numbers": [
+     "百分之九十五"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 15.4,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那 Meta 的廣告跟別家一樣嗎？\n其實商業模式差不多啦。\n大家都是線上刷卡投廣告，全靠機器審核。\n像 Google 說，他們一年擋掉六億多則。\n但 Meta 有個不太一樣的地方喔。<short pause>\n路透社拿到一份內部文件，法院還沒認定。\n文件說，系統要把握有九成五才封帳號。\n要是懷疑但沒把握，就收更貴的廣告費。\nMeta 的說法是，加價是想把對方勸退啦。\n他們也說文件被斷章取義。\n而且自己一年也刪了一億多則廣告。\n你想想看，刪很多跟賺很多，有衝突嗎？\n其實這兩件事完全可以同時成立喔。",
+   "lint": {
+    "chars": 218,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那 Meta 的廣告，跟別家到底一不一樣？\n其實商業模式都差不多。\n大家都是自助式廣告，刷卡就能開戶。\n量太大，全部交給機器審查。\n像 Google 說自己一年擋了六億多則。\n但路透社拿到的內部文件，寫得不太一樣。\n不過這些內容都還在訴訟，法院還沒認定喔。\n文件說，系統要有百分之九十五的把握，\n才會直接封鎖廣告帳號。\n那把握不夠，但看起來很像詐騙呢？\n平台就改收比較貴的廣告費。<short pause>\n這就像覺得客人很可疑，卻不把人請出去，\n反而跟對方多收一點門票錢。\nMeta 的說法是，加價是為了勸退可疑的人啦。\n他們也澄清說，文件內容被扭曲了。\n而且 Meta 也說，自己一年移除了上億則廣告。\n其實抓很多跟賺很多，本來就能同時存在嘛。",
+   "lint": {
+    "chars": 288,
+    "precise_numbers": [
+     "百分之九十五"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 31,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "像 Google 說，他們一年擋掉六億多則。",
+   "to": "像 Google 說，它 2025 年擋下或移除了六億多則詐騙相關的廣告。",
+   "reason": "照素材"
+  },
+  {
+   "from": "路透社拿到一份內部文件，法院還沒認定。文件說，系統要把握有九成五才封帳號。要是懷疑但沒把握，就收更貴的廣告費。",
+   "to": "路透社看到的 Meta 內部文件，這些都是待證，法院還沒認定。文件說，系統要有九成五的把握才封鎖廣告主。把握不夠、但研判可能是詐騙的，改收比較高的廣告費。",
+   "reason": "照素材"
+  },
+  {
+   "from": "他們也說文件被斷章取義。而且自己一年也刪了一億多則廣告。你想想看，刪很多跟賺很多，有衝突嗎？",
+   "to": "Meta 也說文件被選擇性呈現，而且它 2025 年移除了一億多則詐騙廣告。移除很多跟收入很多，有衝突嗎？",
+   "reason": "照素材"
+  },
+  {
+   "from": "它 2025 年擋下",
+   "to": "它去年擋下",
+   "reason": "少念年份"
+  },
+  {
+   "from": "而且它 2025 年移除",
+   "to": "而且它去年移除",
+   "reason": "少念年份"
+  }
+ ]
+}

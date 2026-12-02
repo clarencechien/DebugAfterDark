@@ -1,0 +1,137 @@
+{
+ "segment": "s01_map",
+ "position": "第 2 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "b0ba0eff9a9ce5e1fdd60bf7c97c9db21ddcb34cbb62db315abd7fc7926b26ae",
+ "previous_context": "對，AI 動到的正好就是後面這一半啦。這集我們就來看懂背後的邏輯。",
+ "original": {
+  "text": "企業軟體圈有一串很像同一套架構的詞：system of record（紀錄系統）、system of engagement（互動系統）、system of insight、system of collaboration。這份報告說，它們其實是四個陣營、在十五年間各自貼上去的標籤，不是同一套框架。今晚只講三件事：這些詞是誰發明的、AI 動到的是哪一層、紀錄最後變成什麼。報告裡還有 Gartner 的另一套分層、RPA 對上 computer use，細節在原文。",
+  "lint": {
+   "chars": 218,
+   "precise_numbers": [
+    "十五"
+   ],
+   "enumerations": [],
+   "sentences": 4,
+   "avg_sentence_len": 53.5,
+   "max_sentence_len": 101,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "你在企業軟體圈，聽過 SoR 或 SoE 嗎？\n聽起來超像同一套嚴謹的架構，對吧？\n其實根本不是這樣喔。<short pause>\n這份報告說，這些詞是四個不同的陣營，\n在十五年間，各自發明貼上去的標籤啦。\n所以它們從來就不是同一套框架。<short pause>\n那這集我們到底要看什麼？\n說穿了，就是要看這些詞當初是誰發明的，\n還有 AI 出現之後，到底把哪一層溶掉了。\n至於報告裡像 Gartner 分層那些細節，\n原文都有寫，大家可以再去對照喔。",
+   "lint": {
+    "chars": 183,
+    "precise_numbers": [
+     "十五"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 21.9,
+    "max_sentence_len": 37,
+    "sentences_over_20": 3,
+    "particles_per_100": 2.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你應該常在企業軟體看到一串名詞，對吧？\n像是紀錄系統、互動系統，還有協作系統。\n英文就是大家常講的 SoR 還有 SoE 啦。\n聽起來超像同一套完整的架構，對不對？\n其實根本不是這麼一回事。<short pause>\n這份報告說，那是四個陣營各自發明的。\n前後花了十五年，大家都在貼自己的標籤。\n所以我們這集只看三個重點。\n首先是這些名詞到底誰發明的。\n再來是 AI 這次到底溶掉了哪一層。\n最後來看紀錄系統之後會變成什麼樣子。\n報告裡提到的其他架構，細節都在原文裡喔。",
+   "lint": {
+    "chars": 205,
+    "precise_numbers": [
+     "十五"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你常在企業軟體看到一串縮寫吧？像紀錄系統 SoR，還有互動系統 SoE。架構圖常把它們畫成上下層。<short pause> 但其實完全不是醬喔。這份報告說，它們其實是四個陣營各自貼的標籤。前後花了十五年才湊在一起。這就像大家各蓋各的樓梯，最後硬接成同一棟樓。對吧？那我們今晚要看什麼呢？就看這些層是誰發明的、為什麼發明。然後看 AI 到底把哪一層給溶掉了。這份報告還有提到 Gartner 的分層，細節我們就留在原文囉。",
+   "lint": {
+    "chars": 191,
+    "precise_numbers": [
+     "十五"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 14.9,
+    "max_sentence_len": 29,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "英文就是大家常講的 SoR 還有 SoE 啦。",
+   "to": "英文是 system of record、system of engagement 這些。",
+   "reason": "縮寫用聽的不懂"
+  },
+  {
+   "from": "其實根本不是這麼一回事。",
+   "to": "其實不是。",
+   "reason": "精簡"
+  },
+  {
+   "from": "那是四個陣營各自發明的。前後花了十五年，大家都在貼自己的標籤。",
+   "to": "那是四個陣營在十五年間，各自貼上去的標籤。",
+   "reason": "照素材"
+  },
+  {
+   "from": "AI 這次到底溶掉了哪一層",
+   "to": "AI 動到的是哪一層",
+   "reason": "用詞"
+  }
+ ]
+}
