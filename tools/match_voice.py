@@ -117,13 +117,21 @@ def cmd_track(eps):
         if not mp.exists(): continue
         m = json.loads(mp.read_text(encoding="utf-8")); v = m.get("voice") or {}; mp3 = ep / (m.get("audio") or {}).get("file", "-")
         if not mp3.exists() or v.get("voice_id") not in refs: continue
+        measured = "episode mp3"
+        if (ep / "qa" / "ambience.json").exists():
+            # EP66 起加了殘響和環境音（docs/ambience.md），量成品會比聲音本身低約 0.03；改量 master 另存的無效果版本。
+            # 那個檔只在做這集的機器上（out/），沒有就保留原本的紀錄，不要拿成品重量。
+            dry = ROOT.parent / "out" / "master" / f"{ep.name}_D1_{ep.name}_dry.mp3"
+            if not dry.exists():
+                print(f"{ep.name}: no dry mix ({dry.name}), keeping its existing record"); continue
+            mp3, measured = dry, "dry mix (same mastering, before room reverb and ambience)"
         tmp = tempfile.NamedTemporaryFile(suffix=".wav", delete=False).name
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "4", "-i", str(mp3), "-ac", "1", "-ar", "16000", tmp], check=True)
         e, enc = embed(tmp, enc)
         ref_file, ref = refs[v["voice_id"]]
         rec = {"number": m.get("number"), "voice_id": v["voice_id"], "model": v.get("model"),
                "model_served": v.get("model_served"), "style": v.get("style"), "reference": ref_file,
-               "sim_reference": round(float(np.dot(e, ref)), 4), "audio_sha256": m["audio"].get("sha256")}
+               "sim_reference": round(float(np.dot(e, ref)), 4), "audio_sha256": m["audio"].get("sha256"), "measured": measured}
         out = ep / DRIFT_FILE; out.parent.mkdir(exist_ok=True)
         out.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         done.append(ep.name)
