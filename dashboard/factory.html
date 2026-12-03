@@ -385,7 +385,9 @@ function _render(d){
   var plan = (function(){
     var byEp = {}, num = function(ep){ return Number(String(ep||"").replace(/\D/g,"")); };
     var dateOf = {}, rows = [];
-    eps.forEach(function(e){ var st = stg(e); if(st === "已上線" || st === "成效") return;
+    // 今天已經上架的也留著（不然那天會退回暫定排檔、被標成「還沒排程」）；更早的不列
+    var todayKey = dayKey(new Date());
+    eps.forEach(function(e){ var st = stg(e), t0 = pubT(e); if((st === "已上線" || st === "成效") && !(t0 && dayKey(new Date(t0)) >= todayKey)) return;
       var t = pubT(e), d = t ? dayKey(new Date(t)) : null; if(d) dateOf[num(e.ep)] = d;
       byEp[num(e.ep)] = {n: num(e.ep), date: d, time: t ? fmtTime.format(new Date(t)) : "", title: e.title, kind: prOf(e) ? "等合併" : st === "已排程" ? "已排定" : st}; });
     ((repo && repo.tentative) || []).forEach(function(t){ t.eps.forEach(function(ep){ if(!dateOf[num(ep)]) dateOf[num(ep)] = t.date; }); });
@@ -414,7 +416,7 @@ function _render(d){
     });
     rows = rows.filter(function(r){ return r.date; }).sort(function(a,b){ return a.date < b.date ? -1 : a.date > b.date ? 1 : a.n - b.n; });
     var last = rows.length ? Math.max.apply(null, rows.map(function(r){ return r.eps ? num(r.eps[r.eps.length-1]) : r.n; })) : 0;
-    var KCH = {"已排定": "good", "等合併": "warn", "等試聽": "warn", "製作中": "warn", "預排": "", "暫定": ""};
+    var KCH = {"已上線": "good", "已排定": "good", "等合併": "warn", "等試聽": "warn", "製作中": "warn", "預排": "", "暫定": ""};
     var html = "", day = null;
     rows.forEach(function(r){
       if(r.date !== day){ day = r.date; html += (html ? '</ul>' : '')+'<div class="day'+(day === dayKey(new Date()) ? " today" : "")+'">'+esc(fmtDay.format(new Date(day+"T12:00:00+08:00")))+(r.approx ? "（推估）" : "")+'</div><ul class="rows">'; }
@@ -589,7 +591,7 @@ function _render(d){
   // ── 0. 總覽：庫存數字＋未來 7 天（完整的一個月看「本月排程」）──
   var wk = [], todayK = dayKey(new Date());
   for(var wi = 0; wi < 7; wi++) wk.push(dayKey(new Date(now + wi*DAY)));
-  var PK = {"已排定": "ok", "等合併": "warn", "等試聽": "warn", "製作中": "warn", "預排": "todo", "暫定": "todo"};
+  var PK = {"已上線": "ok", "已排定": "ok", "等合併": "warn", "等試聽": "warn", "製作中": "warn", "預排": "todo", "暫定": "todo"};
   var podDay = function(k){ return (plan.rows || []).filter(function(r){ return r.date === k; }); };
   var risk = [];
   var vTitle = function(v){ return String(v.title || "").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,"").slice(0, 40); };
