@@ -2,60 +2,67 @@
  "file": "episodes/ep70-inside-models/ep70-inside-models.mp3",
  "frames_over3": 0,
  "frame_ms": 11.6,
- "max_db": 1.2,
- "p99_db": -5.7,
- "true_peak_dbfs": -1.71,
+ "max_db": 1.4,
+ "p99_db": -5.4,
+ "true_peak_dbfs": -1.8,
  "clipped_samples": 0,
  "top": [
   {
    "t": 55.39,
    "at": "0:55.4",
-   "sharp_db": 1.2
+   "sharp_db": 1.4
   },
   {
-   "t": 58.98,
+   "t": 58.99,
    "at": "0:59.0",
-   "sharp_db": -0.2
+   "sharp_db": 0.0
   },
   {
-   "t": 201.06,
-   "at": "3:21.1",
-   "sharp_db": -1.1
-  },
-  {
-   "t": 277.01,
-   "at": "4:37.0",
-   "sharp_db": -1.4
-  },
-  {
-   "t": 316.89,
-   "at": "5:16.9",
-   "sharp_db": -1.9
-  },
-  {
-   "t": 495.65,
-   "at": "8:15.7",
+   "t": 137.68,
+   "at": "2:17.7",
    "sharp_db": -1.2
   },
   {
-   "t": 506.96,
-   "at": "8:27.0",
-   "sharp_db": -1.1
+   "t": 281.3,
+   "at": "4:41.3",
+   "sharp_db": -1.5
   },
   {
-   "t": 529.89,
-   "at": "8:49.9",
-   "sharp_db": -1.1
+   "t": 286.66,
+   "at": "4:46.7",
+   "sharp_db": -0.8
+  },
+  {
+   "t": 303.86,
+   "at": "5:03.9",
+   "sharp_db": -0.9
+  },
+  {
+   "t": 326.54,
+   "at": "5:26.5",
+   "sharp_db": -1.2
+  },
+  {
+   "t": 327.82,
+   "at": "5:27.8",
+   "sharp_db": -0.5
   }
  ],
- "whistle_frames": 1,
+ "whistle_frames": 2,
  "whistle_top": [
   {
    "t": 25.68,
    "frames": 1,
-   "over_db": 24.0,
+   "over_db": 23.9,
    "hz": 2885,
    "at": "0:25.7"
+  },
+  {
+   "t": 201.0,
+   "frames": 1,
+   "over_db": 25.1,
+   "hz": 2648,
+   "at": "3:21.0"
   }
  ],
  "warnings": []

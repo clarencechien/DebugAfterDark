@@ -76,36 +76,36 @@
  {
   "id": "s02_gap",
   "attempts": 1,
-  "audio_s": 59.23,
-  "expected_s": 47.8,
-  "ratio": 1.24,
+  "audio_s": 60.08,
+  "expected_s": 60.9,
+  "ratio": 0.99,
   "ok": true,
-  "wall_s": 9.5,
-  "tokens": 1481,
+  "wall_s": 11.4,
+  "tokens": 1502,
   "takes": [
    {
-    "file": "s02_gap.take3.wav",
-    "audio_s": 57.8,
-    "pauses_ge_0_6s": 14,
+    "file": "s02_gap.take0.wav",
+    "audio_s": 61.4,
+    "pauses_ge_0_6s": 7,
     "ok": true,
     "model_served": "gemini-3.8-flash-lite-tts"
    },
    {
-    "file": "s02_gap.take4.wav",
-    "audio_s": 59.2,
-    "pauses_ge_0_6s": 12,
+    "file": "s02_gap.take1.wav",
+    "audio_s": 60.1,
+    "pauses_ge_0_6s": 6,
     "ok": true,
     "model_served": "gemini-3.8-flash-lite-tts"
    },
    {
-    "file": "s02_gap.take5.wav",
-    "audio_s": 53.4,
-    "pauses_ge_0_6s": 14,
+    "file": "s02_gap.take2.wav",
+    "audio_s": 63.7,
+    "pauses_ge_0_6s": 9,
     "ok": true,
     "model_served": "gemini-3.8-flash-lite-tts"
    }
   ],
-  "chosen": "s02_gap.take4.wav",
+  "chosen": "s02_gap.take1.wav",
   "model_requested": "gemini-3.8-flash-lite-tts",
   "model_served": "gemini-3.8-flash-lite-tts",
   "voice": "voice_b3c8x0jsntqc"
@@ -335,31 +335,31 @@
  {
   "id": "s09_outro",
   "attempts": 1,
-  "audio_s": 43.25,
-  "expected_s": 41.1,
-  "ratio": 1.05,
+  "audio_s": 44.93,
+  "expected_s": 42.4,
+  "ratio": 1.06,
   "ok": true,
-  "wall_s": 0.0,
-  "tokens": null,
+  "wall_s": 9.8,
+  "tokens": 1124,
   "takes": [
    {
     "file": "s09_outro.take0.wav",
-    "audio_s": 42.2,
-    "pauses_ge_0_6s": 7,
+    "audio_s": 42.1,
+    "pauses_ge_0_6s": 5,
     "ok": true,
     "model_served": "gemini-3.8-flash-lite-tts"
    },
    {
     "file": "s09_outro.take1.wav",
-    "audio_s": 43.2,
-    "pauses_ge_0_6s": 7,
+    "audio_s": 44.9,
+    "pauses_ge_0_6s": 5,
     "ok": true,
     "model_served": "gemini-3.8-flash-lite-tts"
    },
    {
     "file": "s09_outro.take2.wav",
-    "audio_s": 40.7,
-    "pauses_ge_0_6s": 8,
+    "audio_s": 48.2,
+    "pauses_ge_0_6s": 12,
     "ok": true,
     "model_served": "gemini-3.8-flash-lite-tts"
    }
