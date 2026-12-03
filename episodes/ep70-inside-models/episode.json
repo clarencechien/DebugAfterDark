@@ -1,0 +1,64 @@
+{
+ "id": "ep70-inside-models",
+ "number": 70,
+ "type": "full",
+ "guid": "debug-after-dark:ep70",
+ "title": "EP70 AI 公司藏的模型，到底早你多久？",
+ "description": "新聞說 Anthropic 員工覺得 AI 讓自己快了十二倍，那是在 Slack 上按表情符號投出來的。評估機構 METR 進到 Anthropic 內部十一週，這集拿它的報告，再對上 OpenAI、Google 自己的公告：AI 公司藏的模型到底早你多久？外面的人真正拿不到的是什麼？\n\n00:00 Anthropic 員工說快了十二倍，是按表情符號投的\n01:01 METR 是誰，這次看了什麼\n01:52 上一代從限量到公開六十三天\n02:47 OpenAI、Google：幾天到幾個月，兩個例外\n03:47 進步變快：跟自己比 1.9 倍，跟產業比 1.4 倍\n04:45 十二倍和實測：感覺可以跟結果相反\n05:39 被刪掉的證據\n06:29 拿不到的第一樣：用量，一題一百美元對十美元\n07:16 拿不到的第二樣：名單，全球停用十九天\n08:19 今晚的 breakpoint\n\n數字的出處與但書：\n・原文是自動研究 Q36〈AI 公司藏的模型只早你幾個月，差的是用量和名單〉，查詢日 2026-11-27，OpenAI、Google 兩組 2026-11-29 補查。Ping 只轉述報告。\n・主要來源是 METR 2026-11-05 對 Anthropic 的 AI 研發加速評估（網頁版與 PDF）。METR 沒有拿到、也沒有要求未公開模型的查詢權限；Anthropic 對公開版有單方面刪減權。\n・時間差：Mythos Preview 2026-04-07 限量公告（TechCrunch；Anthropic 只寫「4 月初」）到 Fable 5 2026-06-09 公開，63 天（報告自己算）。Model 2、3、4 於 2026 年 7 到 10 月完成訓練，到 10/29 未公開，Model 2 至少 90 天（報告自己算，起算點不同，只能粗略比較）。\n・OpenAI、Google：GPT-5.6 Sol 限量到公開 13 天（終點是 CNBC 轉述）；Deep Think 公布到 Ultra 訂閱 11 天；o3 117 天；GPT-4 195 到 225 天；AlphaEvolve 從內部上線到 Google Cloud 正式開放至少 786 天；IMO 比賽版完整模型到 2026-11-29 沒有找到公開上架（推論）。\n・進步速度：AECI 每年 +15 分變 +29 分，約 1.9 倍（95% 區間 1.5–2.8），轉折點 2025-10-07；所有公司前沿 1.4 倍。「約八成來自 AI」是 METR 的猜測，帶很大不確定。\n・12 倍：Slack 表情符號投票，人數未公開，METR 稱 \"only very loose evidence\"。2025 年 METR 對照實驗：16 人、246 件任務，用 AI 多花 19% 時間，事後仍自認快 20%；用的是當時的工具。\n・用量：內部程式代理測驗一題約 1,000 萬輸入、9.4 萬輸出 token；Epoch AI 的 SWE-bench 約 100 萬、8 千。照 Fable 5 牌價（每百萬 token 輸入 10、輸出 50 美元）換算約 105 對 10 美元，報告自己算，未計快取折扣，只看量級。\n・6/12 到 7/1 停用 19 天：日期出自 Anthropic 更新欄；原因（出口管制指令）出自 Al Jazeera、TechCrunch 報導，指令原文報告沒有看到。台灣在 6/9 就能用是報告依支援地區名單的推論。\n・報告另外整理了 METR 的經費、OpenAI 與 Google 的分級存取、台灣國網中心的算力，本集略過，細節在原文。\n\n原文：〈AI 公司藏的模型只早你幾個月，差的是用量和名單〉https://imitator.ai-apps.work/r/ai-lab-internal-models\n\n今晚的 breakpoint：\n1. AI 公司藏的旗艦模型，領先的單位是月：上一代從限量到公開 63 天，OpenAI 和 Google 的旗艦也是幾天到幾個月。\n2. 進步變快是真的，跟自己以前比 1.9 倍、跟整個產業比 1.4 倍；12 倍是員工按表情符號投的自評。\n3. 外面的人拿不到的，是一題燒一百美元的用量，和一張說變就變的名單。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "ai-lab-internal-models",
+ "source_url": "https://imitator.ai-apps.work/r/ai-lab-internal-models",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour ; 手動換 take（音高、喇叭試聽） ; affect_judge apply",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle --tame（dewhistle 門檻 20 dB）"
+ },
+ "report_version": "Q36（網頁標 v1，含 11-29 補查的 OpenAI、Google 兩頁）",
+ "audio": {
+  "file": "ep70-inside-models.mp3",
+  "bytes": 8725607,
+  "sha256": "9b52093ba735f41cae398b04272783d0af3192982f44231bef77098aa7725b82",
+  "duration_s": 545.3,
+  "duration": "9:05",
+  "lufs": -17.1
+ },
+ "youtube": {
+  "title": "AI 公司藏的模型只早你 63 天？METR 進 Anthropic 11 週：「快 12 倍」是 Slack 表情符號投的",
+  "thumbnail": [
+   [
+    "內部模型早多久？",
+    "只早幾個月"
+   ],
+   [
+    "快 12 倍？",
+    "表情符號投的"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-09T20:00:00+08:00",
+ "qa": {
+  "breeze_cer_mean": 0.022,
+  "gemini_cer_mean": 0.03,
+  "jitter_semitones": 0.222,
+  "gates": "Flash-Lite Batch 30 次全成功；s07、s08 改稿重錄（「一題肯花」「報告裡推論」兩套都聽錯）；兩套都聽錯 3 處：Sol、片尾 Ping 的 g、pong（s09 take0，Clarence 選的版本）；s06 音高 -6.5 Hz 略超門檻",
+  "manual_pick": "s01 take4、s02 先 take5 後照 Clarence 選回 take1、s06 take3（音高）；s07 take0（Clarence：take1 喇叭上特別響）",
+  "affect": "抽樣 s02、s04、s05、s09：Gemini 3/4（s04 不一致）；Clarence 選 s04 take1，其餘照 Gemini",
+  "fact_check": "Gemini 改寫：s09 加評語（放輕鬆、不用自己嚇自己）並漏掉 1.4 倍與名單、s04 1.4 倍寫成「一倍半」、s00 拿掉 Anthropic、s07 遊樂園代幣比喻、兩次「你想想看」；照 sources 改回",
+  "sibilance": "尖音 0 格、最尖 +1.2 dB、口哨 1 格（--deess 0.25 --dewhistle 門檻 20 dB --tame；Clarence 用喇叭聽 s07 選這版）",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法（v1 的 take）",
+  "asr": "Colab",
+  "ambience": "B12：--gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience，位置見 qa/ambience.json",
+  "metr": "照 METR 規則查 research/runs/2026-W48/api/METR-crosslink.md；本集不引時間跨度數字；12/3 查 METR 無新的 Anthropic 評估"
+ }
+}

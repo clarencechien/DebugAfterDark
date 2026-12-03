@@ -1,0 +1,128 @@
+{
+ "segment": "s02_gap",
+ "position": "第 3 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "2e4e6b5921b23749a7e36a9bbb3c938724758a201b189bd90f40436dc7c12769",
+ "previous_context": "所以今晚我們就來看，內部模型到底早多久。還有外面的人，真正拿不到的又是什麼？",
+ "original": {
+  "text": "先看時間差。今年四月初，Anthropic 發表限量版的 Mythos Preview，只給資安合作計畫的夥伴用。六月九日，公開版 Fable 5 上架。官方公告寫，同天推出的限量版 Mythos 5，跟 Fable 5 是同一個底層模型，只是某些領域的防護拿掉了。從限量公告到公開，報告自己算是六十三天。現在這一代呢？METR 的報告列出三個七月到十月練好的內部模型，到十月底評估結束，都還沒公開，最早那個至少等了九十天。METR 只寫了一句：Anthropic 最近把新模型留在內部的時間「稍微」變長。領先的單位是月，不是年。",
+  "lint": {
+   "chars": 251,
+   "precise_numbers": [
+    "5",
+    "5",
+    "5",
+    "六十三",
+    "九十"
+   ],
+   "enumerations": [],
+   "sentences": 9,
+   "avg_sentence_len": 26.9,
+   "max_sentence_len": 50,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "我們直接看上一代差多久。四月初，Anthropic 發表限量版。那時候只給少數夥伴用啦。到了六月，公開版才正式上架。這兩個其實是同一個底層模型，只是限量版拿掉了一些防護。算一算，中間隔了六十三天。<short pause>那現在這一代呢？這份報告列出三個內部模型。都是下半年陸續練好的，但到了十月底，全都還沒公開。最早練好的那個，在內部放了三個月。這就像新菜色先讓熟客試吃，只是這一次，試吃期拉長了。<short pause>這份報告裡只有一句話，說留在內部的時間稍微變長。那內部領先的時間到底是多久？其實算下來，單位是月，不是年喔。",
+   "lint": {
+    "chars": 240,
+    "precise_numbers": [
+     "六十三"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 26,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先看上一代的時間差。四月初，Anthropic 推出 Mythos Preview，只開放給合作的資安夥伴。到了六月初，公開版 Fable 5 才正式上架。官方說兩個底層其實是一樣的模型，只是把某些防護拿掉而已。這中間剛好隔了六十三天。<short pause> 那現在這一代呢？這份報告列出三個內部模型，七月到十月就陸續練好了。結果到了十月底，大家還是摸不到。最早練好的那個，已經等了整整三個月。報告裡說，新模型留在內部的時間，其實只有稍微變長一點啦。所以你想想看，領先的單位其實是月，不是年喔。",
+   "lint": {
+    "chars": 231,
+    "precise_numbers": [
+     "5",
+     "六十三"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 20.0,
+    "max_sentence_len": 40,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先來看時間差到底有多長。\n今年四月初，Anthropic 推出限量版。\n只開放給特定的資安夥伴測試。\n到了六月初，公開版的 Fable 5 才上架。\n官方公告說，這兩個底層模型是一樣的。\n只是限量版拿掉了一些防護啦。\n從限量到公開，中間隔了六十三天。<short pause>\n這算起來大概就是兩個月。\n那現在這一代呢？\nMETR 的報告裡列出三個內部模型。\n都是在七月到十月之間練好的。\n結果到了十月底，一個都還沒公開。\n最早練好的那個，等了差不多三個月。\n這份報告其實只用了一句話帶過。\n他們說 Anthropic 最近把新模型留在內部，\n時間稍微變長了一點。\n所以你看，對吧？\n領先的單位其實是幾個月，不是幾年喔。",
+   "lint": {
+    "chars": 275,
+    "precise_numbers": [
+     "5",
+     "六十三"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 15.2,
+    "max_sentence_len": 32,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "最早練好的那個，在內部放了三個月。",
+   "to": "最早練好的那個，至少已經等了九十天。",
+   "reason": "照素材：「至少九十天」，不是三個月"
+  }
+ ]
+}

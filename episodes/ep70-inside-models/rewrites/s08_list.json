@@ -1,0 +1,153 @@
+{
+ "segment": "s08_list",
+ "position": "第 9 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "a845f247d31f702055334ae569a3a6ccc10e3bf8b5ca98e8c99a8c346dd0a5eb",
+ "previous_context": "但你想想看，就算大家都拿到同一級的模型，一題肯花十倍的成本去跑，做出來的成果怎麼可能一樣？對吧。",
+ "original": {
+  "text": "第二樣是名單。Fable 5 六月九日上架，三天後的星期五下午，照報導，Anthropic 收到美國政府的出口管制指令，不准外國國民使用，連在美國的外國人都算。因為沒辦法大規模分辨國籍，Anthropic 乾脆對所有人停用，美國人也一樣，停了十九天才恢復。那台灣呢？台灣在 Anthropic 的支援地區名單上，報告推論，公開版在台灣是同一天就能用，那十九天也一樣用不到。限量版 Mythos 5 的夥伴遍及十五國以上，沒有公布國名，台灣有沒有組織在裡面，查不到。在台灣，模型這一層不落後，差的是用量預算和名單。",
+  "lint": {
+   "chars": 247,
+   "precise_numbers": [
+    "5",
+    "十九",
+    "十九",
+    "5",
+    "十五"
+   ],
+   "enumerations": [
+    "第二"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 34.3,
+   "max_sentence_len": 69,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "除了算力跟用量，再來就是名單了。講到名單，也就是你有沒有資格用。<short pause>像 Fable 5 在六月上架才三天，Anthropic 就收到美國政府的管制令。他們要求不能讓外國人使用，連在美國境內的外國人都不行。那系統分不出國籍怎麼辦？他們乾脆對所有人停用，整整停了十九天。那台灣的使用者呢？<short pause>其實台灣一直在支援名單裡。報告裡推論，公開版同一天就能用，但停用的那段時間，大家一樣碰不到。再來是更高階的限量版，聽說夥伴名單跨了十幾個國家，裡面有沒有台灣，完全查不到。所以在台灣，模型這一層沒有落後，真正差的，其實是用量預算跟名單啦。",
+   "lint": {
+    "chars": 254,
+    "precise_numbers": [
+     "5",
+     "十九"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 22.1,
+    "max_sentence_len": 38,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "再來要看的是名單。\nFable 5 剛推出三天多一點，\n狀況就來了。<short pause>\n新聞報導說，\nAnthropic 收到美國政府的管制令。\n要求不准讓外國人使用這款模型，\n連人在美國的外國人都算喔。\n你想想看，\n技術上哪有辦法分出國籍？\n所以 Anthropic 乾脆對所有人停用，\n連美國人自己都沒得用。\n這一停，就停了十九天。\n那台灣呢？\n其實台灣一直都在支援名單上。\n這份報告推論，\n公開版在台灣同一天就能用，\n但那段時間也一樣用不到。\n至於限量版的 Mythos 5，\n夥伴名單分散在十幾個國家。\n官方沒有公布國名，\n台灣有沒有人在裡面，查不到。\n所以講白了，\n在台灣，模型這層其實沒有落後，\n真正差的，是用量預算跟名單啦。",
+   "lint": {
+    "chars": 280,
+    "precise_numbers": [
+     "5",
+     "十九",
+     "5"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 20.5,
+    "max_sentence_len": 35,
+    "sentences_over_20": 7,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "除了用量，再來就是名單的問題了。像 Fable 5 才剛上架幾天，<short pause>照新聞報導，Anthropic 就收到管制指令，美國政府不准外國人用這個模型。而且連在美國境內的外國人也算喔。因為分不出國籍，他們乾脆對所有人停用。連美國人自己也拿不到，整整停了十九天。那台灣的情況呢？其實台灣在支援名單上啦。這份報告推論，台灣公開版是同一天能用，但那段時間也一樣用不到。至於限量版的 Mythos 5，夥伴遍及十幾個國家，沒有公布名單。台灣有沒有單位在裡面，目前查不到。所以你看，在台灣模型這層其實沒落後。真正有落差的，是用量預算跟名單資格啦。",
+   "lint": {
+    "chars": 258,
+    "precise_numbers": [
+     "5",
+     "十九",
+     "5"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 20.5,
+    "max_sentence_len": 51,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "除了算力跟用量，再來就是名單了。",
+   "to": "外面的人缺的第二樣，是名單。",
+   "reason": "素材沒有「算力」這一項"
+  },
+  {
+   "from": "Anthropic 就收到美國政府的管制令。",
+   "to": "照報導，Anthropic 在星期五下午收到美國政府的出口管制指令。",
+   "reason": "照素材：原因來自報導"
+  },
+  {
+   "from": "他們乾脆對所有人停用，整整停了十九天。",
+   "to": "Anthropic 乾脆對所有人停用，美國人也一樣，停了十九天才恢復。",
+   "reason": "照素材"
+  },
+  {
+   "from": "聽說夥伴名單跨了十幾個國家",
+   "to": "夥伴名單遍及十五國以上，沒有公布國名",
+   "reason": "照素材"
+  },
+  {
+   "from": "報告裡推論，",
+   "to": "這份報告推論，",
+   "reason": "兩套辨識都聽錯（包括理／不過）"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 10 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "e1137357d8e2cd7ceca398cce01420735106364b810cd24d9166caf9e7f1f8b8",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "新聞標題說，Anthropic 的員工覺得最新的內部模型讓自己快了大約十二倍。這個十二倍是怎麼來的？是員工在公司的 Slack 上，對一個問題按表情符號投出來的。很多人的直覺是，AI 公司手上藏著一個強很多的模型，領先外面好幾年，而且 AI 已經在自己改進自己。十一月初，評估機構 METR 發表了一份對 Anthropic 的評估，是目前外人看得最深的一次。這集回答一個問題：AI 公司藏在裡面的模型，到底早你多久？外面的人真正拿不到的，又是什麼？",
+  "lint": {
+   "chars": 214,
+   "precise_numbers": [
+    "十二",
+    "十二",
+    "十一"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 29.6,
+   "max_sentence_len": 46,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 3,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "新聞說 AI 讓內部員工快了十二倍喔。\n這個數字其實不是實測出來的。\n只是員工在 Slack 裡按表情符號投出來的。<laugh>\n大家直覺都覺得，AI 公司藏著秘密武器。\n手上的模型一定領先外面好幾年，對吧？\n但這份報告去看，發現領先其實只有幾個月。\n就像提早拿到試用品，底子其實都一樣。\n那外面的人真正拿不到的到底是什麼？\n說穿了，差的是一題燒幾百塊的用量。\n還有那張隨時會換的內部名單啦。",
+   "lint": {
+    "chars": 176,
+    "precise_numbers": [
+     "十二",
+     "百"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 16.6,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你有看過那個新聞嗎？新聞說最新的內部模型讓員工快了十二倍。但這個數字是怎麼來的？其實只是大家在公司的 Slack 上投票。對著題目按表情符號投出來的啦。<short pause>很多人直覺以為，AI 公司藏著更強的模型。而且已經領先好幾年，對吧？評估機構 METR 最近發表了一份報告。這算外人目前看得最深的一次喔。所以 AI 公司藏的模型，到底早你多久？然後，外面的人真正拿不到的又是什麼？",
+   "lint": {
+    "chars": 176,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 15.0,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 5,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "新聞說 Anthropic 員工工作快了十二倍。\n這個數字是怎麼來的？\n其實是用 Slack 表情符號投出來的啦。<short pause>\n大家常覺得 AI 公司手上藏著超強模型。\n而且領先外面好幾年，對吧？\n甚至覺得 AI 已經自己在改進自己了。\n評估機構 METR 最近公開了一份報告。\n這是外人第一次看得這麼深喔。\n結果發現，大家其實只猜對了一半。\nAI 公司留在手裡的模型，到底早你多久？\n外面的人真正拿不到的，又是什麼呢？\n所以這集我們就來拆解裡面的真相。",
+   "lint": {
+    "chars": 199,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 15.6,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "你有看過那個新聞嗎？新聞說最新的內部模型讓員工快了十二倍。但這個數字是怎麼來的？其實只是大家在公司的 Slack 上投票。對著題目按表情符號投出來的啦。<short pause>很多人直覺以為，AI 公司藏著更強的模型。而且已經領先好幾年，對吧？評估機構 METR 最近發表了一份報告。這算外人目前看得最深的一次喔。所以 AI 公司藏的模型，到底早你多久？然後，外面的人真正拿不到的又是什麼？",
+   "to": "新聞說，Anthropic 的員工覺得最新的內部模型，讓自己快了大約十二倍。這個十二倍是怎麼來的？其實是員工在公司的 Slack 上，對一個問題按表情符號投出來的啦。<short pause>很多人的直覺是，AI 公司手上藏著一個強很多的模型，領先外面好幾年，而且 AI 已經在自己改進自己。十一月初，評估機構 METR 發表了一份對 Anthropic 的評估，算是外人目前看得最深的一次。所以這集要回答的是，AI 公司藏的模型，到底早你多久？外面的人真正拿不到的，又是什麼？",
+   "reason": "補回 Anthropic（改寫把主詞拿掉）、「AI 自己改進自己」的直覺和十一月初；刪「你有看過那個新聞嗎」"
+  }
+ ]
+}

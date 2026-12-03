@@ -1,0 +1,145 @@
+{
+ "segment": "s03_others",
+ "position": "第 4 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "96680adc9713f5f71647fc674d218d48e99c031e630169edab9569028b296df4",
+ "previous_context": "那內部領先的時間到底是多久？其實算下來，單位是月，不是年喔。",
+ "original": {
+  "text": "那是 Anthropic 一家，別家呢？報告補查了 OpenAI 和 Google 自己的公告。GPT-5.6 Sol 從限量給一小群夥伴，到全面公開，隔了十三天。Google 的 Deep Think 從公布數學奧林匹亞的成績，到訂閱者用得到，隔了十一天。比較長的是 o3，大概四個月；GPT-4 當年等了半年多。真的留在內部超過一年的有兩個，都是 Google 的。一個是 AlphaEvolve，一套反覆改寫演算法的系統，對外公布時已經在內部用了一年多。另一個是數學奧林匹亞的比賽版。可是訂閱者拿到的是簡化版，Google 自己說是銅牌水準。這兩個都不是一般人訂閱會用到的聊天模型。",
+  "lint": {
+   "chars": 276,
+   "precise_numbers": [
+    "5.6",
+    "十三",
+    "十一",
+    "3",
+    "4"
+   ],
+   "enumerations": [],
+   "sentences": 10,
+   "avg_sentence_len": 26.6,
+   "max_sentence_len": 43,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那別家也是這樣嗎？\n這份報告翻了 OpenAI 跟 Google 的公告。\n其實大部分旗艦模型，釋出速度都很快。\n像 GPT-5.6 Sol，限量到公開只差十三天。\nGoogle 的 Deep Think 也是十幾天就放出來。\n稍微久一點的 o3，大概等了四個月。<short pause>\n早期的 GPT-4，也只等了半年多。\n那有沒有真的留超過一年的？\n其實有，但只有兩筆，而且都在 Google。\n一個是 AlphaEvolve，專門幫自家改寫演算法。\n它在公布前，已經在內部跑了一年多。\n另一個是解數學競賽的完整版模型。\n訂閱者拿到的，只是銅牌水準的簡化版。<short pause>\n所以留很久的，都不是一般日常聊天模型啦。",
+   "lint": {
+    "chars": 264,
+    "precise_numbers": [
+     "5.6",
+     "十三",
+     "3",
+     "4"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 17.9,
+    "max_sentence_len": 25,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "剛剛看的是 Anthropic，那別家呢？\n其實看 OpenAI 跟 Google，\n情況也是差不多喔。\n這份報告去翻了這兩家公開的文件。\n像是 GPT-5.6 Sol，\n從限量開放到全面公開，\n其實只隔了十三天。<short pause>\nGoogle 的 Deep Think 速度也很快，\n從公布比賽成績到訂閱者拿到，\n算下來不到兩週。\n然後比較久一點的，像是 o3 大概四個月，\n早期的 GPT-4 當年等了半年多。\n那有沒有真的留超過一年的？\n其實有，但只有兩筆，都在 Google。\n一個是 AlphaEvolve，\n這套專門反覆改寫演算法的系統，\n公布的時候，已經在內部跑了一年多。\n另一個是解數學奧賽的比賽版。\n不過訂閱用戶拿到的其實是簡化版啦，\nGoogle 自己說只有銅牌水準。\n所以你看，\n留超過一年的都不是一般的聊天模型對吧？",
+   "lint": {
+    "chars": 324,
+    "precise_numbers": [
+     "5.6",
+     "十三",
+     "3",
+     "4"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 26.0,
+    "max_sentence_len": 46,
+    "sentences_over_20": 7,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那這是 Anthropic 一家，別家呢？\n這份報告也去翻了另外兩家的公告。\n也就是 OpenAI 跟 Google。\n其實節奏都差不多喔。\n像是 OpenAI 的 GPT-5.6 Sol，\n從限量釋出到全面公開，只隔了十三天。\nGoogle 的 Deep Think 也是，\n公布之後到訂閱戶能用，大概十天左右。\n稍微久一點的像是 o3，等了四個月。\n當年的 GPT-4，也等了半年多。<short pause>\n那有沒有真的扣著超過一年的？\n其實有，剛好兩筆。\n而且都是 Google 家的專用系統。\n一個是幫忙最佳化演算法的 AlphaEvolve，\n公布的時候，已經在內部跑了一年多。\n另一個是去比國際數學競賽的滿血版。\n一般訂閱戶拿到的，只是降級的簡化版啦。\n所以說穿了，\n真正扣著超過一年的，\n都不是我們平常在聊天的旗艦模型，對吧？",
+   "lint": {
+    "chars": 322,
+    "precise_numbers": [
+     "5.6",
+     "十三",
+     "3",
+     "4"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 20.5,
+    "max_sentence_len": 40,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "Google 的 Deep Think 也是十幾天就放出來。",
+   "to": "Google 的 Deep Think，從公布數學奧林匹亞的成績到訂閱者用得到，隔了十一天。",
+   "reason": "照素材補上起訖點"
+  },
+  {
+   "from": "早期的 GPT-4，也只等了半年多。",
+   "to": "GPT-4 當年等了半年多。",
+   "reason": "「也只」把半年多講成很短，跟素材的框架相反"
+  },
+  {
+   "from": "所以留很久的，都不是一般日常聊天模型啦。",
+   "to": "所以留在內部超過一年的，都不是一般人訂閱會用到的聊天模型啦。",
+   "reason": "照素材"
+  }
+ ]
+}

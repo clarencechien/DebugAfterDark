@@ -1,0 +1,134 @@
+{
+ "segment": "s06_redacted",
+ "position": "第 7 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "479bfa373cc5edaa02bcb51c282c48fa964a93678c85cffdf2dc450db34814c5",
+ "previous_context": "但做完之後，大家還是覺得變快了。所以你看，主觀感覺跟實際測量，方向搞不好會完全相反喔。",
+ "original": {
+  "text": "那「為什麼變快」，外面能不能自己核對？很可惜，報告最有用的那部分證據被刪掉了。METR 寫得很清楚：十月底 Anthropic 給了刪減指引，之後又收緊，METR 跟著改稿。被刪的包括關鍵的中間指標，還有研發投入的量測，算力和人力都在裡面。合約原本還有一項，要核實多少算力用在提升能力、多少用在安全研究，Anthropic 中途把這項拿掉，說之後再處理。METR 的錢跟 AI 公司切開了，資料沒有。它能寫出什麼，最後一關在被評估的公司手上。所以外人最能檢驗的，只有測驗分數變快這一段。",
+  "lint": {
+   "chars": 235,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 28.4,
+   "max_sentence_len": 55,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那「為什麼變快」，外面能不能自己核對？\n其實沒辦法。<short pause>\n因為最關鍵的那些證據，公開版都被刪掉了。\n這份報告裡寫得很清楚，\n十月底的時候，Anthropic 給了刪減指引。\n然後要求越來越嚴格，METR 只能跟著改稿。\n像是關鍵的中間指標，\n還有算力和人力投入，全都被拿掉了。\n合約原本還要核對算力分配，\n看有多少算力用在安全研究，\n結果 Anthropic 中途直接把這項拿掉。\n這就像請外部來審查，\n但最後能寫什麼，全由被審查的人決定嘛。\n你想想看，METR 雖然沒拿對方的錢，\n但關鍵資料全在對方手上喔。\n所以最後能公開什麼，決定權全在公司手裡。\n外人真正能核對的，大概只剩測驗分數變快了。",
+   "lint": {
+    "chars": 275,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 24.0,
+    "max_sentence_len": 46,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那外面能不能自己核對？到底為什麼變快？\n其實沒辦法喔。<short pause>\n因為最有用的那些證據，都被刪掉了。\n這份報告裡寫得很清楚。\n十月底 Anthropic 給了刪減指引。\nMETR 只能照著對方的要求改稿。\n被拿掉的內容，包括算力和人力的投入。\n還有很關鍵的中間指標。\n原本合約要核實算力怎麼分配，\nAnthropic 中途也把它取消了。\n你想想看，這就像去考試，\n算式都不給你看，只給你看最後分數。\nMETR 的錢雖然跟 AI 公司切開了，\n但資料完全掌握在對方手裡嘛。\n所以外人真正能檢驗的，\n就只有測驗分數變快這一段而已啦。",
+   "lint": {
+    "chars": 237,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 17.2,
+    "max_sentence_len": 31,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那為什麼變快？外面的人能自己核對嗎？其實完全沒辦法喔。這份報告最有用的證據，全被刪掉了。十月底 Anthropic 給了刪減指引。後來規範越收越緊，METR 只能跟著改。被刪掉的包括中間指標，還有算力跟人力。原本要核實算力分配，也被中途拿掉。Anthropic 說這部分之後再處理。你想想看，經費切開了，資料可沒有。能寫出什麼，最後一關都在對方手上。<short pause>所以外人唯一能檢驗的，只剩測驗分數變快這件事了啦。",
+   "lint": {
+    "chars": 196,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 15.3,
+    "max_sentence_len": 24,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "其實完全沒辦法喔。",
+   "to": "很難喔。",
+   "reason": "誇大：測驗分數那段可以檢驗"
+  },
+  {
+   "from": "全被刪掉了。",
+   "to": "被刪掉了。",
+   "reason": "誇大"
+  },
+  {
+   "from": "被刪掉的包括中間指標，還有算力跟人力。",
+   "to": "被刪掉的包括關鍵的中間指標，還有研發投入的量測，算力跟人力都在裡面。",
+   "reason": "照素材"
+  },
+  {
+   "from": "原本要核實算力分配，也被中途拿掉。",
+   "to": "合約原本有一項，要核實多少算力用在提升能力、多少用在安全研究，Anthropic 中途把這項拿掉了。",
+   "reason": "照素材"
+  },
+  {
+   "from": "你想想看，經費切開了，資料可沒有。",
+   "to": "METR 的錢跟 AI 公司切開了，資料沒有。",
+   "reason": "避用「你想想看」；補主詞"
+  }
+ ]
+}

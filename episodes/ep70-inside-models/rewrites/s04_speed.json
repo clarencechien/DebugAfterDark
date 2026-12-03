@@ -1,0 +1,142 @@
+{
+ "segment": "s04_speed",
+ "position": "第 5 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "d318df1da323fd05cc7bf11c5183323032d3a7998c1fbf263a244a542a880d0f",
+ "previous_context": "訂閱者拿到的，只是銅牌水準的簡化版。所以留很久的，都不是一般日常聊天模型啦。",
+ "original": {
+  "text": "再來是進步速度。METR 用一把尺，叫 AECI，把十幾項測驗的成績合成一個分數。轉折點落在二〇二五年十月：以前 Anthropic 每年多十五分，之後每年多二十九分，大約一點九倍。聽起來是一年做完兩年的進度，對吧？可是換個比較對象就不一樣了。把所有公司的前沿模型放進來，只有一點四倍。為什麼差這麼多？因為 Anthropic 以前比整個產業慢，現在比較快，起點低，倍數自然高。那是 AI 造成的嗎？METR 猜大約八成，但同一句後面就寫，這個判斷帶著很大的不確定，團隊內部也沒有共識。",
+  "lint": {
+   "chars": 234,
+   "precise_numbers": [
+    "十五",
+    "二十九",
+    "一點九",
+    "一點四"
+   ],
+   "enumerations": [],
+   "sentences": 10,
+   "avg_sentence_len": 22.4,
+   "max_sentence_len": 47,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.4,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 3,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "接著看進步速度。\n研究機構用了一把尺，叫做 AECI。\n它把十幾項測驗，合成一個分數。\n資料算出來的轉折點，在二〇二五年十月。\nAnthropic 自家的模型突然衝很快。\n原本一年多十五分，後來變成二十九分。\n速度差不多快了一點九倍。<short pause>\n這等於一年做完快兩年的進度，對吧？\n可是，換個比較對象就不一樣了。\n如果看整個產業，連一倍半都不到。\n那為什麼差這麼多？\n其實是因為他們以前起點比較低。\n現在追上來，倍數看起來就特別高嘛。\n那這真的是 AI 帶來的嗎？\n機構猜大約八成是。\n但這份報告裡也說，這個判斷很不確定。\n團隊內部其實根本還沒有共識啦。",
+   "lint": {
+    "chars": 252,
+    "precise_numbers": [
+     "十五",
+     "二十九",
+     "一點九"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 13.8,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說到這個，大家都在看模型進步到底有多快。\nMETR 這份報告用了一把尺，叫做 AECI。\n就是把十幾項測驗合成一個總分。\n他們發現 Anthropic 的進步真的變快了。\n速度大約是一點九倍。<short pause>\n等於一年做完快兩年的進度。\n聽起來很厲害，對吧？\n但如果換成跟整個產業比，其實只有一倍半左右。\n那為什麼差這麼多？\n因為他們本來比別人慢，現在追上來了。\n起跑點比較低，算出來的倍數自然漂亮嘛。\n所以這真的是 AI 帶來的加速嗎？\n這份報告猜大約有八成。<short pause>\n但後面自己補了一句，這件事還很不確定啦。",
+   "lint": {
+    "chars": 225,
+    "precise_numbers": [
+     "一點九"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 15.1,
+    "max_sentence_len": 21,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說完模型本身，再來看看它們進步的速度。\n評測機構 METR 用了一把尺叫 AECI，\n其實就是把十幾種測驗合成一個總分。\n資料顯示轉折點落在二〇二五年十月。\nAnthropic 自家的模型，成長翻了一點九倍。\n聽起來像一年做完將近兩年的進度，對吧？\n<short pause>\n可是換成整個產業來比，大概只快了一倍半。\n為什麼會差這麼多？\n其實是因為他們以前比較慢，現在追上來了。\n起點比較低，算出來的倍數自然就很高嘛。\n那這個加速真的是 AI 造成的嗎？\nMETR 猜大約八成是。\n但報告後面立刻補了一句，說非常不確定。\n團隊內部其實也沒有共識啦。",
+   "lint": {
+    "chars": 241,
+    "precise_numbers": [
+     "一點九"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 17.5,
+    "max_sentence_len": 35,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "但如果換成跟整個產業比，其實只有一倍半左右。",
+   "to": "但如果換成跟整個產業的前沿模型比，只有一點四倍。",
+   "reason": "數字錯：素材是 1.4 倍"
+  },
+  {
+   "from": "因為他們本來比別人慢，現在追上來了。",
+   "to": "因為 Anthropic 以前比整個產業慢，現在比較快。",
+   "reason": "照素材"
+  },
+  {
+   "from": "這份報告猜大約有八成。",
+   "to": "METR 猜大約有八成。",
+   "reason": "歸屬：猜八成的是 METR"
+  },
+  {
+   "from": "但後面自己補了一句，這件事還很不確定啦。",
+   "to": "但同一句後面就寫，這個判斷帶著很大的不確定，團隊內部也沒有共識啦。",
+   "reason": "照素材補上沒有共識"
+  }
+ ]
+}
