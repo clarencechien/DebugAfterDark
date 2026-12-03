@@ -1,0 +1,136 @@
+{
+ "segment": "s05_twelve",
+ "position": "第 6 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "56442c27ca7d023431093d4fe28eba6ba444112dfc1e09bb25c5dfe4081a1ade",
+ "previous_context": "這份報告猜大約有八成。但後面自己補了一句，這件事還很不確定啦。",
+ "original": {
+  "text": "回到開頭那個十二倍。它跟一點九倍量的是不同的東西：十二倍是員工覺得自己快了多少。METR 對這組數字的評語只有一句：我們認為這只是很鬆的證據。理由有三個：回答的人不具代表性、回答時沒有多想，而且自評本來就可能高估。自評會差多少？METR 自己做過實驗。二〇二五年，十六位資深開源開發者，兩百多件真實任務，隨機決定能不能用 AI。結果用 AI 的那組多花了大約兩成時間，可是做完之後，他們還是覺得 AI 讓自己變快。感覺跟實測，方向可以完全相反。",
+  "lint": {
+   "chars": 215,
+   "precise_numbers": [
+    "十二",
+    "一點九",
+    "十二",
+    "十六",
+    "兩百"
+   ],
+   "enumerations": [],
+   "sentences": 9,
+   "avg_sentence_len": 22.9,
+   "max_sentence_len": 38,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那前面講的十二倍又是怎麼回事？\n其實它量的是員工的主觀感覺啦。\n大家只是在 Slack 投票按表情符號。\nMETR 直接說，這算很鬆散的證據。\n因為回答的人可能根本沒仔細想。<short pause>\n那工程師的感覺到底有多不準？\nMETR 之前做過一個隨機實驗。\n找了十幾位資深工程師來解任務。\n結果用 AI 的那一組，多花了兩成時間。\n但做完之後，大家還是覺得變快了。<laugh>\n所以你看，主觀感覺跟實際測量，\n方向搞不好會完全相反喔。",
+   "lint": {
+    "chars": 185,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 26,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實不確定的，還有前面提到的十二倍。\n那只是員工自己覺得快了多少啦。\n是大家在 Slack 裡按表情符號投出來的。\n所以跟實際測量，根本是兩回事。\n<short pause>\n這份報告說，這只能算很鬆散的證據。\n因為大家隨手按按沒有多想，\n而且人本來就很容易高估自己嘛。\n那自評到底會差多少？\nMETR 之前做過嚴謹的對照實驗。\n結果用 AI 的那組，實際多花了快兩成時間。\n可是做完之後，大家還是覺得自己變快了。\n你看，主觀感覺跟實測結果，\n方向居然可以完全相反喔。",
+   "lint": {
+    "chars": 203,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 17.5,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說到不確定，\n我們回頭看那個十二倍。\n這個數字只是員工自己覺得快了多少。\n這份報告直接說，\n這證據其實很鬆啦。\n因為大家回答時沒多想，\n而且自己評估本來就容易高估。\n那自評到底會差多少？\n其實他們之前做過一個對照實驗。\n找了十幾位資深工程師寫程式，\n隨機決定能不能用 AI。\n結果用 AI 的那組，\n時間反而多花了快兩成。<short pause>\n可是做完之後，\n他們還是覺得自己變快了。\n你看，感覺跟實際測出來的，\n方向甚至可以完全相反喔。",
+   "lint": {
+    "chars": 190,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 18.0,
+    "max_sentence_len": 24,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "<laugh>",
+   "to": "",
+   "reason": "刪笑聲標記"
+  },
+  {
+   "from": "找了十幾位資深工程師來解任務。",
+   "to": "找了十六位資深的開源開發者，做兩百多件真實任務，隨機決定能不能用 AI。",
+   "reason": "照素材"
+  },
+  {
+   "from": "METR 直接說，這算很鬆散的證據。因為回答的人可能根本沒仔細想。",
+   "to": "METR 直接說，這只是很鬆的證據。因為回答的人不具代表性、回答時沒有多想，而且自評本來就可能高估。",
+   "reason": "照素材補齊三個理由"
+  }
+ ]
+}

@@ -264,7 +264,7 @@ beam 只影響解碼），但 9 段裡有 3 段選中的不同，單次錯誤率
 
 ```bash
 python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep>/script.json --match-eq \
-  --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle \
+  --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle --tame \
   --out episodes/<ep>/<ep>.mp3
 ```
 
@@ -274,7 +274,7 @@ python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep
    段與段之間 0.6 秒（ttspoc 版的這個停頓從來沒插進去，這裡已修）；EP66 起 `--gap-range 0.4,1.2`，每次換段停 0.4 到 1.2 秒，照集數固定亂數。
 4. 空間感與環境音（EP66 起，`--room-wet -20`、`--ambience`）：先加一點小房間殘響，再鋪很小聲的房間底噪，加上 4 次停頓裡的鍵盤或杯子聲，見 [`docs/ambience.md`](ambience.md)。
 5. 整集：高通、輕壓縮、-16 LUFS、128 kbps 單聲道 mp3，ID3 寫上 AI 合成聲音的揭露。
-6. 去齒音、削口哨（EP68 起，`--deess 0.25 --dewhistle`）：ㄙㄘㄕ 太尖的地方 loudnorm 之後輕輕壓一下；ㄕ、ㄙ 裡像吹口哨的窄頻單音（2.9–4.5 kHz）在最後削掉，寫 `qa/dewhistle.json`。見 [`docs/ambience.md`](ambience.md)「尖音、口哨與其他怪音」。
+6. 去齒音、削口哨（EP68 起，`--deess 0.25 --dewhistle`）：ㄙㄘㄕ 太尖的地方 loudnorm 之後輕輕壓一下；ㄕ、ㄙ 裡像吹口哨的窄頻單音（2.9–4.5 kHz）在最後削掉，寫 `qa/dewhistle.json`。EP70 起削口哨門檻 25 → 20 dB，並加 `--tame`：ㄑㄙㄕㄐ 的高頻跟母音一樣大聲時壓下來（最多 8 dB），寫 `qa/tame.json`（Clarence 12/3：「之後齒音跟口哨音都要處理」）。見 [`docs/ambience.md`](ambience.md)「尖音、口哨與其他怪音」。
 
 ## 7. 驗收
 

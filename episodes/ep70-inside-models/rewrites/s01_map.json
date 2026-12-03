@@ -1,0 +1,123 @@
+{
+ "segment": "s01_map",
+ "position": "第 2 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "d58239227e2f04876db899383aa4713575f7a02a9bc05726f03837fafe652707",
+ "previous_context": "所以 AI 公司藏的模型，到底早你多久？然後，外面的人真正拿不到的又是什麼？",
+ "original": {
+  "text": "先講 METR 是誰。它是美國的非營利組織，名字唸作 meter，專門評估最先進的 AI。它寫明不收 AI 公司的錢，但會用這些公司免費給的大量 token。這一次，METR 派了兩個半全職的人力，在 Anthropic 待了十一週，做了大約十五場訪談，看內部文件和分數。要注意一點：METR 沒有拿到、也沒有要求未公開模型的使用權限，它自己沒有動手測那幾個模型。今晚講三件事：內部模型早幾個月、進步到底變快多少，還有外面的人真正拿不到的那兩樣東西。",
+  "lint": {
+   "chars": 214,
+   "precise_numbers": [
+    "十一",
+    "十五"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 34.7,
+   "max_sentence_len": 53,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "我們先看這份資料是哪裡來的。\n它出自美國一個非營利機構，叫做 METR。\n名字念起來就像 meter。\n他們專門在評估最先進的 AI。\n這家機構本來就不收 AI 公司的錢喔。\n不過他們會拿對方免費給的 token，\n也就是模型的運算額度。\n這次他們進到 Anthropic 調查。\nMETR 派了兩三個人，在那邊待了十一週。\n做了十幾場訪談，\n把內部文件跟分數看過一遍。\n<short pause>\n但這裡有個細節，你想想看，\n他們真的有摸到那些新模型嗎？\n其實完全沒有啦。\n他們沒開口要權限，自己根本沒動手測過。\n所以今晚我們就接著看，\n內部模型到底早了幾個月，\n還有外面真正拿不到的又是什麼。",
+   "lint": {
+    "chars": 258,
+    "precise_numbers": [
+     "十一"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 18.8,
+    "max_sentence_len": 37,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "要回答這個問題，得先看是誰跑進去看的。\n這家機構叫 METR，念法就是公尺那個 meter。\n它是美國的非營利組織，專門評估最厲害的 AI。\n那它靠什麼活？\n其實它不收 AI 公司的錢，\n但會收對方免費送的大量 token 啦。\n這次評估，他們派了兩個人半的人力進去，\n在 Anthropic 待了大約十一週。<short pause>\n但有一點要想清楚喔。\n他們其實沒有直接動手測那些未公開模型。\n看的是公司給的分數跟十幾場訪談。\n所以這集我們接著看，\n內部模型到底早幾個月、\n進步到底變快多少，\n還有外面真正拿不到的那兩樣東西。",
+   "lint": {
+    "chars": 230,
+    "precise_numbers": [
+     "十一"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 22.0,
+    "max_sentence_len": 45,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "要回答這兩個問題，得先看是誰進去調查的。這家機構叫 METR，念作 meter。它是美國的非營利組織，專門評估頂尖 AI。你可能會問，那它夠獨立嗎？其實它不收 AI 公司的錢，主要靠捐款過活。不過，它會拿對方給的免費 token 啦。這次他們派了兩個人力多一點，在 Anthropic 待了十一週。<short pause>他們看了內部文件，也做了十幾場訪談。但有一點要注意喔。他們其實沒有拿到新模型的權限。說穿了，他們自己完全沒動手測過。所以今晚我們就來看，內部模型到底早多久。還有外面的人，真正拿不到的又是什麼？",
+   "lint": {
+    "chars": 236,
+    "precise_numbers": [
+     "十一"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 17.2,
+    "max_sentence_len": 29,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "要回答這兩個問題，得先看是誰進去調查的。這家機構叫 METR，念作 meter。它是美國的非營利組織，專門評估頂尖 AI。你可能會問，那它夠獨立嗎？其實它不收 AI 公司的錢，主要靠捐款過活。不過，它會拿對方給的免費 token 啦。這次他們派了兩個人力多一點，在 Anthropic 待了十一週。<short pause>他們看了內部文件，也做了十幾場訪談。但有一點要注意喔。他們其實沒有拿到新模型的權限。說穿了，他們自己完全沒動手測過。所以今晚我們就來看，內部模型到底早多久。還有外面的人，真正拿不到的又是什麼？",
+   "to": "要回答這兩個問題，得先看是誰進去看的。這家機構叫 METR，念作 meter，是美國的非營利組織，專門評估最先進的 AI。那它夠獨立嗎？它寫明不收 AI 公司的錢，主要靠捐款，不過會用這些公司免費給的大量 token 啦。<short pause>這一次，METR 派了兩個半全職的人力，在 Anthropic 待了十一週，看內部文件和分數，也做了大概十五場訪談。但有一點要注意喔。METR 沒有拿到、也沒有要求未公開模型的使用權限，它自己沒有動手測那幾個模型。今晚就講三件事：內部模型早幾個月、進步到底變快多少，還有外面的人真正拿不到的那兩樣東西。",
+   "reason": "「兩個人力多一點」改回兩個半全職人力；「沒有拿到新模型的權限」補上「也沒有要求」；路線圖改回三件事；刪「說穿了」"
+  }
+ ]
+}

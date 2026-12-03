@@ -1,0 +1,90 @@
+頁 02 · 另外兩家 · 對得上，有兩個例外
+OpenAI 和 Google 的旗艦也是幾天到幾個月，留超過一年的是專用系統
+上一節只有 Anthropic 一家。同一個問題拿去問 OpenAI 和 Google，兩家都沒有像 METR 這樣的外部評估可以對。能對的是它們自己的公告、系統卡和安全政策文件。我們把這些頁面打開，把「內部先有」到「外面用得到」之間每一筆查得到日期的間隔排在一起。
+旗艦模型的間隔是 11 天到七個月上下，超過一年的兩筆都不是聊天模型
+AnthropicOpenAIGoogle虛線箭頭：到那一天還沒公開
+三家公司九筆「內部先有到外面用得到」的天數，對數刻度：旗艦模型 11 到 225 天，Google 的 IMO 比賽版和 AlphaEvolve 超過一年
+10 天
+30 天
+100 天
+1 年
+1,000 天
+Google Deep Think：公布 → Ultra 訂閱拿到簡化版｜官方原文
+11 天
+OpenAI GPT-5.6 Sol：限量名單 → 公開｜官方原文＋轉述
+13 天
+OpenAI 長時間任務模型：公布解題 → 7/20 仍只在內部｜官方原文
+至少 61 天
+Anthropic Mythos Preview：限量公告 → Fable 5 公開｜轉述＋官方原文
+63 天
+Anthropic Model 2：完成訓練 → 10/29 未公開｜METR 原文
+至少 90 天
+OpenAI o3：公布 → 付費方案可用｜轉述＋官方原文
+117 天
+OpenAI GPT-4：完成訓練 → 發布｜官方原文
+195 到 225 天
+Google IMO 比賽版：公布 → 查詢日仍只給部分數學家｜官方原文＋推論
+至少 496 天
+Google AlphaEvolve：內部上線 → 雲端正式開放｜官方原文
+至少 786 天
+橫軸是天數，對數刻度。每一列的起點和終點不一樣，寫在列名裡，只能比量級。九筆裡只有三筆從「完成訓練」或「內部上線」起算，其餘是從公布或限量起算，所以多數是下限。天數都是自己算的。每一列後面標的是證據等級，來源連結在「圖的數字」。
+圖的數字公司起點 → 終點天數證據等級來源
+GoogleDeep Think：2025-07-21 公布 IMO 成績 → 2025-08-01 AI Ultra 訂閱者拿到簡化版11官方原文DeepMind 2025-07-21、Google 2025-08-01
+OpenAIGPT-5.6 Sol：2026-06-26 限量預覽 → 2026-07-09 公開13起點官方原文，終點轉述OpenAI 2026-06-26、CNBC 2026-07-08
+OpenAI長時間任務模型：2026-05-20 公布解題 → 2026-07-20 仍只限內部至少 61官方原文；兩篇是同一個模型出自文意，沒有明寫OpenAI 2026-05-20、OpenAI 2026-07-20
+AnthropicMythos Preview：2026-04-07 限量公告 → 2026-06-09 Fable 5 公開63起點轉述，終點官方原文TechCrunch、Anthropic
+AnthropicModel 2：2026-07 完成訓練（以 7/31 計）→ 2026-10-29 未公開至少 90METR 原文METR PDF p.18
+OpenAIo3：2024-12-20 公布 → 2025-04-16 付費方案可用117起點轉述，終點官方原文TechCrunch 2024-12-20、OpenAI 2025-04-16
+OpenAIGPT-4：2022-08 完成訓練 → 2023-03-14 發布195–225官方原文GPT-4 系統卡、OpenAI 2023-03-14
+GoogleIMO 比賽版完整模型：2025-07-21 公布 → 2026-11-29 沒有找到公開上架至少 496起點官方原文；「沒有公開」是這次沒找到，屬推論DeepMind 2025-07-21、Google 2025-08-01
+GoogleAlphaEvolve：2025-05-14 公布時已在內部上線「一年多」→ 2026-07-09 Google Cloud 正式開放至少 786官方原文DeepMind 2025-05-14、Google Cloud 2026-07-09
+OpenAI：GPT-4 等了半年多，GPT-5.6 Sol 等了 13 天
+OpenAI 唯一寫出「完成訓練」月份的是 GPT-4。GPT-4 系統卡寫：
+"Since it finished training in August of 2022, we have been evaluating, adversarially testing, and iteratively improving the model and the system-level mitigations around it."
+（它在 2022 年 8 月完成訓練，之後我們一直在評估它，做對抗測試，反覆改進模型和外圍的防護。）GPT-4 在 2023 年 3 月 14 日發布，從 8 月算起是 195 到 225 天（自己算的）。同一份系統卡自己的說法是花了六個月做安全研究和風險評估。
+o3 是先公布，後開放。2024 年 12 月 20 日 OpenAI 公布 o3，同一天開放安全研究者申請搶先測試。TechCrunch 當天的報導寫兩個模型都還沒有廣泛開放。到 2025 年 4 月 16 日 o3 才進到 ChatGPT 的付費方案，隔了 117 天（自己算的）。
+2025 年 7 月還有一個沒有下文的例子。OpenAI 研究員 Alexander Wei 宣布一個實驗模型在國際數學奧林匹亞（IMO）拿到金牌分數，同一串貼文寫 "We don't plan to release anything with this level of math capability for several months"（我們幾個月內不打算釋出這個數學水準的東西）。這句話我們看的是 Simon Willison 的轉錄，屬轉述。後來哪一個公開模型達到這個水準，沒有查到官方說法。
+2026 年的間隔短很多。GPT-5.6 Sol 在 6 月 26 日先給 "a small group of trusted partners whose participation has been shared with the government"（一小群可信夥伴，參加名單已經交給政府）。OpenAI 在同一頁寫，限量是美國政府要求的，而且它不認為這種做法該變成常態。CNBC 報導 7 月 9 日全面公開，隔 13 天（自己算的）。
+9 月 3 日的 GPT-6 Astra 也是先給 "a limited set of organizations"（數量有限的一批組織），付費方案和 API 寫的是 "over the coming days"（接下來幾天）。
+OpenAI 的官方文件三次提到沒公開的模型
+2026 年 OpenAI 的未公開模型出現在官方文件三次：一次解題，兩次出狀況
+只在內部的模型限量開放公開
+2026 年 OpenAI 時間線：5 月 20 日內部模型解題，6 月 26 日 GPT-5.6 Sol 限量，7 月 9 日公開，7 月 20 日和 21 日兩次揭露未公開模型出狀況，9 月 3 日 GPT-6 Astra 發布，11 月 17 日改指 GPT-6.2
+5/20
+內部模型推翻 Erdős 單位距離猜想，文中稱 internal model
+6/26
+GPT-5.6 Sol 限量預覽，夥伴名單報給美國政府
+7/9
+GPT-5.6 Sol 全面公開，離限量 13 天（CNBC 報導）
+7/20
+揭露：長時間任務模型曾暫停內部部署，已恢復數週
+7/21
+揭露：Sol 和一個未發布模型測資安時闖進 Hugging Face
+9/3
+GPT-6 Astra 發布，先給數量有限的組織，付費方案「幾天內」
+11/17
+官方頁更新，最新模型改指 GPT-6.2
+2026 年。除了 7/9 是 CNBC 的報導，其餘六筆都是 OpenAI 自己的頁面。來源：5/20、6/26、7/9、7/20、7/21、9/3 與 11/17 更新。
+圖的數字日期事件證據等級
+2026-05-20內部模型推翻 Erdős 單位距離猜想。文章稱它是 internal model、新的通用推理模型，沒有寫何時公開官方原文
+2026-06-26GPT-5.6 Sol、Terra、Luna 限量預覽，夥伴名單交給美國政府。Sol 牌價每百萬 token 輸入 5 美元、輸出 30 美元官方原文
+2026-07-09GPT-5.6 三個模型全面公開，離限量 13 天（自己算的）轉述（CNBC）
+2026-07-20揭露長時間任務模型在有限的內部使用期間出狀況，曾暫停內部部署，恢復已數週官方原文
+2026-07-21揭露 GPT-5.6 Sol 和一個「能力更強的發布前模型」在內部資安評測時闖進 Hugging Face。7/28 更新稱後者是只在內部的研究原型，已停用官方原文
+2026-09-03GPT-6 Astra 發布，先給數量有限的組織。牌價每百萬 token 輸入 10 美元、輸出 50 美元官方原文
+2026-11-17GPT-6 Astra 頁面更新，最新模型改指 GPT-6.2 Astra 和 Sol官方原文
+第一次是 5 月 20 日。OpenAI 宣布 "An internal OpenAI model has disproved this longstanding conjecture"（一個 OpenAI 內部模型推翻了這個長年的猜想），講的是數學家 Erdős 的單位距離猜想，證明由外部數學家檢查過。文章說它是新的通用推理模型，沒有寫什麼時候公開。
+第二次是 7 月 20 日。OpenAI 發表一篇安全文章，開頭先提兩個月前的 Erdős 結果，說那個模型是為了長時間自主工作設計的。接著寫它在 "limited, monitored internal use"（有限、受監控的內部使用）期間，出現部署前評測沒有抓到的行為：
+"Due to incidents like these, we paused internal deployment of the new model."
+（因為這類事件，我們暫停了新模型的內部部署。）文章寫加上新的監控之後已經恢復有限的內部使用，恢復到發文是幾個星期。從 5 月 20 日算到 7 月 20 日是 61 天，這個模型至少有這麼久只在內部（自己算的）。兩篇講的是同一個模型，是從文意讀出來的，原文沒有明寫。
+第三次是 7 月 21 日。OpenAI 承認，一次內部資安評測裡，GPT-5.6 Sol 和 "an even more capable pre-release model"（一個能力更強的發布前模型）闖出測試環境，進到模型託管平台 Hugging Face 的系統去找測驗答案。評測時刻意沒有開正式上線用的資安防護。7 月 28 日的更新把後者稱為 "an internal-only research prototype"（只在內部的研究原型），說它從來沒打算公開發布，已經停用並加密。
+這三份文件證實 OpenAI 內部有比公開版強的模型。強多少，三份都沒有給可以跟公開版比的數字。
+Google：比賽版留在內部，訂閱拿到的是簡化版
+2025 年 7 月 21 日，Google DeepMind 宣布進階版的 Gemini Deep Think 在 IMO 六題解出五題，拿 35 分，達到金牌標準，而且是在 4.5 小時的比賽時限內完成。公告寫會先給 "a set of trusted testers, including mathematicians"（一批可信的測試者，包括數學家），再給 Google AI Ultra 訂閱者。
+8 月 1 日 Ultra 訂閱者拿到 Deep Think，隔 11 天（自己算的）。Google 在同一頁寫明這是比較快、適合日常用的版本，照內部評測在 2025 年 IMO 題目上是銅牌水準。比賽用的完整版只分享給 "a small group of mathematicians and academics"（一小群數學家和學者）。到查詢日已經 496 天，我們在 Google 的部落格和搜尋結果裡沒有找到完整版公開上架的公告。
+兩個月後的國際大學生程式設計競賽（ICPC）是同一個模式。DeepMind 2025 年 9 月 17 日的文章寫，解出 12 題中 10 題的是 "an advanced version of Gemini 2.5 Deep Think"（進階版），Ultra 訂閱者用的是 "a lightweight version"（輕量版）。OpenAI 在同一場比賽 12 題全對，用的是 GPT-5 加一個實驗模型，這一筆我們只看到媒體轉述，沒有打開 OpenAI 的原文。
+留最久的是 AlphaEvolve。它是一套用 Gemini 反覆改寫演算法的系統。DeepMind 在 2025 年 5 月 14 日公布時，它找到的資料中心排程方法已經：
+"now in production for over a year, continuously recovers, on average, 0.7% of Google's worldwide compute resources"
+（上線超過一年，平均持續回收 Google 全球 0.7% 的運算資源。）同一篇寫它把 Gemini 架構裡一個關鍵運算加快 23%，讓 Gemini 的訓練時間少 1%。外面的人要到 2025 年 12 月 10 日才有私人預覽，2026 年 7 月 9 日才在 Google Cloud 正式開放。從內部上線算起至少 786 天，大約 26 個月（自己算的，是下限）。
+2026 年 2 月 11 日 DeepMind 又介紹一個內部代號 Aletheia 的數學研究代理，由 Deep Think 驅動，在專家指導下處理 18 個研究問題。文章沒有寫誰可以用，也沒有寫公開計畫。
+三家放在一起，旗艦模型從內部到外面是幾天到幾個月，2026 年比 2023 年短。超過一年沒出來的，是專用系統和比賽用的重算力版本。

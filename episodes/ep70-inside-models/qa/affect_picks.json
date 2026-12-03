@@ -1,0 +1,31 @@
+{
+ "agree": 3,
+ "segments_n": 4,
+ "select_takes_agree": 0,
+ "segments": {
+  "s02_gap": {
+   "gemini": "s02_gap.take1.wav",
+   "clarence": "s02_gap.take1.wav",
+   "agree": 1,
+   "select_takes": "s02_gap.take5.wav"
+  },
+  "s04_speed": {
+   "gemini": null,
+   "clarence": "s04_speed.take1.wav",
+   "agree": 0,
+   "select_takes": "s04_speed.take0.wav"
+  },
+  "s05_twelve": {
+   "gemini": "s05_twelve.take2.wav",
+   "clarence": "s05_twelve.take2.wav",
+   "agree": 1,
+   "select_takes": "s05_twelve.take0.wav"
+  },
+  "s09_outro": {
+   "gemini": "s09_outro.take0.wav",
+   "clarence": "s09_outro.take0.wav",
+   "agree": 1,
+   "select_takes": "s09_outro.take2.wav"
+  }
+ }
+}

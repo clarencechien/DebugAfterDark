@@ -489,6 +489,11 @@ def cmd_master(a):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-af", chain, "-ar", "44100", "-ac", "1",
                         "-c:a", "pcm_s16le", str(wav)], check=True)
         dewhistle.process(wav, dw, log=log)
+        if a.tame:
+            # 壓齒音（Clarence 12/3，EP70）：子音的高頻跟母音一樣大聲時壓下來，削口哨之後做。見 tools/tame.py
+            import tame
+            tm = m / f"{Path(dst).stem}_tame.wav"
+            tame.process(dw, tm, log=Path(log).with_name("tame.json") if log else None); dw = tm
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(dw), "-c:a", "libmp3lame", "-b:a", "128k", *meta, str(dst)], check=True)
 
     finish(raw, mp3, tags, Path(a.script).parent / "qa" / "dewhistle.json" if a.script and a.dewhistle else None)
@@ -512,6 +517,7 @@ if __name__ == "__main__":
     p.add_argument("--gap-range", default="", help="random pause between segments, e.g. 0.4,1.2 (default fixed 0.6 s); seeded by episode")
     p.add_argument("--room-wet", type=float, default=float("nan"), help="small-room reverb level in dB relative to dry, e.g. -20 (default off); docs/ambience.md")
     p.add_argument("--dewhistle", action="store_true", help="cut narrow whistle tones in ㄕ/ㄙ (2.5-6 kHz) before reverb/ambience; tools/dewhistle.py, docs/ambience.md")
+    p.add_argument("--tame", action="store_true", help="with --dewhistle: lower 2.5 kHz+ in unvoiced frames where sibilants are as loud as vowels (max 8 dB); tools/tame.py, docs/ambience.md")
     p.add_argument("--deess", type=float, default=0.0, help="de-esser intensity for ffmpeg deesser, e.g. 0.25 (default off); docs/ambience.md")
     p.add_argument("--ambience", default="", help="ambience asset folder (show/ambience): room tone + a few keyboard/cup sounds in pauses; docs/ambience.md")
     p.add_argument("--out", help="output mp3, default out/<episode>_<voice>_<tag>.mp3")

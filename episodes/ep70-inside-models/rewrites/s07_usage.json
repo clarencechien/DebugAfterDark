@@ -1,0 +1,162 @@
+{
+ "segment": "s07_usage",
+ "position": "第 8 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "fd6314f26a094d9ddda57788cfcd343652d73495423971906313e7ef2544adc8",
+ "previous_context": "能寫出什麼，最後一關都在對方手上。所以外人唯一能檢驗的，只剩測驗分數變快這件事了啦。",
+ "original": {
+  "text": "好，那外面的人到底缺什麼？第一樣是用量。員工實際用多少被刪了，但報告留下一個旁證：Anthropic 自己跑程式代理的測驗，一題平均讀進大約一千萬個 token，token 就是模型讀寫文字的計費單位。研究機構 Epoch AI 跑公開的同類測驗，一題大約一百萬。報告照 Fable 5 的公開牌價換算，內部一題大約一百美元，公開評測大約十美元。報告也講了但書：沒算快取折扣，跑的也不全是 Fable 5，只能看量級。方向很清楚：模型可以是同一級，但一題肯花多少 token，差了十倍左右。",
+  "lint": {
+   "chars": 233,
+   "precise_numbers": [
+    "一千萬",
+    "一百萬",
+    "5",
+    "一百",
+    "5"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 32.3,
+   "max_sentence_len": 77,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那既然模型差不多，\n外面的人到底差在哪裡？\n其實差在用量啦。\n這份報告留下一組線索。\nAnthropic 內部測驗寫程式的時候，\n一題吃掉的 token，\n是公開測驗的十倍左右。\ntoken 就是模型讀寫文字的計價單位。\n就像去遊樂園，代幣直接投到飽。\n如果照牌價來換算，\n公開測驗一題只要零頭，\n內部跑一題就要一百美元左右。<short pause>\n雖然這份報告也提醒，\n這只是個粗略的估算，\n因為裡面沒算到快取折扣。\n但你想想看，\n就算大家都拿到同一級的模型，\n一題肯花十倍的成本去跑，\n做出來的成果怎麼可能一樣？對吧。",
+   "lint": {
+    "chars": 229,
+    "precise_numbers": [
+     "一百"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 21.9,
+    "max_sentence_len": 44,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那外面的人到底差在哪裡？\n其實第一個關鍵是用量。<short pause>\n雖然員工平常到底用多少被塗掉了，\n但這份報告留了一條線索喔。\n就是 Anthropic 自己跑解題測驗的時候，\n一題到底要花多少 token。\ntoken 就是算文字量的單位。\n就像計程車跳表一樣，\n模型讀字跟寫字都要按這個算錢。\n這份報告把用量拿去換算牌價。\n外面測驗一題花差不多十美元，\n他們內部自己測，一題要花一百零五美元。\n所以就算大家拿的是同一級的模型，\n人家解一題肯花下去的成本，\n就差了快十倍吧。<short pause>\n不過報告裡也有提醒啦，\n這只是算個大概而已，\n因為實際跑還會有快取折扣。\n但大方向很清楚對吧？",
+   "lint": {
+    "chars": 256,
+    "precise_numbers": [
+     "一百零五"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 22.3,
+    "max_sentence_len": 36,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那外面的人到底缺什麼？\n其實第一樣是用量啦。\n員工實際用多少雖然被刪掉了，\n但這份報告還是留下一個線索。\nAnthropic 自己跑內部測驗的時候，\n一題就花掉了非常多 token。\ntoken 就是模型讀寫文字的計費單位。\n如果換成外面的公開測驗，\n用量直接少了一大截。\n然後照公開的牌價換算下來，\n內部跑一題大約一百美元。<short pause>\n公開測驗只要它的十分之一。\n當然這份報告也有說明，\n測驗沒有算快取折扣，\n所以只能當作數量級來看。\n可是方向很清楚，對吧？\n大家手上的模型可能同一級，\n但一題肯花多少 token，\n實際上差了整整十倍喔。",
+   "lint": {
+    "chars": 244,
+    "precise_numbers": [
+     "一百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 21.2,
+    "max_sentence_len": 36,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "那既然模型差不多，外面的人到底差在哪裡？",
+   "to": "好，那外面的人到底缺什麼？",
+   "reason": "照草稿收回開頭的問題"
+  },
+  {
+   "from": "就像去遊樂園，代幣直接投到飽。",
+   "to": "",
+   "reason": "比喻暗示無上限，素材沒有"
+  },
+  {
+   "from": "如果照牌價來換算，公開測驗一題只要零頭，內部跑一題就要一百美元左右。",
+   "to": "報告照 Fable 5 的公開牌價換算，內部一題大約一百美元，公開的同類測驗大約十美元。",
+   "reason": "「零頭」不準；補上歸屬"
+  },
+  {
+   "from": "雖然這份報告也提醒，這只是個粗略的估算，因為裡面沒算到快取折扣。",
+   "to": "這份報告也提醒，這只是看量級，沒算快取折扣，跑的也不全是 Fable 5。",
+   "reason": "照素材補但書"
+  },
+  {
+   "from": "但你想想看，就算大家都拿到同一級的模型，一題肯花十倍的成本去跑，做出來的成果怎麼可能一樣？對吧。",
+   "to": "可是方向很清楚：模型可以是同一級，一題肯花多少 token，差了十倍左右，做出來的事就不會一樣，對吧？",
+   "reason": "避用「你想想看」；照素材"
+  },
+  {
+   "from": "報告照 Fable 5",
+   "to": "這份報告照 Fable 5",
+   "reason": "bare_report：句首「報告」會被聽成「包括」"
+  },
+  {
+   "from": "一題肯花多少 token",
+   "to": "一題願意花多少 token",
+   "reason": "兩套辨識都把「肯」聽錯（可／看）"
+  }
+ ]
+}
