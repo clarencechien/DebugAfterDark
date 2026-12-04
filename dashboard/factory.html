@@ -857,6 +857,22 @@ function usageBlocks(rows, now){
       '<div class="sub">這是用每次回應的 token 數乘上 Google 價目表算的，不是帳單；真正的花費和上限在 AI Studio 看。只算這個 repo 的工具（配音、改寫、驗收、封面），開始記錄之前的配音是從各集紀錄回推的'+esc(first ? "（到 "+first.slice(5,10).replace("-","/")+"）" : "")+'，那段時間的改寫和驗收沒算到。2027 年起價格約變兩倍。</div>'+
       (tk.length ? '<details><summary>本月各工具</summary><table><thead><tr><th>工具</th><th class="num">次數</th><th class="num">估算</th></tr></thead><tbody>'+tk.map(function(k){ return '<tr><td>'+esc(TOOL[k] || k)+'</td><td class="num">'+esc(byTool[k].n)+'</td><td class="num">'+esc(u2(byTool[k].usd))+'</td></tr>'; }).join("")+'</tbody></table></details>' : "");
   }
+  // Modal：billing API 的真實帳單，對每月 US$30 免費額度
+  var mb = rows.filter(function(r){ return r.service === "modal_bill" && r.month === mk; }).sort(function(a,b){ return a.time < b.time ? -1 : 1; });
+  if(mb.length){
+    var b = mb[mb.length-1], cr = b.credit_usd || 30, used = b.usd_month || 0, days = Object.keys(b.by_day || {}).sort();
+    var last7 = days.slice(-7), avg = last7.length ? last7.reduce(function(s,d){ return s + b.by_day[d]; }, 0) / last7.length : 0;
+    var dM = new Date(Date.UTC(nowT.getUTCFullYear(), nowT.getUTCMonth()+1, 0)).getUTCDate(), lastDay = days.length ? +days[days.length-1].slice(8,10) : nowT.getUTCDate();
+    var mproj = used + avg * (dM - lastDay), pct = Math.min(100, used / cr * 100);
+    var apps = Object.keys(b.by_app || {}).sort(function(x,y){ return b.by_app[y] - b.by_app[x]; });
+    out += '<h3>Modal（每月 US$30 免費額度）</h3><div class="tiles">'+tile("本月已用", esc(u2(used)), "額度 US$"+esc(cr)+"，額度內不用付錢")+tile("額度還剩", esc(u2(Math.max(0, cr - used))), "")+
+      tile("照最近 7 天推到月底", esc(u2(mproj)), (mproj > cr ? "會超過額度" : "在額度內")+(last7.length < 7 ? "（只有 "+last7.length+" 天資料）" : ""))+tile("更新", esc(ago(b.time)), "")+'</div>'+
+      '<div class="meter'+(mproj > cr ? " warn" : "")+'" title="'+esc(pct.toFixed(0))+'%"><i style="width:'+pct.toFixed(1)+'%"></i></div>'+
+      '<div class="sub">真實帳單，從 Modal 的 billing API 讀（跟網頁 Usage and Billing 同一份）。帳單按天結算，今天的通常要隔天才算進來。每次 Modal 轉錄跑完會自動更新一次，手動更新：python3 tools/usage_log.py modal。</div>'+
+      '<details><summary>本月每天和各 app</summary><table><thead><tr><th>日期／app</th><th class="num">花費</th></tr></thead><tbody>'+
+      days.map(function(d){ return '<tr><td>'+esc(d.slice(5).replace("-","/"))+'</td><td class="num">'+esc(u2(b.by_day[d]))+'</td></tr>'; }).join("")+
+      apps.map(function(a){ return '<tr><td>app：'+esc(a)+'</td><td class="num">'+esc(u2(b.by_app[a]))+'</td></tr>'; }).join("")+'</tbody></table></details>';
+  }
   // Colab：真實餘額（compute units），用量＝餘額的減少
   var c = rows.filter(function(r){ return r.service === "colab" && r.balance_cu != null; }).sort(function(a,b){ return a.time < b.time ? -1 : 1; });
   if(c.length){
