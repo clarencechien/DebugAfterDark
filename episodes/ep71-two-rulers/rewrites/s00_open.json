@@ -1,0 +1,131 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 10 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "6bbdefa2ddc760d26197872a1ab6c8ac51af0f622ca8e9d0089e9f848a5fb256",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "你可能看過這句話：研究證明，資深工程師用 AI，反而慢了百分之十九。這句話到現在還在被轉貼。可是今年十一月，又有一份報告說，AI 已經做得完人類要四十個小時的工作。這兩句話，是同一家美國機構說的，中間隔了十六個月。它是自己打臉自己嗎？這份報告查下去，答案是沒有：前一句是拿碼表量人，後一句是出考卷考 AI。這集回答一個問題：這兩句話各自掉了什麼？一家機構一年改了好幾次自己的數字，還能不能信？",
+  "lint": {
+   "chars": 193,
+   "precise_numbers": [
+    "百分之十九",
+    "十一",
+    "四十",
+    "十六"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 23.1,
+   "max_sentence_len": 34,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 3,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "你可能也看過這句話。<short pause>有份研究說資深工程師用 AI，開發速度反而慢了百分之十九。這句話到現在還一堆人在轉貼。可是隔了一年多，同一家機構又端出新報告，說 AI 代理做得完人類一整週的工作。欸，這不是自己打臉嗎？<short pause>其實沒有喔。說穿了，前一次是拿碼表去量真人，後一次是出考卷直接考 AI。就像拿量身高的尺去量體重嘛。他們甚至一年改了好幾次數字，連算錯的地方都修過。那這種報告到底能不能信？我們今天就來拆開看。",
+   "lint": {
+    "chars": 195,
+    "precise_numbers": [
+     "百分之十九"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 16.7,
+    "max_sentence_len": 36,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你可能也看過這句話。<short pause>\n有份研究說，資深工程師用 AI，\n速度反而慢了百分之十九。\n這句話到現在還常常被轉貼，對吧？\n但後來同一家機構又發了報告，\n說 AI 已經做得完人類四十小時的工作。\n前後隔了一年多，這算打臉嗎？\n其實沒有喔。<short pause>\n前面是拿碼表量真人，\n後面根本是出考卷在考 AI 啦。\n而且這家機構一年改了四次量法，\n有一回甚至是修掉算錯的地方。\n那這兩句話到底各自漏掉了什麼？",
+   "lint": {
+    "chars": 173,
+    "precise_numbers": [
+     "百分之十九",
+     "四十"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 31,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你應該看過有人轉貼這句話。\n說資深工程師用了 AI，\n速度反而慢了百分之十九。<short pause>\n結果隔了一年多，同一家美國機構又說，\n現在的 AI，已經做得完人類好幾天的工作。\n這算是在自己打臉嗎？其實沒有喔。\n因為前一次是拿碼表量真人，\n後一次是出考卷考 AI 代理。\n說穿了，兩邊量法根本不一樣嘛。<short pause>\n而且這家機構一年之內，公開改了四次量法，\n裡面甚至還修過算錯的地方。\n那這兩句話，到底各自漏掉了什麼？",
+   "lint": {
+    "chars": 180,
+    "precise_numbers": [
+     "百分之十九"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 19.0,
+    "max_sentence_len": 37,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "說 AI 代理做得完人類一整週的工作",
+   "to": "說 AI 代理做得完人類要四十個小時的工作",
+   "reason": "「一整週」是加的換算，照草稿用四十小時"
+  },
+  {
+   "from": "就像拿量身高的尺去量體重嘛。",
+   "to": "",
+   "reason": "比喻原文沒有，拿掉"
+  }
+ ]
+}

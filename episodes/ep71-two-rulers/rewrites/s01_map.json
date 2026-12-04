@@ -1,0 +1,133 @@
+{
+ "segment": "s01_map",
+ "position": "第 2 段，共 10 段",
+ "avoid": [],
+ "recap": "EP70〈AI 公司藏的模型，到底早你多久？〉：上一集講 METR 進 Anthropic 內部十一週的評估：員工自評快十二倍是按表情符號投的，自評和實測可以差到方向相反。這集把 METR 自己的兩把尺（開發者實驗、時間跨度）拆開來看。",
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "6e1fc38c05ae4ea8798ca6c764448d05dae3962798dfcbe27d20cb5e2d5ca175",
+ "previous_context": "那這種報告到底能不能信？我們今天就來拆開看。",
+ "original": {
+  "text": "上一集講到評估機構 METR，進到 Anthropic 內部十一週，也講到員工自評的十二倍，跟實測可以差到方向相反。這集就把 METR 自己拆開來看。METR 名字唸作 meter，是美國的非營利組織，靠捐款，沒有收 AI 公司的錢，但會用 AI 公司免費提供的大量模型用量。它量 AI 的方法有兩種，這集叫它們碼表和考卷。碼表，是找真的在上班的工程師，把他們本來就要做的事，隨機分成能用 AI 跟不能用 AI，再比誰做得快，量的是人加上 AI。考卷，是讓 AI 自己去做題，看它做得完多長的題。今晚講三件事：碼表量到什麼、考卷量到什麼，最後回到你自己的工作。",
+  "lint": {
+   "chars": 261,
+   "precise_numbers": [
+    "十一",
+    "十二"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 36.3,
+   "max_sentence_len": 56,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "上一集聊到評估機構 METR。員工自評快了十二倍，實測卻相反。這集我們把 METR 拆開來看。METR 唸作 meter，是非營利機構，專門評估最強的 AI 到底能做什麼。錢從哪裡來？<short pause> 其實主要靠捐款。他們沒收 AI 公司的錢，不過會用對方免費提供的用量啦。那 METR 到底怎麼量 AI 的？他們有兩把尺，叫做碼表跟考卷。碼表是找上班的工程師做實驗。把本來要做的事隨機分組。一組能用 AI，一組不能用。然後比完成時間，量的是人加上 AI。考卷的正式名稱是時間跨度。讓 AI 自己去解題目，看它自己做得完多長的題，對吧？<short pause> 今天就來看這兩把尺量出了什麼。",
+   "lint": {
+    "chars": 257,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 16,
+    "avg_sentence_len": 15.1,
+    "max_sentence_len": 34,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集我們聊到評估機構 METR。\n員工自評快了十二倍，實測卻剛好相反。\n這集我們就來看他們的兩把尺。\nMETR 念起來就像 meter。\n它是非營利機構。\n專門測最強的 AI 代理能做什麼。\n那他們的錢從哪裡來？\n官網說是靠捐款，沒收 AI 公司的錢。\n不過他們會拿免費的模型額度啦。<short pause>\n其實他們量 AI 主要有兩招。\n這篇叫它們碼表和考卷。\n碼表是找真的在上班的工程師。\n把本來要做的事隨機分組。\n一組可以用 AI，一組不行。\n然後比完成時間，量的是人加上 AI 對吧？\n考卷就不同了，是讓 AI 自己去解題。\n看它做得完多長的題，這叫時間跨度。",
+   "lint": {
+    "chars": 244,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 13.4,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集我們聊到評估機構 METR。\n他們進 Anthropic 內部快三個月。\n員工自評快了十二倍，實測卻相反。\n這集我們就來看 METR 自己的兩把尺。\nMETR 名字念作 meter。\n它是評估最強 AI 的非營利機構。\n那它的錢哪裡來的？\n其實靠捐款，完全不收 AI 公司的錢。\n不過模型用量是 AI 公司免費送的啦。<short pause>\n他們量 AI 的工具分成兩種。\n一種是碼表，一種是考卷。\n碼表是找在上班的開發者。\n把原本要做的事隨機分成兩組。\n一組能用 AI，另一組不行。\n比看誰做得快，量的是人加上 AI 喔。\n考卷是讓 AI 自己寫，看能解多長的題。\n它的正式名稱叫作時間跨度。\n這兩把尺到底量到了什麼？\n我們接著看。",
+   "lint": {
+    "chars": 271,
+    "precise_numbers": [
+     "十二"
+    ],
+    "enumerations": [],
+    "sentences": 19,
+    "avg_sentence_len": 13.3,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "他們進 Anthropic 內部快三個月。員工自評快了十二倍，實測卻相反。",
+   "to": "他們進 Anthropic 內部十一週。員工自評快了十二倍，可是自評跟實測，可以差到方向相反。",
+   "reason": "歸屬錯：十二倍沒有被實測推翻，方向相反的是 2025 年實驗；十一週照原文"
+  },
+  {
+   "from": "其實靠捐款，完全不收 AI 公司的錢。",
+   "to": "其實靠捐款，沒有收 AI 公司的錢。",
+   "reason": "「完全」誇大：另有一小部分收入來自歐盟 AI 辦公室合約"
+  },
+  {
+   "from": "考卷是讓 AI 自己寫，看能解多長的題。",
+   "to": "考卷是讓 AI 自己做題，看做得完多長的題。",
+   "reason": "「自己寫」不清楚"
+  }
+ ]
+}

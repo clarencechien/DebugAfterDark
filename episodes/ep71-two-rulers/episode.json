@@ -1,0 +1,63 @@
+{
+ "id": "ep71-two-rulers",
+ "number": 71,
+ "type": "full",
+ "guid": "debug-after-dark:ep71",
+ "title": "EP71 AI 讓工程師慢 19%，又能做 40 小時的工作？",
+ "description": "你可能看過這句話：研究證明資深工程師用 AI，反而慢了 19%。可是今年十一月，又有報告說 AI 做得完人類要 40 小時的工作。兩句話是同一家機構 METR 說的，它沒有打自己的臉：前一句拿碼表量人，後一句出考卷考 AI。這集拆開兩把尺：各自量到什麼、轉貼時掉了什麼、一年改了好幾次數字還能不能信，最後回到你自己的工作。\n\n00:00 「慢 19%」和「40 小時」，同一家說的\n00:55 METR 是誰：碼表和考卷兩把尺\n02:00 碼表：16 位資深工程師，用 AI 慢 19%\n02:47 原文自己寫了「沒有證明」的事\n03:30 2026 年方向翻成變快，但證據很弱\n04:27 考卷：40 小時不是 AI 連續工作 40 小時\n05:14 改了好幾次數字，算不算翻車？\n06:16 你的工作：要幾成把握、能不能馬上對答案\n07:08 好不好寫成考題，把一週的事分三堆\n08:01 今晚的 breakpoint\n\n數字的出處與但書：\n・原文是自動研究 Q23〈「AI 讓工程師慢 19%」和「AI 能做 40 小時的工作」是同一家說的〉v2，查詢日 2026-11-26。Ping 只轉述報告。2026-12-04 再查，METR 沒有更新的時間跨度或開發者實驗結果。\n・慢 19%：METR 2025-07-10 隨機對照實驗，2025 年 2 到 6 月，16 位資深開源開發者、246 個工作項目，完成時間 +19%（95% 區間 +2% 到 +39%）；開工前預期快 24%，做完自評快 20%。工具多半是 Cursor Pro 搭配 Claude 3.5／3.7 Sonnet。原文明列「沒有證明 AI 沒讓多數開發者變快」。\n・2026-02-24 追蹤：57 人（原班 10、新招 47），原班 −18%（−38% 到 +9%）、新招 −4%（−15% 到 +9%），區間跨零，METR 稱 \"only very weak evidence\"；時薪 150 降到 50 美元，三到五成的人說有任務沒送進實驗（分母未說明）。METR 宣布換實驗設計，沒有撤回 2025 年的結果。\n・40 小時：METR 2026-11-20 第四季更新，TH1.1＋TH2 合併題組上 GPT-6 Astra 的五成時間跨度點估計，95% 區間 13 到 2,645 小時；單位是人類專家的工時，不是 AI 連續工作的時數（METR 2026-01-22 筆記）。只算能評分的題；人類時間只有 9% 是真人實測。\n・修改：2025-03 第一版最強模型約 1 小時；2026-01 換題組（TH1.1）、2026-03 修掉正則化錯誤（近期模型下修最多 20%）、2026-11 再加 TH2。翻倍時間依題組從約 7 個月到 3.6 個月。「可以信的是作法、不是哪一個數字」是報告的推論。\n・三道折扣：五成換八成，2026 年 2 到 3 月公開模型 12 小時對 1.5 小時，差 8 倍（倍數報告自己算的）；判斷型題目輸給人類專家（36 題新題裡只有 5 題）；成本高的一半時間跨度短 2.9 倍，約等於晚 4.6 個月的模型。這兩把尺都沒有量過職位，報告也沒有查就業數字。\n・報告另外整理了翻倍時間各版本、外推、競賽成績和流行說法逐句對帳，本集略過，細節在原文。\n\n原文：〈「AI 讓工程師慢 19%」和「AI 能做 40 小時的工作」是同一家說的〉https://imitator.ai-apps.work/r/ai-19-percent-40-hours\n\n今晚的 breakpoint：\n1. 「慢 19%」和「40 小時」是同一家用兩把尺量的：碼表量人用了 AI 快不快，考卷量 AI 自己做得完多長的題；轉貼時掉的都是限定詞。\n2. 40 小時是人類專家的工時、五成把握，不是 AI 連續做 40 小時；這把尺改過好幾次數字，沒有撤回結論，但數字要打折。\n3. 先別問 AI 能做幾小時，先問你的事要幾成把握、能不能馬上對答案、好不好寫成考題。\n\n上一集：EP70 AI 公司藏的模型，到底早你多久？（METR 進 Anthropic 內部十一週）\n延伸收聽：EP08 Cisco 給工程師無限 token、EP52 同一個 AI，為什麼別人用得比你好？\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "ai-19-percent-40-hours",
+ "source_url": "https://imitator.ai-apps.work/r/ai-19-percent-40-hours",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-cloud --consistency --neighbour ; 手動換 take（s04 音高） ; affect_judge apply",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle --tame"
+ },
+ "report_version": "Q23 v2（查詢日 2026-11-26）",
+ "audio": {
+  "file": "ep71-two-rulers.mp3",
+  "bytes": 8558853,
+  "sha256": "f7e5085c995c695845724f352c2e79c647bb46e5bb965baa44b135e71c64d907",
+  "duration_s": 534.9,
+  "duration": "8:54",
+  "lufs": -17.2
+ },
+ "youtube": {
+  "title": "AI 讓工程師慢 19%，又能做 40 小時的工作？同一家 METR 說的，量的是兩件事",
+  "thumbnail": [
+   [
+    "慢 19%？40 小時？",
+    "同一家說的"
+   ],
+   [
+    "AI 做 40 小時？",
+    "是人類的工時"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-10T20:00:00+08:00",
+ "qa": {
+  "breeze_cer_mean": 0.026,
+  "gemini_cer_mean": 0.017,
+  "jitter_semitones": 0.222,
+  "gates": "Flash-Lite Batch 30 次全成功；s08 改稿重錄（晚→玩、工時→公司、覆核→複合）；兩套都聽錯 1 處：2:13「有用 AI」的「用」（虛詞）；s03 音高 +7.3 Hz、s06 -6.2 Hz，Clarence 選的",
+  "manual_pick": "s04 take2（take0 音高 -9.5 Hz）；s00 take1、s03 take2、s06 take1、s09 take0（Clarence 語氣頁）",
+  "affect": "抽樣 s00、s03、s06、s09：Gemini 0/4（s06、s09 不一致），Clarence 全改",
+  "fact_check": "Gemini 改寫：s01 把 12 倍寫成被實測推翻、s09 把改數字歸給報告並漏掉「幾成把握」、s04 三到五成寫成接近一半、s00「一整週」與身高體重比喻、s07 只說兩個問題；照 sources 改回",
+  "sibilance": "尖音 0 格、最尖 +0.6 dB、口哨 1 格（--deess 0.25 --dewhistle --tame）；Clarence 12/4 聽了加重壓齒音 B（-10/12 dB）、C（-14/16 dB），C 沒有糊，但這集先用預設 A",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Colab（s08 重挑 Modal）",
+  "metr_rule": "查 research/runs/2026-W48/api/METR-crosslink.md；12/4 查 METR 11/20 之後沒有新的時間跨度或開發者實驗結果"
+ }
+}

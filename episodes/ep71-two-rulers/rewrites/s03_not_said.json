@@ -1,0 +1,130 @@
+{
+ "segment": "s03_not_said",
+ "position": "第 4 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "7de7b9c5272cb06f08de21468c5f4df3a8a439a635db0129b09628f320fc34ef",
+ "previous_context": "那這代表 AI 寫程式是假的嗎？其實沒那麼單純啦。",
+ "original": {
+  "text": "原文其實自己回答了。METR 在同一頁放了一張表，標題是「我們沒有提供證據證明以下幾件事」。第一列就是：AI 目前沒有讓多數工程師變快。也就是說，轉貼的人最愛加的那半句，剛好是原文明講自己沒有證明的事。原文講的範圍很窄：二〇二五年初的工具、十六個很資深的人、自己最熟的專案。那一頁現在最上面，還多了一行提醒，說這個結果已經過時，請看今年二月的更新。那二月的更新，量到什麼？",
+  "lint": {
+   "chars": 184,
+   "precise_numbers": [
+    "十六"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 25.3,
+   "max_sentence_len": 36,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實原文自己就有解答了啦。METR 在同一頁放了一張表，標題就寫著「我們沒有證明的事」。裡面的第一列就是，AI 目前沒有讓多數工程師變快。對，大家轉傳很兇的那句話，剛好是原文明講沒證明的事。<short pause> 原文測的範圍其實超窄的，對吧？那是在二〇二五年初，找了十六個很資深的工程師，讓他們改自己最熟的專案。而且頁面最上方現在還加了一行提醒，說這些結果過時了，要看二月的更新。那二月的更新到底量到了什麼？",
+   "lint": {
+    "chars": 191,
+    "precise_numbers": [
+     "十六"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 8,
+    "avg_sentence_len": 22.9,
+    "max_sentence_len": 34,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實研究團隊自己在網頁上放了一張表。標題直接寫著我們沒有證明的事。<short pause>第一列就明明白白寫出來，他們沒有證明 AI 對多數工程師沒用。你想想看，這是不是很有意思？大家到處傳的結論，剛好是人家說沒有證明的事嘛。而且這份研究的範圍其實很窄喔。他們只找了十六個很資深的工程師，用當時的工具去改自己最熟的專案。頁面最上面甚至還放了提醒，說這些結果早就過時了啦。那最新的更新到底量到了什麼？",
+   "lint": {
+    "chars": 185,
+    "precise_numbers": [
+     "十六"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 19.6,
+    "max_sentence_len": 31,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實，METR 自己在同一頁就講了。<short pause>\n他們列了一張表，\n說有幾件事他們根本沒證明。\n第一項就是，\nAI 沒有讓多數工程師變快。\n說穿了，大家都在傳的那句話，\n原文根本沒有背書嘛。\n你想想看，這份測試的範圍其實很窄。\n他們只找了十六位很資深的人，\n用去年初的工具寫自己最熟的專案。\n這就像叫老師傅做拿手菜，對吧？\n而且那一頁最上面，\n現在還多了一行提醒喔。\n他們說這些結論已經過時了，\n要大家看最新的更新。<short pause>\n那最新的更新到底量到了什麼？",
+   "lint": {
+    "chars": 200,
+    "precise_numbers": [
+     "十六"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 19.0,
+    "max_sentence_len": 29,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "他們說這些結論已經過時了，要大家看最新的更新。",
+   "to": "說這些結果已經過時了，要大家看今年二月的更新。",
+   "reason": "照原文：結果、二月的更新"
+  }
+ ]
+}

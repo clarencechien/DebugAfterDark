@@ -1,0 +1,140 @@
+{
+ "segment": "s09_outro",
+ "position": "第 10 段，共 10 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0586a401a01a29372b6b884eb9d6937669bac14d89fc0f1780350b8ec3c0924f",
+ "previous_context": "其實到目前為止，被接手的是題目，而不是你的整個職位啦。你的工作會不會動，就看那一堆在你的工時裡占多少囉。",
+ "original": {
+  "text": "今晚的 breakpoint。第一，慢百分之十九和四十小時，是同一家機構用兩把尺量的：碼表量人用了 AI 快不快，考卷量 AI 自己做得完多長的題，轉貼的時候，掉的都是限定詞。第二，四十小時是人類專家的工時、五成把握，不是 AI 連續做四十小時；這把尺改過好幾次數字，沒有撤回結論，數字要打折。第三，先別問 AI 能做幾小時，先問你的事要幾成把握、能不能馬上對答案、好不好寫成考題。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 219,
+   "precise_numbers": [
+    "百分之十九",
+    "四十",
+    "四十",
+    "四十"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 30.3,
+   "max_sentence_len": 68,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，碼表跟考卷是兩把尺。\n碼表量的是人用 AI 快不快。\n考卷是看 AI 能解多長的題目。\n轉貼時限制條件被吃掉了，對吧？\n然後，四十小時是人類專家的工時啦。\n而且只有一半把握，不是 AI 連續做。\n這份報告改過數字，結果要打折喔。\n最後，先別問 AI 能做幾個小時嘛。<short pause>\n你想想看，你的工作能不能馬上對答案？\n好不好寫成考卷，才是關鍵。\n原文連結在節目資訊欄。<short pause>\n我是 Ping，有收到的話，回我一個 pong。\n下次見。",
+   "lint": {
+    "chars": 205,
+    "precise_numbers": [
+     "四十"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 13.6,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 3
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>聽完今天這集，你可能會問，那到底要帶走什麼呢？其實你想想看，關鍵就三件事啦。第一個，慢百分之十九跟四十小時，是兩把完全不一樣的尺喔。碼表量人加工具，考卷量 AI 自己。再來，四十小時是人類專家的工時，不是 AI 連續做那麼久。<short pause>而且數據改過好幾次，得打點折囉。還有一個，先別問 AI 能做幾小時。先問你的工作能不能馬上對答案，以及好不好寫成考題嘛。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 220,
+    "precise_numbers": [
+     "百分之十九",
+     "四十",
+     "四十"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 27,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.4,
+    "written_words": [
+     "以及"
+    ],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>今天聊了這麼多數字，你還記得幾成呢？第一，稍微變慢和四十小時是兩把尺。碼表是量人用了 AI 快不快。考卷是量 AI 自己能解多長的題目啦。大家轉貼時，常常把條件漏掉了。再來，四十小時其實是人類專家的工時。它只有一半把握，不是模型連續做幾天。而且這份標準改過幾次，數字要打折喔。還有，先別去管 AI 到底能做多久。你想想看，你的工作好不好寫成考題？能不能馬上對答案，這才是關鍵，對吧？原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 238,
+    "precise_numbers": [
+     "四十",
+     "四十"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 14.9,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "好，今晚的 breakpoint。<short pause>第一，碼表跟考卷是兩把尺。碼表量的是人用 AI 快不快。考卷是看 AI 能解多長的題目。轉貼時限制條件被吃掉了，對吧？然後，四十小時是人類專家的工時啦。而且只有一半把握，不是 AI 連續做。這份報告改過數字，結果要打折喔。最後，先別問 AI 能做幾個小時嘛。<short pause>你想想看，你的工作能不能馬上對答案？好不好寫成考卷，才是關鍵。",
+   "to": "好，今晚的 breakpoint。<short pause>第一，慢百分之十九跟四十小時，是同一家用兩把尺量的。碼表量的是人用 AI 快不快，考卷量的是 AI 自己做得完多長的題。轉貼的時候，掉的都是限定詞。第二，四十小時是人類專家的工時，而且只有五成把握，不是 AI 連續做四十小時。這把尺改過好幾次數字，沒有撤回結論，但數字要打折喔。第三，先別問 AI 能做幾個小時嘛。<short pause>先問你的事要幾成把握、能不能馬上對答案、好不好寫成考題。",
+   "reason": "「這份報告改過數字」歸屬錯（改的是 METR）；漏了「幾成把握」；照草稿三點重寫"
+  }
+ ]
+}
