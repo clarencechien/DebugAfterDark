@@ -122,6 +122,9 @@ def modal_bill():
         rows = modal.Workspace.from_context().billing.report(start=start, resolution="d")
     except Exception:
         rows = modal.billing.workspace_billing_report(start=start, resolution="d")
+    rows = list(rows or [])
+    if not rows:   # 空帳單但沒報錯（權限、API 異常）：不當成 0，維持上一筆
+        raise RuntimeError("Modal billing API returned no rows")
     by_day, by_app = {}, {}
     f = lambda r, k: r.get(k) if isinstance(r, dict) else getattr(r, k, None)   # dict（舊介面）或物件（新介面）
     for r in rows:
