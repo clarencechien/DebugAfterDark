@@ -1,0 +1,140 @@
+{
+ "segment": "s08_three_piles",
+ "position": "第 9 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "16d1def9cf66fbd39e6a64fd615be056d008a1c0909363b8814ab2a6e79a70cf",
+ "previous_context": "能立刻自動對答案的題目，最強的模型確實很厲害。但要靠經驗判斷、很久才知道對錯的，它目前還是輸給人類專家喔。",
+ "original": {
+  "text": "第三個問題：把你的事寫成它能考的題，貴不貴？越難寫成清楚規格、清楚評分標準的事，它越差，大概要再晚幾個月的模型，才追得上。那怎麼用？把你這一週做的事列出來，照這三個問題分堆。三題都答是的那一堆，像對帳、跑測試、照格式整理資料，錯了有人覆核、做完馬上能驗、規格寫得清楚，四十小時那條線追的就是這一堆。任何一題答否的，目前量到的都是它還差一截。到目前為止，量得到被接手的是題，不是職位。你的工作會不會動，要看那一堆占多大，這兩把尺沒有替你量。",
+  "lint": {
+   "chars": 219,
+   "precise_numbers": [
+    "四十"
+   ],
+   "enumerations": [
+    "第三"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 26.4,
+   "max_sentence_len": 61,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "再來是第三個問題。<short pause> 把你的工作變成考題，成本到底貴不貴？越難寫出明確規格的事，模型表現就越差。大概要晚幾個月的新版本，它才追得上。所以具體要怎麼用呢？你想想看，把你這週做的事，照這三個問題分堆。像是跑測試、對帳、照格式整理資料，做完能立刻驗，錯了也有人會幫忙覆核。三題都答「是」的事，四十小時那條線，追的就是這一堆喔。只要有一題答「否」，AI 目前都還差了一截。其實到目前為止，被接手的是題目，而不是你的整個職位啦。你的工作會不會動，就看那一堆在你的工時裡占多少囉。",
+   "lint": {
+    "chars": 231,
+    "precise_numbers": [
+     "四十"
+    ],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 20.0,
+    "max_sentence_len": 34,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接著看最後一個問題。\n也就是把你的工作做成考題，到底貴不貴？\n如果一件事很難寫出清楚規格，\nAI 的表現其實就差很多，<short pause>\n大概要晚四點六個月的模型才追得上。\n所以你可以把這週做的事列出來，\n照這三個問題去分堆。\n三題都回答是的那一堆，\n像是對帳、跑測試，或是照格式整理資料。\n這類事情做完馬上能驗，也有明確標準。\n前面說的四十小時，追趕的就是這一堆喔。\n只要有一題回答否，它其實就還差了一截。\n說穿了，目前被接手的是題目，\n而不是整個職位，對吧？\n你的工作會不會動，\n要看那一堆在裡面占多大啦。",
+   "lint": {
+    "chars": 230,
+    "precise_numbers": [
+     "四點六",
+     "四十"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 22.0,
+    "max_sentence_len": 42,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以接著看第三個問題。把你的事變成它能考的題，到底貴不貴？這裡的成本，就是把它做成考題要花的錢。規格越難寫清楚的事，AI 表現就越差。<short pause>大概需要晚四點六個月的模型，才追得上。那這三個問題，跟你有什麼關係？你可以把這週做的事，照這三題分堆。三題都答是的那一堆，規格寫得很清楚。做完能馬上驗，錯了也有人幫忙覆核。像對帳、跑測試，多半都算在這一堆。其實四十小時那條線，追的就是這一堆事。只要有一題答否，目前看來都差了一截喔。所以說穿了，被接手的是題目，不是職位。你的工作會不會動？要看那一堆事在你的工作裡占了多少啦。",
+   "lint": {
+    "chars": 253,
+    "precise_numbers": [
+     "四點六",
+     "四十"
+    ],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 15.9,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "大概要晚幾個月的新版本，它才追得上。",
+   "to": "大概要再等幾個月後的新版本，它才追得上。",
+   "reason": "「晚幾個月」三次都聽成「玩幾個月」"
+  },
+  {
+   "from": "錯了也有人會幫忙覆核。",
+   "to": "錯了也有人會幫忙再檢查一次。",
+   "reason": "「覆核」兩次聽成「複合」"
+  },
+  {
+   "from": "就看那一堆在你的工時裡占多少囉。",
+   "to": "就看那一堆在你的工作時間裡占多少囉。",
+   "reason": "「工時」三次都聽成「公司」"
+  }
+ ]
+}

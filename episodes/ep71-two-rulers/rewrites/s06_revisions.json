@@ -1,0 +1,127 @@
+{
+ "segment": "s06_revisions",
+ "position": "第 7 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "3477fd98d4e264473549014e74c89da2a54354fa9b4cb477812e4d9738a6b54d",
+ "previous_context": "研究機構後來還特別寫筆記澄清。時間跨度，真的不是 AI 能獨立工作多久啦。",
+ "original": {
+  "text": "這把尺改得很多。二〇二五年三月第一版，最強的模型大約一個小時。之後換過兩次題目，因為舊題被做到頂了；還修過一個算錯的地方，近期模型的數字往下修了最多兩成。那四十小時準不準？它的誤差範圍，下限是十幾個小時，上限超過一個人一整年的工時。原因之一是，人類要花多久這個單位，大部分是估的，真的找人實測的只有一成左右。所以，算不算翻車？如果翻車是指結論被撤回，報告查的頁面裡沒有。報告的推論是：這家機構改數字有上有下，每次都自己公布、寫出改了多少，可以信的是這種作法，不是哪一個數字。METR 的研究員自己也說：你絕對不該把人生押在這張圖上。",
+  "lint": {
+   "chars": 265,
+   "precise_numbers": [
+    "四十"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 10,
+   "avg_sentence_len": 25.5,
+   "max_sentence_len": 51,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "而且這把尺其實改過好幾次喔。\n最早發表的時候，最強模型大概只有一個小時。\n後來舊題目被做到頂了，題目就換了兩次。\n中間還修掉一個統計設定的錯誤。\n近期的數字往下修了最多兩成。\n那這個時間到底準不準？\n你想想看，它的誤差範圍其實超級大。\n下限只有十幾個小時。\n上限居然超過一個人一整年的上班工時。\n為什麼會醬？\n因為人類要花多久，大部分是用估的。\n真正找真人實測的，大概只有一成。<short pause>\n那這樣算翻車嗎？\n如果翻車是指結論被撤回，其實沒有。\n這份報告認為，METR 每次修改都自己公布。\n方向有上有下，改了多少也交代得很清楚。\n值得相信的是這種作法，不是某一個數字啦。\nMETR 的研究員自己也說過一句話。\n他說，你絕對不該把人生押在這張圖上。",
+   "lint": {
+    "chars": 298,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 19,
+    "avg_sentence_len": 14.7,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實這把量尺一直在變啦。\n二〇二五年初剛發表的時候，\n最強的模型大約只能撐一個小時。\n後來題目被模型做到頂了，\n他們就換了更難的新題目。\n中間還修過統計模型的設定，\n把近期的數字往下調了最多兩成。\n那這個數字到底準不準？<short pause>\n你可能會嚇一跳，\n它的誤差範圍差了兩百倍。\n下限是十幾個小時，\n上限卻超過一個人一整年的工時。\n為什麼會差這麼多？\n因為人類花多久這件事，\n大部分是用估算的，\n真的找真人實測的不到一成。\n那這算不算翻車啊？<short pause>\n其實他們的結論沒有被撤回。\n報告裡推論說，\n這家機構改數字有上有下，\n每一次都自己主動公開。\n可以信的是這種坦白的作法，\n而不是某個特定數字喔。\n連他們自己的研究員都說，\n你絕對不該把人生押在這張圖上。",
+   "lint": {
+    "chars": 292,
+    "precise_numbers": [
+     "兩百"
+    ],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 19.9,
+    "max_sentence_len": 32,
+    "sentences_over_20": 8,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實這把量尺一直在變。\n前年第一次發表，最強的模型大概一個小時。\n後來題目被做到頂了，他們就換了更難的題目。\n中途還修過一次計算錯誤，\n近期模型的數字往下修了最多兩成。\n那你可能會問，這個數字到底準不準？\n<short pause>\n它的誤差範圍其實超級大喔。\n下限是十幾個小時，\n上限卻超過一個人一整年的工時。\n為什麼會差這麼多？\n因為人類要解多久，大部分是用估的。\n真正找真人實測的，只有一成左右啦。\n所以這算翻車嗎？\n如果翻車是指結論被撤回，目前沒有查到。\n這份報告的推論是這樣。\n這家機構每次調整，都會自己主動公布。\n改的方向有上有下，改多少也都寫出來。\n可以信的是這種作法，不是某個數字。\n連他們的研究員自己都說，\n你絕對不該把人生押在這張圖上。",
+   "lint": {
+    "chars": 295,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 17,
+    "avg_sentence_len": 16.4,
+    "max_sentence_len": 27,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "那這個時間到底準不準？你想想看，它的誤差範圍其實超級大。",
+   "to": "那四十小時到底準不準？它的誤差範圍其實超級大。",
+   "reason": "「你想想看」全集太多；指明四十小時"
+  },
+  {
+   "from": "為什麼會醬？",
+   "to": "為什麼會這樣？",
+   "reason": "口頭禪「醬」換成一般說法，避免 TTS 念不準"
+  }
+ ]
+}

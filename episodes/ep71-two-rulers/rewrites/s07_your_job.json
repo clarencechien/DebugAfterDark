@@ -1,0 +1,134 @@
+{
+ "segment": "s07_your_job",
+ "position": "第 8 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "3d72279386e44cfd1212066736c4affd6fae5966f04e18e5b0b7a5019f99870d",
+ "previous_context": "METR 的研究員自己也說過一句話。他說，你絕對不該把人生押在這張圖上。",
+ "original": {
+  "text": "那回到你的工作。先講清楚：這兩把尺量的都是一件事做不做得完、快不快，沒有量過誰丟了工作。能拿來用的，是 METR 資料裡的三道折扣，可以當成三個問題問自己。第一個問題：你要幾成把握？考試五成就算過，交辦工作不是。今年初同一把尺上，五成把握換成八成，能做的題目長度短了大約八倍。第二個問題：做完能不能馬上知道對錯？能自動對答案的題，最強的模型已經贏過多數專家；要靠判斷、很久才知道對錯的題，它還輸給人類專家。",
+  "lint": {
+   "chars": 201,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 24.1,
+   "max_sentence_len": 46,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以回到你的工作，這到底代表什麼？\n其實這兩把尺，量的都只是單一任務。\n它完全沒有量誰會丟工作喔。<short pause>\n不過報告裡有兩個問題，很值得你問自己。\n第一，你要幾成把握？\n考試五成可能算過，但交辦任務不是嘛。\n你把工作交出去，要的是八、九成做好。\n標準只要一拉高，\n模型能處理的時間就差了八倍。<short pause>\n再來，做完能不能馬上對答案？\n能立刻自動對答案的題目，\n最強的模型確實很厲害。\n但要靠經驗判斷、很久才知道對錯的，\n它目前還是輸給人類專家喔。",
+   "lint": {
+    "chars": 201,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 29,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以回過頭看你的工作。其實這兩把尺量的，只是一件事做不做得完。完全沒有去查誰會丟工作喔。不過報告裡有提到折扣的概念，你可以拿來問自己兩個問題。第一個是，你要幾成把握？考試五成就算過了，交辦工作哪能只看五成？你想想看對吧？如果要求到八成把握，能做到的長度直接縮水八倍。<short pause>再來，做完能不能馬上知道對錯？能自動對答案的題目，最強的模型已經贏過多數專家。但要是得靠判斷、很久才知道對錯，它其實還輸給人類專家啦。",
+   "lint": {
+    "chars": 200,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 17.2,
+    "max_sentence_len": 27,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那如果回到你的工作呢？\n先講清楚，這兩把尺量的只是一件事。\n它完全沒有量過誰丟了工作喔。\n其實報告裡有三道折扣，\n你可以當成三個問題問自己。\n第一個問題，你要幾成把握？<short pause>\n考試五成就算過，但交辦工作不是。\n你想想看，\n你交事情出去要八成做好才算數吧？\n結果同一把尺上，\n把握度從五成拉到八成，\nAI 能撐的時間直接縮水大約八倍。\n再來第二個問題，\n做完能不能馬上知道對錯？\n如果能自動對答案，\n最強的模型已經贏過多數專家。\n但要是得靠經驗判斷、\n要很久才知道結果的事，\n它其實還是輸給人類專家啦。",
+   "lint": {
+    "chars": 228,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 19.7,
+    "max_sentence_len": 34,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "不過報告裡有兩個問題，很值得你問自己。",
+   "to": "不過報告的資料裡有三道折扣，可以當成三個問題問自己。",
+   "reason": "第 8 段接「第三個問題」，這裡要先說三個"
+  },
+  {
+   "from": "標準只要一拉高，模型能處理的時間就差了八倍。",
+   "to": "今年初同一把尺上，五成把握換成八成，能做的題目長度短了大約八倍。",
+   "reason": "照原文：五成換八成、題目長度、今年初"
+  },
+  {
+   "from": "最強的模型確實很厲害。",
+   "to": "最強的模型已經贏過多數專家。",
+   "reason": "照原文，具體說法"
+  }
+ ]
+}

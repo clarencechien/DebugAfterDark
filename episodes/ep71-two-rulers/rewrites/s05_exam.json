@@ -1,0 +1,130 @@
+{
+ "segment": "s05_exam",
+ "position": "第 6 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "ac783aedad735e3317d7cffd4592fdb8e661a8115ed51a692ae6be933907cc8e",
+ "previous_context": "說穿了，最依賴 AI 的人根本不在裡面。所以他們決定換實驗設計，不過原本的結論也沒有撤回喔。",
+ "original": {
+  "text": "再來是考卷，正式名稱叫時間跨度。量法是這樣：先找人類專家做一批題目，記下每一題花多久。再讓 AI 做同一批題目。題目越長，AI 的成功率越低，掉到剛好一半的那個題目長度，就是時間跨度。所以四十小時的白話是：人類專家要做四十個小時的這類題目，AI 大概一半做得出來。它不是 AI 能連續工作四十個小時。METR 的研究員今年一月還特地寫了一篇筆記澄清，第一條就是這句：時間跨度，不是 AI 能獨立工作多久。",
+  "lint": {
+   "chars": 193,
+   "precise_numbers": [
+    "四十",
+    "四十",
+    "四十"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 26.6,
+   "max_sentence_len": 48,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "再來看看這份考卷，正式名稱叫時間跨度。\n這個東西到底怎麼量的？\n其實很單純。\n先找專家做題目，記下每題花多久。\n然後讓 AI 去做同一批題目。\n題目越耗時，AI 成功的機率就越低。\n當成功率掉到剛好一半，那個長度就是答案。\n那大家聽到的四十個小時，是什麼意思？\n講白了，就是人類要做四十個小時的題目，\nAI 大概只有一半機率解得出來。\n這不是說 AI 可以連續自己工作喔。\n研究團隊 METR 還特地寫筆記澄清這點。<short pause>\n時間跨度，不是 AI 能獨立工作多久啦。",
+   "lint": {
+    "chars": 207,
+    "precise_numbers": [
+     "四十",
+     "四十"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 16.2,
+    "max_sentence_len": 33,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份測驗的正式名稱，叫做時間跨度。\n它是怎麼量出來的？<short pause>\n其實很簡單。\n先找人類專家做題目，記下花多久。\n然後讓 AI 做同一批題目。\n題目越長，AI 成功的機率就越低。\n掉到剛好一半的題目長度，就是時間跨度啦。\n所以常聽到的四十個小時，是什麼意思？\n講白了，這不是 AI 能自己連續工作喔。\n它的意思是，人類專家要做四十個小時，\nAI 大概只有一半的機率能解開。\n研究機構後來還特別寫筆記澄清。<short pause>\n時間跨度，真的不是 AI 能獨立工作多久啦。",
+   "lint": {
+    "chars": 200,
+    "precise_numbers": [
+     "四十",
+     "四十"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 15.7,
+    "max_sentence_len": 32,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "再來看看這份考卷，正式名稱叫時間跨度。\n其實它的量法蠻單純的。\n先找專家做一批題目，看要花多久。\n然後讓 AI 也做同一批題目。\n題目越難，AI 成功的機率就越低嘛。\n掉到一半成功率的時間，就是時間跨度。\n那常聽到的四十個小時，是什麼意思？<short pause>\n講白了，是人類要解四十小時的題目，\nAI 只有一半的機率做得出來。\n這可不是說 AI 能獨立工作四十小時喔。\n連 METR 的研究員，都特地寫筆記澄清這件事。",
+   "lint": {
+    "chars": 182,
+    "precise_numbers": [
+     "四十",
+     "四十",
+     "四十"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 17.2,
+    "max_sentence_len": 30,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "這份測驗的正式名稱，叫做時間跨度。",
+   "to": "再來是考卷，正式名稱叫做時間跨度。",
+   "reason": "接回兩把尺的說法"
+  }
+ ]
+}
