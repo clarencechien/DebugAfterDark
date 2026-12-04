@@ -880,8 +880,10 @@ function usageBlocks(rows, now){
     for(var i = 1; i < c.length; i++){ var drop = Math.max(0, c[i-1].balance_cu - c[i].balance_cu); if(drop > 0) runs++;
       if(tpe(c[i].time).toISOString().slice(0,7) === mk) usedM += drop; if(now - new Date(c[i].time).getTime() < 7*DAY) used7 += drop; }
     var perDay = used7 / 7, daysLeft = perDay > 0 ? last.balance_cu / perDay : null;
-    out += '<h3>Colab（compute units）</h3><div class="tiles">'+tile("餘額", esc(last.balance_cu.toFixed(1)), "CU，"+esc(ago(last.time))+"查的")+tile("本月用掉", esc(usedM.toFixed(1)), "CU")+
+    var CU_MONTH = 200, cpct = Math.min(100, usedM / CU_MONTH * 100);   // Clarence 12/4：每月 200 CU
+    out += '<h3>Colab（每月 '+CU_MONTH+' CU）</h3><div class="tiles">'+tile("餘額", esc(last.balance_cu.toFixed(1)), "CU，"+esc(ago(last.time))+"查的")+tile("本月用掉", esc(usedM.toFixed(1))+" / "+CU_MONTH, "CU，"+esc(cpct.toFixed(1))+"%")+
       tile("最近 7 天", esc(used7.toFixed(1)), "CU，平均一天 "+esc(perDay.toFixed(2)))+tile("照這速度還能用", daysLeft == null ? "—" : esc(daysLeft > 999 ? "999+" : daysLeft.toFixed(0))+" 天", "")+'</div>'+
+      '<div class="meter'+(cpct > 80 ? " warn" : "")+'" title="'+esc(cpct.toFixed(0))+'%"><i style="width:'+cpct.toFixed(1)+'%"></i></div>'+
       '<div class="sub">餘額是 Colab 的真實數字，每次轉錄用完 GPU 會自動記一次（L4 每小時約 1.94 CU、A100 約 6.73 CU）。</div>';
   }
   return out;
