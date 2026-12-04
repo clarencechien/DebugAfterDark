@@ -15,6 +15,7 @@
     usage_log.colab_snapshot(colab_exe, env, gpu="L4", gpu_s=123)
 
 手動補一筆 Colab 餘額：python3 tools/usage_log.py colab
+Modal 本月真實帳單（billing API，對 US$30/月免費額度）：python3 tools/usage_log.py modal
 """
 import datetime as dt
 import json
@@ -106,6 +107,41 @@ def colab_snapshot(exe, env, **extra):
         print(f"  usage_log: colab balance skipped ({e})", file=sys.stderr)
 
 
+MODAL_FREE_USD = 30   # Modal Starter 方案每月免費額度
+
+
+def modal_bill():
+    """這個月到現在的 Modal 真實花費（billing API，跟網頁 Usage and Billing 同一份數字）。要 MODAL_TOKEN_ID/SECRET 或 modal/modal_secret 環境變數。"""
+    import modal
+    env = dict(os.environ)
+    if not env.get("MODAL_TOKEN_ID") and env.get("modal"):
+        os.environ["MODAL_TOKEN_ID"], os.environ["MODAL_TOKEN_SECRET"] = env["modal"], env.get("modal_secret", "")
+    now = dt.datetime.now(dt.timezone.utc)
+    start = dt.datetime(now.year, now.month, 1, tzinfo=dt.timezone.utc)
+    try:
+        rows = modal.Workspace.from_context().billing.report(start=start, resolution="d")
+    except Exception:
+        rows = modal.billing.workspace_billing_report(start=start, resolution="d")
+    by_day, by_app = {}, {}
+    f = lambda r, k: r.get(k) if isinstance(r, dict) else getattr(r, k, None)   # dict（舊介面）或物件（新介面）
+    for r in rows:
+        v = float(f(r, "cost") or 0)
+        d = f(r, "interval_start").strftime("%Y-%m-%d")
+        a = f(r, "description") or f(r, "object_id") or "?"
+        by_day[d] = round(by_day.get(d, 0) + v, 4)
+        by_app[a] = round(by_app.get(a, 0) + v, 4)
+    return {"month": start.strftime("%Y-%m"), "usd_month": round(sum(by_day.values()), 4), "by_day": by_day, "by_app": by_app}
+
+
+def modal_snapshot(**extra):
+    try:
+        b = modal_bill()
+        _write({"service": "modal_bill", **b, "credit_usd": MODAL_FREE_USD, **extra})
+        return b
+    except Exception as e:
+        print(f"  usage_log: modal bill skipped ({e})", file=sys.stderr)
+
+
 if __name__ == "__main__":
     if sys.argv[1:] == ["colab"]:
         sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -113,5 +149,9 @@ if __name__ == "__main__":
         env = colab_remote._env()
         colab_snapshot(colab_remote._cli(env), env, note="manual")
         print(f"寫好 {_path()}")
+    elif sys.argv[1:] == ["modal"]:
+        b = modal_snapshot(note="manual")
+        if b:
+            print(f"Modal {b['month']}：US${b['usd_month']:.2f} / {MODAL_FREE_USD}，寫好 {_path()}")
     else:
         print(__doc__)

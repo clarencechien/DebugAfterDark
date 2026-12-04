@@ -35,7 +35,7 @@ app = modal.App(APP, image=image)
 # 2026-11-10: EP16's first batch waited 375 s for a container while the GPU worked 37 s. Fall back to other GPUs when
 # L4 is scarce, start the container while the TTS takes are being made (warm_remote), and keep it 10 minutes so the
 # retake rounds that follow selection find it running (idle L4 time is the cost of that).
-@app.cls(gpu=["L4", "A10G", "T4"], timeout=1800, scaledown_window=600)
+@app.cls(gpu=["L4", "A10G", "T4"], timeout=1800, scaledown_window=60)   # 2026-12-04: was 600; idle GPU time was most of the Modal bill
 class Breeze:
     @modal.enter()
     def load(self):
@@ -107,11 +107,12 @@ def transcribe_remote(paths, beam=5, batch=12, timeout=600):
                     call = cls().transcribe.spawn(g, beam)
                 else:
                     failed += [n for n, _ in g]
-    try:   # usage for the factory dashboard: GPU seconds against the US$30/month credit (idle scaledown time not included)
+    try:   # usage for the factory dashboard: GPU seconds against the US$30/month credit (idle scaledown time not included; the real bill comes from modal_snapshot)
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         import usage_log
         usage_log._write({"service": "modal", "gpu_s": round(gpu_total, 1), "wall_s": round(time.perf_counter() - t_start, 1),
                           "files": len(paths), "usd_est": round(gpu_total * MODAL_USD_PER_GPU_S, 4)})
+        usage_log.modal_snapshot()   # real month-to-date bill (includes idle time); never raises
     except Exception:
         pass
     if failed:   # never lose a run to the network: transcribe what Modal could not on this machine, same model and settings
