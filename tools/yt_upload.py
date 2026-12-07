@@ -237,6 +237,33 @@ def record(key, video_id):
     UPLOADS.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
+def record_state(a, key, vid, status):
+    """The state file (docs/state.md) follows reality: the moment an upload succeeds, not when the PR merges.
+    A re-upload replaces youtube.id; the old id goes to `replaced` automatically. Never fails the upload."""
+    import re
+    import state as S
+    m = re.match(r"ep(\d+)", key)
+    if not m:
+        return
+    item = f"ep{int(m.group(1)):02d}-{'short' if a.short else 'video'}"
+    pub = status.get("publishAt")
+    sets = [("youtube.id", vid), ("youtube.privacy", status.get("privacyStatus"))]
+    if pub:
+        from datetime import datetime, timedelta, timezone
+        sets.append(("publishAt", datetime.fromisoformat(pub.replace("Z", "+00:00")).astimezone(timezone(timedelta(hours=8))).isoformat(timespec="minutes")))
+    if not a.short:
+        try:
+            ep_dir, _ = episode(a.ep)
+            opening = json.loads((ep_dir / "video" / "render_log.json").read_text(encoding="utf-8")).get("opening")
+            if opening:
+                sets.append(("opening.actual", opening))
+        except (OSError, ValueError, SystemExit):
+            pass
+    stage = "已上線" if status.get("privacyStatus") == "public" else "已排程" if pub else "已上傳"
+    S.try_set(item, why="yt_upload 上傳成功" + ("（重傳）" if a.force else ""), by="yt_upload.py",
+              stage=stage, sets=sets, parent=f"ep{int(m.group(1)):02d}")
+
+
 def sha256(path):
     h = hashlib.sha256()
     with path.open("rb") as f:
@@ -308,6 +335,7 @@ def main():
           f"publishAt {v['status'].get('publishAt', '-')}, upload {v['status'].get('uploadStatus')})", file=sys.stderr)
     if x["key"]:
         record(x["key"], vid)                       # write first: a later step failing must not cause a re-upload
+        record_state(a, x["key"], vid, v["status"])
     problems = []
     for what, fn in (("thumbnail", lambda: x["thumbnail"] and set_thumbnail(token, vid, x["thumbnail"])),
                      ("captions", lambda: x["captions"] and insert_captions(token, vid, x["captions"], "zh-TW", a.caption_name)),

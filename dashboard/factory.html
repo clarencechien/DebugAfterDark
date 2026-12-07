@@ -553,7 +553,7 @@ function _render(d){
   };
   var vrows = ((vl && vl.order) || []).map(function(r){
     var it = view && view.items["ep"+(r.n < 10 ? "0" : "")+r.n+"-video"];   // 狀態正本有就以它為準（重傳後的 id、實際開場）
-    if(it){ if(it.youtube && it.youtube.id) r.videoId = it.youtube.id; if(it.opening && it.opening.actual) r.opening = it.opening.actual; }
+    if(it){ if(it.youtube && it.youtube.id) r.videoId = it.youtube.id; if(it.opening && it.opening.actual) r.opening = it.opening.actual; else if(it.render && it.render.opening) r.opening = it.render.opening; }
     r.stage = vstage(r); return r; });
   var VCH = {"待製作": "", "製作中": "warn", "已錄好": "good", "已上傳": "good", "已上線": "good"};
   var shortAt = {}; shorts.forEach(function(s){ var n = Number(String(s.ep||"").replace(/\D/g,"")); if(n) shortAt[n] = s; });

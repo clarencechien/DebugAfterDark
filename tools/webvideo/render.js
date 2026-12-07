@@ -54,4 +54,13 @@ function arg(name, def) { const i = process.argv.indexOf('--' + name); return i 
   const secs = (Date.now() - t0) / 1000;
   console.log(JSON.stringify({ out, theme, variant, frames: n, screenshots: shots, seconds: +secs.toFixed(1),
     seconds_per_video_minute: +(secs / ((to - from) / 60)).toFixed(1) }));
+  // 狀態正本（docs/state.md）：整集的長片錄好就記「已渲染」和這次的開場；已經上傳過的不往回退，
+  // 實際上傳用的開場由 yt_upload.py 在上傳那一刻寫 opening.actual。寫不進去不影響錄好的檔案。
+  const m = /^ep(\d+)/.exec(D.episode || '');
+  if (m && from === 0 && to === D.duration && /^opening/.test(theme) && !process.env.NO_STATE) {
+    const r = require('child_process').spawnSync('python3', [path.resolve(__dirname, '..', 'state.py'), 'set', `ep${m[1].padStart(2, '0')}-video`,
+      '--stage', '已渲染', '--forward-only', '--set', `render.opening=${theme === 'opening-b' ? 'B' : 'A'}`, '--set', `render.mp4=${path.resolve(out)}`,
+      '--why', `render.js 錄好（${theme}）`, '--by', 'render.js'], { stdio: 'inherit' });
+    if (r.status !== 0) console.error('state 沒寫進去；之後補 tools/state.py set');
+  }
 })();
