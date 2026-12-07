@@ -1,0 +1,468 @@
+{
+ "episode": "ep45-farebox",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 35.57,
+   "gap_silence": [
+    2.836,
+    3.5
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 36.115,
+   "end": 44.406,
+   "method": "cross-correlation, peak ratio 11.8",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_road",
+   "start": 44.952,
+   "fit": 44.952,
+   "end": 92.017,
+   "gap_silence": [
+    44.088,
+    44.988
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_price",
+   "start": 92.214,
+   "fit": 92.214,
+   "end": 126.198,
+   "gap_silence": [
+    91.825,
+    92.223
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_plus30",
+   "start": 126.414,
+   "fit": 126.414,
+   "end": 165.401,
+   "gap_silence": [
+    125.987,
+    126.605
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_fare",
+   "start": 165.609,
+   "fit": 165.609,
+   "end": 219.924,
+   "gap_silence": [
+    165.201,
+    165.8
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_hotel",
+   "start": 220.139,
+   "fit": 220.139,
+   "end": 263.851,
+   "gap_silence": [
+    219.723,
+    220.166
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_seats",
+   "start": 263.875,
+   "fit": 263.875,
+   "end": 313.833,
+   "gap_silence": [
+    263.527,
+    264.066
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_leverage",
+   "start": 314.078,
+   "fit": 314.087,
+   "end": 375.277,
+   "gap_silence": [
+    313.552,
+    314.078
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_few",
+   "start": 375.36,
+   "fit": 375.36,
+   "end": 429.737,
+   "gap_silence": [
+    375.08,
+    375.478
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_open",
+   "start": 430.037,
+   "fit": 430.037,
+   "end": 479.159,
+   "gap_silence": [
+    429.464,
+    430.246
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_outro",
+   "start": 479.365,
+   "fit": 479.365,
+   "end": 520.357,
+   "gap_silence": [
+    478.975,
+    479.365
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "台股六個多星期跌掉快三成",
+     "video_t": 0.02,
+     "speech_onset_video_t": 0.25,
+     "error_s": 0.23
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 598.04,
+     "speech_onset_video_t": 598.03,
+     "error_s": 0.01
+    },
+    {
+     "point": "數字句",
+     "cue": "然後拿主計總處一／九九九年以來的物價",
+     "video_t": 18.1,
+     "speech_onset_video_t": 18.13,
+     "error_s": 0.03
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先說好／這集聊到的股市都不是投資建議喔",
+     "video_t": 48.46,
+     "speech_onset_video_t": 48.7,
+     "error_s": 0.24
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／先痛的是借錢買股票的人",
+     "video_t": 577.48,
+     "speech_onset_video_t": 577.47,
+     "error_s": 0.01
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 164,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 11,
+   "shortest_s": 38.7,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 21,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s02_price",
+     "figure": "visuals/chart-cpi.png",
+     "t": 106.22,
+     "source": "主計總處",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_plus30",
+     "figure": "visuals/chart-taiex.png",
+     "t": 157.94,
+     "source": "證交所",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_seats",
+     "figure": "visuals/chart-seats.png",
+     "t": 326.43,
+     "source": "公開資訊觀測站",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_few",
+     "figure": "visuals/chart-lev.png",
+     "t": 471.42,
+     "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+     "scale": 1.075
+    }
+   ],
+   "note": "圖表用報告數字重畫成深色：video/charts.json → tools/webvideo/make_charts.py"
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "6 週多跌掉快 3 成",
+   "t": -0.0,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "4 個可以被推翻的假設",
+   "t": 12.783,
+   "source": "主計總處、公開資訊觀測站",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "資料不站在直覺這邊",
+   "t": 22.535,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_road",
+   "value": "一年多花約 3 美分",
+   "t": 69.397,
+   "source": "美國研究、央行委託研究",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_road",
+   "value": "牌價・位子・借錢的人",
+   "t": 81.394,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_price",
+   "value": "10 月底只低 6%",
+   "t": 115.214,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_price",
+   "figure": "visuals/chart-cpi.png",
+   "t": 90.977,
+   "source": "主計總處",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_plus30",
+   "value": "還比一年前高 3 成",
+   "t": 129.853,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_plus30",
+   "value": "2027 年 4 月",
+   "t": 149.005,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_plus30",
+   "figure": "visuals/chart-taiex.png",
+   "t": 134.585,
+   "source": "證交所",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_fare",
+   "value": "機票跟股市幾乎沒關係",
+   "t": 183.264,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_fare",
+   "value": "兩千多 → 五千多元",
+   "t": 208.359,
+   "source": "旅行社",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_hotel",
+   "value": "房價約少 3 個百分點",
+   "t": 224.902,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_hotel",
+   "value": "股市漲，房價跌最多",
+   "t": 241.943,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_seats",
+   "value": "還沒降溫",
+   "t": 299.64,
+   "source": "公開資訊觀測站",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_seats",
+   "figure": "visuals/chart-seats.png",
+   "t": 283.309,
+   "source": "公開資訊觀測站",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_leverage",
+   "value": "槓桿兩倍多",
+   "t": 331.358,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_leverage",
+   "value": "5 週多少了四分之一",
+   "t": 361.555,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_few",
+   "value": "不到 2000 年的十分之一",
+   "t": 377.51,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_few",
+   "figure": "visuals/chart-lev.png",
+   "t": 411.446,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_open",
+   "value": "約少 4 個百分點",
+   "t": 449.972,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_open",
+   "value": "先查燃油附加費",
+   "t": 473.008,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "還比去年高 3 成",
+   "t": 478.952,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "牌價沒跟著股市走",
+   "t": 488.73,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "先痛的是借錢的人",
+   "t": 498.745,
+   "source": "〈票價欄裡，沒有股市這一格｜核票 v0.1〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "台股六週跌快三成，機票飯店會變便宜嗎"
+  },
+  {
+   "t": 32.842,
+   "name": "財富效應：有人量過，幅度不大"
+  },
+  {
+   "t": 88.941,
+   "name": "十月的牌價：機票貴一成多，旅館反而跌"
+  },
+  {
+   "t": 123.141,
+   "name": "跌了快三成，還比一年前高三成"
+  },
+  {
+   "t": 162.336,
+   "name": "機票貴在稅金那一格"
+  },
+  {
+   "t": 216.866,
+   "name": "旅館和外食：換個切法就不見"
+  },
+  {
+   "t": 260.602,
+   "name": "位子：八家公司的月營收"
+  },
+  {
+   "t": 310.805,
+   "name": "借錢買股票的人：股市裡的超賣"
+  },
+  {
+   "t": 372.087,
+   "name": "少數人說了算：熱門吃到飽和長途團的最後幾個位子"
+  },
+  {
+   "t": 426.764,
+   "name": "最後一聯日期留白：12 月對答案"
+  },
+  {
+   "t": 476.092,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep45.wav",
+  "tempo": 1.1,
+  "tempo_measured": 1.09999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "cuts": 147,
+  "removed_s": 29.5,
+  "duration_in_s": 606.02,
+  "duration_out_s": 523.49,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}

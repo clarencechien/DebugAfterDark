@@ -34,10 +34,36 @@
    - 播放器看到檔名 `chart-*` 就不加白框；舊的截圖（`fig*.png`）照舊有白框。
 4. **時間、字幕、檢查**：`make_video.py episodes/<ep> --no-video`，六項檢查都要 PASS（boundaries、subtitle_sync、subtitle_text、
    chapters、number_cards、figures）。
-5. **錄製**：`build_timeline.py episodes/<ep> -o tl.json`，`render.js tl.json <ep>-A.mp4 --theme opening --variant pulse`（B 版 `--theme opening-b`）。
+5. **錄製**：先做影片版的音檔（見下面「影片版的節奏」）：`tools/webvideo/tighten.py episodes/<ep> /tmp/vb`，
+   再 `build_timeline.py /tmp/vb/<ep> -o tl.json`（讀縮過的資料夾，不是 `episodes/<ep>`），`render.js tl.json <ep>-A.mp4 --theme opening --variant pulse`（B 版 `--theme opening-b`）。
    先用 `--still <秒>` 看幾張：開場的 trace、每張圖出現的那一刻、最後的 breakpoint。
 6. **給 Clarence 看**：mp4、預覽總表、縮圖，加上要他決定的事（root cause 對不對、新擬的標題縮圖、旁白跟報告不一致的地方）。
    他說好之後再 commit（`visuals.json`、`charts.json`、`visuals/chart-*.png`、srt、chapters、縮圖、`render_log.json`），上傳照 `publish.md`。
+
+## 影片版的節奏（12/7 定：縮停頓＋快 10%）
+
+EP41 影片版 12/6 有兩則留言說旁白「猶豫、斷點怪、看得很痛苦」。EP41 是 B12 之前做的（換段固定 0.6 秒），
+拖的是 TTS 在句子裡自己停的空白：整集 237 處，最長 1.35 秒。Podcast 聽眾在通勤不太在意，影片觀眾盯著畫面就覺得慢。
+比較頁（A 現在的／B0 只縮停頓／B 縮停頓＋快 10%，同一段 60 秒）：<https://claude.ai/artifact/Cpa5Dvpt3uzgPwBR6Cd1Md>，
+Clarence 12/7 選 **B**。**只有影片版這樣做，podcast／RSS 的音檔不動。**
+
+`tools/webvideo/tighten.py episodes/<ep> <out> [--src <音檔>]`：
+
+- 超過 0.3 秒的停頓留「0.3 秒＋多出來的四分之一」，最多 0.45 秒；從停頓中間剪掉，5 ms 交叉淡化，環境音不會斷。
+  開頭的 sting、ident、放了鍵盤／杯子聲的停頓（`qa/ambience.json`）不剪。
+- 「停頓」的門檻：乾的 master 用 -40 dB；有 B12 底噪和殘響的（EP66 起）底噪約 -46 dB，-40 幾乎抓不到停頓（EP67 只抓到 37 處），
+  所以用「底噪＋12 dB」（EP67 是 -35 dB，抓到 162 處），夾在 -40 到 -30 之間。
+- 整集 ffmpeg `atempo=1.1`，音高不變。長度約剩 85%（EP41 10:14 → 8:45，EP45 10:06 → 8:40）。
+- 字幕、數字卡、圖、章節、段落起點用同一張剪接表換算，**不重新對時**；寫成一個影子資料夾 `<out>/<ep>/`
+  （縮過的 mp3、srt、`render_log.json` 多一個 `tighten` 欄位、`chapters.txt`；visuals 用連結），`build_timeline.py` 照常讀。
+- 驗收：成品每個字幕開頭到最近一次開口的距離，中位數跟原版一樣（EP45 0.037 秒，原版 0.035 秒）。
+- 上傳的說明欄章節時間要換成 `<out>/<ep>/video/chapters.txt`。字幕檔用縮過的 srt。
+  上傳的那份 srt、`render_log.json`、`chapters.txt` commit 在 `episodes/<ep>/video/pace/`（原本的留著，podcast 和 Shorts 還在用）。
+- 12/7 已換成 B 版重傳的：EP45、EP27、EP67、EP26（排程不變，舊的取消排程、留私人沒刪；Short 說明欄連結改指新版）。
+- 舊集（12/1 前做的）沒有削口哨，影片版先 `tools/dewhistle.py` 再 `--src` 餵進來。
+- **8 分鐘**：短於 8 分鐘不能放中段廣告。原本不到約 9 分 22 秒的集數，縮完會低於 8 分鐘（現有 72 集約 28 集）。
+  Clarence 12/7 知道這點仍選 B；頻道還沒開營利，之後要放中段廣告時再看要不要對這些集只縮停頓、不加速。
+- 「挑比較穩的 take」還沒做：舊集的 take 沒留下來。新集有 take 時可以再加。
 
 ## 這條路是什麼
 

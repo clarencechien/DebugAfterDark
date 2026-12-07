@@ -1,0 +1,707 @@
+{
+ "episode": "ep26-three-pensions",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 39.295,
+   "gap_silence": [
+    2.836,
+    3.3
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 39.84,
+   "end": 48.131,
+   "method": "cross-correlation, peak ratio 11.1",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 48.677,
+   "fit": 48.677,
+   "end": 88.415,
+   "gap_silence": [
+    47.813,
+    48.877
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_payslip",
+   "start": 88.622,
+   "fit": 88.632,
+   "end": 120.447,
+   "gap_silence": [
+    88.121,
+    88.622
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_three",
+   "start": 120.555,
+   "fit": 120.555,
+   "end": 160.862,
+   "gap_silence": [
+    120.211,
+    120.719
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_formula",
+   "start": 160.985,
+   "fit": 160.985,
+   "end": 204.998,
+   "gap_silence": [
+    160.663,
+    161.067
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_account",
+   "start": 205.218,
+   "fit": 205.218,
+   "end": 246.547,
+   "gap_silence": [
+    204.803,
+    205.381
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_collapse",
+   "start": 246.754,
+   "fit": 246.754,
+   "end": 284.556,
+   "gap_silence": [
+    246.346,
+    246.754
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_seventy",
+   "start": 284.758,
+   "fit": 284.758,
+   "end": 326.599,
+   "gap_silence": [
+    284.362,
+    285.095
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_case",
+   "start": 326.95,
+   "fit": 327.177,
+   "end": 361.926,
+   "gap_silence": null,
+   "error_s": 0.17
+  },
+  {
+   "id": "s09_door",
+   "start": 362.135,
+   "fit": 362.135,
+   "end": 399.533,
+   "gap_silence": [
+    361.726,
+    362.317
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_stay",
+   "start": 399.812,
+   "fit": 399.821,
+   "end": 443.076,
+   "gap_silence": [
+    399.197,
+    399.812
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_selfpay",
+   "start": 443.284,
+   "fit": 443.302,
+   "end": 483.815,
+   "gap_silence": [
+    442.882,
+    443.284
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_lock",
+   "start": 483.938,
+   "fit": 483.938,
+   "end": 529.449,
+   "gap_silence": [
+    483.618,
+    484.029
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_ages",
+   "start": 529.584,
+   "fit": 529.584,
+   "end": 574.224,
+   "gap_silence": [
+    529.244,
+    529.711
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s14_outro",
+   "start": 574.442,
+   "fit": 574.442,
+   "end": 620.793,
+   "gap_silence": [
+    574.024,
+    574.533
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": false,
+   "max_error_s": 0.17,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "繳了二十八年的保險／人走了",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.21,
+     "error_s": 0.21
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 711.16,
+     "speech_onset_video_t": 711.13,
+     "error_s": 0.03
+    },
+    {
+     "point": "數字句",
+     "cue": "上一集我們算了一千萬夠不夠／答案是要先問地板有多硬",
+     "video_t": 51.1,
+     "speech_onset_video_t": 51.33,
+     "error_s": 0.23
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "上一集我們算了一千萬夠不夠／答案是要先問地板有多硬",
+     "video_t": 51.1,
+     "speech_onset_video_t": 51.33,
+     "error_s": 0.23
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "生病先辦留職停薪續保／不要直接離職",
+     "video_t": 688.6,
+     "speech_onset_video_t": 688.33,
+     "error_s": 0.27
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 212,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 15,
+   "shortest_s": 36.5,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 47,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s02_payslip",
+     "figure": "visuals/chart-payslip.png",
+     "t": 128.47,
+     "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_formula",
+     "figure": "visuals/chart-formula.png",
+     "t": 210.51,
+     "source": "勞保局公式（報告第 02 節）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_door",
+     "figure": "visuals/chart-stay.png",
+     "t": 443.31,
+     "source": "工商時報（2026-10）試算",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_selfpay",
+     "figure": "visuals/chart-fund.png",
+     "t": 550.45,
+     "source": "勞動基金運用局",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "繳了二十八年",
+   "t": -0.0,
+   "source": "鏡週刊（2026-05）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "只領到九萬八千",
+   "t": 2.99,
+   "source": "鏡週刊（2026-05）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "三道門同時關上",
+   "t": 15.661,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "只有一筆寫你名字",
+   "t": 33.938,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "勞保是保險，勞退是存款",
+   "t": 70.32,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "幾乎都划算",
+   "t": 78.434,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_payslip",
+   "value": "一千多塊",
+   "t": 90.946,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_payslip",
+   "value": "六千七百多塊",
+   "t": 97.449,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_payslip",
+   "figure": "visuals/chart-payslip.png",
+   "t": 112.929,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_three",
+   "value": "活多久領多久",
+   "t": 123.528,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_three",
+   "value": "60 歲就能領",
+   "t": 140.277,
+   "source": "勞工退休金條例",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_three",
+   "value": "家屬一次領回",
+   "t": 144.208,
+   "source": "勞工退休金條例",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_three",
+   "value": "保費低，保障薄",
+   "t": 149.372,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_formula",
+   "value": "×年資×1.55%",
+   "t": 164.338,
+   "source": "勞工保險條例",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_formula",
+   "value": "勞保年金一樣多",
+   "t": 173.99,
+   "source": "勞保局",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_formula",
+   "value": "每月兩萬八千多",
+   "t": 187.801,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_formula",
+   "value": "一萬九千多",
+   "t": 192.856,
+   "source": "勞保局統計（中央社 2026-02）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_formula",
+   "figure": "visuals/chart-formula.png",
+   "t": 183.51,
+   "source": "勞保局公式（報告第 02 節）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_account",
+   "value": "約兩百六十五萬",
+   "t": 209.754,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_account",
+   "value": "約一千零六十萬",
+   "t": 221.775,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_account",
+   "value": "發完就停",
+   "t": 230.638,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_collapse",
+   "value": "2031 年用完",
+   "t": 256.223,
+   "source": "公視新聞",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_collapse",
+   "value": "六千四百多億",
+   "t": 268.606,
+   "source": "經濟日報（2026-09）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_collapse",
+   "value": "政府負最後支付責任",
+   "t": 273.175,
+   "source": "勞工保險條例",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_seventy",
+   "value": "政府會付",
+   "t": 287.925,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_seventy",
+   "value": "平均拉長到 180 個月",
+   "t": 296.083,
+   "source": "中央社（2017-01）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_seventy",
+   "value": "勞保年金打七折",
+   "t": 318.804,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_case",
+   "value": "還在保約八十三萬",
+   "t": 342.142,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_case",
+   "value": "還沒到老年給付條件",
+   "t": 346.096,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_case",
+   "value": "只能二選一",
+   "t": 351.521,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_door",
+   "value": "勞退專戶",
+   "t": 361.953,
+   "source": "勞動部",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_door",
+   "figure": "visuals/chart-stay.png",
+   "t": 385.559,
+   "source": "工商時報（2026-10）試算",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_door",
+   "value": "差一百五十萬",
+   "t": 393.923,
+   "source": "工商時報（2026-10）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_stay",
+   "value": "先辦留職停薪續保",
+   "t": 404.777,
+   "source": "勞動部",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_stay",
+   "value": "自願續保",
+   "t": 412.103,
+   "source": "勞動部",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_stay",
+   "value": "要真的做這一行",
+   "t": 426.685,
+   "source": "勞動部",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_selfpay",
+   "value": "五人只有一人自提",
+   "t": 443.429,
+   "source": "商業周刊",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_selfpay",
+   "value": "只少拿八十八塊",
+   "t": 460.653,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_selfpay",
+   "value": "年化約 8%",
+   "t": 468.553,
+   "source": "勞動基金運用局",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_selfpay",
+   "figure": "visuals/chart-fund.png",
+   "t": 478.245,
+   "source": "勞動基金運用局",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_lock",
+   "value": "鎖到 60 歲",
+   "t": 483.023,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_lock",
+   "value": "提滿",
+   "t": 498.582,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_lock",
+   "value": "不管稅率都提滿",
+   "t": 501.543,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_lock",
+   "value": "先從 1–3% 開始",
+   "t": 508.275,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_ages",
+   "value": "查有沒有高薪低報",
+   "t": 533.151,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_ages",
+   "value": "足額和七折各算一次",
+   "t": 549.862,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_ages",
+   "value": "85 歲被追上",
+   "t": 559.503,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_ages",
+   "value": "收入最多剩三分之一",
+   "t": 568.206,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_outro",
+   "value": "只有一筆寫你名字",
+   "t": 573.732,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_outro",
+   "value": "先打七折",
+   "t": 586.935,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_outro",
+   "value": "最大的洞：轉國保",
+   "t": 593.293,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "繳了 28 年，家人只領到 9 萬 8"
+  },
+  {
+   "t": 36.567,
+   "name": "退休三部曲的第一篇"
+  },
+  {
+   "t": 85.349,
+   "name": "先看薪資單：雇主多出兩筆錢"
+  },
+  {
+   "t": 117.282,
+   "name": "三筆錢：兩筆共用，一筆寫你的名字"
+  },
+  {
+   "t": 157.712,
+   "name": "勞保年金怎麼算"
+  },
+  {
+   "t": 201.945,
+   "name": "勞退專戶能拿多少"
+  },
+  {
+   "t": 243.481,
+   "name": "勞保會不會倒"
+  },
+  {
+   "t": 281.485,
+   "name": "政府認帳，為什麼還要打七折"
+  },
+  {
+   "t": 323.677,
+   "name": "回到開頭：三道門同時關上"
+  },
+  {
+   "t": 358.862,
+   "name": "三道門都關不住的那筆錢"
+  },
+  {
+   "t": 396.539,
+   "name": "怎麼合法留在勞保裡"
+  },
+  {
+   "t": 440.011,
+   "name": "自提 6% 划不划算"
+  },
+  {
+   "t": 480.665,
+   "name": "自提的代價：鎖到 60 歲"
+  },
+  {
+   "t": 526.311,
+   "name": "不同年紀該做什麼"
+  },
+  {
+   "t": 571.169,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep26-three-pensions.wav",
+  "tempo": 1.1,
+  "tempo_measured": 1.09998,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "cuts": 201,
+  "removed_s": 31.83,
+  "duration_in_s": 719.18,
+  "duration_out_s": 624.01,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
