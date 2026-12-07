@@ -76,3 +76,22 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(ch3["ep45-short"]["stage"], "已設相關影片")
         S.apply(st, "ep45-short", **ch3["ep45-short"])
         self.assertNotIn("waitingOn", st["items"]["ep45-short"])
+
+
+class EpisodeSyncTest(unittest.TestCase):
+    def test_merge_then_live(self):
+        import datetime as dt
+        import state_sync as SY
+        st = {"items": {}}
+        S.apply(st, "ep73", stage="等試聽", wait={"who": "clarence", "what": "試聽", "where": "EP73 thread", "say": "EP73 可以"}, why="x")
+        eps = {"ep73": {"title": "T", "publishAt": "2026-12-12T20:00+08:00", "guid": "g73", "final": True, "dir": "episodes/ep73-x"}}
+        before = dt.datetime(2026, 12, 12, 10, tzinfo=S.TPE)
+        for i, kw in SY.merge(SY.plan_episodes(st, eps, set(), before)):
+            S.apply(st, i, **kw)
+        it = st["items"]["ep73"]
+        self.assertEqual((it["stage"], it["publishAt"]), ("已排程", "2026-12-12T20:00+08:00"))
+        self.assertNotIn("waitingOn", it)
+        after = dt.datetime(2026, 12, 12, 20, 10, tzinfo=S.TPE)
+        self.assertEqual(SY.plan_episodes(st, eps, set(), after), [])          # feed 還沒有：不推
+        ch = dict(SY.merge(SY.plan_episodes(st, eps, {"g73"}, after)))
+        self.assertEqual(ch["ep73"]["stage"], "已上線")

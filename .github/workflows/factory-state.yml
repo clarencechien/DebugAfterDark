@@ -58,6 +58,18 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # 只用來讀開著的 PR（免得撞到未登入的限流）
         run: python3 tools/factory_status.py --worktree --out "$RUNNER_TEMP/repo.json"
+      - name: Sync state (podcast from main, video and Short from YouTube)
+        if: github.event_name != 'pull_request'
+        continue-on-error: true   # 同步失敗不擋畫面重算；一致性檢查會把沒推到的列出來
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          STATE_REMOTE: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+          STATE_GIT_NAME: github-actions[bot]
+          STATE_GIT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          STATE_NO_DISPATCH: '1'   # 這個 job 接著就重算 view.json，不用再觸發一次
+        run: '[ -f tools/state_sync.py ] && python3 tools/state_sync.py || true'
       - name: State view and consistency check
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

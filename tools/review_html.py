@@ -9,6 +9,8 @@
     python3 tools/review_html.py /mnt/project-files/episodes/ep5*/ep*-review.md   # 一次轉好幾集
 
 mp3 找同一個資料夾裡的 .mp3（只有一個時），播放器用相對路徑接上。
+有 mp3 時順便把狀態正本（docs/state.md）寫成「等試聽」，掛一條等 Clarence 的待辦：去這集的 thread 說「EPNN 可以」。
+--thread cmsg_… 帶上這集 thread 的 id，dashboard 會連過去；NO_STATE=1 不寫。
 在工廠儀表板裡打開時，頁面在沒有權限的框裡讀不到 mp3，改由儀表板放播放器：
 點時間會送 {type: "review-seek", t: 秒} 給上一層（window.parent）。
 """
@@ -196,13 +198,42 @@ def build(md_path):
     return out, len(mp3s) == 1
 
 
+def record_state(md_path, thread=None):
+    """試聽稿好了 = 這集在等 Clarence 試聽。已經走得更遠（等合併、已排程）的不往回退。寫不進去不影響套版。"""
+    import os
+    m = re.search(r"ep(\d+)", Path(md_path).name)
+    if not m or os.environ.get("NO_STATE"):
+        return
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import state as S
+    ep, n = f"ep{int(m.group(1)):02d}", int(m.group(1))
+    cur = (S.load().get("items") or {}).get(ep) or {}
+    order = S.STAGES["episode"]
+    if cur.get("stage") in order and order.index(cur["stage"]) > order.index("等試聽"):
+        return
+    title = re.search(r"^#\s+(.+)$", Path(md_path).read_text(encoding="utf-8"), re.M)
+    where = f"EP{n:02d} 的 thread"
+    link = f"https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread={thread}" if thread else None
+    S.try_set(ep, why="試聽稿好了（review_html.py）", by="review_html.py", stage="等試聽", forward_only=True, thread=thread,
+              title=None if cur.get("title") else (title.group(1).strip() if title else None),
+              wait={"who": "clarence", "what": f"聽 EP{n:02d} 試聽稿、在試聽頁標 tag", "where": where,
+                    "say": f"EP{n:02d} 可以（或說要改哪裡）", "link": link})
+
+
 def main(argv):
+    thread = None
+    if "--thread" in argv:
+        i = argv.index("--thread")
+        thread = argv[i + 1]
+        argv = argv[:i] + argv[i + 2:]
     if not argv:
         print(__doc__)
         return 2
     for p in argv:
         out, ok = build(p)
         print("寫好 %s%s" % (out, "" if ok else "（沒接播放器）"))
+        if ok:
+            record_state(p, thread)
     return 0
 
 

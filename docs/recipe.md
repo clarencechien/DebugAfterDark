@@ -22,6 +22,17 @@
 | 8. 交付 | — | `tools/package_episode.py` | `episode.json` 補上長度、bytes、sha256 |
 | 10. Short | agent 做、使用者審、API 上傳排程 | `tools/make_short.py`、`tools/yt_upload.py` | `short.json`；成品在專案檔案 `shorts/<ep>/` |
 
+**狀態正本**（[`docs/state.md`](state.md)，dashboard 只讀它）：工具能寫的工具自己寫，這幾步由這集的 thread 用 `tools/state.py` 寫，不用等 PR 合併：
+
+```bash
+python3 tools/state.py set epNN --stage 寫稿 --title "…" --thread <這集 thread 的 cmsg_ id> --why "開工" --by "EPNN thread"
+python3 tools/state.py set epNN --stage 錄製 --why "TTS 開始" --by "EPNN thread"
+python3 tools/review_html.py /mnt/project-files/episodes/epNN/epNN-review.md --thread <cmsg_ id>   # 自動寫「等試聽」並掛待辦給 Clarence
+python3 tools/state.py set epNN --stage 等合併 --clear-wait --why "Clarence 說可以，PR #… 開了" --by "EPNN thread"
+```
+
+合併進 main 之後的「已排程」、上架後的「已上線」由 `tools/state_sync.py` 自己推（合併時和每小時）。
+
 YouTube 影片版（第 9 步）見 [`docs/video.md`](video.md)；11/28 起的做法（網頁錄製、圖表重新配色）照 [`docs/video-web.md`](video-web.md)「每集的配方」。
 
 `<ep>` 是這一集的資料夾名，例如 `ep02-harness-probe`。指令都在 repo 根目錄執行。中間檔都在 `out/`（不進 git）。

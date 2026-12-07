@@ -294,7 +294,7 @@ def remote_write(text, ref, message):
 
 def dispatch_check():
     """在 GitHub Action 裡用內建 token 寫的 commit 不會觸發 push workflow，所以直接叫 state 分支的 state-push.yml 跑一次。"""
-    if os.environ.get("GITHUB_ACTIONS") == "true":
+    if os.environ.get("GITHUB_ACTIONS") == "true" and not os.environ.get("STATE_NO_DISPATCH"):
         gh(["-X", "POST", f"repos/{REPO}/actions/workflows/state-push.yml/dispatches", "-f", "ref=state"])
 
 
