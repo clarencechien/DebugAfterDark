@@ -352,7 +352,20 @@ function _render(d){
       s: "在工作室打開 Short，相關影片選影片版（影片版 12:00 公開後才能選）；做完跟我說一聲", url: sr.length > 1 ? null : s0.url,
       links: sr.length > 1 ? sr.map(function(i){ return [epOf(i)+" Short", i.url]; }) : null, tag: "Studio", late: s0.due <= today}); }
   // 狀態正本裡等你的事：每筆都寫了去哪裡、怎麼說（tools/state.py --wait clarence）
-  ((view && view.waiting) || []).slice().reverse().forEach(function(w){
+  // 同一組（waitingOn.group，例如好幾份報告等你看）併成一條，不然會把別的事擠出前 5 條
+  var wl = [], gIdx = {};
+  ((view && view.waiting) || []).forEach(function(w){
+    if(!w.group){ wl.push(w); return; }
+    if(gIdx[w.group] === undefined){ gIdx[w.group] = wl.length; wl.push({group: w.group, items: [], where: w.where, link: w.link, due: w.due}); }
+    var g = wl[gIdx[w.group]]; g.items.push(w); if(w.due && (!g.due || w.due < g.due)) g.due = w.due;
+  });
+  wl = wl.map(function(g){
+    if(!g.items) return g;
+    if(g.items.length === 1) return g.items[0];
+    return {id: g.group, what: g.items.length+" 項 "+g.group+"（"+g.items.map(function(w){ return w.id; }).join("、")+"）", where: g.where, link: g.link, due: g.due,
+            say: g.items.map(function(w){ return w.say; }).slice(0,2).join("；")+(g.items.length > 2 ? "…" : "")};
+  });
+  wl.slice().reverse().forEach(function(w){
     var due = (w.due || "").slice(0,10);
     todo.unshift({k: due && due < today ? "過期" : due === today ? "今天" : due === tmr ? "明天" : "等你", t: w.what,
       s: /thread|聊天/.test(w.where || "") ? "去「"+w.where+"」說：「"+(w.say || "")+"」" : [w.where, w.say].filter(Boolean).join("；"), url: w.link, tag: w.id, late: due && due <= today});
