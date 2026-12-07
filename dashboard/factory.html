@@ -225,7 +225,7 @@ function _render(d){
   Object.keys(stItems).forEach(function(id){
     var f = stItems[id].files && stItems[id].files.report; if(!f || stItems[id].kind !== "report") return;
     var it = runById[id]; if(!it){ it = runById[id] = {id: id, title: id, verdict: "", answer: "", stages: ["report"], files: {}, at: 0}; }
-    it.files.report = path(f); if(it.stages.indexOf("report") < 0) it.stages.push("report");
+    it.files.report = (d.base || "") + f;   // 先畫快取時 base 還沒讀到（null），不能用 path() if(it.stages.indexOf("report") < 0) it.stages.push("report");
   });
   var RSTATES = ["候選","排隊","研究中","等你看","已上線","不收"];
   // 狀態檔有這題就以它為準（階段、優先、初稿誰寫、信任等級）；沒有才看題庫狀態欄
@@ -1059,7 +1059,7 @@ function load(){
     if(!maxEp) return r;
     return soft(loadLocalEps(maxEp)).then(function(loc){ if(loc && loc.length){ r[0].episodes = r[0].episodes.concat(loc); r[0].next = (r[0].next||[]).filter(function(x){ return !loc.some(function(l){ return l.ep === x.ep; }); }); } return r; });
   }).then(function(r){
-    render({repo: r[0], research: r[1], shorts: r[2], usage: r[3], videoLocal: r[4], view: r[5], traffic: r[6]});
+    render({repo: r[0], research: r[1], shorts: r[2], usage: r[3], videoLocal: r[4], view: r[5], traffic: r[6], base: base});
   }).catch(function(e){
     var msg = e && e.code === "not_granted" ? "你沒有允許這個頁面讀專案檔案。到頁面右上角的權限設定打開，再按重新整理。" : (e && e.message) || String(e);
     app.innerHTML = '<div class="err">讀不到資料：'+esc(msg)+'</div>';
