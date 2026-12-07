@@ -223,6 +223,14 @@ def video_line(root, year):
             dates.append(k.isoformat())
     order = merged
     vids = {**(exp.get("videos") or {}), **(exp.get("inserts_videos") or {})}
+    try:   # 新集的影片版 id 有時只寫在 youtube/uploads.json（"epNN": {"video": ...}），沒進實驗檔（EP72，12/7）
+        ups = json.loads((root / "youtube" / "uploads.json").read_text(encoding="utf-8"))
+        for k, u in ups.items():
+            m2 = re.fullmatch(r"ep(\d+)", k)
+            if m2 and isinstance(u, dict) and u.get("video"):
+                vids.setdefault(str(int(m2.group(1))), u["video"])
+    except (OSError, ValueError):
+        pass
     rows = []
     for i, (n, arm, kind) in enumerate(order):
         d = next(iter(sorted(root.glob(f"episodes/ep{n:02d}-*"))), None)
