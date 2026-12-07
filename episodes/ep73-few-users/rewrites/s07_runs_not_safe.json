@@ -1,0 +1,150 @@
+{
+ "segment": "s07_runs_not_safe",
+ "position": "第 8 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "da1b61e590d0573c74198072a95f2b34895a81101bb7c82f77bc26afc462aa4d",
+ "previous_context": "如果使用者多個十倍，每個月要付多少？這些查不到可以問 AI，但一定要自己對一次定價頁，免得它算錯啦。",
+ "original": {
+  "text": "對不讀程式的人來說，能自己檢查的訊號只有一個：能不能跑。偏偏「能跑」和「安全」是兩回事。資訊安全公司 Veracode 定期拿程式題去考一百多個 AI 模型。寫出來的程式，幾乎都能編譯，可是通過資訊安全測試的，前四次都停在五成五左右，到今年十月底，才第一次升到六成二。要注意，Veracode 自己就是賣程式碼掃描的公司。另一個例子是 Lovable，一個用講的就能生出整個網站的平台。一位工程師掃了一千六百多個上線的專案，差不多每十個就有一個，資料外人讀得到。這種事也是一樣：在有人真的去讀之前，網站主人不會收到任何通知。",
+  "lint": {
+   "chars": 256,
+   "precise_numbers": [
+    "一百",
+    "一千六百"
+   ],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 31.0,
+   "max_sentence_len": 54,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "算錢是一回事。程式寫出來能不能用，又是另一回事。\n\n對不看程式碼的人來說，能檢查的訊號只有能不能跑。但能跑就代表安全嗎？完全不是喔。其實能跑跟安全根本是兩回事嘛。\n\n有家資安公司叫 Veracode，定期測了一百多個模型。寫出來的程式幾乎都能編譯，但資安測試之前都只有五成多，直到最近才升到六成二。<short pause>\n\n再來還有一個例子是 Lovable，那是用講的就能生出整個網站的平台。有工程師去掃了一千多個上線專案，差不多每十個專案就有一個，資料庫權限完全沒設好，外人直接就能讀到裡面的資料。\n\n最麻煩的是什麼？在真的有人去抓資料之前，網站主人根本不會收到任何通知啦。",
+   "lint": {
+    "chars": 268,
+    "precise_numbers": [
+     "一百",
+     "一千"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 21.3,
+    "max_sentence_len": 53,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "算完價錢，接著就要看程式本身了。\n看不懂程式的人，通常只看能不能跑。\n但能跑跟安全，其實是分開的兩件事喔。\n有家資安公司叫 Veracode。<short pause>\n他們拿程式題去測一百多個 AI 模型。\n寫出來的程式幾乎都能跑。\n不過資安通過率，以前都卡在五成五上下。\n直到最近，才第一次升到六成二。\n你可能會想，這在現實中會怎樣？\n來看看做網站的平台 Lovable 吧。\n有人去掃了一千六百多個上線的專案。\n差不多每十個，就有一個資料庫沒鎖好。\n外人隨便都能把資料看光光。\n最麻煩的是什麼？\n因為只要外人沒去讀，\n你根本不會收到任何通知啦。",
+   "lint": {
+    "chars": 242,
+    "precise_numbers": [
+     "一百",
+     "一千六百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 15.1,
+    "max_sentence_len": 22,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "算好了錢，程式也跑得動，你就安心了嗎？\n其實對不讀程式的人來說，\n唯一能自己檢查的，就是能不能跑。\n可是能跑跟安全，完全是兩回事喔。\n資安公司 Veracode 測了一百多個模型。\n寫出來的程式幾乎都能動，\n但資安通過率前四次都停在五成五，\n到最近一次才升到六成二。<short pause>\n不過這家公司自己，就是賣程式碼掃描的啦。\n然後你看用講的就能做網站的 Lovable，\n有工程師掃了一千六百多個專案，\n差不多每十個，就有一個權限沒設好。\n外人隨便都能直接讀到資料。\n你想想看，在有人真的去讀之前，\n網站主人根本不會收到任何通知，對吧？",
+   "lint": {
+    "chars": 243,
+    "precise_numbers": [
+     "一百",
+     "一千六百"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 26.0,
+    "max_sentence_len": 52,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "算完價錢，接著就要看程式本身了。看不懂程式的人，通常只看能不能跑。但能跑跟安全，其實是分開的兩件事喔。有家資安公司叫 Veracode。<short pause>他們拿程式題去測一百多個 AI 模型。寫出來的程式幾乎都能跑。不過資安通過率，以前都卡在五成五上下。直到最近，才第一次升到六成二。你可能會想，這在現實中會怎樣？來看看做網站的平台 Lovable 吧。有人去掃了一千六百多個上線的專案。差不多每十個，就有一個資料庫沒鎖好。外人隨便都能把資料看光光。最麻煩的是什麼？因為只要外人沒去讀，你根本不會收到任何通知啦。",
+   "to": "算完錢，接著看程式本身。看不懂程式的人，通常只能看能不能跑。但能跑跟安全，其實是兩回事喔。有一家做資訊安全的公司叫 Veracode，<short pause>他們定期拿程式題去考一百多個 AI 模型。寫出來的程式，幾乎都能編譯。可是通過資訊安全測試的，前四次都卡在五成五上下，到今年十月底，才第一次升到六成二。要注意，Veracode 自己就是賣程式碼掃描的公司。那在真實世界會怎樣？來看 Lovable，一個用講的就能生出整個網站的平台。有位工程師掃了一千六百多個上線的專案，差不多每十個，就有一個的資料外人讀得到。最麻煩的是，在有人真的去讀之前，網站主人根本不會收到任何通知啦。",
+   "reason": "整段照 sources 改寫：資安是兩個字的簡稱；「看光光」誇大；補回 Veracode 是賣掃描的但書"
+  },
+  {
+   "from": "算完錢，接著看程式本身。",
+   "to": "錢的事講完了，再來看程式本身。",
+   "reason": "耳朵陷阱：算完錢→雖然玩前（Breeze）"
+  },
+  {
+   "from": "幾乎都能編譯",
+   "to": "幾乎都能跑起來",
+   "reason": "耳朵陷阱：編譯→變異（Breeze）"
+  },
+  {
+   "from": "用講的就能生出整個網站",
+   "to": "用講的就能做出整個網站",
+   "reason": "耳朵陷阱：生出→伸出（Breeze 兩次）"
+  },
+  {
+   "from": "錢的事講完了，再來看程式本身。",
+   "to": "帳單講完了，再來看程式本身。",
+   "reason": "耳朵陷阱：錢的事→前的事（Breeze 四次都聽成前）"
+  }
+ ]
+}

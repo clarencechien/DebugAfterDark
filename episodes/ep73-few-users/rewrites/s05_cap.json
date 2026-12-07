@@ -1,0 +1,158 @@
+{
+ "segment": "s05_cap",
+ "position": "第 6 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "1660368d13f1e2c297472ded986a3c1bc4ab618cad9c0d4d4c43c27d991f665b",
+ "previous_context": "所以跑得很順，只證明東西做得出來。不代表用的人變多之後，還撐得住啊。",
+ "original": {
+  "text": "撞上之後痛不痛，對得上的是另一件事：有沒有硬上限。那位資深工程師用的是免費額度，第二天就打滿，網站直接停掉，沒有帳單，他花了十個晚上去修。用 Google 地圖服務的那位，只設了預算提醒。提醒寄到的時候，一個晚上已經燒掉八千多塊。而且他事前問過 AI，AI 說他的月費方案有包含這項服務，實際上沒有。預算提醒不算上限，量爆了會停才算。再看撞上之後。會寫程式的 Seb Hoek 看得懂後台，拿帳單去問 AI，修了三個地方。那位老師修了幾個月，才找到真正的問題在哪一層。報告說，原本不會寫的人，撞上之後更難發現撞到哪裡，但四個案例裡，對得上這句話的只有他一位，是單一案例，不是統計。",
+  "lint": {
+   "chars": 282,
+   "precise_numbers": [
+    "八千"
+   ],
+   "enumerations": [
+    "第二"
+   ],
+   "sentences": 10,
+   "avg_sentence_len": 27.2,
+   "max_sentence_len": 55,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那撞上雲端帳單之後，到底會有多痛？\n其實就看你有沒有設硬上限。 <short pause>\n硬上限就像保險絲。\n用量一爆直接斷電，不會讓你一直扣款。\n像那位矽谷工程師，用的是免費額度。\n第二天打滿，網站直接停掉。\n他一毛錢都沒付，但花了十個晚上去修。\n另一位用 Google 地圖服務的朋友呢？\n他只有設預算提醒，通知寄來就來不及了。\n一個晚上就燒掉八千多塊。\n他事前問過 AI，AI 還說方案有包。\n結果根本沒有。\n所以預算提醒不算上限，會自動停掉才算。\n那撞上之後，要怎麼收尾？\n會寫程式的人看懂後台，修了三個地方。\n自學的國小老師，摸了幾個月才搞懂問題。\n這份報告說，不會寫程式的人更難除錯。\n不過四個人裡只有他一位，不是統計啦。",
+   "lint": {
+    "chars": 283,
+    "precise_numbers": [
+     "八千"
+    ],
+    "enumerations": [
+     "第二"
+    ],
+    "sentences": 18,
+    "avg_sentence_len": 14.7,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那撞上之後，到底會有多痛？\n其實就看你有沒有設硬上限。<short pause>\n什麼是硬上限？\n就是用量一爆，服務直接停掉。\n這樣一毛錢都不會多扣。\n像那位矽谷工程師，用的是免費額度。\n第二天額度打滿，網站直接停機。\n代價是花十個晚上重寫，但帳單是零元。\n另一位獨立開發者，只設了預算提醒。\n他用 Google 地圖的 API，事前還問過 AI。\nAI 說方案有包，結果根本沒有。\n提醒寄來時，一晚已經燒了八千多塊。\n對吧？預算提醒可不會幫你踩煞車啊。<short pause>\n再來看看撞上之後，善後的過程。\n會寫程式的開發者，看得懂後台儀表板。\n他拿帳單去問 AI，順利修了三個地方。\n自學的國小老師，花了幾個月才摸清楚。\n不過這份報告裡說，這只是單一案例啦。\n四個人而已，不能當成嚴格的統計喔。",
+   "lint": {
+    "chars": 301,
+    "precise_numbers": [
+     "八千"
+    ],
+    "enumerations": [
+     "第二"
+    ],
+    "sentences": 20,
+    "avg_sentence_len": 14.1,
+    "max_sentence_len": 22,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那撞上之後，到底會有多痛？\n其實就看你有沒有設硬上限。<short pause>\n像那個在矽谷的工程師，用的是免費額度。\n兩天被流量打滿，網站直接掛掉。\n他雖然沒花到錢，但也花了十個晚上去改。\n另一個做地圖的開發者，只設了預算提醒。\n他事前問過 AI，AI 說月費方案有包含。\n結果通知寄過來，一個晚上已經燒掉八千多塊。\n所以預算提醒不算上限。\n量爆了會自動停掉才算，對吧？\n再來是撞上之後，要怎麼修。<short pause>\n會寫程式的人看得懂儀表板。\n他拿去問 AI，很快就修好了三個地方。\n但那位自學的老師，修了好幾個月，\n才摸清楚問題到底在哪一層。\n不過這份報告也說，這只是單一案例的觀察，\n不是統計數據啦。",
+   "lint": {
+    "chars": 264,
+    "precise_numbers": [
+     "八千"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 16.6,
+    "max_sentence_len": 28,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "那撞上雲端帳單之後，到底會有多痛？其實就看你有沒有設硬上限。 <short pause>硬上限就像保險絲。用量一爆直接斷電，不會讓你一直扣款。像那位矽谷工程師，用的是免費額度。第二天打滿，網站直接停掉。他一毛錢都沒付，但花了十個晚上去修。另一位用 Google 地圖服務的朋友呢？他只有設預算提醒，通知寄來就來不及了。一個晚上就燒掉八千多塊。他事前問過 AI，AI 還說方案有包。結果根本沒有。所以預算提醒不算上限，會自動停掉才算。那撞上之後，要怎麼收尾？會寫程式的人看懂後台，修了三個地方。自學的國小老師，摸了幾個月才搞懂問題。這份報告說，不會寫程式的人更難除錯。不過四個人裡只有他一位，不是統計啦。",
+   "to": "那撞上之後，到底有多痛？對得上的是另一件事：有沒有硬上限。<short pause>硬上限就像保險絲，用量一爆就直接斷掉，不會一直扣錢。像那位矽谷的工程師，用的是免費額度，第二天就打滿，網站直接停掉。他一毛錢都沒付，但花了十個晚上去修。用 Google 地圖服務的那位呢？他只設了預算提醒，通知寄來的時候，一個晚上已經燒掉八千多塊。而且他事前問過 AI，AI 說他的方案有包含，結果根本沒有。所以預算提醒不算上限，量爆了會自己停才算。再看撞上之後。會寫程式的 Seb Hoek 看得懂後台，修了三個地方。那位老師呢，摸了好幾個月才找到問題在哪一層。報告說，原本不會寫程式的人，撞上之後更難發現撞到哪裡。不過四個人裡只有他一位，是單一案例，不是統計啦。",
+   "reason": "整段照 sources 改寫：「會寫程式的人」→Seb Hoek（素材只寫他一位）；「更難除錯」→更難發現撞到哪裡（照素材）"
+  },
+  {
+   "from": "報告說，原本不會寫程式的人",
+   "to": "這份報告說，原本不會寫程式的人",
+   "reason": "句首報告說（bare_report）／語助詞"
+  },
+  {
+   "from": "對得上的是另一件事：有沒有硬上限。<short pause>硬上限就像保險絲",
+   "to": "要看另一件事：有沒有設用量上限。<short pause>這種上限就像保險絲",
+   "reason": "耳朵陷阱：硬上限→硬上線（同音，三次都聽成上線）；對得上→對著上"
+  },
+  {
+   "from": "第二天就打滿",
+   "to": "第二天就用完了",
+   "reason": "耳朵陷阱：打滿→搭滿"
+  },
+  {
+   "from": "摸了好幾個月",
+   "to": "花了好幾個月",
+   "reason": "耳朵陷阱：摸→磨"
+  },
+  {
+   "from": "是單一案例，不是統計啦。",
+   "to": "這只是單一案例啦。",
+   "reason": "耳朵陷阱：統計→同計／同機（Breeze 六次）"
+  },
+  {
+   "from": "像那位矽谷的工程師",
+   "to": "像那位資深工程師",
+   "reason": "Clarence 12/7：矽谷被念成「歸谷」（台灣念夕谷），避開這個字"
+  }
+ ]
+}

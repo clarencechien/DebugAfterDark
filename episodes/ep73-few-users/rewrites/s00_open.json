@@ -1,0 +1,141 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 10 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "e4ed59b2d57fe05f1f8cae820f3a83e68aa58a274d665acee3bb7ade89192769",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "一位國小老師，用 AI 做了一個幫學生加分的班級小工具。幾個月後，每個月有五萬多人在用。今年九月，他收到一張兩千八百多塊的雲端帳單。程式沒有壞，功能也都對。出事的，是一件上線前沒人算過的事。而且這件事，資深工程師、寫了二十五年程式的人，也一樣漏算過。這集回答一個問題：不會寫程式的人，學一套「用 AI 做軟體」的方法，到底夠不夠用？答案是：方法夠你做出來，少了什麼，要等用的人變多那天才看得到。",
+  "lint": {
+   "chars": 193,
+   "precise_numbers": [
+    "五萬",
+    "兩千八百",
+    "二十五"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 23.1,
+   "max_sentence_len": 38,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "一位國小老師，用 AI 做了幫學生加分的工具。幾個月後，每個月有五萬多人在用喔。然後，他收到一張兩千八百多塊的雲端帳單。其實程式根本沒有壞，功能也全都正常。出事的，是一件大家上線前都沒算過的事。你想想看，連寫了二十幾年的資深工程師，也都漏算過。那靠這套方法做軟體，到底夠不夠用？講白了，方法絕對夠你做出來。<short pause>但真正少了什麼，要等用的人變多才看得到啦。",
+   "lint": {
+    "chars": 172,
+    "precise_numbers": [
+     "五萬",
+     "兩千八百",
+     "二十"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 18.1,
+    "max_sentence_len": 24,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "用 AI 寫的小工具功能完全正常，結果收到一張快三千塊的帳單。有位國小老師用 AI 做了加分工具。<short pause>幾個月後，每個月有五萬多人在用。九月的時候，他收到兩千八百多塊的雲端帳單。程式根本沒有壞，功能也都完全正常喔。那到底出事在哪裡？其實是一件上線前沒人算過的事。<short pause>對，而且連寫了二十幾年的工程師也漏算過。所以你想想看，不會寫程式的人靠 AI 做軟體，真的夠嗎？講白了，這套方法絕對夠你做出來。但缺了什麼，要等人變多的那天才看得到啦。",
+   "lint": {
+    "chars": 206,
+    "precise_numbers": [
+     "三千",
+     "五萬",
+     "兩千八百",
+     "二十"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 28,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "有位國小老師，用 AI 做了一個班級工具。\n專門用來幫學生加分。\n才過幾個月，每個月就有五萬多人在用。\n結果九月的時候，他收到一張雲端帳單。\n金額是兩千八百多塊。<short pause>\n其實程式沒有壞，功能也都完全正常喔。\n出事的是一件上線前沒人算過的事。\n連寫了二十幾年的工程師，也都漏算過對吧？\n你想想看，靠 AI 寫軟體到底夠不夠用？\n答案是，這套方法絕對夠你把東西做出來。\n但少了什麼，要等用的人變多才看得到啦。",
+   "lint": {
+    "chars": 185,
+    "precise_numbers": [
+     "五萬",
+     "兩千八百",
+     "二十"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "有位國小老師，用 AI 做了一個班級工具。專門用來幫學生加分。才過幾個月，每個月就有五萬多人在用。結果九月的時候，他收到一張雲端帳單。金額是兩千八百多塊。<short pause>其實程式沒有壞，功能也都完全正常喔。出事的是一件上線前沒人算過的事。連寫了二十幾年的工程師，也都漏算過對吧？你想想看，靠 AI 寫軟體到底夠不夠用？答案是，這套方法絕對夠你把東西做出來。但少了什麼，要等用的人變多才看得到啦。",
+   "to": "有位國小老師，用 AI 做了一個班級工具，專門用來幫學生加分。才過幾個月，每個月就有五萬多人在用。結果九月的時候，他收到一張雲端帳單，兩千八百多塊。<short pause>其實程式沒有壞，功能也都正常喔。出事的，是一件上線前沒人算過的事。而且這件事，資深工程師、寫了二十五年程式的人，也一樣漏算過。所以今晚想回答一個問題：不會寫程式的人，學一套用 AI 做軟體的方法，到底夠不夠用？先講答案：方法夠你把東西做出來。少了什麼，要等用的人變多那天，才看得到啦。",
+   "reason": "整段照 sources 改寫：照素材：二十五年、資深工程師；問題要講清楚是不會寫程式的人學一套方法；拿掉「絕對」「對吧」"
+  },
+  {
+   "from": "所以今晚想回答一個問題：不會寫程式的人",
+   "to": "所以今晚想回答一個問題，不會寫程式的人",
+   "reason": "twtone：對舉／結論提示冒號"
+  },
+  {
+   "from": "先講答案：方法夠你",
+   "to": "先講答案，方法夠你",
+   "reason": "twtone：對舉／結論提示冒號"
+  }
+ ]
+}

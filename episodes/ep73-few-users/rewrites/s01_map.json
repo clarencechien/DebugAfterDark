@@ -1,0 +1,144 @@
+{
+ "segment": "s01_map",
+ "position": "第 2 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "878badebbcb5da5f1ee30f80e5ae4ebeacd4f2062eff1f08c22e09a027da68b6",
+ "previous_context": "答案是，這套方法絕對夠你把東西做出來。但少了什麼，要等用的人變多才看得到啦。",
+ "original": {
+  "text": "先講這位老師。他有資訊科的教師資格，可以教資訊課，可是他在公開專欄裡自己說，不是資訊工程本科出身，原本不會寫程式，是跟 AI 一起協作，一路自學做出來的。報告沒寫他的名字和學校，我們也不提。他先在 2025 年十月做出自己要用的加分工具。隔年五月加了學生端，學生掃 QR code 就能進來，用的人從老師一個，變成全班。他做對的事其實不少：資料主要存在自己的裝置上，雲端備份一天最多存三次，學生的操作會經過後端檢查來防作弊。工具免費給大家用，伺服器的錢他自己付。今晚只講三件事：他漏了哪一步、為什麼一開始都很順、還有哪幾樣基本功是省不掉的。",
+  "lint": {
+   "chars": 263,
+   "precise_numbers": [
+    "2025"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 31.9,
+   "max_sentence_len": 67,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "我們來看一個真實案例。主角是一位台灣的國小老師。他雖然能教資訊課，但不是資工科班。過去其實完全不會寫程式喔。他是靠著跟 AI 一起自學做出來的。\n\n一開始，他先做自己用的課堂加分工具。後來加了學生端，讓學生掃 QR code 進來。用的人就從他一個，變成整個班級。接著擴散出去。最高峰一個月有五點四萬人在用。<short pause>\n\n其實他做對的事情不少耶。資料盡量留在使用者自己的裝置。雲端備份一天最多存三次。學生的操作也有後端檢查來防作弊。而且工具免費，伺服器費用他自己付。\n\n那到底少了什麼？你想想看。人一變多，狀況就完全不同了，對吧？今晚我們就來聊，他到底少算了哪一步。",
+   "lint": {
+    "chars": 267,
+    "precise_numbers": [
+     "五點四萬"
+    ],
+    "enumerations": [],
+    "sentences": 19,
+    "avg_sentence_len": 13.1,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "拿台灣一位國小老師的例子來說吧。\n他雖然教資訊課，但其實不是資工本科出身。\n他原本不會寫程式，全靠跟 AI 協作自學。\n一開始，他只做給自己當課堂加分工具。\n後來他加了學生端，讓學生掃 QR code 進來。\n用的人一下子從一個人，直接變成全班。\n<short pause>\n結果不到一年，每個月有五萬四千人在用。\n你想想看，這已經不是單純的小玩具了吧？\n其實他做對的事情很多喔。\n像資料主要存在本機，也就是自己的電腦裡。\n雲端備份一天也限制最多存三次。\n學生加分會透過後端檢查，防止有人作弊。\n而且工具完全免費，伺服器費用全自己出。\n但等到帳單送來，他才發現少算了一件事。\n今天我們就來看看，他到底漏掉了哪一步。",
+   "lint": {
+    "chars": 274,
+    "precise_numbers": [
+     "五萬四千"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [
+     "透過"
+    ],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們就來看這個真實案例。主角是台灣的一位國小老師。他其實有教資訊課的資格。不過他不是資工本科出身的。以前完全沒有寫程式的底子喔。他是跟 AI 協作自學，一步一步做出來的。<short pause> 一開始，他只是做自己課堂用的加分工具。後來加了學生端，讓學生掃 QR code。你看，使用者就從一個人變成全班，對吧？結果後來使用者一路衝到五點四萬人。其實他做對的事情很多耶。像是資料主要存在自己的裝置上。雲端備份一天也只限制存三次。學生的操作還經過後端判定來防作弊。這款工具完全免費，伺服器費用都自己扛。<short pause> 那等到帳單寄來，到底少算了什麼？這就是我們接下來要看的事情啦。",
+   "lint": {
+    "chars": 265,
+    "precise_numbers": [
+     "五點四萬"
+    ],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 14.6,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "我們來看一個真實案例。主角是一位台灣的國小老師。他雖然能教資訊課，但不是資工科班。過去其實完全不會寫程式喔。他是靠著跟 AI 一起自學做出來的。一開始，他先做自己用的課堂加分工具。後來加了學生端，讓學生掃 QR code 進來。用的人就從他一個，變成整個班級。接著擴散出去。最高峰一個月有五點四萬人在用。<short pause>其實他做對的事情不少耶。資料盡量留在使用者自己的裝置。雲端備份一天最多存三次。學生的操作也有後端檢查來防作弊。而且工具免費，伺服器費用他自己付。那到底少了什麼？你想想看。人一變多，狀況就完全不同了，對吧？今晚我們就來聊，他到底少算了哪一步。",
+   "to": "先來看這位老師。他有資訊科的教師資格，可以教資訊課。可是他在公開專欄裡自己說，不是資訊工程本科出身，原本不會寫程式，是跟 AI 一起協作，一路自學做出來的。一開始，他先做自己要用的加分工具。後來加了學生端，學生掃 QR code 就能進來，用的人就從他一個，變成整個班級。到今年九月，一個月有五萬多人在用。<short pause>其實他做對的事情不少耶。資料主要存在自己的裝置上，雲端備份一天最多存三次，學生的操作也有後端檢查來防作弊。工具免費，伺服器的錢他自己付。今晚只聊三件事：他漏了哪一步、為什麼一開始都很順，還有哪幾樣基本功是省不掉的。",
+   "reason": "整段照 sources 改寫：資工是兩個字的簡稱；「完全不會」「最高峰五點四萬」照素材改（五點四萬是九月的月活躍）；補回三件事的路線圖"
+  },
+  {
+   "from": "不是資訊工程本科出身，原本不會寫程式，是跟 AI",
+   "to": "不是資訊工程本科出身，原本不會寫程式。他跟 AI",
+   "reason": "twtone：對舉／結論提示冒號"
+  },
+  {
+   "from": "他有資訊科的教師資格，可以教資訊課。",
+   "to": "他有資訊科的教師資格，也就是可以在學校教電腦。",
+   "reason": "耳朵陷阱：資訊課→資訊科（Breeze 三次都聽錯）"
+  },
+  {
+   "from": "他跟 AI 一起協作，一路自學",
+   "to": "他跟 AI 一起邊做邊學，一路自學",
+   "reason": "耳朵陷阱：協作→寫作（Breeze 兩次）"
+  },
+  {
+   "from": "今晚只聊三件事",
+   "to": "今晚我們只聊三件事",
+   "reason": "耳朵陷阱：只聊→資料（Breeze 兩次）"
+  }
+ ]
+}

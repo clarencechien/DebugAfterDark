@@ -1,0 +1,124 @@
+{
+ "segment": "s06_four",
+ "position": "第 7 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "942cb5eb54f2e6a32fd96d8724d6a2104e5f490725cb53307cddb794670ae6f7",
+ "previous_context": "這份報告說，不會寫程式的人更難除錯。不過四個人裡只有他一位，不是統計啦。",
+ "original": {
+  "text": "「還是要有基本功」這句話太空了。報告把它拆成四樣查得到的事：驗證、權限、回復、上限。都不是語法。驗證，是 AI 寫出來的東西有沒有人查過：拿錯的資料、別人的帳號、沒登入的瀏覽器，各試一次。權限，是誰讀得到、誰改得到，放在網頁上的金鑰，不能是打得開整個資料庫的那一把。回復，是改壞了能不能退回上一版，資料是不是另外還有一份。上限，是量爆的時候，服務會停掉還是照寄帳單；它是按次、按下載量，還是按人數算錢；用的人變十倍、一百倍，月費各是多少。查不到的可以問 AI，但要它給數字，再自己對一次定價頁。剛剛那位用地圖服務的，就是 AI 答錯了。",
+  "lint": {
+   "chars": 263,
+   "precise_numbers": [
+    "一百"
+   ],
+   "enumerations": [],
+   "sentences": 9,
+   "avg_sentence_len": 28.2,
+   "max_sentence_len": 57,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "大家常說寫程式還是要有基本功，\n但這句話其實很空，對吧？\n這份報告把基本功拆成四樣查得到的事，\n而且都不是在背語法喔。\n第一個是驗證，\n就是 AI 寫出來的東西你有沒有查過。\n拿錯的資料、沒登入的瀏覽器，試一次就知道。\n再來是權限，也就是誰看得到、誰能改。\n網頁上的金鑰，不能拿去開整個資料庫嘛。\n然後是回復，改壞了能不能退回上一版？\n資料在別的地方有沒有留一份？<short pause>\n最後一個是上限，\n就是流量爆掉的時候，\n服務會直接停掉，還是繼續寄帳單？\n如果使用者突然變成一百倍，月費會是多少？\n這些搞不清楚的可以問 AI，\n但還是要自己去對一次定價頁啦。\n像前面那個地圖服務，就是 AI 自己算錯。",
+   "lint": {
+    "chars": 271,
+    "precise_numbers": [
+     "一百"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 21.6,
+    "max_sentence_len": 33,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 5,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "大家常說要有基本功，但這句話其實太抽象了對吧？這份報告把它拆成四樣查得到的事。這些都跟語法沒關係喔。<short pause>第一個是驗證。也就是 AI 寫好之後，到底有沒有人查過？你拿沒登入的瀏覽器試一次就知道了。再來是權限。放在網頁上的金鑰，不能開整個資料庫嘛。然後是回復。萬一改壞了，能不能退回上一版？另外一邊是不是還留有一份備份。最後一個是上限。<short pause>服務爆掉的時候，是會停掉還是照寄帳單？當使用者變很多，錢到底會怎麼算？這些如果不知道，其實可以去問 AI。但記得要它給數字，自己再對一次定價頁喔。之前地圖服務的事故，就是 AI 算錯了啦。",
+   "lint": {
+    "chars": 253,
+    "precise_numbers": [
+     "萬一"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 17,
+    "avg_sentence_len": 13.9,
+    "max_sentence_len": 22,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 5,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "大家常說要有基本功。\n但這句話其實很空，對吧？\n這份報告把它拆成四樣查得到的東西。\n而且這些都跟寫程式的語法無關喔。<short pause>\n像是驗證。\nAI 寫出來的東西，有沒有人查過？\n拿別人的帳號試一次就知道了。\n再來是權限，也就是誰看得到、誰能改。\n放在網頁上的金鑰，不能直接打開資料庫。\n然後是回復，改壞了退不退得回去？\n資料在別的地方有沒有備份？\n還有一個是上限。\n你想想看，流量爆掉的時候，\n系統是會停掉，還是繼續算錢寄帳單？\n如果使用者多個十倍，每個月要付多少？\n這些查不到可以問 AI，\n但一定要自己對一次定價頁，免得它算錯啦。",
+   "lint": {
+    "chars": 243,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.2,
+    "max_sentence_len": 30,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 6,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "大家常說要有基本功。但這句話其實很空，對吧？這份報告把它拆成四樣查得到的東西。而且這些都跟寫程式的語法無關喔。<short pause>像是驗證。AI 寫出來的東西，有沒有人查過？拿別人的帳號試一次就知道了。再來是權限，也就是誰看得到、誰能改。放在網頁上的金鑰，不能直接打開資料庫。然後是回復，改壞了退不退得回去？資料在別的地方有沒有備份？還有一個是上限。你想想看，流量爆掉的時候，系統是會停掉，還是繼續算錢寄帳單？如果使用者多個十倍，每個月要付多少？這些查不到可以問 AI，但一定要自己對一次定價頁，免得它算錯啦。",
+   "to": "大家常說，還是要有基本功。但這句話其實很空，對吧？這份報告把它拆成四樣查得到的事，而且都跟程式的語法無關喔。<short pause>第一樣是驗證：AI 寫出來的東西，有沒有人查過？拿錯的資料、別人的帳號、沒登入的瀏覽器，各試一次。第二樣是權限，也就是誰看得到、誰能改。放在網頁上的金鑰，不能是打得開整個資料庫的那一把。第三樣是回復：改壞了退不退得回去？資料在別的地方有沒有另外一份？最後一樣是上限。流量爆掉的時候，服務會停掉，還是照樣寄帳單？用的人多了十倍、一百倍，每個月要付多少？這些查不到可以問 AI，但要它給數字，再自己對一次定價頁。剛剛那位用地圖服務的，就是 AI 答錯了。",
+   "reason": "整段照 sources 改寫：驗證、金鑰照素材補完整；補回「要 AI 給數字、對定價頁」與地圖案例 AI 答錯"
+  }
+ ]
+}
