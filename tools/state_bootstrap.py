@@ -4,7 +4,10 @@
   python3 tools/state_bootstrap.py --out /tmp/state.json      # 只寫本機，給人抽查
   python3 tools/state_bootstrap.py --push                     # 寫進 state 分支（分支已存在且有內容時拒絕，免得蓋掉）
 
-之後就不再推測：各工具與 thread 用 tools/state.py set 寫轉換。研究題（Qnn）在遷移第 5 步才進來。
+之後就不再推測：各工具與 thread 用 tools/state.py set 寫轉換。
+
+研究題（遷移第 5 步）：
+  python3 tools/state_bootstrap.py --research /mnt/project-files/research/questions.md --merge   # 只補 state 裡還沒有的 Qnn，不動已有的
 只用標準函式庫，讀目前的工作目錄（請在最新的 main 上跑）。
 """
 import argparse
@@ -117,12 +120,93 @@ def build(root, now):
     return {"schema": 1, "_說明": "工廠狀態正本。只用 tools/state.py 寫；格式見 docs/state.md。", "generatedFrom": "state_bootstrap.py", "items": items}
 
 
+RESEARCH_THREAD = "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt37E4TyZzv4XvpBARwpZMRUF"
+STATUS = ("候選", "排隊", "研究中", "等你看", "已上線", "不收")
+
+
+def version_key(path):
+    """Q79-report-v1.1.html → (1, 1)；沒寫版號當 v1（Q02-report-v03 → (3,)）。"""
+    m = re.search(r"[-.]v(\d+(?:\.\d+)*)\.html$", path)
+    return tuple(int(x) for x in m.group(1).split(".")) if m else (1,)
+
+
+def research_items(md_path, now):
+    """questions.md 的題目表（表頭「編號 | 問題 … | 狀態」，到「## 對帳簿」為止）→ {Qnn: item}。同一題只取第一次出現。"""
+    md = Path(md_path).read_text(encoding="utf-8").split("\n## 對帳簿")[0]
+    stamp, items, head, section = now.isoformat(timespec="seconds"), {}, None, ""
+    for line in md.splitlines():
+        if line.startswith("## "):
+            section, head = line[3:].strip(), None
+            continue
+        if not line.startswith("|"):
+            head = None
+            continue
+        cells = [c.strip() for c in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
+        if cells and cells[0] == "編號":
+            head = cells
+            continue
+        if not head or not re.fullmatch(r"[QRC]\d+", cells[0] or "") or cells[0] in items or "狀態" not in head:
+            continue
+        col = dict(zip(head, cells))
+        raw = col.get("狀態", "")
+        stage = next((w for w in STATUS if raw.startswith(w)), None)
+        if not stage:
+            continue
+        q = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", col.get("問題", "")).strip()
+        it = {"kind": "report", "title": q[:120], "stage": stage, "series": section, "updatedAt": stamp, "updatedBy": "state_bootstrap.py --research"}
+        u = re.search(r"\((https://imitator\.ai-apps\.work/r/[^)\s]+)\)", raw)
+        if u:
+            it["url"] = u.group(1)
+        pr = re.search(r"優先\s*(\d+)", raw)
+        if stage == "排隊" and pr:
+            it["priority"] = int(pr.group(1))
+        # 版本看 runs/ 裡實際有的檔，不看狀態欄的連結（v1.1 常常只有檔案、沒寫進連結）
+        reps = [str(p.relative_to(Path(md_path).parent)) for p in Path(md_path).parent.glob(f"runs/*/*/{cells[0]}-report*.html")
+                if ".raw." not in p.name and ".prefix." not in p.name]
+        reps = [x for x in reps if re.fullmatch(rf"{cells[0]}-report(?:[-.]v[\d.]+)?\.html", Path(x).name)]
+        if reps:
+            best = max(reps, key=lambda x: (version_key(x), x))
+            it.setdefault("files", {})["report"] = "research/" + best
+            it["version"] = "v" + ".".join(map(str, version_key(best)))
+        if stage in ("等你看", "候選"):
+            n = cells[0]
+            it["waitingOn"] = {"who": "clarence", "group": "研究等你看" if stage == "等你看" else "候選題",
+                               "what": f"看 {n} 報告" + (f" {it['version']}" if it.get("version") else "") if stage == "等你看" else f"決定 {n} 收不收",
+                               "where": "自動研究 thread", "say": f"{n} 可以上（或說要改哪裡）" if stage == "等你看" else f"{n} 可以／{n} 不收",
+                               "link": RESEARCH_THREAD}
+        if stage == "已上線" and not it.get("url"):
+            continue   # 沒有網址的「已上線」格式不完整，交給 auto-research thread 補
+        items[cells[0]] = it
+    return items
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out")
     ap.add_argument("--push", action="store_true")
+    ap.add_argument("--research", help="questions.md 的路徑：產生研究題（Qnn）")
+    ap.add_argument("--merge", action="store_true", help="跟 --research：只補 state 分支裡還沒有的題目")
     a = ap.parse_args()
     now = dt.datetime.now(TPE)
+    if a.research:
+        new = research_items(a.research, now)
+        if not a.merge:
+            print(json.dumps(new, ensure_ascii=False, indent=1)[:3000])
+            print(f"{len(new)} 題（只印出；加 --merge 寫進 state 分支）")
+            return 0
+
+        def mutate(st):
+            items = st.setdefault("items", {})
+            added = [k for k in new if k not in items]
+            for k in added:
+                items[k] = new[k]
+            errs = S.check_all({"items": {k: items[k] for k in added}})
+            if errs:
+                raise S.StateError("；".join(errs[:5]))
+            return added
+        added = S.transact(mutate, lambda ad: f"bootstrap research: 補 {len(ad)} 題（questions.md 狀態欄）")
+        print(f"補進 {len(added)} 題")
+        return 0
     state = build(ROOT, now)
     errs = S.check_all(state)
     if errs:

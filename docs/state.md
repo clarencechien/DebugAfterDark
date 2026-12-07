@@ -34,6 +34,7 @@ dashboard 只讀這份。每一集、每支影片版、每支 Short、每份研�
 ```
 
 - `youtube.id`、`version`、`url`、`files.mp4/mp3/report` 被換掉時，舊值自動進 `replaced`。重傳、出 v1.1 就直接改正本。
+- `waitingOn.group` 相同的幾項，dashboard 併成一條（例：「8 項 研究等你看」）。
 - `waitingOn.who` 是 `clarence` 時一定要有 `where` 和 `say`：dashboard 的「你下一步」直接顯示，Clarence 照抄去下指令。
 - **狀態跟著真實世界走，不等 PR 合併。** 影片重傳了、Short 上了，就在那一刻寫進狀態；PR 只管 repo 裡的檔案什麼時候進 main。
   （12/7 EP72：13:38 換開場 B 重傳成 eVXHiiDuOTg，PR 136 還開著，舊推測就一直顯示舊 id。）
@@ -62,6 +63,8 @@ python3 tools/state.py get ep72-video
 | 「已上線」、Short 的「設相關影片」待辦掛上與清掉 | `tools/state_sync.py`，yt-autofix 每小時 :17 跑完接著跑 |
 | podcast「等試聽」＋等 Clarence 的待辦 | `tools/review_html.py`（有 mp3 時；`--thread` 帶這集 thread） |
 | podcast「已排程」（合併進 main）、「已上線」（feed.xml 有這集） | `tools/state_sync.py`：合併到 main 時（factory-state.yml）和每小時 |
+| 研究題：研究中、等你看（附 version、files.report、等 Clarence 的待辦，`--group 研究等你看`） | `research/api_draft.py` 各步驟跑完時（auto-research thread 接上） |
+| 研究題：已上線 | 發佈的人：imitator 合併後等幾秒查網址，200 才寫 `--stage 已上線 --set url=…`；查不到就掛 `--wait clarence`（「imitator 上看不到 Qnn，請人工確認」） |
 | 寫稿、錄製、等合併、做畫面、擱置、其他人工決定 | 做的 thread：`tools/state.py set …`（見 docs/recipe.md 總覽下面） |
 
 ## 遷移（見提案 https://claude.ai/artifact/MQNb1bGhdifbcsuwVqkBvZ）
@@ -69,5 +72,5 @@ python3 tools/state.py get ep72-video
 1. `tools/state.py` + `tools/state_bootstrap.py`：從舊推測產生第一份 state.json。✓
 2. ✓ `state` 分支 push → state-push.yml 呼叫 factory-state.yml：一致性檢查、產生 dashboard 讀的檔；dashboard 改讀它，舊推測並排比對一週。
 3. ✓ 影片版線與 Short：yt_upload、渲染、yt_autofix（每小時 :17，順便把過了 publishAt 的推到「已上線」）、short_related 寫狀態。
-4. ✓ Podcast 線。 5. 研究線（imitator 發佈後等幾秒查網址，查不到就掛 waitingOn 請 Clarence 人工確認）。
+4. ✓ Podcast 線。 5. ✓ 研究線（questions.md 一次匯入 `state_bootstrap.py --research … --merge`，版本看 runs/ 實際的檔；imitator 發佈後等幾秒查網址，查不到就掛 waitingOn 請 Clarence 人工確認）。
 6. 拿掉舊推測與每 4 小時的 cron，留每天一次的一致性檢查。

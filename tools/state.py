@@ -54,7 +54,7 @@ REQUIRED = {
 }
 # 這些欄位被換掉時，舊值記進 replaced
 TRACKED = ("youtube.id", "version", "url", "files.mp4", "files.mp3", "files.report")
-WAIT_KEYS = ("who", "what", "where", "say", "link", "due")
+WAIT_KEYS = ("who", "what", "where", "say", "link", "due", "group")
 
 
 class StateError(Exception):
@@ -367,6 +367,7 @@ def main(argv=None):
     s.add_argument("--say", help="可以怎麼說（給 Clarence 照抄的指令）")
     s.add_argument("--link")
     s.add_argument("--due", help="YYYY-MM-DD 或 ISO 時間")
+    s.add_argument("--group", help="同一組的待辦在 dashboard 併成一條（例：研究等你看）")
     s.add_argument("--clear-wait", action="store_true")
     s.add_argument("--forward-only", action="store_true", help="已經在 --stage 之後的就不往回退")
     s.add_argument("--why", required=True)
@@ -399,7 +400,7 @@ def main(argv=None):
                     raise StateError(f"--set 要寫成 PATH=VALUE：{kv}")
                 k, v = kv.split("=", 1)
                 sets.append((k, parse_value(v)))
-            wait = {"who": a.wait, "what": a.what, "where": a.where, "say": a.say, "link": a.link, "due": a.due} if a.wait else None
+            wait = {"who": a.wait, "what": a.what, "where": a.where, "say": a.say, "link": a.link, "due": a.due, "group": a.group} if a.wait else None
 
             def mutate(state):
                 return apply(state, a.id, stage=a.stage, sets=sets, wait=wait, clear_wait=a.clear_wait, why=a.why, by=a.by,
