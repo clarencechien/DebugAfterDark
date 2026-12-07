@@ -13,7 +13,7 @@ dashboard 只讀這份，不再從十幾個檔案自己推。誰做完事就由�
 
 每次 set 是 `state` 分支上的一個 commit（訊息寫「誰、從哪一階到哪一階、為什麼」），所以 git log 就是歷史。
 同時有兩個人寫時，後到的會被 GitHub 擋下（sha 不符），這裡自動重讀再套一次，不會互相蓋掉。
-寫入後若在 GitHub Action 裡（內建 token 寫的 commit 不會觸發別的 workflow），會再 dispatch state-check。
+寫入後若在 GitHub Action 裡（內建 token 寫的 commit 不會觸發別的 workflow），會再 dispatch state-push.yml。
 
 換版、重傳時直接改正本：youtube.id、version、url 有舊值又被改掉，舊值自動記進 replaced，不會兩處各記一半。
 不合理的寫入直接失敗（例如「已上傳」卻沒有 youtube.id），不會留下半套。
@@ -288,9 +288,9 @@ def remote_write(text, ref, message):
 
 
 def dispatch_check():
-    """在 GitHub Action 裡用內建 token 寫的 commit 不會觸發 push workflow，所以直接叫 state-check 跑一次。"""
+    """在 GitHub Action 裡用內建 token 寫的 commit 不會觸發 push workflow，所以直接叫 state 分支的 state-push.yml 跑一次。"""
     if os.environ.get("GITHUB_ACTIONS") == "true":
-        gh(["-X", "POST", f"repos/{REPO}/actions/workflows/state-check.yml/dispatches", "-f", "ref=main"])
+        gh(["-X", "POST", f"repos/{REPO}/actions/workflows/state-push.yml/dispatches", "-f", "ref=state"])
 
 
 def dumps(state):

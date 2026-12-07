@@ -342,13 +342,21 @@ function _render(d){
     todo.push({k: "成效建議", t: ci > 0 ? a0.slice(0, ci) : a0.split("。")[0], s: (ci > 0 ? a0.slice(ci+1).split("。")[0]+"。" : "")+rest, jump: "pline-5", tag: "成效"}); }
   var today = dayKey(new Date());
   var tmr = dayKey(new Date(Date.now()+864e5));
+  var view = d.view && d.view.items ? d.view : null, stWait = {};
+  ((view && view.waiting) || []).forEach(function(w){ stWait[w.id] = 1; });
   // Short 改相關影片：到期的合成一條（一支一個按鈕），不然好幾支會把「接著試聽」擠出前 5 條
-  var sr = ((repo && repo.todo) || []).filter(function(i){ return i.kind === "short-related" && i.status === "open" && i.due && i.due <= tmr; })
+  var sr = ((repo && repo.todo) || []).filter(function(i){ var m = /EP(\d+)/.exec(i.text || ""); return i.kind === "short-related" && i.status === "open" && i.due && i.due <= tmr && !(m && stWait["ep"+m[1]+"-short"]); })
     .sort(function(a,b){ return a.due < b.due ? -1 : 1; });
   if(sr.length){ var s0 = sr[0], epOf = function(i){ var m = /EP\d+/.exec(i.text); return m ? m[0] : i.due.slice(5); };
     todo.unshift({k: s0.due < today ? "過期" : s0.due === today ? "今天" : "明天", t: sr.length > 1 ? sr.length+" 支 Short 要改相關影片（"+sr.map(epOf).join("、")+"）" : s0.text,
       s: "在工作室打開 Short，相關影片選影片版（影片版 12:00 公開後才能選）；做完跟我說一聲", url: sr.length > 1 ? null : s0.url,
       links: sr.length > 1 ? sr.map(function(i){ return [epOf(i)+" Short", i.url]; }) : null, tag: "Studio", late: s0.due <= today}); }
+  // 狀態正本裡等你的事：每筆都寫了去哪裡、怎麼說（tools/state.py --wait clarence）
+  ((view && view.waiting) || []).slice().reverse().forEach(function(w){
+    var due = (w.due || "").slice(0,10);
+    todo.unshift({k: due && due < today ? "過期" : due === today ? "今天" : due === tmr ? "明天" : "等你", t: w.what,
+      s: /thread|聊天/.test(w.where || "") ? "去「"+w.where+"」說：「"+(w.say || "")+"」" : [w.where, w.say].filter(Boolean).join("；"), url: w.link, tag: w.id, late: due && due <= today});
+  });
   ((repo && repo.todo) || []).filter(function(i){ return i.owner === "Clarence" && i.status === "open" && i.kind !== "short-related"; })
     .sort(function(a,b){ return (a.due||"9") < (b.due||"9") ? -1 : 1; }).slice(0,2).forEach(function(i){
       todo.push({k: i.due && i.due <= today ? "到期" : "待辦", t: i.text, s: i.due ? "期限 "+i.due.slice(5).replace("-","/") : "", tag: "待辦", late: i.due && i.due < today});
@@ -364,6 +372,14 @@ function _render(d){
       (x.jump ? '<div class="opens"><a class="btn" href="#'+x.jump+'" data-step="'+x.jump+'">看清單</a></div>' : "")+'</div></li>';
   }).join("");
   html += '<section class="next"><div class="sh"><h2>你下一步</h2></div>'+(y ? '<ul class="rows">'+y+'</ul>' : '<p class="empty">目前沒有等你的事。</p>')+'</section>';
+  // 對不上：狀態正本跟 YouTube、main 上的檔案不一致（tools/state_view.py）。跟舊推測的比對（shadow）只給 thread 看，不列在這裡
+  if(view){
+    var drift = (view.drift || []).filter(function(x){ return !x.shadow; });
+    html += '<section><div class="sh"><h2>狀態對不上'+(drift.length ? "（"+drift.length+"）" : "")+'</h2></div>'+
+      (drift.length ? '<ul class="rows">'+drift.map(function(x){ return '<li><div class="when"><span class="chip bad">'+esc(x.id)+'</span></div><div class="body"><div class="t">'+esc(x.what)+'</div><div class="sub">'+esc(x.detail || "")+'；在專案聊天說「修 '+esc(x.id)+' 的狀態」</div></div></li>'; }).join("")+'</ul>'
+        : '<p class="empty">狀態檔跟 YouTube、repo 都對得上。</p>')+
+      '<p class="sub">狀態更新於 '+esc(String(view.generated || "").replace("T"," ").slice(0,16))+(view.stateCommit ? "（state@"+esc(view.stateCommit)+"）" : "")+'；'+esc(Object.keys(view.checks || {}).map(function(k){ return view.checks[k]; }).join("、"))+'</p></section>';
+  }
 
   // ── 2. Podcast 線 ──
   var schedRow = function(e){
@@ -535,7 +551,10 @@ function _render(d){
     if(r.visuals || L.dir) return "製作中";
     return "待製作";
   };
-  var vrows = ((vl && vl.order) || []).map(function(r){ r.stage = vstage(r); return r; });
+  var vrows = ((vl && vl.order) || []).map(function(r){
+    var it = view && view.items["ep"+(r.n < 10 ? "0" : "")+r.n+"-video"];   // 狀態正本有就以它為準（重傳後的 id、實際開場）
+    if(it){ if(it.youtube && it.youtube.id) r.videoId = it.youtube.id; if(it.opening && it.opening.actual) r.opening = it.opening.actual; }
+    r.stage = vstage(r); return r; });
   var VCH = {"待製作": "", "製作中": "warn", "已錄好": "good", "已上傳": "good", "已上線": "good"};
   var shortAt = {}; shorts.forEach(function(s){ var n = Number(String(s.ep||"").replace(/\D/g,"")); if(n) shortAt[n] = s; });
   var vRow = function(r){
@@ -911,7 +930,8 @@ function loadTraffic(){
 // 這裡經看的人的 GitHub 連接器讀（不花 Claude token）；讀不到就退回專案資料夾的 factory/repo.json。
 var GH = {server: "github", owner: "clarencechien", repo: "DebugAfterDark", path: "repo.json", ref: "refs/heads/dashboard-data"};
 var mcpNs;   // undefined：還沒問；null：這個畫面不能用連接器
-function jsonFromToolResult(res){
+function jsonFromToolResult(res, key){
+  key = key || "episodes";
   // 連接器回傳的樣子不固定：可能是 payload 物件、文字區塊、resource 區塊，或 GitHub REST 的 base64 content
   var cands = [];
   if(res && res.payload && typeof res.payload === "object") cands.push(res.payload);
@@ -923,13 +943,13 @@ function jsonFromToolResult(res){
   for(var i = 0; i < cands.length; i++){
     var c = cands[i], o = null;
     if(typeof c === "object"){
-      if(c.episodes) return c;
+      if(c[key]) return c;
       if(typeof c.content === "string" && c.encoding === "base64"){ try { o = JSON.parse(dec.decode(Uint8Array.from(atob(c.content.replace(/\s/g,"")), function(ch){ return ch.charCodeAt(0); }))); } catch(e) {} }
       else if(typeof c.text === "string"){ try { o = JSON.parse(c.text); } catch(e) {} }
     } else {
       var at = c.indexOf("{"); if(at >= 0){ try { o = JSON.parse(c.slice(at)); } catch(e) {} }
     }
-    if(o && o.episodes) return o;
+    if(o && o[key]) return o;
   }
   return null;
 }
@@ -944,6 +964,18 @@ function loadRepo(){
       if(!j) return fallback("parse");
       j._via = "github"; return j;
     }, function(e){ console.warn("github connector", e); return fallback((e && e.code) || "error"); });
+  });
+}
+// 狀態正本（docs/state.md）：state 分支每次寫入，Action 一分鐘內算好 dashboard-data 的 view.json
+// （等你的事、對不上的、每一項現在的階段與 id）。讀不到就照舊只用 repo.json 的推測。
+function loadView(){
+  var ns = mcpNs === undefined ? window.claude.use("mcp").catch(function(){ return null; }) : Promise.resolve(mcpNs);
+  return ns.then(function(m){
+    mcpNs = m;
+    if(!m) return null;
+    return m.callTool(GH.server, "get_file_contents", {owner: GH.owner, repo: GH.repo, path: "view.json", ref: GH.ref}, {cache: false}).then(function(res){
+      return jsonFromToolResult(res, "items");
+    }, function(){ return null; });
   });
 }
 // 還沒進 repo 的集數：集數 thread 在試聽前只把成品放在專案資料夾 episodes/epNN/（mp3＋epNN-review.md），
@@ -998,13 +1030,13 @@ function load(){
     files = f; return findBase();
   });
   start.then(function(){
-    return Promise.all([soft(loadRepo()), soft(loadResearch()), soft(loadShorts()), soft(loadUsage()), soft(loadVideoLocal()), loadTraffic().catch(function(e){ return {error: (e && (e.code || e.message)) || String(e)}; })]);
+    return Promise.all([soft(loadRepo()), soft(loadResearch()), soft(loadShorts()), soft(loadUsage()), soft(loadVideoLocal()), soft(loadView()), loadTraffic().catch(function(e){ return {error: (e && (e.code || e.message)) || String(e)}; })]);
   }).then(function(r){
     var maxEp = ((r[0] && r[0].episodes) || []).reduce(function(m, e){ var n = Number(String(e.ep).replace(/\D/g,"")); return n > m ? n : m; }, 0);
     if(!maxEp) return r;
     return soft(loadLocalEps(maxEp)).then(function(loc){ if(loc && loc.length){ r[0].episodes = r[0].episodes.concat(loc); r[0].next = (r[0].next||[]).filter(function(x){ return !loc.some(function(l){ return l.ep === x.ep; }); }); } return r; });
   }).then(function(r){
-    render({repo: r[0], research: r[1], shorts: r[2], usage: r[3], videoLocal: r[4], traffic: r[5]});
+    render({repo: r[0], research: r[1], shorts: r[2], usage: r[3], videoLocal: r[4], view: r[5], traffic: r[6]});
   }).catch(function(e){
     var msg = e && e.code === "not_granted" ? "你沒有允許這個頁面讀專案檔案。到頁面右上角的權限設定打開，再按重新整理。" : (e && e.message) || String(e);
     app.innerHTML = '<div class="err">讀不到資料：'+esc(msg)+'</div>';
