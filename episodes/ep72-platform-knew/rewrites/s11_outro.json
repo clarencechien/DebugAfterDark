@@ -1,0 +1,121 @@
+{
+ "segment": "s11_outro",
+ "position": "第 12 段，共 12 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "303a083db0fd7e30af4fae184bf1876dcb4a6875a5de83fa4b617ea0e3c45aa2",
+ "previous_context": "收廣告費的平台，一年被罰一兩百則。這個落差要不要拉近，其實是立法的選擇了。",
+ "original": {
+  "text": "今晚的 breakpoint。第一，平台的知道是一批的知道：算得出這一批有多少是假的，說不出是哪一則，而法院問的通常是這一則。第二，各國蓋的章不一樣：日本只問這一件，巴西收了錢就推定知道，台灣是接到通知才算，澳洲、新加坡直接規定事前要做什麼。第三，台灣對交存摺的個人用最嚴的那一格，對收廣告費的平台用等客訴；落差要不要拉近，是立法的選擇。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 205,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 28.3,
+   "max_sentence_len": 57,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n\n第一，平台的知道，其實是一整批的知道。\n它算得出有多少假的，卻指不出是哪一則。\n但你想想看，法院偏偏只問眼前這一則，對吧？\n\n第二，各國對平台的標準很不一樣。\n有的收了錢就算知道，有的等通知才算。\n甚至還有國家，直接規定事前要做哪些防範。\n\n第三，台灣對交存摺的人要求最嚴格。\n但對收廣告費的平台，卻是有人通知才算。\n這個落差要不要拉近？<short pause>\n其實是立法的選擇啦。\n\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 222,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 14.9,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n\n第一，平台算得出整批有假，卻說不出是哪一則。就像知道整箱水果有爛的，但挑不出來，對吧？\n\n第二，其實各國標準很不一樣。有的只看個案，有的收了錢就算你知道。\n\n第三，台灣對交存摺的個人管得最嚴格。對收廣告費的平台，卻只要等客訴就好。你想想看，這個落差要不要拉近呢？其實這就是立法的選擇了啦。<short pause>\n\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 193,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 15.1,
+    "max_sentence_len": 21,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n\n第一，平台到底算不算知情？它算得出整批有多少假廣告，卻很難指認眼前這則是假的喔。<short pause>偏偏法院以前通常只問這一則。\n\n再來，各國對責任的標準很不一樣啦。日本只看刊登當下有沒有被通報，巴西是收了廣告費就推定平台知情，台灣要等收到檢舉才要求處理，澳洲跟新加坡直接規定事前要做防護。\n\n最後，台灣對交存摺的個人用最嚴標準，對收廣告費的平台卻只要求等客訴。那這個責任落差要不要拉近？其實就是立法的選擇囉。\n\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 244,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 19.3,
+    "max_sentence_len": 61,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0
+}

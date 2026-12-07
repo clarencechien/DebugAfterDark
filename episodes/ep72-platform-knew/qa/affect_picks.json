@@ -1,0 +1,25 @@
+{
+ "agree": 2,
+ "segments_n": 3,
+ "select_takes_agree": 0,
+ "segments": {
+  "s03_batch": {
+   "gemini": null,
+   "clarence": "s03_batch.take2.wav",
+   "agree": 0,
+   "select_takes": "s03_batch.take0.wav"
+  },
+  "s10_verdict": {
+   "gemini": "s10_verdict.take2.wav",
+   "clarence": "s10_verdict.take2.wav",
+   "agree": 1,
+   "select_takes": "s10_verdict.take0.wav"
+  },
+  "s11_outro": {
+   "gemini": "s11_outro.take0.wav",
+   "clarence": "s11_outro.take0.wav",
+   "agree": 1,
+   "select_takes": "s11_outro.take2.wav"
+  }
+ }
+}

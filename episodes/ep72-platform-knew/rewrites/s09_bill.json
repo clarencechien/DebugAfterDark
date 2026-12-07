@@ -1,0 +1,131 @@
+{
+ "segment": "s09_bill",
+ "position": "第 10 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "69b468626551dae8432d7d994b7c6d836cd846e98a163746837242a4918facbe",
+ "previous_context": "但要是你自己講過的話、自己工具做的事。法院就願意繼續查下去。",
+ "original": {
+  "text": "判定蓋哪一個章，最後都會變成一張帳單：壞掉的那幾件誰賠？英國是支付業者賠。2024 年 10 月起強制補償，第一年賠出一億七千多萬英鎊，涵蓋範圍內大約九成的損失拿得回來，匯款和收款兩家機構各付一半。主管機關委託的評估估計，上路第一年涵蓋範圍內的詐騙損失少了大約兩成。因為錢是銀行出的，銀行就有了攔住可疑匯款的理由。但同一張帳單上，平台出的錢是零，銀行業公會主張科技和電信業者也該出錢。日本是受害人自己，兩件判決都是零。台灣也是受害人自己，帳戶裡還沒被領走的錢可以發還，罰鍰繳給國庫，連帶賠償那一條還沒有判決。",
+  "lint": {
+   "chars": 251,
+   "precise_numbers": [
+    "2024",
+    "10",
+    "七千",
+    "萬"
+   ],
+   "enumerations": [
+    "第一",
+    "第一"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 30.4,
+   "max_sentence_len": 58,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "法院願意查下去，那查完之後呢？\n說穿了，最後都會變成一張帳單。<short pause>\n你想想看，被騙走的錢到底算誰的？\n在英國，現在主要是銀行在賠。\n強制補償上路之後，能拿回將近九成。\n這就像打破花瓶，店員得自掏腰包分攤。\n詐騙損失也跟著少了大約百分之二十一。\n因為錢是銀行自己出，他們才會認真攔截嘛。\n可是同一張帳單上，平台出的錢是零喔。\n所以銀行業就覺得，科技公司也該出錢。\n那其他地方呢？\n日本法院的判決，賠償金額全是零。\n台灣目前也幾乎是受害人自己扛。\n帳戶裡沒被領走的錢會發還，罰鍰給國庫。\n至於平台的連帶賠償，現在還沒有判決。",
+   "lint": {
+    "chars": 244,
+    "precise_numbers": [
+     "百分之二十一"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.3,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "法院查完了，問題是最後誰要賠？\n講白了，這就像東西壞了看帳單寄給誰嘛。\n英國現在是叫銀行跟支付業者賠。\n他們規定強制補償。\n被騙的錢大概九成能拿得回來啦。\n匯款跟收款的兩家機構各出一半。\n所以銀行就很有動力把可疑匯款攔下來。\n評估報告裡說，詐騙損失少了大約兩成。\n但你想想看，這張帳單上有平台嗎？\n完全沒有，平台出的錢是零喔。<short pause>\n再來看看亞洲這邊。\n日本受害者只能自己認賠，判決都是零。\n台灣其實也是受害者自己扛。\n只有帳戶裡還沒被領走的錢能發還。\n罰鍰繳給國庫，連帶賠償目前還沒有判決。",
+   "lint": {
+    "chars": 229,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 14.3,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "查完責任，最後都要算帳。\n那被騙走的錢，到底該由誰來賠？\n講白了，這就像買到不良品要找人退錢。\n英國的做法是叫銀行賠。\n他們規定銀行要強制補償受害人。\n涵蓋範圍內大約九成都能拿回來。\n評估發現，第一年損失少了大約兩成。\n因為錢是銀行自己出的嘛。\n銀行就有動機把可疑匯款攔下來。\n但你想想看，平台有出到錢嗎？\n答案是零喔。<short pause>\n再來看看亞洲這邊。\n日本判下來，都是受害者自己吞。\n台灣現在其實也是受害者自己扛。\n只有帳戶裡沒被領走的錢才能發還。\n政府罰業者的錢是進了國庫。\n連帶賠償這條規定，目前還沒有判決。",
+   "lint": {
+    "chars": 235,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 17,
+    "avg_sentence_len": 12.8,
+    "max_sentence_len": 17,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "英國的做法是叫銀行賠。他們規定銀行要強制補償受害人。",
+   "to": "英國的做法是叫支付業者賠，主要就是銀行。前年十月起強制補償受害人。",
+   "reason": "照素材"
+  },
+  {
+   "from": "評估發現，第一年損失少了大約兩成。",
+   "to": "主管機關委託的評估估計，第一年涵蓋範圍內的損失少了大約兩成。",
+   "reason": "歸屬與限定"
+  }
+ ]
+}

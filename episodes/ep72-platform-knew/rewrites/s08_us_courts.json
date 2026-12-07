@@ -1,0 +1,157 @@
+{
+ "segment": "s08_us_courts",
+ "position": "第 9 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "75949297f949e72d3bd374943d15b21ad64cb08ed34221060dd27063c9f5cc96",
+ "previous_context": "證實的話，平台很難再推說自己不知情。不過到今天為止，這都還是一方的說法喔。",
+ "original": {
+  "text": "美國法院這兩年鬆動的地方也在同一個方向：追究平台自己做的事。第九巡迴上訴法院說，Meta 在服務條款裡承諾過會處理詐騙內容，違反自己的承諾，不受第 230 條保護。加州有一件，原告主張是 Meta 的生成式 AI 工具實際做出了廣告的圖文，法官認為這種程度的參與不在第 230 條保護範圍內。還有一件社群成癮案，陪審團認定 Instagram 和 YouTube 的設計有過失，原告告的是產品設計。這幾件都還沒有確定的終局結果，同一個月也有一件投資詐騙廣告的集體訴訟，因為原告沒主張 Meta 參與製作廣告，被依第 230 條駁回。放在一起看：平台刊了別人的東西，法院不太願意追究；平台自己說過的話、自己的工具、自己的設計、自己加收的錢，法院願意往下審。",
+  "lint": {
+   "chars": 310,
+   "precise_numbers": [
+    "230",
+    "230",
+    "230"
+   ],
+   "enumerations": [
+    "第九"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 50.7,
+   "max_sentence_len": 62,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實美國法院這兩年，風向也在變喔。<short pause>\n大家開始追究的，是平台自己做了什麼。\n你想想看。\n以前平台只要推說是別人貼的，通常就沒事。\n對吧？\n但現在情況不太一樣了。\n像上訴法院就認為，Meta 承諾過會處理詐騙。\n違反自己的承諾，就不能免責。\n然後在加州也有案子，\n原告主張 Meta 的生成式 AI 做出廣告圖文。\n法官就覺得，這種參與不在免責範圍裡。\n再來還有社群成癮案，\n洛杉磯陪審團判賠六百萬美元，\n告的其實是平台本身的產品設計。\n雖然這幾件都還沒有最後結果，\n同個月也有投資詐騙案被駁回。\n可是放在一起看，方向很一致。\n單純刊登別人的東西，法院不太願意追究。\n但要是平台自己說過的話，\n自己工具做的內容，或是自己的產品設計，\n甚至是自己加收的錢，\n法院現在就願意往下審了。",
+   "lint": {
+    "chars": 312,
+    "precise_numbers": [
+     "六百萬"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 19.8,
+    "max_sentence_len": 52,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實美國法院這兩年的風向，也有點變了。法官現在開始追究，平台自己到底做了什麼。像 Meta 曾在條款答應要抓詐騙，上訴法院就說，你自己違約就不能免責。再來是生成式 AI 的問題。<short pause> 有原告說，平台的工具幫忙做了廣告圖文。法官也覺得這種參與程度，不能隨便免責。甚至還有人去告產品設計，說讓人過度成癮。不過這幾件案子，都還沒有最後確定喔。那法官抓的標準到底是什麼？其實方向滿一致的，對吧？如果只是別人貼了壞東西，平台通常沒事。但如果是平台自己說過的話，或是自己多收的錢，法院現在就願意認真查下去了。",
+   "lint": {
+    "chars": 241,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 19.1,
+    "max_sentence_len": 35,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實美國法院這兩年，風向也在變喔。法院現在開始追究平台自己做的事。那法院到底看什麼？以前法律有一把免責保護傘。也就是平台不用為別人貼的文章負責。<short pause>但如果事情是平台自己搞出來的呢？像是有法官說，Meta 承諾過要抓詐騙。自己違約的話，就不能躲在保護傘後面。還有案子告 Meta 的生成式 AI 工具。說廣告圖文根本是工具自己做出來的。法官認為你自己參與製作，就不能免責。<short pause>不過這些案子，都還沒有最後的確定結果啦。同時間也有別的投資詐騙案被駁回。因為原告沒辦法證明平台有參與製作。所以放在一起看，方向其實很一致對吧？別人貼的東西，法院不太想管。但要是你自己講過的話、自己工具做的事。法院就願意繼續查下去。",
+   "lint": {
+    "chars": 293,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 18,
+    "avg_sentence_len": 15.3,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "以前法律有一把免責保護傘。也就是平台不用為別人貼的文章負責。",
+   "to": "美國有一條第 230 條，像一把免責保護傘。平台原則上不用為別人貼的內容負責。",
+   "reason": "具體化"
+  },
+  {
+   "from": "像是有法官說，Meta 承諾過要抓詐騙。",
+   "to": "像第九巡迴上訴法院說，Meta 在服務條款裡承諾過要處理詐騙內容。",
+   "reason": "照素材"
+  },
+  {
+   "from": "法官認為你自己參與製作，就不能免責。",
+   "to": "法官認為這種程度的參與，不在保護範圍內。",
+   "reason": "照素材"
+  },
+  {
+   "from": "因為原告沒辦法證明平台有參與製作。",
+   "to": "因為原告沒有主張平台參與製作廣告。",
+   "reason": "照素材：沒主張，不是沒證明"
+  },
+  {
+   "from": "但要是你自己講過的話、自己工具做的事。",
+   "to": "但平台自己講過的話、自己工具做的東西、自己加收的錢。",
+   "reason": "照素材"
+  },
+  {
+   "from": "那法院到底看什麼？",
+   "to": "",
+   "reason": "縮短"
+  },
+  {
+   "from": "說廣告圖文根本是工具自己做出來的。",
+   "to": "說廣告圖文是工具做出來的。",
+   "reason": "縮短"
+  },
+  {
+   "from": "Meta 在服務條款裡承諾過要處理詐騙內容。",
+   "to": "Meta 自己在使用規定裡，答應過會處理詐騙內容。",
+   "reason": "Clarence 12/7：這句念亂了（Breeze 聽成團管理）；換成好念的說法"
+  }
+ ]
+}

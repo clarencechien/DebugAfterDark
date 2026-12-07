@@ -1,0 +1,147 @@
+{
+ "segment": "s07_concession",
+ "position": "第 8 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "c0a2c6374b68930089e7b8ca31d124d9045ffa384c9b8594d8155dd3eae7a843",
+ "previous_context": "在通知到真正下架這段時間，廣告照樣在跑。然後，一般貼文不算廣告，法規也管不到啦。",
+ "original": {
+  "text": "檢驗單上還有一個欄位叫特採：這一批驗出來不合規格，但生產線等著用，簽核之後照收，通常會跟供應商扣款。上一集的待證表裡有一項長得很像。內部文件說，系統要有百分之九十五的把握才封鎖廣告主；把握不到、但研判可能是詐騙的，改收比較高的廣告費，繼續刊登。聖塔克拉拉郡的訴狀強調，被加價的廣告在進入競價前，就已經被 Meta 自己的系統標成可能是詐騙。這是待證，Meta 的說法是加價用來勸退可疑的廣告主。這是整批指控裡唯一落在個別廣告主身上的一項：系統對某一個廣告主已經起疑，然後做的動作是多收錢。如果訴訟證實了，平台就很難再說自己只有統計上的知道。到今天它還是一方的說法。",
+  "lint": {
+   "chars": 279,
+   "precise_numbers": [
+    "百分之九十五"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 33.9,
+   "max_sentence_len": 55,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "講到廣告審查，工廠品管有個詞叫特採。意思就是零件不合格，但產線急著用。主管簽字照樣收，只是少給廠商一點錢。訴狀裡有一項指控，其實就很像特採。<short pause>內部文件說，把握要到百分之九十五才封鎖。那要是把握不到，但覺得很像詐騙呢？系統就會多收廣告費，讓它繼續刊登。廣告在進競價前，就被系統標成可疑了。Meta 的說法是，多收錢是為了勸退壞人啦。你看，系統都已經起疑了，對吧？然後做的動作，居然是跟對方多收錢。證實的話，平台很難再推說自己不知情。不過到今天為止，這都還是一方的說法喔。",
+   "lint": {
+    "chars": 232,
+    "precise_numbers": [
+     "百分之九十五"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 16.8,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "工廠驗零件有個詞叫特採。\n東西驗出來不合格，但產線等著用。\n主管簽字照樣收下來，通常扣供應商的錢。<short pause>\n起訴書裡有一項指控，其實就很像這樣。\n系統要有百分之九十五的把握，才會封鎖廣告主。\n那要是把握不夠呢？\n研判可能是詐騙的，改收更貴廣告費繼續登。\n訴狀裡強調，廣告競價前就被標成可疑了。\nMeta 的說法是，加價是用來勸退壞人啦。\n你想想看，系統對特定廣告主已經起疑了。<short pause>\n結果採取的動作居然是多收錢，對吧？\n要是被法院證實，平台很難再說自己不知情。\n不過講白了，到今天這都還只是單方的說法喔。",
+   "lint": {
+    "chars": 232,
+    "precise_numbers": [
+     "百分之九十五"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 16.8,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "工廠驗貨的時候，有一個詞叫特採喔。意思是東西不合格，但產線急著用。主管簽字還是照收，通常會扣供應商的錢。訴訟裡有一項指控，其實就很像這樣嘛。文件提到，要有百分之九十五把握才封鎖。那把握不夠，但研判可能是詐騙呢？所以改收比較貴的廣告費，讓它繼續登。訴狀強調，廣告在競價前就被標成可疑了。Meta 說，加價是為了把可疑的人勸退啦。你想想看，系統都對特定的人起疑了耶。然後做出來的動作，居然是多收錢。如果這件事在訴訟裡證實了，<short pause>平台就很難再說，自己只有大方向的統計了。講白了，到今天這都還只是一方的說法喔。",
+   "lint": {
+    "chars": 248,
+    "precise_numbers": [
+     "百分之九十五"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 18.1,
+    "max_sentence_len": 32,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "訴狀裡有一項指控，其實就很像特採。<short pause>內部文件說，把握要到百分之九十五才封鎖。",
+   "to": "上一集的待證表裡，有一項就很像特採。<short pause>路透社看到的內部文件說，系統要有百分之九十五的把握，才封鎖廣告主。",
+   "reason": "照素材"
+  },
+  {
+   "from": "廣告在進競價前，就被系統標成可疑了。Meta 的說法是，多收錢是為了勸退壞人啦。",
+   "to": "聖塔克拉拉郡的訴狀強調，這些廣告在進競價前，就被 Meta 自己的系統標成可能是詐騙。這些都是待證，Meta 的說法是，加價是為了勸退可疑的廣告主。",
+   "reason": "歸屬與待證"
+  },
+  {
+   "from": "然後做的動作，居然是跟對方多收錢。證實的話，",
+   "to": "然後做的動作，是多收錢。如果訴訟證實了，",
+   "reason": "刪評語；照素材"
+  },
+  {
+   "from": "講到廣告審查，工廠品管有個詞叫特採。意思就是零件不合格，但產線急著用。主管簽字照樣收，只是少給廠商一點錢。",
+   "to": "工廠檢查進來的零件時，有個說法叫特採，就是特別採用。意思是這批零件不合格，但產線急著用，主管簽字照樣收，通常會跟廠商扣一點錢。",
+   "reason": "Clarence 12/7：「品管」念得怪（Breeze 也聽成品官）；特採補全稱特別採用；照素材「扣款」"
+  },
+  {
+   "from": "就被 Meta 自己的系統標成可能是詐騙。",
+   "to": "就被 Meta 自己的系統標記為可能是詐騙。",
+   "reason": "Clarence 12/7：「標成」念得怪（Breeze 聽成標稱）"
+  },
+  {
+   "from": "工廠檢查進來的零件時，有個說法叫特採",
+   "to": "前面講的，都要等人通報才算知道。不過有一項指控，離「這一則」很近。<short pause>工廠檢查進來的零件時，有個說法叫特採",
+   "reason": "Clarence 12/7：s06 接 s07 有點跳；加轉場句（照原文檢驗 05 標題「有一項指控，離這一件很近」）"
+  }
+ ]
+}

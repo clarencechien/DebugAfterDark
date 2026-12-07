@@ -1,0 +1,126 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 12 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "c843cdd6311709019fe2a704e821b7819ff8b02c49c95fc68ded527b93ed5006",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "把存摺和提款卡交給別人、後來被拿去收詐騙款的人，法院可以說：你應該想得到。一天送出無數則廣告的平台，算得出裡面有一批是假的，卻說不出是哪幾則。那平台算不算知道？這份報告查了各國的法院和立法者，看他們怎麼處理平台的這種知道。這集最後會回答：台灣對交存摺的人和收廣告費的平台，用的是不是同一把尺？",
+  "lint": {
+   "chars": 146,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 28.2,
+   "max_sentence_len": 36,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "如果有人把存摺借給別人，法院通常會說你應該想得到那是詐騙。那每天跳出大量廣告的平台呢？他們算得出裡面有一批是假的，卻說不出到底是哪幾則。<short pause>這樣平台到底算不算知道？其實各國都在處理這種知道，對吧？這份報告查了各國的做法。然後我們要回頭看台灣，看法律對交存摺的人，跟收廣告費的平台，用的是不是同一把尺喔。",
+   "lint": {
+    "chars": 149,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 20.3,
+    "max_sentence_len": 40,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "如果你把存摺借給別人被拿去詐騙。\n法院通常會說你應該想得到，對吧？\n那每天播幾百萬則廣告的平台呢？\n他們其實算得出裡面有一批是假的。<short pause>\n可是叫他們挑出來，他們又說挑不到。\n那這樣平台到底算不算知道？\n其實各國法院現在都在吵這件事。\n所以今天就來看，\n台灣對交存摺的人跟收廣告費的平台，\n用的是不是同一把尺啦。",
+   "lint": {
+    "chars": 144,
+    "precise_numbers": [
+     "百萬"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 17.0,
+    "max_sentence_len": 35,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你把存摺交給別人拿去收詐騙款，法院會說你應該要想得到喔。可是每天送出大量廣告的平台呢？他們其實算得出裡面有一批是假的，卻說不出到底是哪幾則。<short pause>那這樣平台到底算不算知道？其實各國都在處理這種知道。所以這集我們就來看，台灣對交存摺的人，跟收廣告費的平台，用的到底是不是同一把尺啦。",
+   "lint": {
+    "chars": 137,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 6,
+    "avg_sentence_len": 21.8,
+    "max_sentence_len": 40,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "如果有人把存摺借給別人，法院通常會說你應該想得到那是詐騙。那每天跳出大量廣告的平台呢？他們算得出",
+   "to": "有人把存摺交給別人，後來被拿去收詐騙的錢，法院可以說：你應該想得到。那每天送出大量廣告的平台呢？它算得出",
+   "reason": "照素材：被拿去收詐騙款；平台用「它」"
+  },
+  {
+   "from": "其實各國都在處理這種知道，對吧？這份報告查了各國的做法。然後我們要回頭看台灣",
+   "to": "這份報告查了各國的法院和立法者，怎麼處理這種知道。最後我們回頭看台灣",
+   "reason": "刪多餘反問，照素材"
+  },
+  {
+   "from": "用的是不是同一把尺喔。",
+   "to": "用的是不是同一把尺。",
+   "reason": "語助詞過多"
+  }
+ ]
+}
