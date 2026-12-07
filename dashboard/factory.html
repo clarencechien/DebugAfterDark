@@ -549,7 +549,7 @@ function _render(d){
     if(sh){ if(sh.md) b += openBtn(sh.md, r.ep+" Short 上架清單", "Short 上架清單"); if(sh.mp4) b += openBtn(sh.mp4, r.ep+" Short", "看 Short"); if(sh.cover) b += openBtn(sh.cover, r.ep+" Short 封面", "Short 封面"); }
     if(r.videoId) b += '<a class="btn" href="https://youtu.be/'+encodeURIComponent(r.videoId)+'" target="_blank" rel="noopener">YouTube</a>';
     return '<li><div class="when">'+(t ? esc(fmtDay.format(new Date(t)))+'<br>'+esc(vtime) : "—")+'</div><div class="body"><div class="t"><span class="ep">'+esc(r.ep)+'</span> '+esc((r.title||"").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,""))+'</div>'+
-      chip(r.stage, VCH[r.stage])+chip("開場 "+r.opening)+(r.kind === "錢" ? chip("錢","warn") : "")+
+      chip(r.stage, VCH[r.stage])+chip("開場 "+r.opening)+(r.opening_plan && r.opening_plan !== r.opening ? chip("排程原本是 "+r.opening_plan, "warn") : "")+(r.kind === "錢" ? chip("錢","warn") : "")+
       (sh ? chip("Short "+fmtDay.format(new Date(sh.published))+" "+fmtTime.format(new Date(sh.published))) : r.short && !shortAt[r.n] ? chip("Short 做好了") : shortAt[r.n] ? chip("舊 Short，改相關影片") : !r.short ? chip("Short 還沒做") : "")+
       (b ? '<div class="opens">'+b+'</div>' : "")+'</div></li>';
   };

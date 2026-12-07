@@ -223,33 +223,40 @@ def video_line(root, year):
             dates.append(k.isoformat())
     order = merged
     vids = {**(exp.get("videos") or {}), **(exp.get("inserts_videos") or {})}
+    ups_open = {}
     try:   # 新集的影片版 id 有時只寫在 youtube/uploads.json（"epNN": {"video": ...}），沒進實驗檔（EP72，12/7）
         ups = json.loads((root / "youtube" / "uploads.json").read_text(encoding="utf-8"))
         for k, u in ups.items():
             m2 = re.fullmatch(r"ep(\d+)", k)
             if m2 and isinstance(u, dict) and u.get("video"):
                 vids.setdefault(str(int(m2.group(1))), u["video"])
-    except (OSError, ValueError):
-        pass
-    # 實際上傳的開場：uploads.json 的 "epNN": {"opening": "A"|"B"}，有寫就以它為準（EP72 12/7 排 B 卻上傳了 A）
-    actual = {}
-    try:
-        for k, u in ups.items():
-            m2 = re.fullmatch(r"ep(\d+)", k)
             if m2 and isinstance(u, dict) and u.get("opening") in ("A", "B"):
-                actual[int(m2.group(1))] = u["opening"]
-    except NameError:
+                ups_open[int(m2.group(1))] = u["opening"]
+    except (OSError, ValueError):
         pass
     rows = []
     for i, (n, arm, kind) in enumerate(order):
-        planned, arm = arm, actual.get(n, arm)
         d = next(iter(sorted(root.glob(f"episodes/ep{n:02d}-*"))), None)
         v = d / "video" if d else None
         try:
             title = json.loads((d / "episode.json").read_text(encoding="utf-8")).get("title") if d else None
         except (OSError, ValueError):
             title = None
-        rows.append({"ep": f"EP{n:02d}", "n": n, "opening": arm, "opening_planned": planned, "kind": kind, "slug": d.name if d else None, "title": title,
+        # 實際上傳用的開場（12/7：EP72 排 B、上傳 A）。依序看 render_log.json 的 "opening"、
+        # uploads.json 的 "epNN".opening、progress.json 寫的「開場 A/B」；都沒有才用排程的輪替
+        actual = None
+        try:
+            actual = json.loads((v / "render_log.json").read_text(encoding="utf-8")).get("opening") if v else None
+        except (OSError, ValueError):
+            pass
+        actual = actual or ups_open.get(n)
+        if not actual and d:
+            try:
+                m3 = re.search(r"開場\s*([AB])", json.dumps(json.loads((d / "progress.json").read_text(encoding="utf-8")).get("video", ""), ensure_ascii=False))
+                actual = m3.group(1) if m3 else None
+            except (OSError, ValueError):
+                pass
+        rows.append({"ep": f"EP{n:02d}", "n": n, "opening": actual or arm, "opening_plan": arm, "kind": kind, "slug": d.name if d else None, "title": title,
                      "date": dates[i],
                      "visuals": bool(v and (v / "visuals.json").exists()), "rendered": bool(v and (v / "render_log.json").exists()),
                      "short": bool(d and (d / "short.json").exists()), "videoId": vids.get(str(n)) or vids.get(f"EP{n:02d}")})
@@ -287,6 +294,17 @@ def repo_section(root, source, with_prs=True):
             for x in load_json(root, "youtube/experiments.json", "experiments")]
     todo = [{k: t.get(k) for k in ("text", "owner", "due", "status", "done_on", "kind", "url")}
             for t in load_json(root, "youtube/todo.json", "todo")]
+    try:   # Short 的相關影片：到期還開著的，去公開頁面看有沒有設好，設好了就當完成（todo.json 本身不改；tools/short_related.py --write 才改）
+        import short_related as SR
+        ups = json.loads((root / "youtube" / "uploads.json").read_text(encoding="utf-8"))
+        raw = load_json(root, "youtube/todo.json", "todo")
+        for t, (item, st) in ((t, x) for x in SR.check(raw, ups, now.strftime("%Y-%m-%d")) for t in todo if t["text"] == x[0]["text"]):
+            if st == "done":
+                t.update(status="done", done_on=now.strftime("%Y-%m-%d"), done_by="auto")
+            elif st.startswith("wrong:"):
+                t["note"] = "相關影片目前連到 " + st[6:]
+    except Exception as e:
+        print(f"  short_related: skipped ({e})", file=sys.stderr)
     return {"generated": now_iso(), "source": source, "episodes": episodes(root, now), "next": next_batch(root, made),
             "tentative": tentative(root, now.year), "video": video_line(root, now.year),
             "remake": remake_pool(root), "experiments": exps, "todo": todo, "prs": open_prs() if with_prs else None}
