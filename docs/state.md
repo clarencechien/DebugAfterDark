@@ -35,6 +35,8 @@ dashboard 只讀這份。每一集、每支影片版、每支 Short、每份研�
 
 - `youtube.id`、`version`、`url`、`files.mp4/mp3/report` 被換掉時，舊值自動進 `replaced`。重傳、出 v1.1 就直接改正本。
 - `waitingOn.who` 是 `clarence` 時一定要有 `where` 和 `say`：dashboard 的「你下一步」直接顯示，Clarence 照抄去下指令。
+- **狀態跟著真實世界走，不等 PR 合併。** 影片重傳了、Short 上了，就在那一刻寫進狀態；PR 只管 repo 裡的檔案什麼時候進 main。
+  （12/7 EP72：13:38 換開場 B 重傳成 eVXHiiDuOTg，PR 136 還開著，舊推測就一直顯示舊 id。）
 - 歷史不存在檔案裡：每次 `set` 是一個 commit，`git log origin/state` 就是。
 
 ## 寫法
