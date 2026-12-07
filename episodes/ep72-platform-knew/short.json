@@ -1,0 +1,99 @@
+{
+ "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the video version's srt (podcast master, not the tightened video audio). Cue text = script.json s00.",
+ "label": "EP72",
+ "audio": {
+  "start": 3.6,
+  "end": 39.6
+ },
+ "endcard_s": 2.0,
+ "cue_end": 35.9,
+ "cues": [
+  [
+   0.0,
+   "有人把存摺交給別人\n後來被拿去收詐騙的錢"
+  ],
+  [
+   5.56,
+   "法院可以說\n你應該想得到"
+  ],
+  [
+   9.12,
+   "那每天送出\n大量廣告的平台呢？"
+  ],
+  [
+   12.8,
+   "它算得出裡面\n有一批是假的"
+  ],
+  [
+   15.2,
+   "卻說不出\n到底是哪幾則"
+  ],
+  [
+   18.44,
+   "這樣平台\n到底算不算知道？"
+  ],
+  [
+   21.96,
+   "這份報告查了\n各國的法院和立法者"
+  ],
+  [
+   25.3,
+   "怎麼處理這種知道"
+  ],
+  [
+   27.72,
+   "最後我們回頭看台灣\n看法律對交存摺的人"
+  ],
+  [
+   31.75,
+   "跟收廣告費的平台\n用的是不是同一把尺"
+  ]
+ ],
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "把存摺交給別人",
+   "box": "你應該想得到",
+   "label": "法院可以這樣說",
+   "source": "資料：法院判決（幫助詐欺）"
+  },
+  {
+   "at": 9.12,
+   "type": "number",
+   "top": "每天送出大量廣告的平台",
+   "box": "算不算知道？",
+   "label": "算得出一批有假的，說不出是哪幾則"
+  },
+  {
+   "at": 21.96,
+   "type": "number",
+   "top": "各國法院和立法者",
+   "box": "怎麼處理？",
+   "label": "",
+   "source": "引用：〈知道這一批有假的，算不算知道〉"
+  },
+  {
+   "at": 27.72,
+   "type": "number",
+   "top": "交存摺的人 vs 收廣告費的平台",
+   "box": "同一把尺？",
+   "label": "答案在完整版"
+  }
+ ],
+ "end": {
+  "title": "答案在完整版",
+  "box": "EP72・11 分鐘",
+  "lines": [
+   "交存摺的人 vs 平台",
+   "各國蓋了四種章"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "2.0": "01-passbook",
+  "12.0": "02-platform",
+  "24.0": "03-countries",
+  "33.0": "04-ruler"
+ }
+}

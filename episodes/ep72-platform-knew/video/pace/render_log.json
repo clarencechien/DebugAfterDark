@@ -1,0 +1,446 @@
+{
+ "episode": "ep72-platform-knew",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 34.659,
+   "gap_silence": null,
+   "error_s": 0.16
+  },
+  {
+   "id": "ident",
+   "start": 35.205,
+   "end": 43.496,
+   "method": "cross-correlation, peak ratio 10.8",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 44.041,
+   "fit": 44.041,
+   "end": 93.963,
+   "gap_silence": [
+    43.178,
+    44.096
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_passbook",
+   "start": 94.179,
+   "fit": 94.215,
+   "end": 140.344,
+   "gap_silence": [
+    93.826,
+    94.179
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_batch",
+   "start": 140.514,
+   "fit": 140.514,
+   "end": 199.904,
+   "gap_silence": [
+    140.151,
+    140.541
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_accept_reject",
+   "start": 200.098,
+   "fit": 200.125,
+   "end": 263.126,
+   "gap_silence": [
+    199.712,
+    200.098
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_notice_full",
+   "start": 263.321,
+   "fit": 263.348,
+   "end": 320.238,
+   "gap_silence": [
+    262.939,
+    263.321
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_taiwan_case",
+   "start": 320.784,
+   "fit": 320.784,
+   "end": 382.768,
+   "gap_silence": [
+    319.656,
+    320.884
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_concession",
+   "start": 383.074,
+   "fit": 383.074,
+   "end": 445.387,
+   "gap_silence": [
+    382.659,
+    383.229
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_us_courts",
+   "start": 445.585,
+   "fit": 445.585,
+   "end": 502.184,
+   "gap_silence": [
+    445.233,
+    445.603
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_bill",
+   "start": 502.363,
+   "fit": 502.363,
+   "end": 551.148,
+   "gap_silence": [
+    501.997,
+    502.382
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_verdict",
+   "start": 551.343,
+   "fit": 551.362,
+   "end": 618.318,
+   "gap_silence": [
+    550.961,
+    551.343
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_outro",
+   "start": 618.863,
+   "fit": 618.881,
+   "end": 660.805,
+   "gap_silence": [
+    618.0,
+    618.863
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": false,
+   "max_error_s": 0.16,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "有人把存摺交給別人／後來被拿去收詐騙的錢",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.29,
+     "error_s": 0.29
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 757.02,
+     "speech_onset_video_t": 757.06,
+     "error_s": 0.04
+    },
+    {
+     "point": "數字句",
+     "cue": "到今年四月初／已經開出十二萬多件告誡書",
+     "video_t": 143.82,
+     "speech_onset_video_t": 143.84,
+     "error_s": 0.02
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "上一集錢的題目／我們跟著一筆被騙的錢",
+     "video_t": 46.28,
+     "speech_onset_video_t": 46.35,
+     "error_s": 0.07
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "甚至還有國家／直接規定事前要做哪些防範",
+     "video_t": 733.86,
+     "speech_onset_video_t": 733.89,
+     "error_s": 0.03
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 221,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 12,
+   "shortest_s": 36.6,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 16,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s03_batch",
+     "figure": "visuals/chart-batch.png",
+     "t": 182.29,
+     "source": "〈知道這一批有假的，算不算知道〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_accept_reject",
+     "figure": "visuals/chart-stamps.png",
+     "t": 229.81,
+     "source": "report（作者用進料檢驗比喻）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_us_courts",
+     "figure": "visuals/chart-us.png",
+     "t": 510.5,
+     "source": "Calise、Bouck、K.G.M. 案報導",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_bill",
+     "figure": "visuals/chart-bill.png",
+     "t": 578.55,
+     "source": "UK Finance、各國報導",
+     "scale": 1.075
+    }
+   ],
+   "note": "圖表用報告數字重畫成深色：video/charts.json → tools/webvideo/make_charts.py"
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "你應該想得到",
+   "t": 4.844,
+   "source": "法院判決（幫助詐欺）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "說不出是哪幾則",
+   "t": 13.324,
+   "source": "〈知道這一批有假的，算不算知道〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "算不算幫兇？",
+   "t": 51.368,
+   "source": "〈知道這一批有假的，算不算知道〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "算不算知道？",
+   "t": 72.461,
+   "source": "〈知道這一批有假的，算不算知道〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_passbook",
+   "value": "十二萬多件告誡書",
+   "t": 126.946,
+   "source": "警政統計（聯合報系報導）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_batch",
+   "figure": "visuals/chart-batch.png",
+   "t": 159.408,
+   "source": "〈知道這一批有假的，算不算知道〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_batch",
+   "value": "一成營收",
+   "t": 175.901,
+   "source": "路透社看到的 Meta 內部文件",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_accept_reject",
+   "figure": "visuals/chart-stamps.png",
+   "t": 200.48,
+   "source": "report（作者用進料檢驗比喻）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_notice_full",
+   "value": "最高五千萬澳幣",
+   "t": 293.043,
+   "source": "澳洲官方公告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_taiwan_case",
+   "value": "被騙將近六千萬",
+   "t": 340.339,
+   "source": "鏡週刊、TVBS 報導",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_taiwan_case",
+   "value": "通報後超過二十四小時",
+   "t": 367.568,
+   "source": "詐防條例第 32 條",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_concession",
+   "value": "九成五把握才封鎖",
+   "t": 406.524,
+   "source": "路透社看到的 Meta 內部文件；聖塔克拉拉郡訴狀",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_us_courts",
+   "figure": "visuals/chart-us.png",
+   "t": 445.614,
+   "source": "Calise、Bouck、K.G.M. 案報導",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_bill",
+   "figure": "visuals/chart-bill.png",
+   "t": 503.579,
+   "source": "UK Finance、各國報導",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_bill",
+   "value": "損失少了約兩成",
+   "t": 520.586,
+   "source": "Regulation Tomorrow（評估報告）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_verdict",
+   "value": "幫兇：不適用",
+   "t": 558.485,
+   "source": "〈知道這一批有假的，算不算知道〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_verdict",
+   "value": "幾萬張 對 一兩百則",
+   "t": 605.731,
+   "source": "〈知道這一批有假的，算不算知道〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "一批的知道",
+   "t": 617.374,
+   "source": "〈知道這一批有假的，算不算知道〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "各國蓋的章不一樣",
+   "t": 629.51,
+   "source": "〈知道這一批有假的，算不算知道〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "個人最嚴，平台等客訴",
+   "t": 640.409,
+   "source": "〈知道這一批有假的，算不算知道〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "交存摺的人和收廣告費的平台"
+  },
+  {
+   "t": 31.932,
+   "name": "上一集留下的那一題：算不算幫兇"
+  },
+  {
+   "t": 90.906,
+   "name": "交出一本存摺適用的標準"
+  },
+  {
+   "t": 137.241,
+   "name": "這一件和這一批：平台的知道"
+  },
+  {
+   "t": 196.825,
+   "name": "四個章：允收、整批退回"
+  },
+  {
+   "t": 260.048,
+   "name": "四個章：等客訴、全檢"
+  },
+  {
+   "t": 317.511,
+   "name": "台灣這一件官司會卡在哪"
+  },
+  {
+   "t": 379.801,
+   "name": "特採：離「這一則」很近的指控"
+  },
+  {
+   "t": 442.312,
+   "name": "美國法院開始審平台自己做的事"
+  },
+  {
+   "t": 499.09,
+   "name": "壞掉的那幾件誰賠"
+  },
+  {
+   "t": 548.07,
+   "name": "作者的檢驗意見"
+  },
+  {
+   "t": 615.59,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep72-platform-knew.mp3",
+  "tempo": 1.1,
+  "tempo_measured": 1.09998,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -35,
+  "cuts": 182,
+  "removed_s": 33.73,
+  "duration_in_s": 764.9,
+  "duration_out_s": 663.93,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}

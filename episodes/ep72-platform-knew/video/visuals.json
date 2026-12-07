@@ -1,0 +1,240 @@
+{
+ "_note": "EP72 畫面設定（docs/video-web.md「每集的配方」）。錢的新集，12/11 12:00 影片版，開場 A；節奏用 tighten.py（12/7 定）。",
+ "report_label": "〈知道這一批有假的，算不算知道〉",
+ "figures_note": "圖表用報告數字重畫成深色：video/charts.json → tools/webvideo/make_charts.py",
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "交存摺的人和收廣告費的平台",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "法院可以說：你應該想得到",
+     "top": "把存摺交給別人",
+     "value": "你應該想得到",
+     "label": "後來被拿去收詐騙的錢",
+     "source": "法院判決（幫助詐欺）"
+    },
+    {
+     "type": "number",
+     "anchor": "卻說不出到底是哪幾則",
+     "top": "平台算得出一批有假的",
+     "value": "說不出是哪幾則",
+     "label": "這樣算不算知道？",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_recap",
+   "chapter": "上一集留下的那一題：算不算幫兇",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "算不算幫兇",
+     "top": "上一集錢的題目留下一題",
+     "value": "算不算幫兇？",
+     "label": "收了廣告費，又沒把詐騙廣告擋乾淨",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "知道這一批裡有假的，算不算知道",
+     "top": "改問一個比較小的題目",
+     "value": "算不算知道？",
+     "label": "已核・待證（還沒證實）・作者解讀",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_passbook",
+   "chapter": "交出一本存摺適用的標準",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "已經開出十二萬多件告誡書",
+     "top": "沒有正當理由交出帳戶",
+     "value": "十二萬多件告誡書",
+     "label": "到今年四月初；提訴願被撤銷的約百分之一",
+     "source": "警政統計（聯合報系報導）"
+    }
+   ]
+  },
+  {
+   "id": "s03_batch",
+   "chapter": "這一件和這一批：平台的知道",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "可是平台面對的是一整批廣告",
+     "image": "visuals/chart-batch.png",
+     "caption": "法院問這一件；平台算得出來的是一整批",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "大概有一成的營收來自詐騙和違禁品廣告",
+     "top": "內部預估・2024 年（待證）",
+     "value": "一成營收",
+     "label": "來自詐騙和違禁品廣告；Meta 說估計粗略",
+     "source": "路透社看到的 Meta 內部文件"
+    }
+   ]
+  },
+  {
+   "id": "s04_accept_reject",
+   "chapter": "四個章：允收、整批退回",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "作者把它對上檢驗單上的四種判定",
+     "image": "visuals/chart-stamps.png",
+     "caption": "四種判定，越往右越不問知不知道",
+     "source": "report（作者用進料檢驗比喻）"
+    }
+   ]
+  },
+  {
+   "id": "s05_notice_full",
+   "chapter": "四個章：等客訴、全檢",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "每次違反最高罰五千萬澳幣",
+     "top": "澳洲防詐框架",
+     "value": "最高五千萬澳幣",
+     "label": "每次違反；銀行、電信、數位平台都在內",
+     "source": "澳洲官方公告"
+    }
+   ]
+  },
+  {
+   "id": "s06_taiwan_case",
+   "chapter": "台灣這一件官司會卡在哪",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "總共被騙走將近六千萬，求償其中兩成",
+     "top": "八名受害人告 Meta・台北地院",
+     "value": "被騙將近六千萬",
+     "label": "求償其中兩成；三月首次開庭",
+     "source": "鏡週刊、TVBS 報導"
+    },
+    {
+     "type": "number",
+     "anchor": "罰的是通報後超過二十四小時還沒下架的廣告",
+     "top": "數發部的罰單",
+     "value": "通報後超過二十四小時",
+     "label": "還沒下架才罰：等客訴",
+     "source": "詐防條例第 32 條"
+    }
+   ]
+  },
+  {
+   "id": "s07_concession",
+   "chapter": "特採：離「這一則」很近的指控",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "系統要有百分之九十五的把握",
+     "top": "內部文件（待證）",
+     "value": "九成五把握才封鎖",
+     "label": "把握不到、像詐騙的，改收比較高的廣告費",
+     "source": "路透社看到的 Meta 內部文件；聖塔克拉拉郡訴狀"
+    }
+   ]
+  },
+  {
+   "id": "s08_us_courts",
+   "chapter": "美國法院開始審平台自己做的事",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "法院現在開始追究平台自己做的事",
+     "image": "visuals/chart-us.png",
+     "caption": "法院願意往下審的，是平台自己做的事",
+     "source": "Calise、Bouck、K.G.M. 案報導"
+    }
+   ]
+  },
+  {
+   "id": "s09_bill",
+   "chapter": "壞掉的那幾件誰賠",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "到底該由誰來賠",
+     "image": "visuals/chart-bill.png",
+     "caption": "誰付帳：英國是銀行，日本和台灣是受害人自己",
+     "source": "UK Finance、各國報導"
+    },
+    {
+     "type": "number",
+     "anchor": "第一年涵蓋範圍內的損失少了大約兩成",
+     "top": "英國強制補償・第一年",
+     "value": "損失少了約兩成",
+     "label": "主管機關委託的評估估計",
+     "source": "Regulation Tomorrow（評估報告）"
+    }
+   ]
+  },
+  {
+   "id": "s10_verdict",
+   "chapter": "作者的檢驗意見",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "幫兇那一格，他填不適用",
+     "top": "作者的檢驗意見（解讀）",
+     "value": "幫兇：不適用",
+     "label": "不知道：也填不下去",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "一年被開幾萬張告誡書",
+     "top": "同一條鏈上的兩種角色",
+     "value": "幾萬張 對 一兩百則",
+     "label": "交存摺的個人告誡書／平台被罰的廣告",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s11_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，平台的知道，其實是一整批的知道",
+     "top": "今晚的 breakpoint・一",
+     "value": "一批的知道",
+     "label": "算得出有多少是假的，指不出是哪一則",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，各國對平台的標準很不一樣",
+     "top": "今晚的 breakpoint・二",
+     "value": "各國蓋的章不一樣",
+     "label": "收了錢就算／等通知才算／事前就規定",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，台灣對交存摺的人要求最嚴格",
+     "top": "今晚的 breakpoint・三",
+     "value": "個人最嚴，平台等客訴",
+     "label": "落差要不要拉近，是立法的選擇",
+     "source": "report"
+    }
+   ]
+  }
+ ]
+}
