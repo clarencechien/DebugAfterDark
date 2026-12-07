@@ -310,6 +310,18 @@
    "status": "running",
    "next_review": "2026-12-16",
    "note": "Clarence 12/2：只看自然流量；已有舊 Short 的集數（EP24–27、EP37）不重做，只改相關影片。"
+  },
+  {
+   "id": "ep62-retitle",
+   "kind": "ab_single",
+   "name": "EP62 改標題",
+   "tests": "照 hooks.md 改寫 EP62 標題（真實個案＋流行說法對上資料），改 episode.json title 經 RSS 同步到 YouTube；縮圖未換",
+   "baseline": "改之前自然點閱率 0.41%（1,728 曝光，12/7 週報）",
+   "ep": 62,
+   "baseline_ctr": 0.41,
+   "change_date": "2026-12-07",
+   "status": "running",
+   "next_review": "2026-12-21"
   }
  ]
 }
