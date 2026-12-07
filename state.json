@@ -2254,20 +2254,33 @@
    "title": "AI 寫的文案出了事，是誰的錯？韓國星巴克在光州事件紀念日推「坦克日」，文案撞上 1987 年南營洞拷問致死案的警方說詞，七個人照例簽核、兩季虧掉 637 億韓元。AI 不知道的在地創傷、被讀成暗號的巧合（503ml、21%），以及一個字為",
    "stage": "等你看",
    "series": "AI／產業與成本",
-   "updatedAt": "2026-12-07T14:22:08+08:00",
-   "updatedBy": "state_bootstrap.py --research",
+   "updatedAt": "2026-12-07T20:37:42+08:00",
+   "updatedBy": "auto-research thread",
    "files": {
-    "report": "research/runs/2026-W49/api/Q93-report.html"
+    "report": "research/runs/2026-W49/api/Q93-report-v1.1.html"
    },
-   "version": "v1",
+   "version": "v1.1",
    "waitingOn": {
     "who": "clarence",
-    "group": "研究等你看",
-    "what": "看 Q93 報告 v1",
+    "what": "看 Q93 v1.1（重查、立論收緊、加結論）",
     "where": "自動研究 thread",
-    "say": "Q93 可以上（或說要改哪裡）",
+    "say": "Q93 推",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt37E4TyZzv4XvpBARwpZMRUF"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-07",
+     "why": "重查：6 對、3 更正、2 查不到；立論收緊、加結論"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q93-report.html",
+     "at": "2026-12-07",
+     "why": "重查：6 對、3 更正、2 查不到；立論收緊、加結論"
+    }
+   ]
   },
   "Q94": {
    "kind": "report",
