@@ -64,12 +64,13 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
-          if git fetch -q --depth=1 origin state; then
+          # 一律讀 main 上的腳本：PR 事件跑的是 PR 的這份 yaml，但 main 可能還沒有 state_view.py（例如加它的那個 PR 本身）
+          if [ -f tools/state_view.py ] && git fetch -q --depth=1 origin state; then
             git show FETCH_HEAD:state.json > "$RUNNER_TEMP/state.json"
             python3 tools/state_view.py --state "$RUNNER_TEMP/state.json" --repo-json "$RUNNER_TEMP/repo.json" \
               --commit "$(git rev-parse --short FETCH_HEAD)" --out "$RUNNER_TEMP/view.json"
           else
-            echo "還沒有 state 分支，這次只推 repo.json"
+            echo "main 上還沒有 state_view.py 或還沒有 state 分支，這次只推 repo.json"
           fi
       - name: Push to dashboard-data
         env:
