@@ -342,10 +342,13 @@ function _render(d){
     todo.push({k: "成效建議", t: ci > 0 ? a0.slice(0, ci) : a0.split("。")[0], s: (ci > 0 ? a0.slice(ci+1).split("。")[0]+"。" : "")+rest, jump: "pline-5", tag: "成效"}); }
   var today = dayKey(new Date());
   var tmr = dayKey(new Date(Date.now()+864e5));
-  ((repo && repo.todo) || []).filter(function(i){ return i.kind === "short-related" && i.status === "open" && i.due && i.due <= tmr; })
-    .sort(function(a,b){ return a.due < b.due ? 1 : -1; }).forEach(function(i){
-      todo.unshift({k: i.due < today ? "過期" : i.due === today ? "今天" : "明天", t: i.text, s: "在工作室打開這支 Short，相關影片選影片版；做完跟我說一聲", url: i.url, tag: "Studio", late: i.due <= today});
-    });
+  // Short 改相關影片：到期的合成一條（一支一個按鈕），不然好幾支會把「接著試聽」擠出前 5 條
+  var sr = ((repo && repo.todo) || []).filter(function(i){ return i.kind === "short-related" && i.status === "open" && i.due && i.due <= tmr; })
+    .sort(function(a,b){ return a.due < b.due ? -1 : 1; });
+  if(sr.length){ var s0 = sr[0], epOf = function(i){ var m = /EP\d+/.exec(i.text); return m ? m[0] : i.due.slice(5); };
+    todo.unshift({k: s0.due < today ? "過期" : s0.due === today ? "今天" : "明天", t: sr.length > 1 ? sr.length+" 支 Short 要改相關影片（"+sr.map(epOf).join("、")+"）" : s0.text,
+      s: "在工作室打開 Short，相關影片選影片版（影片版 12:00 公開後才能選）；做完跟我說一聲", url: sr.length > 1 ? null : s0.url,
+      links: sr.length > 1 ? sr.map(function(i){ return [epOf(i)+" Short", i.url]; }) : null, tag: "Studio", late: s0.due <= today}); }
   ((repo && repo.todo) || []).filter(function(i){ return i.owner === "Clarence" && i.status === "open" && i.kind !== "short-related"; })
     .sort(function(a,b){ return (a.due||"9") < (b.due||"9") ? -1 : 1; }).slice(0,2).forEach(function(i){
       todo.push({k: i.due && i.due <= today ? "到期" : "待辦", t: i.text, s: i.due ? "期限 "+i.due.slice(5).replace("-","/") : "", tag: "待辦", late: i.due && i.due < today});
@@ -357,6 +360,7 @@ function _render(d){
     return '<li><div class="when"><span class="chip'+(x.late ? " bad" : /^接著/.test(x.k) ? " warn" : "")+'">'+esc(x.k)+'</span></div><div class="body"><div class="t">'+(x.url ? link(x.t, x.url) : esc(x.t))+'</div>'+
       (x.s ? '<div class="sub">'+esc(x.s)+'</div>' : "")+
       (x.open ? '<div class="opens">'+openBtn(x.open[0], x.open[1], x.open[2], x.open[3])+'</div>' : "")+
+      (x.links ? '<div class="opens">'+x.links.map(function(l){ return '<a class="btn" href="'+safeUrl(l[1])+'" target="_blank" rel="noopener">'+esc(l[0])+'</a>'; }).join("")+'</div>' : "")+
       (x.jump ? '<div class="opens"><a class="btn" href="#'+x.jump+'" data-step="'+x.jump+'">看清單</a></div>' : "")+'</div></li>';
   }).join("");
   html += '<section class="next"><div class="sh"><h2>你下一步</h2></div>'+(y ? '<ul class="rows">'+y+'</ul>' : '<p class="empty">目前沒有等你的事。</p>')+'</section>';
