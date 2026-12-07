@@ -121,6 +121,12 @@ def validate(item_id, it):
         missing = [f for f in fields if dig(it, f) in (None, "")]
         if missing:
             raise StateError(f"{item_id}: 到「{st}」一定要有 {', '.join(missing)}")
+    if k == "report":
+        # 初稿誰寫（route）和 GPT 稿的信任等級（trust，Clarence 11/30：A 達標／B Fable 多補一輪／C 要先補查）
+        if it.get("route") not in (None, "gpt", "opus"):
+            raise StateError(f"{item_id}: route 只能是 gpt 或 opus，現在是 {it.get('route')!r}")
+        if it.get("trust") not in (None, "A", "B", "C"):
+            raise StateError(f"{item_id}: trust 只能是 A、B、C，現在是 {it.get('trust')!r}")
     w = it.get("waitingOn")
     if w is not None:
         if not isinstance(w, dict) or not w.get("who") or not w.get("what"):

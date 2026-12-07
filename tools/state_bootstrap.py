@@ -160,6 +160,15 @@ def research_items(md_path, now):
         pr = re.search(r"優先\s*(\d+)", raw)
         if stage == "排隊" and pr:
             it["priority"] = int(pr.group(1))
+        root = Path(md_path).parent
+        gd = root / "gpt-drafts" / f"{cells[0]}-draft.md"
+        if re.search(r"GPT\s*初稿", raw) or gd.exists() or list(root.glob(f"gpt-outbox/*/{cells[0].lower()}-*.md")):
+            it["route"] = "gpt"
+            if gd.exists():
+                it.setdefault("files", {})["draft"] = f"research/gpt-drafts/{cells[0]}-draft.md"
+            t = re.search(r"信任\s*([ABC])", raw)
+            if t:
+                it["trust"] = t.group(1)
         # 版本看 runs/ 裡實際有的檔，不看狀態欄的連結（v1.1 常常只有檔案、沒寫進連結）
         reps = [str(p.relative_to(Path(md_path).parent)) for p in Path(md_path).parent.glob(f"runs/*/*/{cells[0]}-report*.html")
                 if ".raw." not in p.name and ".prefix." not in p.name]
@@ -186,6 +195,7 @@ def main():
     ap.add_argument("--push", action="store_true")
     ap.add_argument("--research", help="questions.md 的路徑：產生研究題（Qnn）")
     ap.add_argument("--merge", action="store_true", help="跟 --research：只補 state 分支裡還沒有的題目")
+    ap.add_argument("--fill", help="跟 --research --merge：已經有的題目也補這些欄位（逗號分隔，例如 route,trust,files.draft），只補沒有的")
     a = ap.parse_args()
     now = dt.datetime.now(TPE)
     if a.research:
@@ -200,11 +210,24 @@ def main():
             added = [k for k in new if k not in items]
             for k in added:
                 items[k] = new[k]
+            for k in new:
+                if k in added:
+                    continue
+                for f in (a.fill or "").split(","):
+                    v = S.dig(new[k], f) if f else None
+                    if v is not None and S.dig(items[k], f) is None:
+                        *pre, last = f.split(".")
+                        d = items[k]
+                        for x in pre:
+                            d = d.setdefault(x, {})
+                        d[last] = v
+                        if k not in added:
+                            added.append(k)
             errs = S.check_all({"items": {k: items[k] for k in added}})
             if errs:
                 raise S.StateError("；".join(errs[:5]))
             return added
-        added = S.transact(mutate, lambda ad: f"bootstrap research: 補 {len(ad)} 題（questions.md 狀態欄）")
+        added = S.transact(mutate, lambda ad: f"bootstrap research: 補 {len(ad)} 題（questions.md 狀態欄{'；補欄位 ' + a.fill if a.fill else ''}）")
         print(f"補進 {len(added)} 題")
         return 0
     state = build(ROOT, now)
