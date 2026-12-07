@@ -1,0 +1,60 @@
+# 工廠狀態正本（state.json）
+
+dashboard 只讀這份。每一集、每支影片版、每支 Short、每份研究報告各一筆，放在 `state` 分支的 `state.json`
+（orphan 分支，跟 `dashboard-data` 一樣不碰 main，寫入不用先問 Clarence：Clarence 12/7 同意）。
+**改了東西就用 `tools/state.py set` 寫**，不要再寫到別的檔案讓 dashboard 去猜。
+
+原則（Clarence 12/7）：flow 由工具跑、狀態由工具寫，不靠 LLM 一步一步推。能由工具在做事那一刻寫的，就不靠 thread 記得寫。
+
+## id 與階段
+
+| id | 種類 | 階段（照順序） |
+| --- | --- | --- |
+| `ep72` | podcast 集數 | 寫稿 → 錄製 → 等試聽 → 等合併 → 已排程 → 已上線（或 擱置） |
+| `ep72-video` | 影片版 | 排隊 → 做畫面 → 已渲染 → 已上傳 → 已排程 → 已上線（或 擱置） |
+| `ep72-short` | Short | 製作中 → 已上傳 → 已排程 → 已上線 → 已設相關影片（或 擱置） |
+| `Q83` | 研究題 | 候選 → 排隊 → 研究中 → 等你看 → 已上線（或 不收） |
+
+到某一階一定要有的欄位（沒有就寫入失敗）：影片與 Short 從「已上傳」起要 `youtube.id`；影片「已排程」要 `publishAt`；
+集數「已排程」起要 `publishAt`；研究題「已上線」要 `url`。
+
+## 欄位
+
+```json
+"ep72-video": {
+  "kind": "video", "parent": "ep72", "title": "…", "stage": "已排程",
+  "publishAt": "2026-12-11T12:00+08:00",
+  "youtube": {"id": "oIs_u8lSWDw", "privacy": "private"},
+  "opening": {"planned": "B", "actual": "A"},
+  "version": "v1.1", "url": "…", "files": {"dir": "…", "mp4": "…"},
+  "replaced": [{"field": "youtube.id", "old": "…", "at": "2026-12-07", "why": "重傳"}],
+  "waitingOn": {"who": "clarence", "what": "要做什麼", "where": "去哪裡", "say": "可以怎麼說", "link": "…", "due": "2026-12-11"},
+  "thread": "cmsg_…", "updatedAt": "…", "updatedBy": "yt_upload.py"
+}
+```
+
+- `youtube.id`、`version`、`url`、`files.mp4/mp3/report` 被換掉時，舊值自動進 `replaced`。重傳、出 v1.1 就直接改正本。
+- `waitingOn.who` 是 `clarence` 時一定要有 `where` 和 `say`：dashboard 的「你下一步」直接顯示，Clarence 照抄去下指令。
+- 歷史不存在檔案裡：每次 `set` 是一個 commit，`git log origin/state` 就是。
+
+## 寫法
+
+```bash
+python3 tools/state.py set ep72-video --stage 已上傳 --set youtube.id=oIs_u8lSWDw --why "節奏 B 重傳" --by yt_upload.py
+python3 tools/state.py set ep73 --stage 等試聽 --wait clarence --what "聽 EP73 試聽稿、標 tag" \
+    --where "EP73 thread" --say "EP73 可以" --link "https://claude.ai/…" --why "試聽稿好了"
+python3 tools/state.py set ep73 --stage 等合併 --clear-wait --why "Clarence 說可以" --by "EP73 thread"
+python3 tools/state.py list --waiting clarence
+python3 tools/state.py get ep72-video
+```
+
+預設走 git（只抓 `state` 分支到暫存目錄，commit + push；雲端 session 的 API 寫入會被擋，git 可以），所以雲端 session、排程、GitHub Action、專案資料夾裡的研究腳本都能用同一個寫法。同時寫的人 push 被拒會自動重讀重試。`STATE_TRANSPORT=api` 改走 gh api。
+`--file x.json` 改讀寫本機檔案（測試用）。
+
+## 遷移（見提案 https://claude.ai/artifact/MQNb1bGhdifbcsuwVqkBvZ）
+
+1. `tools/state.py` + `tools/state_bootstrap.py`：從舊推測產生第一份 state.json。← 現在
+2. `state` 分支 push → state-check Action：一致性檢查、產生 dashboard 讀的檔；dashboard 改讀它，舊推測並排比對一週。
+3. 影片版線與 Short：yt_upload、渲染、yt_autofix（每小時 :17，順便把過了 publishAt 的推到「已上線」）、short_related 寫狀態。
+4. Podcast 線。 5. 研究線（imitator 發佈後等幾秒查網址，查不到就掛 waitingOn 請 Clarence 人工確認）。
+6. 拿掉舊推測與每 4 小時的 cron，留每天一次的一致性檢查。
