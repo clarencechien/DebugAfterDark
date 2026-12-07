@@ -60,12 +60,14 @@ python3 tools/state.py get ep72-video
 | 影片版「已渲染」、這次錄的開場（`render.opening`、`render.mp4`） | `tools/webvideo/render.js` 整集長片錄完時（不往回退） |
 | 影片版／Short「已上傳／已排程」、`youtube.id`、實際開場 `opening.actual` | `tools/yt_upload.py` 上傳成功那一刻（重傳自動把舊 id 移進 `replaced`） |
 | 「已上線」、Short 的「設相關影片」待辦掛上與清掉 | `tools/state_sync.py`，yt-autofix 每小時 :17 跑完接著跑 |
-| 做畫面、擱置、其他人工決定 | 做的 thread：`tools/state.py set …` |
+| podcast「等試聽」＋等 Clarence 的待辦 | `tools/review_html.py`（有 mp3 時；`--thread` 帶這集 thread） |
+| podcast「已排程」（合併進 main）、「已上線」（feed.xml 有這集） | `tools/state_sync.py`：合併到 main 時（factory-state.yml）和每小時 |
+| 寫稿、錄製、等合併、做畫面、擱置、其他人工決定 | 做的 thread：`tools/state.py set …`（見 docs/recipe.md 總覽下面） |
 
 ## 遷移（見提案 https://claude.ai/artifact/MQNb1bGhdifbcsuwVqkBvZ）
 
 1. `tools/state.py` + `tools/state_bootstrap.py`：從舊推測產生第一份 state.json。✓
 2. ✓ `state` 分支 push → state-push.yml 呼叫 factory-state.yml：一致性檢查、產生 dashboard 讀的檔；dashboard 改讀它，舊推測並排比對一週。
 3. ✓ 影片版線與 Short：yt_upload、渲染、yt_autofix（每小時 :17，順便把過了 publishAt 的推到「已上線」）、short_related 寫狀態。
-4. Podcast 線。 5. 研究線（imitator 發佈後等幾秒查網址，查不到就掛 waitingOn 請 Clarence 人工確認）。
+4. ✓ Podcast 線。 5. 研究線（imitator 發佈後等幾秒查網址，查不到就掛 waitingOn 請 Clarence 人工確認）。
 6. 拿掉舊推測與每 4 小時的 cron，留每天一次的一致性檢查。
