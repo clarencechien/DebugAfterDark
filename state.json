@@ -1090,17 +1090,26 @@
    "line": "錢・新集",
    "opening": {
     "planned": "B",
-    "actual": "A"
+    "actual": "B"
    },
-   "updatedAt": "2026-12-07T14:06:20+08:00",
+   "updatedAt": "2026-12-07T14:07:34+08:00",
    "updatedBy": "dashboard state thread",
    "publishAt": "2026-12-11T12:00+08:00",
    "youtube": {
-    "id": "oIs_u8lSWDw"
+    "id": "eVXHiiDuOTg",
+    "privacy": "private"
    },
    "files": {
     "dir": "episodes/ep72-platform-knew/video"
-   }
+   },
+   "replaced": [
+    {
+     "field": "youtube.id",
+     "old": "oIs_u8lSWDw",
+     "at": "2026-12-07",
+     "why": "Clarence 選開場 B，13:38 重傳；舊 id 設私人、取消排程（PR 136）"
+    }
+   ]
   },
   "ep72-short": {
    "kind": "short",
