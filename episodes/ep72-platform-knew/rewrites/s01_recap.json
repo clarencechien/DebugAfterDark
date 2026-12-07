@@ -1,0 +1,144 @@
+{
+ "segment": "s01_recap",
+ "position": "第 2 段，共 12 段",
+ "avoid": [],
+ "recap": "EP67〈你被騙的錢，經過哪幾隻手？〉：上一集錢的題目跟著一筆被騙的錢走過五隻手，留下一題：Meta 收了廣告費又沒擋乾淨，算不算幫兇。這集回答這一題：各國怎麼處理平台的「知道」。",
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "8f841e90ca408ef90ddb762983fba655a10e992d1107844dd9f2e4ded48cc28a",
+ "previous_context": "這份報告查了各國的做法。然後我們要回頭看台灣，看法律對交存摺的人，跟收廣告費的平台，用的是不是同一把尺喔。",
+ "original": {
+  "text": "上一集錢的題目，跟著一筆被騙的錢走過五隻手，最後留下一題：Meta 收了廣告費，又沒把詐騙廣告擋乾淨，算不算幫兇？先講清楚，這集是解說，不是投資建議，也不是法律意見，報告作者也說自己不是律師。作者原本想拿幫兇這個詞去量，查完發現量不動：刑事上的幫兇要有故意，而作者沒有查到任何國家為詐騙廣告對平台提起刑事訴訟。所以這集不問幫兇，問一個比較小的問題：知道這一批裡有假的，算不算知道。報告一樣蓋章：已核是判決、法條、官方數字；待證是訴狀或外流的內部文件，Meta 有不同說法；解讀是作者自己的讀法。",
+  "lint": {
+   "chars": 245,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 48.0,
+   "max_sentence_len": 58,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "上一集錢的題目，我們跟著被騙的錢走過五隻手。最後留下一題。Meta 收了廣告費又沒擋乾淨，算不算幫兇？\n\n其實幫兇這兩個字，法律上量不動。因為刑事要有故意，而且目前沒有任何國家，對平台提刑事訴訟。\n\n那各國怎麼處理呢？<short pause>大家繞開幫兇，改問一個比較小的問題。平台知道裡面有一批是假的，算不算知道？聽起來有點像繞口令，對吧？\n\n先說一下，這份報告裡貼了三種標籤。已核是有判決、法條，或是官方數字。待證是訴狀或外流文件，雙方還沒有定論。解讀是作者自己的看法，他也不是律師啦。",
+   "lint": {
+    "chars": 226,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 16.4,
+    "max_sentence_len": 28,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集我們跟著被騙的錢走過五隻手。\n當時留了一個問題。\nMeta 收了錢又沒擋乾淨，算不算幫兇？\n其實作者本來也想查幫兇。\n查了才發現根本量不動。\n因為刑事上的幫兇，必須要有故意。\n而且目前沒有國家對平台提刑事訴訟。\n那大家怎麼處理？<short pause>\n各國乾脆繞開幫兇這兩個字，\n改回答一個比較小的問題。\n也就是知道這批有假的，到底算不算知道？\n這份報告整理出幾種不同做法。\n我們接著看各國怎麼選，對吧？\n先提醒一下，這份報告作者不是律師喔。\n裡面的標籤一樣有分。\n已核是判決或法條，找得到來源。\n待證是訴狀或外流文件，平台還沒認。\n解讀就是作者自己的整理啦。",
+   "lint": {
+    "chars": 254,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 13.9,
+    "max_sentence_len": 24,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集我們跟著被騙的錢，走過五隻手。\n最後留下一題。\nMeta 收了錢卻沒擋乾淨，算不算幫兇？\n其實作者本來想拿這個詞去查。\n後來發現根本量不動。\n因為刑事上的幫兇必須要有故意。\n目前沒有任何國家，對平台提起刑事訴訟。\n那事情就這樣算了嗎？\n當然沒有。<short pause>\n各國改問一個比較小的題目。\n平台知道裡面有假廣告，到底算不算知情？\n這份報告把資料分成三種。\n找得到判決和法條的是已核。\n訴狀或外流文件算待證。\n還有作者自己的解讀。\n先說好喔。\n這集只是解說，不是法律意見啦。",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 17,
+    "avg_sentence_len": 11.6,
+    "max_sentence_len": 18,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "上一集我們跟著被騙的錢，走過五隻手。",
+   "to": "上一集錢的題目，我們跟著一筆被騙的錢，走過五隻手。",
+   "reason": "中間隔了 AI 集，回顧要說「上一集錢的題目」"
+  },
+  {
+   "from": "Meta 收了錢卻沒擋乾淨",
+   "to": "Meta 收了廣告費，卻沒把詐騙廣告擋乾淨",
+   "reason": "照素材"
+  },
+  {
+   "from": "其實作者本來想拿這個詞去查。",
+   "to": "報告作者本來想拿這個詞去量。",
+   "reason": "歸屬"
+  },
+  {
+   "from": "目前沒有任何國家，對平台提起刑事訴訟。",
+   "to": "作者也沒有查到任何國家，為詐騙廣告對平台提起刑事訴訟。",
+   "reason": "歸屬與限定：是作者沒查到"
+  },
+  {
+   "from": "平台知道裡面有假廣告，到底算不算知情？",
+   "to": "知道這一批裡有假的，算不算知道？",
+   "reason": "照報告標題"
+  },
+  {
+   "from": "這集只是解說，不是法律意見啦。",
+   "to": "這集只是解說，不是投資建議，也不是法律意見啦。作者也說他不是律師。",
+   "reason": "錢的集數要說明；照素材"
+  },
+  {
+   "from": "報告作者本來想拿這個詞去量。",
+   "to": "這份報告的作者，本來想拿這個詞去量。",
+   "reason": "bare_report：句首「報告」會被聽成「包括」"
+  }
+ ]
+}

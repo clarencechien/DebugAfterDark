@@ -1,0 +1,150 @@
+{
+ "segment": "s05_notice_full",
+ "position": "第 6 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "fc39a55645c1943c85043f5f7fcf03e07bf614835c0ad194a84eb0cc105da480",
+ "previous_context": "對吧？收了錢責任自然就不一樣了。",
+ "original": {
+  "text": "第三種叫等客訴：平常不追究，接到通知後在期限內沒處理，才有責任。台灣是這一格：詐防條例要平台在知悉或接到通知後限期下架，違反的罰鍰，還要對受害人負連帶賠償。歐盟去年談定的支付規則草案也類似，預計 2027 年底前後上路。第四種叫全檢：不問知不知道，直接規定平台事前要做哪些事，沒做就罰。澳洲把銀行、電信、數位平台列入防詐框架，2027 年起適用，每次違反最高罰五千萬澳幣。新加坡要 Meta 用人臉辨識對付冒充官員的廣告。泰國今年公告付費廣告主要先驗證身分。四個章由上往下，問知不知道的比重越來越低。作者的解讀是：台灣對交存摺的個人蓋的是第四個章，對平台蓋的是第三個。",
+  "lint": {
+   "chars": 279,
+   "precise_numbers": [
+    "2027",
+    "2027",
+    "五千萬"
+   ],
+   "enumerations": [
+    "第三",
+    "第四",
+    "第四",
+    "第三"
+   ],
+   "sentences": 9,
+   "avg_sentence_len": 30.0,
+   "max_sentence_len": 45,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "再來第三種做法，其實就像等客訴。平常沒事不找你麻煩。但有人通報之後，沒在期限內處理就要負責。台灣目前就是這樣喔。法律規定平台接到通知，就要限期下架。沒照辦就會被罰錢，還要賠償受害人。歐盟未來的規定其實也差不多。那最嚴格的做法是什麼？對，就是第四種全檢。這完全不問你事前到底知不知道。政府直接把規矩訂在前面，沒做到就開罰。<short pause>像是澳洲之後抓到違規，每次最高可以罰五千萬澳幣。新加坡要求平台用人臉辨識，去抓冒充政府官員的假帳號。泰國也規定刊登廣告前，要先驗證身分。你想想看，這是不是差很多？從前面看到這裡，問知不知道的比重其實越來越低。說穿了，台灣對交出存摺的人抓得超嚴，但對社群平台，反而要等有人檢舉才算數。",
+   "lint": {
+    "chars": 301,
+    "precise_numbers": [
+     "五千萬"
+    ],
+    "enumerations": [
+     "第三",
+     "第四"
+    ],
+    "sentences": 17,
+    "avg_sentence_len": 16.7,
+    "max_sentence_len": 36,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "第三種做法其實就像等客訴。平常不管你。有人通報後限期沒處理，才算有責任。台灣現在就是這樣規定喔。平台收到通報後要限期下架。沒做到要罰錢，還要跟著一起賠。歐盟後年要上路的新規定也很像。再來是最後一種，叫全檢。<short pause>這就不管平台到底知不知道了。政府直接規定事前該做什麼，沒做就罰。像是澳洲規定，每次違反最高罰五千萬澳幣。新加坡要求 Meta 用人臉辨識對付假廣告。泰國也規定買廣告的人要先驗證身分。你有發現嗎？越往後面的做法，對知不知道的要求就越低。說穿了，台灣對交出存摺的人抓得最嚴。對大平台反而只要求有人檢舉再處理。<short pause>這兩個標準放在一起看，差蠻多的吧？",
+   "lint": {
+    "chars": 270,
+    "precise_numbers": [
+     "五千萬"
+    ],
+    "enumerations": [
+     "第三"
+    ],
+    "sentences": 18,
+    "avg_sentence_len": 14.0,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "第三種做法叫做等客訴。<short pause>\n平常不管你。\n但有人通知之後，限期沒處理就要開罰。\n台灣目前就是這一格喔。\n政府要求平台接到通知就要限期下架。\n沒做的話要罰錢，還要連帶賠償受害人。\n歐盟未來的規定也是類似的邏輯。\n那第四種呢？<short pause> 叫做全檢。\n這就不管你到底知不知道了。\n而是直接要求，事前該做的事沒做就罰。\n像是澳洲規定違規最高可以罰五千萬澳幣。\n新加坡要求平台用人臉辨識抓假冒廣告。\n泰國也要求廣告主事前要先驗證身分。\n你看，從第一種一路看下來，\n問平台知不知道，比重其實越來越低，對吧？\n所以回過頭來看，\n台灣對交出存摺的個人，要求的是第四種。\n但對這些科技平台，蓋的卻只是第三種。",
+   "lint": {
+    "chars": 270,
+    "precise_numbers": [
+     "五千萬"
+    ],
+    "enumerations": [
+     "第三",
+     "第四",
+     "第一",
+     "第四",
+     "第三"
+    ],
+    "sentences": 17,
+    "avg_sentence_len": 14.9,
+    "max_sentence_len": 32,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "台灣現在就是這樣規定喔。平台收到通報後要限期下架。沒做到要罰錢，還要跟著一起賠。歐盟後年要上路的新規定也很像。",
+   "to": "台灣現在就是這樣規定喔。平台知道或收到通報後要限期下架。沒做到要罰錢，還要對受害人負連帶賠償。歐盟談定的新規則草案也很像，預計明年底前後上路。",
+   "reason": "照素材；2027 年底不是後年"
+  },
+  {
+   "from": "新加坡要求 Meta 用人臉辨識對付假廣告。泰國也規定買廣告的人要先驗證身分。",
+   "to": "新加坡要求 Meta 用人臉辨識，對付冒充官員的假廣告。泰國也規定付費廣告主要先驗證身分。",
+   "reason": "照素材"
+  },
+  {
+   "from": "說穿了，台灣對交出存摺的人抓得最嚴。對大平台反而只要求有人檢舉再處理。<short pause>這兩個標準放在一起看，差蠻多的吧？",
+   "to": "作者的解讀是，台灣對交出存摺的個人，蓋的是最後一種章。<short pause>對平台，蓋的是第三種，等客訴。",
+   "reason": "解讀要歸屬作者；刪評語"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "segment": "s02_passbook",
+ "position": "第 3 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "cf497b3188a5cc7b89c52b0e81824305f889cdd4d0722cf6963bb784cc24432b",
+ "previous_context": "先說好喔。這集只是解說，不是法律意見啦。",
+ "original": {
+  "text": "先看法律怎麼對待鏈條上最小的那個人：交出存摺的人。檢察官通常用幫助詐欺起訴，法院看的是不確定故意，意思是你預見這本存摺可能被拿去騙人，心裡覺得無所謂，還是交了出去。最高法院還說過，就算你自己也是被騙的，兩種身分可以同時成立。故意很難證明，所以 2023 年 6 月起多了一道不必證明故意的門：沒有正當理由把帳戶交給別人用，警察直接開告誡書，五年內帳戶功能受限。到今年 4 月初開了十二萬多件，提訴願被撤銷的大約百分之一。對個人，台灣的法律已經走到不問你知不知道。",
+  "lint": {
+   "chars": 225,
+   "precise_numbers": [
+    "2023",
+    "6",
+    "4",
+    "十二萬",
+    "百分之一"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 36.5,
+   "max_sentence_len": 63,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "我們先來看鏈條上最小的角色，<short pause>\n也就是把存摺交出去的人。\n檢察官通常會用幫助詐欺起訴。\n法院看的是不確定故意。\n講白了，就是你心裡覺得無所謂，\n覺得可能被拿去騙人，還是交了出去。\n那如果自己也是被騙的呢？\n法院說，這兩種身分可以同時成立喔。\n其實要證明故意真的很難，對吧？\n所以後來多了一道規定。\n只要沒有正當理由把帳戶給別人，\n警察就直接開告誡書，\n五年內帳戶功能都會受限。\n到今年四月，警察開了十二萬多件。\n提訴願被撤銷的，大約百分之一。\n對一般人來說，\n台灣的法律已經走到不問你知不知道了。",
+   "lint": {
+    "chars": 231,
+    "precise_numbers": [
+     "十二萬",
+     "百分之一"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 36,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們直接來看鏈條上最小的角色。\n也就是把存摺交出去的一般人。<short pause>\n檢察官通常會用幫助詐欺來起訴。\n法院看的標準叫作不確定故意。\n說穿了就是，你覺得帳戶可能被拿去騙人，\n但你心裡無所謂，還是交了出去。\n最高法院甚至說過喔，\n就算你自己也是被騙的，這兩種身分可以同時成立。\n那如果故意很難證明呢？\n其實前年多了一條新規定啦。\n只要沒有正當理由把帳戶給別人，\n警察會直接開告誡書，功能直接限制五年。\n到今年四月開了十二萬多件，\n成功撤銷的只有百分之一。\n你看，對一般人，法律已經走到不問你知不知道了。",
+   "lint": {
+    "chars": 231,
+    "precise_numbers": [
+     "十二萬",
+     "百分之一"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 20.0,
+    "max_sentence_len": 33,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們來看鏈條上最小的角色。\n也就是把存摺交給別人的普通人。\n檢察官通常會用幫助詐欺起訴。\n法院看的是不確定故意。\n講白了，就是你猜到可能被拿去做壞事。\n但你覺得無所謂，還是交出去了。<short pause>\n就算你自己也被騙，這罪名一樣能成立喔。\n那故意很難證明怎麼辦？\n現在只要隨便交出帳戶，警察就能直接開告誡書。\n然後你五年內，帳戶功能都會被限制。\n全台灣已經開出十二萬多件告誡書。\n最後成功撤銷的，大概只有百分之一。\n所以你看，對一般人來說，\n法律其實已經走到不問你知不知道了啦。",
+   "lint": {
+    "chars": 218,
+    "precise_numbers": [
+     "十二萬",
+     "百分之一"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 29,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "講白了，就是你猜到可能被拿去做壞事。",
+   "to": "講白了，就是你預料到它可能被拿去騙人。",
+   "reason": "避用「你猜」；照素材"
+  },
+  {
+   "from": "就算你自己也被騙，這罪名一樣能成立喔。",
+   "to": "最高法院還說過，就算你自己也是被騙的，兩種身分可以同時成立喔。",
+   "reason": "照素材：是兩種身分同時成立"
+  },
+  {
+   "from": "現在只要隨便交出帳戶，警察就能直接開告誡書。",
+   "to": "所以三年前多了一道門：沒有正當理由把帳戶交給別人用，警察就能直接開告誡書。",
+   "reason": "照素材：沒有正當理由；2023 年 6 月起"
+  },
+  {
+   "from": "全台灣已經開出十二萬多件告誡書。最後成功撤銷的",
+   "to": "到今年四月初，已經開出十二萬多件告誡書。提訴願被撤銷的",
+   "reason": "照素材"
+  }
+ ]
+}

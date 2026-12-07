@@ -1,0 +1,153 @@
+{
+ "segment": "s03_batch",
+ "position": "第 4 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "61148971e16e199ca7c09e9555ca69e2b06f3f87cbae6a867ef3c1e774d7894a",
+ "previous_context": "最後成功撤銷的，大概只有百分之一。所以你看，對一般人來說，法律其實已經走到不問你知不知道了啦。",
+ "original": {
+  "text": "同一把尺拿去量平台，會卡在兩個地方。第一，台灣的刑法處罰的是人，公司的刑事責任要靠特別法另外寫，而詐防條例對網路廣告平台寫的是罰鍰和民事連帶賠償，沒有刑責。第二個比較根本：交存摺的人面對的是一件事，就是手上這一本、交給眼前這個人。平台面對的是一批。法院問的是這一件你知不知道；平台算得出來的是這一批大概有多少是假的，哪幾則是假的，系統只有機率。上一集提到的內部文件，說 2024 年大約一成營收來自詐騙和違禁品廣告，這是待證，Meta 說估計粗略。就算屬實，它講的也是一批，沒有指出任何一則。作者用工廠的進料檢驗比喻：抽樣之後知道這一批的不良率，不知道哪一顆壞，然後得決定整批收不收。",
+  "lint": {
+   "chars": 289,
+   "precise_numbers": [
+    "2024"
+   ],
+   "enumerations": [
+    "第一",
+    "第二"
+   ],
+   "sentences": 8,
+   "avg_sentence_len": 35.1,
+   "max_sentence_len": 59,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那如果把同一把尺拿去量平台呢？\n其實會卡在兩個地方。\n第一，刑法罰的是人。\n公司要有刑責，得靠特別法另外寫。\n像詐防條例只寫了罰鍰和連帶賠償，\n完全沒有寫刑責。\n再來第二個，是知道的種類不一樣。\n一般人交存摺，面對的是一件特定的事。\n就是眼前這個人和這本存摺嘛。\n可是平台面對的是整批資料。\n法院問平台說，這一篇廣告你知不知道？\n如果畫面看不出來，平台就可以說不知道。\n但平台真正算得出來的，是一整批的比例。\n<short pause>\n像內部預估二〇二四年，\n大概有一成的營收來自違規廣告。\n雖然這份資料還在待證，\nMeta 也說估計太粗略。\n但你看，這就像工廠做進料檢驗對吧？\n抽樣之後，你知道整批的不良率，\n可是你不知道哪一顆是壞的。\n然後你得決定整批到底要不要收。",
+   "lint": {
+    "chars": 301,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 17,
+    "avg_sentence_len": 16.7,
+    "max_sentence_len": 27,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "可是如果把同一把尺拿去量平台，\n就會卡在兩個地方喔。<short pause>\n第一個是法律對象。\n台灣刑法罰的是人，\n公司的刑事責任要另外訂特別法。\n目前的防詐條例，\n對平台只寫了罰鍰和民事賠償，\n完全沒有刑責。\n第二個差別更根本。\n你想想看，\n交存摺的人面對的是一件事，\n就是手上這一本要交給別人。\n但平台面對的是一大批。\n法院問的是眼前這一則，\n你到底知不知道？\n只要刊出的時候沒人檢舉，\n畫面上又看不出來，\n平台就可以說不知道。\n但平台真正算得出來的，\n是整批裡面有幾件是假的。\n這就像工廠驗貨一樣，\n你抽樣可以算出不良率，\n卻不知道具體哪一顆壞掉，\n對吧？\n內部文件說有約一成營收來自詐騙，\n但這講的也是整批，\n沒有指出任何一則廣告喔。",
+   "lint": {
+    "chars": 284,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 22.7,
+    "max_sentence_len": 36,
+    "sentences_over_20": 8,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "但如果把同一把尺拿去量平台，<short pause> 就會卡在兩個地方喔。第一是刑法只罰人，公司的刑責要另外寫。現在的法規對平台只有罰錢跟賠償，完全沒有寫刑責。再來第二個差別就更根本了。你想想看，一般人交存摺是一對一的一件事，對吧？但平台面對的是一整批。法院只會問，指著這一篇廣告你知不知道？刊登時沒人通報，畫面上又看不出來，平台就可以說不知道嘛。可是平台內部算得出來的，是這一整批裡面，大概有幾成是假的。至於具體哪一則是假的，系統其實只有機率。這就像工廠驗貨一樣，抽樣會知道不良率，但沒辦法一眼看出哪一顆壞掉。像內部文件估計的一成違規收入，雖然 Meta 說估計太粗略，目前也還在待證，但就算真的屬實，它描述的也是一整批，不是單獨的哪一則啦。",
+   "lint": {
+    "chars": 307,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 24.6,
+    "max_sentence_len": 63,
+    "sentences_over_20": 7,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "可是平台面對的是整批資料。",
+   "to": "可是平台面對的是一整批廣告。",
+   "reason": "照素材"
+  },
+  {
+   "from": "如果畫面看不出來，平台就可以說不知道。",
+   "to": "如果刊出的時候沒人通報、畫面也看不出來，平台就可以說不知道。",
+   "reason": "照素材"
+  },
+  {
+   "from": "大概有一成的營收來自違規廣告。",
+   "to": "大概有一成的營收來自詐騙和違禁品廣告。",
+   "reason": "照素材"
+  },
+  {
+   "from": "雖然這份資料還在待證，Meta 也說估計太粗略。",
+   "to": "這是待證，Meta 說估計粗略、涵蓋太廣。",
+   "reason": "照素材"
+  },
+  {
+   "from": "但你看，這就像工廠做進料檢驗對吧？",
+   "to": "就算數字屬實，它講的也是一批，沒有指出任何一則。作者用工廠的進料檢驗來比喻。",
+   "reason": "補素材重點；比喻歸屬作者"
+  },
+  {
+   "from": "第一，刑法罰的是人。公司要有刑責，得靠特別法另外寫。像詐防條例只寫了罰鍰和連帶賠償，完全沒有寫刑責。",
+   "to": "第一，公司要有刑責，得靠特別法另外寫，而詐防條例對平台只寫了罰鍰和賠償，沒有刑責。",
+   "reason": "錢的集數每段 300 字內"
+  }
+ ]
+}

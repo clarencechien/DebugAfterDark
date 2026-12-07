@@ -1,0 +1,161 @@
+{
+ "segment": "s10_verdict",
+ "position": "第 11 段，共 12 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "6ebb18b32cfaae0ef01b0ad5d0bfc976c5a978d7d48b9f392eaa4e3d9d721ccd",
+ "previous_context": "政府罰業者的錢是進了國庫。連帶賠償這條規定，目前還沒有判決。",
+ "original": {
+  "text": "作者最後填了自己的檢驗意見，這是他的解讀。幫兇那一格填不適用：刑事責任在現行法律下沒有路，硬用這個詞，討論只會停在情緒上。不知道那一格也填不下去：一家公司算得出這一批有多少是假的、帶來多少收入，還為此訂了處理門檻，它就不是不知道，是選了一個判定基準。前提是那些內部文件屬實，目前是待證。所以真正要選的是蓋哪一個章，每一個都有代價。允收，損失全部留在受害人身上。批退，平台會多砍廣告，正當的小廣告主被誤傷。等客訴，通知之前的損害沒人負責。全檢，每個廣告主都要驗身分，小商家最先感覺到。台灣交存摺的個人一年收到幾萬張告誡書，收廣告費的平台一年被罰的廣告是一兩百則。這個落差要不要拉近、往哪邊拉，是立法的選擇。",
+  "lint": {
+   "chars": 302,
+   "precise_numbers": [
+    "萬",
+    "一兩百"
+   ],
+   "enumerations": [],
+   "sentences": 11,
+   "avg_sentence_len": 26.5,
+   "max_sentence_len": 63,
+   "sentences_over_20": 7,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那如果要給這件事蓋個章，該怎麼選？\n作者最後寫了自己的檢驗意見。<short pause>\n幫兇那一格，他填不適用。\n因為現行法律下刑事走不通。\n硬用這個詞，討論只會停在情緒上。\n那填不知道嗎？其實也填不下去。\n如果公司算得出有多少是假的，\n還訂了處理門檻，這就不是不知道。\n這叫選了一個判定基準。\n當然，前提是那些外流文件屬實啦。\n所以講白了，每個做法都有代價，對吧？\n全部放行，損失全留在受害者身上。\n全面退件，平台寧可多砍廣告，\n很多正當的小廣告主就會被誤傷。\n等客訴才處理，下架前的損失沒人管。\n要是改成全部嚴格檢查，\n每個賣家都要驗身分，\n做小生意的人最先被卡到。\n台灣現在的情況很有意思。<short pause>\n借出存摺的人，一年被開幾萬張告誡書。\n收廣告費的平台，一年被罰一兩百則。\n這個落差要不要拉近，其實是立法的選擇了。",
+   "lint": {
+    "chars": 324,
+    "precise_numbers": [
+     "萬",
+     "一兩百"
+    ],
+    "enumerations": [],
+    "sentences": 19,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 32,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以，作者最後整理出自己的解讀。\n如果要把責任歸類，你會怎麼選？\n說平台是幫兇嘛，在現行法律其實走不通。\n但說平台完全不知道，也說不過去。\n如果公司算得出有多少假廣告和收入，\n還自己訂了處理門檻，\n那就是自己選了一種標準。\n當然，前提是那些內部文件屬實，\n目前這點還在待證喔。<short pause>\n所以真正要選的是蓋哪一個章。\n這就像工廠品管，每個章都有代價。\n全部放行，損失全留在受害者身上。\n整批退掉，平台自保就會多砍廣告，\n正當的小廣告主就會被誤傷。\n只等客訴，下架之前的損害沒人負責。\n要是每一筆廣告都徹底全檢，\n小商家和個人賣家最先感覺到門檻。\n你看台灣現在的標準，對吧？\n交存摺的個人，一年開出幾萬張告誡書。\n收廣告費的平台，一年被罰的才一兩百則。\n落差要不要拉近，其實是立法的選擇啦。",
+   "lint": {
+    "chars": 319,
+    "precise_numbers": [
+     "萬",
+     "一兩百"
+    ],
+    "enumerations": [],
+    "sentences": 16,
+    "avg_sentence_len": 18.9,
+    "max_sentence_len": 38,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "平台到底該負什麼責任？<short pause>作者在檢驗意見裡寫，硬叫平台幫兇，法律上其實沒有路，只會讓討論停在情緒上。那說平台完全不知道呢？如果算得出假廣告數量，還訂了處理門檻，那就不是不知道，而是看它把及格線畫在哪裡。這就像工廠驗貨一樣，每個選擇都有代價，對吧？全部放行，損失全部是受害者在吞。抓太嚴，正當的小廣告主會被誤傷。等別人投訴才處理，下架前的損害沒人負責。要是全面檢查，小賣家的門檻又變得超高。其實台灣現在的情況很特別，交存摺的人，一年收到幾萬張告誡書，收廣告費的平台，一年被罰一百多則。這個落差要不要拉近、往哪邊拉，就是立法的選擇啦。",
+   "lint": {
+    "chars": 263,
+    "precise_numbers": [
+     "萬",
+     "一百"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 22.9,
+    "max_sentence_len": 46,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "作者最後寫了自己的檢驗意見。",
+   "to": "作者最後寫了自己的檢驗意見，這是他的解讀。",
+   "reason": "標解讀"
+  },
+  {
+   "from": "這叫選了一個判定基準。當然，前提是那些外流文件屬實啦。",
+   "to": "而是選了一個判定基準。當然，前提是那些外流文件屬實，目前還是待證。",
+   "reason": "照素材"
+  },
+  {
+   "from": "全面退件，平台寧可多砍廣告",
+   "to": "收了錢就推定有責任，平台會多砍廣告",
+   "reason": "照四種判定"
+  },
+  {
+   "from": "台灣現在的情況很有意思。<short pause>借出存摺的人",
+   "to": "台灣比較特別的地方是，<short pause>交出存摺的人",
+   "reason": "刪評語"
+  },
+  {
+   "from": "收廣告費的平台，一年被罰一兩百則。",
+   "to": "收廣告費的平台，一年被罰的廣告是一兩百則。",
+   "reason": "照素材"
+  },
+  {
+   "from": "所以講白了，每個做法都有代價，對吧？",
+   "to": "所以每個做法都有代價。",
+   "reason": "縮短"
+  },
+  {
+   "from": "要是改成全部嚴格檢查，每個賣家都要驗身分",
+   "to": "全檢的話，每個廣告主都要驗身分",
+   "reason": "照素材；縮短"
+  },
+  {
+   "from": "如果公司算得出有多少是假的，還訂了處理門檻，這就不是不知道。",
+   "to": "公司算得出有多少是假的，還訂了處理門檻，就不是不知道。",
+   "reason": "縮短"
+  }
+ ]
+}
