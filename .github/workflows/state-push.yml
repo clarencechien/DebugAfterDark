@@ -1,0 +1,13 @@
+# state 分支每次寫入（tools/state.py set）就觸發：呼叫 main 上的 factory-state.yml，
+# 一分鐘內重算 dashboard 讀的 view.json。push 觸發用的是被 push 那個 commit 裡的 workflow，所以這支要放在 state 分支上。
+name: State push
+on:
+  push:
+    branches: [state]
+  workflow_dispatch:   # Action 裡用內建 token 寫的 commit 不會觸發 push，tools/state.py 會改 dispatch 這支
+permissions:
+  contents: write
+jobs:
+  view:
+    uses: clarencechien/DebugAfterDark/.github/workflows/factory-state.yml@main
+    secrets: inherit
