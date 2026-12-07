@@ -228,7 +228,10 @@ function _render(d){
     it.files.report = path(f); if(it.stages.indexOf("report") < 0) it.stages.push("report");
   });
   var RSTATES = ["候選","排隊","研究中","等你看","已上線","不收"];
+  // 狀態檔有這題就以它為準（階段、優先、初稿誰寫、信任等級）；沒有才看題庫狀態欄
+  var stR = function(x){ var t = stItems[x.id]; return t && t.kind === "report" ? t : null; };
   var rstate = function(x){
+    var sr = stR(x); if(sr && RSTATES.indexOf(sr.stage) >= 0) return sr.stage;
     var st = (x.status||"").trim(), hit = RSTATES.filter(function(w){ return st.indexOf(w) === 0; })[0];
     if(hit) return hit;
     if(/^待研究/.test(st)) return "排隊";
@@ -239,11 +242,11 @@ function _render(d){
   var allQ = ((rs && rs.questions) || []).concat((rs && rs.remakes) || []);
   var byState = {}; RSTATES.forEach(function(w){ byState[w] = []; });
   allQ.forEach(function(x){ x.rstate = rstate(x); byState[x.rstate].push(x); });
-  var prio = function(x){ var m = /優先\s*(\d+)/.exec(x.status||""); return m ? Number(m[1]) : 999; };
+  var prio = function(x){ var sr = stR(x); if(sr) return sr.priority != null ? Number(sr.priority) : 999; var m = /優先\s*(\d+)/.exec(x.status||""); return m ? Number(m[1]) : 999; };
   // 分流：題庫狀態寫了「GPT 初稿」，或 research/gpt-outbox/ 有這題的題目檔，就是 gptresearch 做初稿；其他是 Opus（每天 20:47 一題）
   //   GPT 交回來的初稿在 research/gpt-drafts/<ID>-draft.md；到了就跟 Opus 的題目一起照「優先 N」每天 20:47 跑審稿＋HTML，還沒到的在「等 GPT」
   var gptMap = (rs && rs.gpt) || {}, gptDraft = (rs && rs.gptDrafts) || {};
-  var isGpt = function(x){ return /GPT\s*初稿/i.test(x.status || "") || !!gptMap[x.id] || !!gptDraft[x.id]; };
+  var isGpt = function(x){ var sr = stR(x); if(sr && sr.route) return sr.route === "gpt"; return /GPT\s*初稿/i.test(x.status || "") || !!gptMap[x.id] || !!gptDraft[x.id]; };
   var waitGpt = function(x){ return isGpt(x) && !gptDraft[x.id]; };
   // GPT 初稿的信任等級（狀態欄「・信任 A／B／C」，Clarence 11/30）：A＝達標直接交 Fable，B＝Fable 多補一輪，C＝要先補查
   // 題目來源標籤：你投稿的、每日自動找題收進來的、建題庫時的種子題
@@ -252,7 +255,7 @@ function _render(d){
   var srcOf = function(x){ var s = srcMap[x.id]; return s ? s.source : /^C\d/i.test(x.id || "") ? "自動找題" : null; };
   var srcChip = function(x){ var s = srcOf(x), m = s && SRC[s]; if(!m) return "";
     var why = srcMap[x.id] && srcMap[x.id].why; return '<span'+(why ? ' title="'+esc(why)+'"' : "")+'>'+chip(m[0], m[1])+'</span>'; };
-  var trust = function(x){ var m = /信任\s*([ABC])/.exec(x.status || ""); return m ? m[1] : null; };
+  var trust = function(x){ var sr = stR(x); if(sr && sr.trust) return sr.trust; var m = /信任\s*([ABC])/.exec(x.status || ""); return m ? m[1] : null; };
   var TRUST = {A: ["good", "達標，直接交 Fable"], B: ["warn", "勉強，Fable 多補一輪"], C: ["bad", "不過，要先補查"]};
   var queuedAll = byState["排隊"].sort(function(a,b){ return prio(a) - prio(b); });
   var queued = queuedAll.filter(function(x){ return !waitGpt(x); }), gptQueued = queuedAll.filter(waitGpt);
