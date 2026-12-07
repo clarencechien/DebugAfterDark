@@ -220,6 +220,13 @@ function _render(d){
   //   候選 → 排隊（・優先 N）→ 研究中 → 等你看 → 已上線；不收的不顯示
   // 狀態欄沒照這六個詞寫的舊列，用研究產出檔推：有報告＝等你看，有初稿＝研究中，都沒有＝排隊
   var runById = {}; runs.forEach(function(it){ runById[it.id] = it; });
+  // 報告開哪一版以狀態正本為準（files.report：寫入的人記的、或照 runs/ 裡最大的版號），不用再從檔名猜 v1.0／v1.1
+  var stItems = (d.view && d.view.items) || {};
+  Object.keys(stItems).forEach(function(id){
+    var f = stItems[id].files && stItems[id].files.report; if(!f || stItems[id].kind !== "report") return;
+    var it = runById[id]; if(!it){ it = runById[id] = {id: id, title: id, verdict: "", answer: "", stages: ["report"], files: {}, at: 0}; }
+    it.files.report = path(f); if(it.stages.indexOf("report") < 0) it.stages.push("report");
+  });
   var RSTATES = ["候選","排隊","研究中","等你看","已上線","不收"];
   var rstate = function(x){
     var st = (x.status||"").trim(), hit = RSTATES.filter(function(w){ return st.indexOf(w) === 0; })[0];
@@ -791,7 +798,7 @@ function loadResearch(){
       var m = name.match(/^([QR]\d+)/i); if(!m) return;
       newest = Math.max(newest, t);
       // 報告：QNN-report.html、-report-v2.html、-report-final-*.html 都算（raw 不算）；同一階段取最新的檔；補資料紀錄 gaps 不算初稿
-      var st = (/report[\w-]*\.html$/.test(name) && !/\.raw\./.test(name)) ? "report" : /review/.test(name) && /\.md$/.test(name) && !/prompt/.test(name) ? "review" : (/\.md$/.test(name) && !/twtone|prompt|gaps/.test(name)) ? "draft" : null;
+      var st = (/report[\w.-]*\.html$/.test(name) && !/\.raw\.|\.prefix\./.test(name)) ? "report" : /review/.test(name) && /\.md$/.test(name) && !/prompt/.test(name) ? "review" : (/\.md$/.test(name) && !/twtone|prompt|gaps/.test(name)) ? "draft" : null;
       var it = item(m[1].toUpperCase()); it.at = Math.max(it.at, t); it._t = it._t || {};
       var better = st && (!(st in it._t) || t > it._t[st] || (t === it._t[st] && /final/.test(name)));
       if(st && it.stages.indexOf(st) < 0) it.stages.push(st); if(better){ it.files[st] = e.path; it._t[st] = t; }
