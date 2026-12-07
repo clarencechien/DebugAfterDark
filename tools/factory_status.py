@@ -231,15 +231,25 @@ def video_line(root, year):
                 vids.setdefault(str(int(m2.group(1))), u["video"])
     except (OSError, ValueError):
         pass
+    # 實際上傳的開場：uploads.json 的 "epNN": {"opening": "A"|"B"}，有寫就以它為準（EP72 12/7 排 B 卻上傳了 A）
+    actual = {}
+    try:
+        for k, u in ups.items():
+            m2 = re.fullmatch(r"ep(\d+)", k)
+            if m2 and isinstance(u, dict) and u.get("opening") in ("A", "B"):
+                actual[int(m2.group(1))] = u["opening"]
+    except NameError:
+        pass
     rows = []
     for i, (n, arm, kind) in enumerate(order):
+        planned, arm = arm, actual.get(n, arm)
         d = next(iter(sorted(root.glob(f"episodes/ep{n:02d}-*"))), None)
         v = d / "video" if d else None
         try:
             title = json.loads((d / "episode.json").read_text(encoding="utf-8")).get("title") if d else None
         except (OSError, ValueError):
             title = None
-        rows.append({"ep": f"EP{n:02d}", "n": n, "opening": arm, "kind": kind, "slug": d.name if d else None, "title": title,
+        rows.append({"ep": f"EP{n:02d}", "n": n, "opening": arm, "opening_planned": planned, "kind": kind, "slug": d.name if d else None, "title": title,
                      "date": dates[i],
                      "visuals": bool(v and (v / "visuals.json").exists()), "rendered": bool(v and (v / "render_log.json").exists()),
                      "short": bool(d and (d / "short.json").exists()), "videoId": vids.get(str(n)) or vids.get(f"EP{n:02d}")})
