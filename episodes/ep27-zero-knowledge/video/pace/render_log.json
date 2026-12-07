@@ -1,0 +1,557 @@
+{
+ "episode": "ep27-zero-knowledge",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 44.213,
+   "gap_silence": [
+    2.836,
+    3.3
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 44.758,
+   "end": 53.049,
+   "method": "cross-correlation, peak ratio 10.5",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_door",
+   "start": 53.595,
+   "fit": 53.595,
+   "end": 94.466,
+   "gap_silence": [
+    52.731,
+    53.877
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_props",
+   "start": 94.668,
+   "fit": 94.677,
+   "end": 142.105,
+   "gap_silence": [
+    94.274,
+    94.668
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_cave",
+   "start": 142.227,
+   "fit": 142.227,
+   "end": 187.612,
+   "gap_silence": [
+    142.023,
+    142.434
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_tape",
+   "start": 187.82,
+   "fit": 187.829,
+   "end": 225.22,
+   "gap_silence": [
+    187.412,
+    187.82
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_balls",
+   "start": 225.422,
+   "fit": 225.422,
+   "end": 271.253,
+   "gap_silence": [
+    225.018,
+    225.422
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_schnorr",
+   "start": 271.386,
+   "fit": 271.386,
+   "end": 318.569,
+   "gap_silence": [
+    271.055,
+    271.568
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_ssh",
+   "start": 318.643,
+   "fit": 318.643,
+   "end": 369.288,
+   "gap_silence": [
+    318.372,
+    318.77
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_circuit",
+   "start": 369.484,
+   "fit": 369.52,
+   "end": 424.119,
+   "gap_silence": [
+    368.908,
+    369.484
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_waste",
+   "start": 424.34,
+   "fit": 424.34,
+   "end": 475.403,
+   "gap_silence": [
+    423.946,
+    424.477
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_succinct",
+   "start": 475.611,
+   "fit": 475.62,
+   "end": 515.656,
+   "gap_silence": [
+    475.207,
+    475.611
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_both",
+   "start": 515.766,
+   "fit": 515.766,
+   "end": 558.961,
+   "gap_silence": [
+    515.459,
+    515.939
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_identity",
+   "start": 559.167,
+   "fit": 559.176,
+   "end": 609.934,
+   "gap_silence": [
+    558.719,
+    559.167
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_fail",
+   "start": 610.183,
+   "fit": 610.201,
+   "end": 653.529,
+   "gap_silence": [
+    609.707,
+    610.183
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s14_test",
+   "start": 653.73,
+   "fit": 653.73,
+   "end": 702.057,
+   "gap_silence": [
+    653.33,
+    653.839
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s15_outro",
+   "start": 702.274,
+   "fit": 702.274,
+   "end": 735.143,
+   "gap_silence": [
+    701.863,
+    702.274
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你去酒吧／店員只想確認你滿十八歲了沒",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.25,
+     "error_s": 0.25
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 841.42,
+     "speech_onset_video_t": 841.4,
+     "error_s": 0.02
+    },
+    {
+     "point": "數字句",
+     "cue": "早在四十年前／就有人把它寫成了數學",
+     "video_t": 35.96,
+     "speech_onset_video_t": 35.97,
+     "error_s": 0.01
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "今晚來說書",
+     "video_t": 57.18,
+     "speech_onset_video_t": 57.49,
+     "error_s": 0.31
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "早就在你的 ed25519 金鑰裡",
+     "video_t": 825.45,
+     "speech_onset_video_t": 825.45,
+     "error_s": 0.0
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 244,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 16,
+   "shortest_s": 44.1,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 25,
+   "problems": []
+  },
+  "figures": {
+   "count": 3,
+   "rows": [
+    {
+     "seg": "s06_schnorr",
+     "figure": "visuals/chart-sigma.png",
+     "t": 326.37,
+     "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_circuit",
+     "figure": "visuals/chart-size.png",
+     "t": 468.58,
+     "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_identity",
+     "figure": "visuals/chart-levels.png",
+     "t": 663.03,
+     "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+     "scale": 1.075
+    }
+   ],
+   "note": "圖表用報告數字重畫成深色：video/charts.json → tools/webvideo/make_charts.py"
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "只證明「你成年了」",
+   "t": 13.306,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "確認真假，不洩漏設計",
+   "t": 20.747,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "就寫成了數學",
+   "t": 31.335,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_door",
+   "value": "做得到，取代給你看",
+   "t": 84.631,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_props",
+   "value": "把證明變成一場對話",
+   "t": 92.758,
+   "source": "Goldwasser、Micali、Rackoff（1985）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_props",
+   "value": "完備・可靠・零知識",
+   "t": 127.145,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_cave",
+   "value": "約一百萬分之一",
+   "t": 176.716,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_tape",
+   "value": "帶子不能當證據",
+   "t": 209.05,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_balls",
+   "value": "但可以一直答對",
+   "t": 264.9,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_schnorr",
+   "value": "Schnorr 協定",
+   "t": 271.329,
+   "source": "Schnorr（1989）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_schnorr",
+   "value": "把時間釘死",
+   "t": 308.99,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_schnorr",
+   "figure": "visuals/chart-sigma.png",
+   "t": 281.436,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_ssh",
+   "value": "雜湊函數當出題的人",
+   "t": 323.369,
+   "source": "Fiat、Shamir（1986）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_ssh",
+   "value": "ed25519 就是這套",
+   "t": 348.062,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_circuit",
+   "value": "電路：只吐 1 或 0",
+   "t": 376.303,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_circuit",
+   "figure": "visuals/chart-size.png",
+   "t": 406.125,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_waste",
+   "value": "有毒廢料",
+   "t": 434.757,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_waste",
+   "value": "超過 14 萬人次",
+   "t": 460.725,
+   "source": "以太坊",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_succinct",
+   "value": "簡潔",
+   "t": 481.522,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_succinct",
+   "value": "主鏈只驗一份小檔案",
+   "t": 490.65,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_both",
+   "value": "查核核彈頭",
+   "t": 534.81,
+   "source": "Nature（2014）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_identity",
+   "value": "強制要求停在第二格",
+   "t": 596.305,
+   "source": "歐盟",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_identity",
+   "figure": "visuals/chart-levels.png",
+   "t": 578.144,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s13_fail",
+   "value": "不創造信任，只搬運信任",
+   "t": 613.087,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_test",
+   "value": "不想依賴的第三方？",
+   "t": 660.086,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "做得到，取代給你看",
+   "t": 701.087,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "最大的用途是簡潔",
+   "t": 709.318,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "只搬運信任",
+   "t": 721.177,
+   "source": "〈我不告訴你，但你會相信：零知識證明講義〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "酒吧只想知道你滿 18 歲"
+  },
+  {
+   "t": 41.485,
+   "name": "當著房東的面開門"
+  },
+  {
+   "t": 91.395,
+   "name": "1985 年：三位密碼學家的新想法"
+  },
+  {
+   "t": 138.954,
+   "name": "阿里巴巴的洞穴"
+  },
+  {
+   "t": 184.547,
+   "name": "順序不能反過來"
+  },
+  {
+   "t": 222.149,
+   "name": "色盲和兩顆球"
+  },
+  {
+   "t": 268.113,
+   "name": "Schnorr 協定"
+  },
+  {
+   "t": 315.37,
+   "name": "SSH 金鑰與非互動證明"
+  },
+  {
+   "t": 366.211,
+   "name": "電路：證明你已經成年"
+  },
+  {
+   "t": 421.067,
+   "name": "有毒廢料和 14 萬人的儀式"
+  },
+  {
+   "t": 472.338,
+   "name": "主戰場不是隱私：簡潔"
+  },
+  {
+   "t": 512.493,
+   "name": "讓兩個衝突的要求同時成立"
+  },
+  {
+   "t": 555.894,
+   "name": "登入：OAuth 和 OIDC"
+  },
+  {
+   "t": 606.91,
+   "name": "它只搬運信任"
+  },
+  {
+   "t": 650.457,
+   "name": "什麼時候該用：三個問題"
+  },
+  {
+   "t": 699.001,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep27-zero-knowledge.wav",
+  "tempo": 1.1,
+  "tempo_measured": 1.09998,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "cuts": 218,
+  "removed_s": 36.16,
+  "duration_in_s": 849.28,
+  "duration_out_s": 738.27,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
