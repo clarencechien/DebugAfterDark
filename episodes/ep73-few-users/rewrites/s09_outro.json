@@ -1,0 +1,131 @@
+{
+ "segment": "s09_outro",
+ "position": "第 10 段，共 10 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0bcb2ed6befe79a48444e584e23df4eda21687a64d7a374567785685db763193",
+ "previous_context": "只要你開了照用量扣錢的雲端服務，一定要確定量爆掉時會自己停下來，對吧？只設定預算通知，那可不算真正的煞車喔。",
+ "original": {
+  "text": "今晚的 breakpoint。第一，一開始很順，常常是因為用的人還少；做得出來，不代表人變多以後撐得住。第二，省不掉的基本功不是語法，是驗證、權限、回復、上限，四樣查得到的事。第三，看東西給誰用：自己用的小工具，一套方法大致夠；收了別人的個人資料，或開了用多少付多少的雲端服務，上線前先問，這四樣是誰在顧。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 189,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 26.0,
+   "max_sentence_len": 64,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，為什麼一開始很順？\n其實只是因為用的人還少嘛。\n程式能跑，不代表量變大以後撐得住喔。\n再來，省不掉的基本功不是語法，\n而是驗證、權限、回復，還有上限。\n這四件事，都是上線前完全查得到的。\n最後，要看東西是做給誰用。\n做給自己用的小工具，一套方法大致夠。\n但如果會碰到個資，或者開了雲端計費，\n上線前一定要先問，這四樣到底是誰在顧？<short pause>\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 212,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 16.7,
+    "max_sentence_len": 36,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，一開始很順，常常只是因為用的人還少。\n做得出來是一回事。\n但人變多能不能撐住，才是考驗，對吧？\n第二，省不掉的基本功不是語法。\n而是驗證、權限、回復跟上限這四件事喔。\n第三，要看東西是做給誰用的。\n自己用的小工具，一套方法大致就很夠了。\n但只要開了用多少付多少的雲端服務，\n上線前一定要搞清楚，這四樣是誰在顧。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 203,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 15.9,
+    "max_sentence_len": 34,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，剛開始很順，常常只是因為人還少啦。\n程式現在能跑，可不代表後面撐得住喔。\n然後，真正省不掉的其實不是語法。\n是驗證、權限、回復跟上限這四樣基本功。\n再來，這要看你的東西到底給誰用。\n自己用的小工具，一套方法大致就夠了嘛。\n但如果要收個人資料，或是開了雲端扣款呢？\n所以上線前先問清楚，這四樣到底誰在顧吧。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 201,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 15.8,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 2.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "好，今晚的 breakpoint。<short pause>第一，剛開始很順，常常只是因為人還少啦。程式現在能跑，可不代表後面撐得住喔。然後，真正省不掉的其實不是語法。是驗證、權限、回復跟上限這四樣基本功。再來，這要看你的東西到底給誰用。自己用的小工具，一套方法大致就夠了嘛。但如果要收個人資料，或是開了雲端扣款呢？所以上線前先問清楚，這四樣到底誰在顧吧。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。<short pause>第一，一開始很順，常常只是因為用的人還少啦；做得出來，不代表人變多以後撐得住。第二，省不掉的基本功不是語法，是驗證、權限、回復、上限，四樣查得到的事。第三，看你的東西給誰用：自己用的小工具，一套方法大致就夠了嘛；收了別人的個人資料，或開了用多少付多少的雲端服務，上線前先問清楚，這四樣是誰在顧。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "整段照 sources 改寫：breakpoint 三點照前文講過的內容收緊"
+  },
+  {
+   "from": "省不掉的基本功不是語法，是驗證",
+   "to": "省不掉的基本功跟語法無關，就是驗證",
+   "reason": "twtone：對舉／結論提示冒號"
+  }
+ ]
+}

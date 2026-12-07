@@ -1,0 +1,131 @@
+{
+ "segment": "s02_one_step",
+ "position": "第 3 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "aaeb3f62d438abafe16547de18cb59d34e217ebe5357b3f2c0ee0e146faa673b",
+ "previous_context": "人一變多，狀況就完全不同了，對吧？今晚我們就來聊，他到底少算了哪一步。",
+ "original": {
+  "text": "出事的只有一步。他原本把整班的資料壓成一整塊，拿來做備份，放在一個按「次數」算錢的資料庫，很省。後來他做了即時同步，老師加分，學生那邊馬上看到，就換成一個按「下載量」算錢的資料庫，可是沿用了同一整塊。結果是：老師每加一分，全班三十台裝置，各自把整班的資料重新下載一次。如果只送有變動的那一格，事故調查估算，下載量可以差到大約四百倍。九月的帳單上，每天的下載量是免費額度的三倍多。",
+  "lint": {
+   "chars": 189,
+   "precise_numbers": [
+    "三十",
+    "四百"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 30.5,
+   "max_sentence_len": 51,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實出問題的，就只有那一步。\n他原本把全班資料打包成一大包備份。\n放在按次算錢的資料庫，本來超省的嘛。<short pause>\n後來他想做即時同步，\n老師一加分，學生畫面就要馬上看到。\n所以他換成按下載量算錢的資料庫。\n可是，那一大包的架構完全沒改。\n你想想看，全班三十台裝置都在連線，對吧？\n老師只要幫一個人加一分，\n全班每一台，就各自把整大包重新下載。\n這就像改一個字，卻把整本書重印了三十次。\n如果只傳有變動的那一格呢？\n調查估算，下載量大概差了四百倍。\n最後每天的用量，直接是免費額度的三倍多啦。",
+   "lint": {
+    "chars": 227,
+    "precise_numbers": [
+     "三十",
+     "三十",
+     "四百"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 17.9,
+    "max_sentence_len": 29,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實問題就出在一步。\n他原本把全班資料包成一大包，\n放在按次數算錢的資料庫備份，超省的。\n後來他想做即時同步功能，\n讓老師一加分，學生畫面就跟著跳。\n所以他換了按流量收費的資料庫，\n但傳送方式沒改，還是丟同一大包。\n你想想看，這樣會發生什麼事？<short pause>\n老師每幫一位同學加一分，\n全班三十台平板，\n就各自把整包資料重新下載一次，對吧？\n這就像改了一個字，卻把整本書重印一遍。\n事故調查估算，下載量差了大約四百倍。\n結果九月每天的下載量，\n直接飆到免費額度的三倍多啦。",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [
+     "三十",
+     "四百"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 22.9,
+    "max_sentence_len": 37,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實出事的就只有一步。\n他原本把整班資料包成一大包。\n備份在按次數算錢的資料庫，本來很省。\n後來他想做即時同步，\n就換成按下載量算錢的資料庫。\n可是他依然沿用同一大包資料。\n你想想看，問題會出在哪？\n只要老師每按一次加一分，\n全班幾十台裝置，就會各自重新下載整包。\n這就像只改一個字，\n卻叫大家把整本書重印一次，對吧？<short pause>\n事後調查估算，這樣下載量差了大約四百倍。\n每天的用量，都衝到免費額度的三倍多啦。",
+   "lint": {
+    "chars": 188,
+    "precise_numbers": [
+     "四百"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 17.8,
+    "max_sentence_len": 30,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "其實出事的就只有一步。他原本把整班資料包成一大包。備份在按次數算錢的資料庫，本來很省。後來他想做即時同步，就換成按下載量算錢的資料庫。可是他依然沿用同一大包資料。你想想看，問題會出在哪？只要老師每按一次加一分，全班幾十台裝置，就會各自重新下載整包。這就像只改一個字，卻叫大家把整本書重印一次，對吧？<short pause>事後調查估算，這樣下載量差了大約四百倍。每天的用量，都衝到免費額度的三倍多啦。",
+   "to": "其實出事的就只有一步。他原本把整班資料包成一大包。備份在按次數算錢的資料庫，本來很省。後來他想做即時同步，就換成按下載量算錢的資料庫。可是他依然沿用同一大包資料。你想想看，問題會出在哪？只要老師每按一次加一分，全班三十台裝置，就會各自重新下載整包。這就像只改一個字，卻叫大家把整本書重印一次，對吧？<short pause>事故調查估算，如果只送有變動的那一格，下載量可以差到大約四百倍。每天的用量，都衝到免費額度的三倍多啦。",
+   "reason": "照素材：三十台；四百倍是跟只送變動那一格比的估算"
+  },
+  {
+   "from": "如果只送有變動的那一格",
+   "to": "如果只送有變動的那個數字",
+   "reason": "耳朵陷阱：那一格→那一個（Breeze 兩次）；照素材「只送那一格數字」"
+  }
+ ]
+}
