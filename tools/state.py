@@ -13,7 +13,7 @@ dashboard 只讀這份，不再從十幾個檔案自己推。誰做完事就由�
 
 每次 set 是 `state` 分支上的一個 commit（訊息寫「誰、從哪一階到哪一階、為什麼」），所以 git log 就是歷史。
 同時有兩個人寫時，後到的會被 GitHub 擋下（sha 不符），這裡自動重讀再套一次，不會互相蓋掉。
-寫入後若在 GitHub Action 裡（內建 token 寫的 commit 不會觸發別的 workflow），會再 dispatch state-check。
+寫入後若在 GitHub Action 裡（內建 token 寫的 commit 不會觸發別的 workflow），會再 dispatch state-push.yml。
 
 換版、重傳時直接改正本：youtube.id、version、url 有舊值又被改掉，舊值自動記進 replaced，不會兩處各記一半。
 不合理的寫入直接失敗（例如「已上傳」卻沒有 youtube.id），不會留下半套。
@@ -129,8 +129,10 @@ def validate(item_id, it):
             raise StateError(f"{item_id}: 等 Clarence 的事要寫 where（去哪裡）和 say（可以怎麼說），他看了才知道對誰下指令")
 
 
-def apply(state, item_id, stage=None, sets=(), wait=None, clear_wait=False, why="", by="", title=None, parent=None, thread=None, today=None):
-    """把一次寫入套到 state（就地修改），回傳 (舊階段, 新階段)。驗不過丟 StateError，state 不動。"""
+def apply(state, item_id, stage=None, sets=(), wait=None, clear_wait=False, why="", by="", title=None, parent=None, thread=None, today=None,
+          forward_only=False):
+    """把一次寫入套到 state（就地修改），回傳 (舊階段, 新階段)。驗不過丟 StateError，state 不動。
+    forward_only：已經走過 stage 的就不往回退（例如已上傳之後又錄一次測試版），其他欄位照寫。"""
     if not why:
         raise StateError("每次寫入都要 --why（寫進 commit，之後查歷史用）")
     items = state.setdefault("items", {})
@@ -144,7 +146,10 @@ def apply(state, item_id, stage=None, sets=(), wait=None, clear_wait=False, why=
     if thread is not None:
         it["thread"] = thread
     if stage is not None:
-        it["stage"] = stage
+        order = STAGES[it["kind"]]
+        cur = it.get("stage")
+        if not (forward_only and cur in order and stage in order and order.index(cur) >= order.index(stage)):
+            it["stage"] = stage
     for path, value in sets:
         prev = dig(it, path)
         if path in TRACKED and prev not in (None, "") and prev != value:
@@ -288,9 +293,9 @@ def remote_write(text, ref, message):
 
 
 def dispatch_check():
-    """在 GitHub Action 裡用內建 token 寫的 commit 不會觸發 push workflow，所以直接叫 state-check 跑一次。"""
+    """在 GitHub Action 裡用內建 token 寫的 commit 不會觸發 push workflow，所以直接叫 state 分支的 state-push.yml 跑一次。"""
     if os.environ.get("GITHUB_ACTIONS") == "true":
-        gh(["-X", "POST", f"repos/{REPO}/actions/workflows/state-check.yml/dispatches", "-f", "ref=main"])
+        gh(["-X", "POST", f"repos/{REPO}/actions/workflows/state-push.yml/dispatches", "-f", "ref=state"])
 
 
 def dumps(state):
@@ -307,12 +312,27 @@ def transact(mutate, message, file=None, tries=6):
         return res
     for n in range(tries):
         state, sha = remote_read()
+        before = dumps(state)
         res = mutate(state)
+        if dumps(state) == before:   # 沒有任何改變：不留空 commit
+            return res
         if remote_write(dumps(state), sha, message(res) if callable(message) else message):
             dispatch_check()
             return res
         time.sleep(1 + n)
     raise StateError("別人一直在寫，重試幾次都沒搶到；等一下再跑")
+
+
+def try_set(item_id, why, by, **kw):
+    """給工具用：寫狀態失敗不能讓本來的工作失敗（例如上傳已經成功了）。失敗只印警告，一致性檢查會抓到沒寫的。"""
+    try:
+        b, s2 = transact(lambda st: apply(st, item_id, why=why, by=by, **kw),
+                         lambda r: f"{item_id}: {r[0] + ' → ' if r[0] and r[0] != r[1] else ''}{r[1]}（{why}）by {by}")
+        print(f"state: {item_id} {b or '（新）'} → {s2}", file=sys.stderr)
+        return True
+    except Exception as e:   # noqa: BLE001
+        print(f"state: 沒寫進 {item_id}（{e}）；之後補 `python3 tools/state.py set {item_id} …`", file=sys.stderr)
+        return False
 
 
 def load(file=None):
@@ -348,6 +368,7 @@ def main(argv=None):
     s.add_argument("--link")
     s.add_argument("--due", help="YYYY-MM-DD 或 ISO 時間")
     s.add_argument("--clear-wait", action="store_true")
+    s.add_argument("--forward-only", action="store_true", help="已經在 --stage 之後的就不往回退")
     s.add_argument("--why", required=True)
     s.add_argument("--by", default=os.environ.get("STATE_BY") or Path(sys.argv[0]).name, help="誰寫的（工具名或 thread）")
     sub.add_parser("validate")
@@ -382,7 +403,7 @@ def main(argv=None):
 
             def mutate(state):
                 return apply(state, a.id, stage=a.stage, sets=sets, wait=wait, clear_wait=a.clear_wait, why=a.why, by=a.by,
-                             title=a.title, parent=a.parent, thread=a.thread)
+                             title=a.title, parent=a.parent, thread=a.thread, forward_only=a.forward_only)
 
             def message(res):
                 b, s2 = res

@@ -81,6 +81,7 @@ EP38 起已經有 `title`、`thumbnail`、`synthetic_content`（`recipe.md` 第 
 - 說明欄直接用 `episode.json` 的 `description`（已經照 `hooks.md` 的順序），只把章節換成 `video/chapters.txt`。
 - 沒有 `publish_at` 的集數，Action 不處理：這是開關。
 - 影片 id 不寫回 `episode.json`，寫在 `youtube/uploads.json`（`{"<ep>": {"video": "…", "short": "…"}}`）。Action 用它判斷是否已經上傳過，避免重傳。
+- **狀態正本**（`docs/state.md`）：`yt_upload.py` 上傳成功、`render.js` 錄完、上架公開時，工具會自己寫 `state` 分支的 state.json，dashboard 只讀它。工具沒涵蓋的步驟（開始做畫面、擱置、人工重傳）由做的 thread 跑 `python3 tools/state.py set epNN-video …`，**不用等 PR 合併**。
 
 ## 9a 的做法
 

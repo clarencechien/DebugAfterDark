@@ -19,7 +19,8 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write   # 只用來 push state 分支（tools/state_sync.py）；main 不動
+  actions: write    # 內建 token 寫的 commit 不會觸發 state-push.yml，state.py 改 dispatch 它
 
 concurrency:
   group: yt-autofix
@@ -45,3 +46,16 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: python3 tools/yt_autofix.py $([ "$DRY_RUN" = true ] && echo --dry-run)
+      # 狀態正本（docs/state.md）：上架時間過了的影片版／Short 推到「已上線」，影片版公開後替 Short 掛「設相關影片」給 Clarence，
+      # 設好了就清掉。上面那步失敗也照跑（兩件事互不相干）。
+      - name: Sync state from YouTube
+        if: always() && inputs.dry_run != true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATE_REMOTE: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+          STATE_GIT_NAME: github-actions[bot]
+          STATE_GIT_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: python3 tools/state_sync.py

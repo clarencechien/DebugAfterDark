@@ -1,3 +1,6 @@
+# 狀態正本（docs/state.md）：state 分支每次寫入時，那個分支上的 state-push.yml 會用 workflow_call 叫這支，
+# 一分鐘內把 state.json 算成 view.json（tools/state_view.py：等你的事、卡住的、對不上的），跟 repo.json 一起推到 dashboard-data。
+#
 # 工廠儀表板的 repo 狀態：每次合併到 main、PR 開關、每 4 小時，重算一次，推到 dashboard-data 分支的 repo.json。
 # 儀表板（claude.ai 上的 Artifact）打開時經 Clarence 的 GitHub 連接器讀這個檔，所以不用靠人記得跑腳本，
 # 也不花 Claude 的 token。腳本只用 Python 標準函式庫（tools/factory_status.py）。
@@ -25,13 +28,10 @@ on:
   schedule:
     - cron: '5 0-23/4 * * *'   # 每 4 小時（台北 0、4、8、12、16、20 點 05 分；08:00／20:00 上架的集數幾分鐘內就會變「已上線」）
   workflow_dispatch:
+  workflow_call:   # state 分支的 state-push.yml 呼叫
 
 permissions:
   contents: write
-
-concurrency:
-  group: factory-state
-  cancel-in-progress: true
 
 jobs:
   state:
@@ -39,6 +39,9 @@ jobs:
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    concurrency:   # 放在 job 上，被 workflow_call 呼叫時也有效；連續寫入只算最後一次
+      group: factory-state
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:   # 一律讀 main；只拿腳本要的檔案，不下載 mp3（整個 repo 400 MB 以上）
@@ -55,14 +58,29 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # 只用來讀開著的 PR（免得撞到未登入的限流）
         run: python3 tools/factory_status.py --worktree --out "$RUNNER_TEMP/repo.json"
+      - name: State view and consistency check
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          # 一律讀 main 上的腳本：PR 事件跑的是 PR 的這份 yaml，但 main 可能還沒有 state_view.py（例如加它的那個 PR 本身）
+          if [ -f tools/state_view.py ] && git fetch -q --depth=1 origin state; then
+            git show FETCH_HEAD:state.json > "$RUNNER_TEMP/state.json"
+            python3 tools/state_view.py --state "$RUNNER_TEMP/state.json" --repo-json "$RUNNER_TEMP/repo.json" \
+              --commit "$(git rev-parse --short FETCH_HEAD)" --out "$RUNNER_TEMP/view.json"
+          else
+            echo "main 上還沒有 state_view.py 或還沒有 state 分支，這次只推 repo.json"
+          fi
       - name: Push to dashboard-data
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir "$RUNNER_TEMP/out" && cd "$RUNNER_TEMP/out"
           cp "$RUNNER_TEMP/repo.json" repo.json
+          [ -f "$RUNNER_TEMP/view.json" ] && cp "$RUNNER_TEMP/view.json" view.json
           git init -q -b dashboard-data
-          git add repo.json
+          git add repo.json $( [ -f view.json ] && echo view.json )
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "factory state $(date -u +%FT%TZ)"
           git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dashboard-data

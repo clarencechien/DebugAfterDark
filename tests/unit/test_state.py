@@ -53,3 +53,26 @@ class StateTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SyncTest(unittest.TestCase):
+    def test_plan(self):
+        import state_sync as SY
+        st = {"items": {}}
+        S.apply(st, "ep45-video", stage="已排程", sets=[("youtube.id", "V"), ("publishAt", "2026-12-07T12:00+08:00")], why="x")
+        S.apply(st, "ep45-short", stage="已排程", parent="ep45", sets=[("youtube.id", "SH")], why="x")
+        S.apply(st, "ep27-short", stage="已上線", parent="ep27", sets=[("youtube.id", "S27")], why="x")
+        # 影片和 Short 都公開了、相關影片還沒設 → 推到已上線 + 掛等 Clarence
+        ch = dict(SY.plan(st, {"V": "public", "SH": "public"}, lambda s: set()))
+        self.assertEqual(ch["ep45-video"]["stage"], "已上線")
+        self.assertEqual(ch["ep45-short"]["stage"], "已上線")
+        self.assertNotIn("ep27-short", ch)   # 它的影片版還沒上線
+        self.assertIn("wait", ch["ep45-short"])
+        # 相關影片設好了 → 已設相關影片、清 waitingOn
+        for i, kw in SY.plan(st, {"V": "public", "SH": "public"}, lambda s: set()):
+            S.apply(st, i, **kw)
+        self.assertIn("waitingOn", st["items"]["ep45-short"])
+        ch3 = dict(SY.plan(st, {"V": "public", "SH": "public"}, lambda s: {"V"}))
+        self.assertEqual(ch3["ep45-short"]["stage"], "已設相關影片")
+        S.apply(st, "ep45-short", **ch3["ep45-short"])
+        self.assertNotIn("waitingOn", st["items"]["ep45-short"])
