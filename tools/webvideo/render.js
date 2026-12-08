@@ -25,6 +25,14 @@ function arg(name, def) { const i = process.argv.indexOf('--' + name); return i 
   await p.goto('file://' + path.resolve(__dirname, 'player.html'));
   await p.evaluate(([d, th, v]) => load(d, th, v), [D, theme, variant]);
   await p.evaluate(() => document.fonts.ready);
+  if (theme === 'opening') {
+    // the trace panel fits 4 spans; a 5th row runs into the log lines (EP35, 12/8)
+    const n = await p.evaluate(() => D.cards.filter(c => c.t < OPEN_END && c.kind !== 'figure').length);
+    if (n > 4 && !process.argv.includes('--force')) {
+      console.error(`cold open has ${n} cards; theme opening fits 4 spans. Drop cards in s00 (or pass --force).`);
+      await b.close(); process.exit(1);
+    }
+  }
 
   if (still !== null) {
     await p.evaluate(t => seek(t), +still);

@@ -1,0 +1,35 @@
+{
+ "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the podcast-timed srt (video/ep19-ownership-token.srt). Cue text = script.json s00. Audio is remuxed from the dewhistled mp3 after rendering. Not paced (tighten.py is for the long video only).",
+ "label": "EP19",
+ "audio": {"start": 3.6, "end": 40.4},
+ "endcard_s": 2.0,
+ "cue_end": 36.7,
+ "cards": [
+  {"at": 0.0, "type": "number", "top": "馬斯克：到了 2036 年", "box": "錢就不重要了", "label": "你相信嗎？", "source": "資料：Business Insider（The Builders 訪談）"},
+  {"at": 9.32, "type": "number", "top": "機器人＋太空旅行", "box": "經濟大好幾個數量級", "label": "他的意思是"},
+  {"at": 15.84, "type": "number", "top": "價值改用物理量算", "box": "瓦數・噸數", "label": "大家像退休一樣，種菜、做藝術"},
+  {"at": 25.72, "type": "number", "top": "就算他說對了", "box": "什麼還留在你手上？", "label": "這份報告問的問題", "source": "引用：〈錢不重要之後，誰握著產能〉"},
+  {"at": 32.56, "type": "number", "top": "先說在前面", "box": "不是投資建議", "label": "這集談股票"}
+ ],
+ "cues": [
+  [0.0, "馬斯克說\n到了二〇三六年"],
+  [3.56, "錢就不重要了"],
+  [5.48, "你相信嗎？"],
+  [6.76, "我聽到的時候\n真的愣了一下"],
+  [9.32, "他的意思是"],
+  [10.624, "機器人和太空旅行會讓\n經濟大上好幾個數量級"],
+  [15.84, "到時候價值改用物理量算\n像是瓦數跟噸數"],
+  [21.16, "大家就像退休一樣\n種菜、做藝術、找意義"],
+  [25.72, "但是\n這份報告問了一個很痛的問題"],
+  [29.32, "就算他說對了\n什麼東西還留在你手上？"],
+  [32.56, "先說在前面\n這集談股票"],
+  [35.018, "不是投資建議喔"]
+ ],
+ "end": {
+  "title": "答案在完整版",
+  "box": "EP19・9 分鐘",
+  "lines": ["錢不重要之後", "誰握著產能？"],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {"1.5": "01-musk", "12.0": "02-scale", "18.0": "03-watt", "28.0": "04-question", "34.0": "05-disclaimer"}
+}

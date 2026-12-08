@@ -1,0 +1,34 @@
+{
+ "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the podcast-timed srt (video/ep35-not-extra-money.srt). Cue text = script.json s00. Audio is remuxed from the dewhistled mp3 after rendering. Not paced (tighten.py is for the long video only).",
+ "label": "EP35",
+ "audio": {"start": 3.6, "end": 40.9},
+ "endcard_s": 2.0,
+ "cue_end": 37.18,
+ "cards": [
+  {"at": 0.0, "type": "number", "top": "台灣最多人存的高股息 ETF", "box": "0056", "label": "受益人超過 160 萬", "source": "資料：聯合報（2026-10）"},
+  {"at": 7.2, "type": "number", "top": "今年含息", "box": "漲了 6 成", "label": "比 0050 還猛", "source": "資料：臺灣證券交易所"},
+  {"at": 11.2, "type": "number", "top": "10 月配息・每股", "box": "1.72 元", "label": "改成季配以來最高"},
+  {"at": 17.24, "type": "number", "top": "這 1.72 元哪裡來？", "box": "82% 是價差", "label": "成分股的股利只佔 18%", "source": "引用：〈股息不是多出來的錢〉"},
+  {"at": 28.2, "type": "number", "top": "存股變成飆股的這一年", "box": "股息是多出來的錢？", "label": "把 2008 年以來的帳重算一次"}
+ ],
+ "cues": [
+  [0.0, "你手上有零零五六嗎？"],
+  [2.2, "台灣最多人存的高股息 ETF\n受益人超過一百六十萬"],
+  [7.2, "今年它含息漲了六成\n比零零五零還猛"],
+  [11.2, "十月那次配息\n一股一塊七毛二"],
+  [14.44, "是改成季配以來\n最高的一次"],
+  [17.24, "可是你猜\n這一塊七毛二是哪裡來的？"],
+  [21.32, "成分股發下來的股利\n只佔一成八"],
+  [24.52, "另外八成二\n是基金賣股賺到的價差"],
+  [28.2, "存股變成飆股的這一年"],
+  [30.36, "這份報告把二〇〇八年\n以來的帳重算一次"],
+  [34.5, "股息\n到底是不是多出來的錢？"]
+ ],
+ "end": {
+  "title": "答案在完整版",
+  "box": "EP35・7 分鐘",
+  "lines": ["存錢、花錢兩個階段", "資料回測，不是投資建議"],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {"1.5": "01-0056", "9.0": "02-sixty", "13.0": "03-dividend", "26.0": "04-82", "35.0": "05-question"}
+}
