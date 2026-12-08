@@ -1,0 +1,538 @@
+{
+ "episode": "ep35-not-extra-money",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 34.694,
+   "gap_silence": [
+    2.836,
+    3.446
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 35.239,
+   "end": 43.531,
+   "method": "cross-correlation, peak ratio 12.0",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 44.076,
+   "fit": 44.076,
+   "end": 87.551,
+   "gap_silence": [
+    43.212,
+    44.094
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_diverse",
+   "start": 87.761,
+   "fit": 87.761,
+   "end": 129.833,
+   "gap_silence": [
+    87.356,
+    87.861
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_smartbeta",
+   "start": 130.03,
+   "fit": 130.03,
+   "end": 179.545,
+   "gap_silence": [
+    129.648,
+    130.267
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_stable",
+   "start": 179.75,
+   "fit": 179.75,
+   "end": 220.67,
+   "gap_silence": [
+    179.347,
+    179.759
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_pocket",
+   "start": 220.67,
+   "fit": 220.67,
+   "end": 257.45,
+   "gap_silence": [
+    220.391,
+    220.87
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_accumulate",
+   "start": 257.657,
+   "fit": 257.657,
+   "end": 299.5,
+   "gap_silence": [
+    257.269,
+    257.838
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_withdraw",
+   "start": 299.555,
+   "fit": 299.555,
+   "end": 341.392,
+   "gap_silence": [
+    299.257,
+    299.701
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_limits",
+   "start": 341.419,
+   "fit": 341.419,
+   "end": 378.103,
+   "gap_silence": [
+    341.2,
+    341.591
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_outro",
+   "start": 378.235,
+   "fit": 378.235,
+   "end": 426.263,
+   "gap_silence": [
+    377.908,
+    378.299
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你手上有零零五六嗎？",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.19,
+     "error_s": 0.19
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 485.04,
+     "speech_onset_video_t": 484.94,
+     "error_s": 0.1
+    },
+    {
+     "point": "數字句",
+     "cue": "零零五六在六月的定期審核／納入了南亞、南亞科和華邦電",
+     "video_t": 68.74,
+     "speech_onset_video_t": 68.8,
+     "error_s": 0.06
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "上一集我們說／贏家會自己贏",
+     "video_t": 47.3,
+     "speech_onset_video_t": 47.33,
+     "error_s": 0.03
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "零零五零十八個起點全部領先／花錢的時候",
+     "video_t": 459.4,
+     "speech_onset_video_t": 459.42,
+     "error_s": 0.02
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 136,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 10,
+   "shortest_s": 37.6,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 33,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s02_diverse",
+     "figure": "visuals/chart-diff.png",
+     "t": 133.28,
+     "source": "魯爸、今周刊（Lipper）、Smart 智富",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_stable",
+     "figure": "visuals/chart-dividend.png",
+     "t": 225.07,
+     "source": "玩股網、綠角財經筆記",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_accumulate",
+     "figure": "visuals/chart-accumulate.png",
+     "t": 300.48,
+     "source": "〈股息不是多出來的錢〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_withdraw",
+     "figure": "visuals/chart-withdraw.png",
+     "t": 351.46,
+     "source": "〈股息不是多出來的錢〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "受益人超過一百六十萬",
+   "t": 4.081,
+   "source": "聯合報（2026-10）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "漲了六成",
+   "t": 6.024,
+   "source": "臺灣證券交易所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "一塊七毛二",
+   "t": 9.287,
+   "source": "北信的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "八成二是價差",
+   "t": 20.711,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "資料整理和回測",
+   "t": 53.989,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "南亞・南亞科・華邦電",
+   "t": 62.703,
+   "source": "北信的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "是規則替他們換的",
+   "t": 70.63,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "跌了一成",
+   "t": 74.776,
+   "source": "臺灣證券交易所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_diverse",
+   "value": "最大一檔百分之八點六",
+   "t": 94.744,
+   "source": "北信的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_diverse",
+   "value": "沒有做到",
+   "t": 110.109,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_diverse",
+   "value": "輸給 0050 十一年",
+   "t": 114.261,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_diverse",
+   "figure": "visuals/chart-diff.png",
+   "t": 117.752,
+   "source": "魯爸、今周刊（Lipper）、Smart 智富",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_smartbeta",
+   "value": "算",
+   "t": 134.096,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_smartbeta",
+   "value": "挑預估殖利率最高",
+   "t": 137.671,
+   "source": "臺灣高股息指數編製規則",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_smartbeta",
+   "value": "約百分之零點六",
+   "t": 154.512,
+   "source": "口袋學堂",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_smartbeta",
+   "value": "買到一套選股策略",
+   "t": 171.55,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_stable",
+   "value": "一張都不賣",
+   "t": 184.804,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_stable",
+   "figure": "visuals/chart-dividend.png",
+   "t": 197.139,
+   "source": "玩股網、綠角財經筆記",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_stable",
+   "value": "靠行情賺的價差",
+   "t": 211.947,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_pocket",
+   "value": "股價扣掉一樣的金額",
+   "t": 222.891,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_pocket",
+   "value": "換個口袋交給你",
+   "t": 233.108,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_pocket",
+   "value": "要繳所得稅",
+   "t": 244.959,
+   "source": "TVBS 報稅整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_pocket",
+   "value": "價差不用課稅",
+   "t": 251.477,
+   "source": "TVBS 報稅整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_accumulate",
+   "value": "每年年初投入十二萬",
+   "t": 256.747,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_accumulate",
+   "figure": "visuals/chart-accumulate.png",
+   "t": 263.148,
+   "source": "〈股息不是多出來的錢〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_accumulate",
+   "value": "0050 全部領先",
+   "t": 278.219,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_accumulate",
+   "value": "高配息帶不來好處",
+   "t": 292.525,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_withdraw",
+   "value": "每年提領",
+   "t": 298.705,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_withdraw",
+   "figure": "visuals/chart-withdraw.png",
+   "t": 307.787,
+   "source": "〈股息不是多出來的錢〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_withdraw",
+   "value": "只剩五百八十四萬",
+   "t": 317.942,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_withdraw",
+   "value": "剩得比較多",
+   "t": 333.121,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_limits",
+   "value": "0050 贏靠台積電",
+   "t": 341.127,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_limits",
+   "value": "一個市場、十九年",
+   "t": 355.725,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_limits",
+   "value": "高股息是紀律工具",
+   "t": 367.848,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "0056 是一套規則",
+   "t": 377.665,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "配息是換個口袋",
+   "t": 387.966,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "存錢、花錢都是 0050",
+   "t": 398.317,
+   "source": "〈股息不是多出來的錢〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "0056 今年漲 6 成，股息是多出來的錢嗎？"
+  },
+  {
+   "t": 31.966,
+   "name": "上一集：贏家會自己贏"
+  },
+  {
+   "t": 84.488,
+   "name": "0056 分散嗎：對一半"
+  },
+  {
+   "t": 126.757,
+   "name": "算不算 smart beta"
+  },
+  {
+   "t": 176.477,
+   "name": "股息穩不穩"
+  },
+  {
+   "t": 217.397,
+   "name": "配息那天股價扣掉一樣的金額"
+  },
+  {
+   "t": 254.384,
+   "name": "存錢的階段：0056 vs 0050"
+  },
+  {
+   "t": 296.282,
+   "name": "花錢的階段：兩邊都撐過來了"
+  },
+  {
+   "t": 338.146,
+   "name": "這本帳的限制"
+  },
+  {
+   "t": 374.962,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep35-dewhistle.wav",
+  "tempo": 1.1,
+  "tempo_measured": 1.09997,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 113,
+  "removed_s": 20.12,
+  "duration_in_s": 492.96,
+  "duration_out_s": 429.4,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
