@@ -991,17 +991,18 @@
    "kind": "video",
    "parent": "ep27",
    "title": "我不告訴你，但你會相信",
-   "stage": "已排程",
+   "stage": "已上線",
    "line": "其他",
    "opening": {
     "planned": "B",
     "actual": "B"
    },
-   "updatedAt": "2026-12-07T14:06:01+08:00",
-   "updatedBy": "state_bootstrap.py",
+   "updatedAt": "2026-12-08T12:09:56+08:00",
+   "updatedBy": "state_sync.py",
    "publishAt": "2026-12-08T12:00+08:00",
    "youtube": {
-    "id": "XZYFnGfYov4"
+    "id": "XZYFnGfYov4",
+    "privacy": "public"
    },
    "files": {
     "dir": "episodes/ep27-zero-knowledge/video"
@@ -1012,11 +1013,18 @@
    "parent": "ep27",
    "title": "我不告訴你，但你會相信",
    "stage": "已上線",
-   "updatedAt": "2026-12-07T14:08:37+08:00",
-   "updatedBy": "dashboard state thread",
+   "updatedAt": "2026-12-08T12:09:56+08:00",
+   "updatedBy": "state_sync.py",
    "youtube": {
     "id": "HxBgpsZ30EY",
     "privacy": "public"
+   },
+   "waitingOn": {
+    "who": "clarence",
+    "what": "在 YouTube Studio 把 EP27 Short 的相關影片設成 EP27 影片版（XZYFnGfYov4）",
+    "where": "YouTube Studio",
+    "say": "設好會自動清掉，不用回報",
+    "link": "https://studio.youtube.com/video/HxBgpsZ30EY/edit"
    }
   },
   "ep67-video": {
