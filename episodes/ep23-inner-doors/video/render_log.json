@@ -1,0 +1,584 @@
+{
+ "episode": "ep23-inner-doors",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 41.86,
+   "gap_silence": [
+    3.12,
+    3.92
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 42.46,
+   "end": 51.58,
+   "method": "cross-correlation, peak ratio 11.4",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 52.18,
+   "fit": 52.18,
+   "end": 89.79,
+   "gap_silence": [
+    51.23,
+    52.45
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_update",
+   "start": 90.39,
+   "fit": 90.4,
+   "end": 131.75,
+   "gap_silence": [
+    89.43,
+    90.39
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_doors",
+   "start": 132.35,
+   "fit": 132.35,
+   "end": 171.28,
+   "gap_silence": [
+    131.39,
+    132.56
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_binance",
+   "start": 171.88,
+   "fit": 171.88,
+   "end": 216.3,
+   "gap_silence": [
+    170.97,
+    172.18
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_binance2",
+   "start": 216.9,
+   "fit": 216.9,
+   "end": 263.33,
+   "gap_silence": [
+    215.93,
+    217.07
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_contrast",
+   "start": 263.93,
+   "fit": 263.93,
+   "end": 306.01,
+   "gap_silence": [
+    262.95,
+    264.17
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_why",
+   "start": 306.61,
+   "fit": 306.63,
+   "end": 354.79,
+   "gap_silence": [
+    305.57,
+    306.61
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_why2",
+   "start": 355.39,
+   "fit": 355.39,
+   "end": 395.83,
+   "gap_silence": [
+    354.76,
+    355.4
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_d08",
+   "start": 396.43,
+   "fit": 396.43,
+   "end": 440.84,
+   "gap_silence": [
+    395.71,
+    396.56
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_sinopac",
+   "start": 441.44,
+   "fit": 441.48,
+   "end": 487.21,
+   "gap_silence": [
+    440.47,
+    441.46
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_advice",
+   "start": 487.81,
+   "fit": 487.83,
+   "end": 536.48,
+   "gap_silence": [
+    486.92,
+    487.81
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_outro",
+   "start": 537.08,
+   "fit": 537.08,
+   "end": 573.3,
+   "gap_silence": [
+    535.98,
+    537.17
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "幣安今年被盜轉了六十多億美元",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.33,
+     "error_s": 0.33
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 568.92,
+     "speech_onset_video_t": 568.81,
+     "error_s": 0.11
+    },
+    {
+     "point": "數字句",
+     "cue": "第十四集我們聊過／九一 APP 跟永豐銀行",
+     "video_t": 14.76,
+     "speech_onset_video_t": 14.1,
+     "error_s": 0.66
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先幫大家回顧一下第十四集",
+     "video_t": 48.58,
+     "speech_onset_video_t": 48.85,
+     "error_s": 0.27
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／新加進來的 AI 工具",
+     "video_t": 550.36,
+     "speech_onset_video_t": 550.33,
+     "error_s": 0.03
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 162,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 13,
+   "shortest_s": 38.9,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 35,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s03_doors",
+     "figure": "visuals/chart-doors.png",
+     "t": 143.63,
+     "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_binance2",
+     "figure": "visuals/chart-binance.png",
+     "t": 216.54,
+     "source": "幣安自述（CoinDesk、The Hacker News）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_contrast",
+     "figure": "visuals/chart-knock.png",
+     "t": 262.53,
+     "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_d08",
+     "figure": "visuals/chart-fourq.png",
+     "t": 422.47,
+     "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "六十多億美元",
+   "t": 0.0,
+   "source": "CoinDesk",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "一場假的求職面試",
+   "t": 8.2,
+   "source": "The Hacker News",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "九一 APP・永豐",
+   "t": 14.76,
+   "source": "深夜 Debug 第十四集",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "門牌寫著內部",
+   "t": 33.64,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "四百多萬人",
+   "t": 54.7,
+   "source": "91APP 調查報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "一個上午四千多萬",
+   "t": 72.26,
+   "source": "深夜 Debug 第十四集",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "拿掉 AI 也會發生",
+   "t": 76.56,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_update",
+   "value": "全在善後那一側",
+   "t": 95.87,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_update",
+   "value": "約十八萬名會員",
+   "t": 111.79,
+   "source": "無印良品（官方說法）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_update",
+   "value": "還沒公布",
+   "t": 117.69,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_doors",
+   "value": "門窗表",
+   "t": 132.63,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_doors",
+   "figure": "visuals/chart-doors.png",
+   "t": 143.63,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_binance",
+   "value": "AI 開發工具被動過",
+   "t": 174.22,
+   "source": "幣安自述（CoinDesk、The Hacker News）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_binance",
+   "value": "假面試的程式作業",
+   "t": 195.5,
+   "source": "幣安自述（CoinDesk、The Hacker News）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_binance",
+   "value": "約五十七起",
+   "t": 209.28,
+   "source": "幣安自述（CoinDesk、The Hacker News）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_binance2",
+   "figure": "visuals/chart-binance.png",
+   "t": 216.54,
+   "source": "幣安自述（CoinDesk、The Hacker News）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_binance2",
+   "value": "指向北韓",
+   "t": 248.34,
+   "source": "TRM Labs、FBI",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_contrast",
+   "figure": "visuals/chart-knock.png",
+   "t": 262.53,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_contrast",
+   "value": "AI 是牆內的走廊",
+   "t": 298.13,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_why",
+   "value": "說的是誰在用",
+   "t": 308.09,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_why",
+   "value": "接得越多越好用",
+   "t": 321.69,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_why",
+   "value": "權限照方便給",
+   "t": 332.73,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_why",
+   "value": "不算鎖了",
+   "t": 345.57,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_why2",
+   "value": "不在監控名單上",
+   "t": 353.29,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_why2",
+   "value": "名冊早就外流",
+   "t": 373.95,
+   "source": "幣安自述（CoinDesk、The Hacker News）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_why2",
+   "value": "收不回門牌",
+   "t": 387.87,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_d08",
+   "value": "AI 自我檢視弱點",
+   "t": 396.7,
+   "source": "91APP 調查報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_d08",
+   "value": "又是一扇內部的門",
+   "t": 417.59,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_d08",
+   "figure": "visuals/chart-fourq.png",
+   "t": 422.47,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_sinopac",
+   "value": "外部的單一駭客",
+   "t": 456.14,
+   "source": "第十四集用的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_sinopac",
+   "value": "買來的門",
+   "t": 467.18,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_sinopac",
+   "value": "買來的以為有人盯",
+   "t": 479.44,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_advice",
+   "value": "照碰得到什麼重畫",
+   "t": 487.65,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_advice",
+   "value": "金鑰別放程式碼平台",
+   "t": 499.89,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_advice",
+   "value": "給它自己的身分",
+   "t": 505.13,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_advice",
+   "value": "別在工作電腦上跑",
+   "t": 520.29,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "門牌寫內部的那扇",
+   "t": 537.12,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "收不回門牌",
+   "t": 545.84,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "下一扇內部的門",
+   "t": 550.36,
+   "source": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "幣安被盜 63 億美元，起點是假面試"
+  },
+  {
+   "t": 38.86,
+   "name": "回顧第十四集"
+  },
+  {
+   "t": 86.79,
+   "name": "一週後填了哪幾格：全在善後"
+  },
+  {
+   "t": 128.75,
+   "name": "門窗表：兩家排出 7 扇門"
+  },
+  {
+   "t": 168.28,
+   "name": "幣安：被動過手腳的 AI 開發工具"
+  },
+  {
+   "t": 213.3,
+   "name": "最關鍵的一扇：幣安自己的內部 AI 工具"
+  },
+  {
+   "t": 260.33,
+   "name": "兩種敲門法，同一種門"
+  },
+  {
+   "t": 303.01,
+   "name": "為什麼內部最常沒鎖"
+  },
+  {
+   "t": 351.79,
+   "name": "換了鎖，收不回已抄走的門牌"
+  },
+  {
+   "t": 392.83,
+   "name": "用 AI 自我檢視弱點，權限要多大"
+  },
+  {
+   "t": 437.84,
+   "name": "永豐是哪一種門：買來的門"
+  },
+  {
+   "t": 484.21,
+   "name": "照碰得到什麼，重畫門窗表"
+  },
+  {
+   "t": 533.48,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}

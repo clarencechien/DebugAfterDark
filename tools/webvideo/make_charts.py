@@ -10,7 +10,7 @@ video/charts.json: {"charts": [{"file": "chart-x.png", "kind": "hbars|stacked|li
   hbars   : rows [[label, value, colour]], unit, fmt ("{:.2f}"), labelw (px), vmax
   stacked : parts [[label, value, colour]], total_label
   lines   : xs [...], series [[name, [values or null], colour]], points [[name, x_index, value, colour]]
-  table   : rows [[claim, origin, ok (bool), note]]
+  table   : rows [[claim, origin, ok (bool), note]]; optional 5th item [tag, colour] shows a coloured tag instead of ✓/✗
   hbars also takes negatives (bars grow left of a zero line), "log": true, and an optional 4th row item = the text shown
   lines   : also ymin, ymax, yticks, ysuf (tick suffix), vsuf / vfmt (end label), and a 4th series item = label dy (px)
   steps   : boxes [[kicker, head, line1, line2, colour]] left to right with arrows, optional note under them;
@@ -137,13 +137,17 @@ def steps(t, sub, boxes, note='', arrows=True):
 
 def table(t, sub, rows):
     s = title(t, sub); y = 130; rh = (H - y) / len(rows)
-    for i, (a, b, ok, note) in enumerate(rows):
+    for i, (a, b, ok, note, *tag) in enumerate(rows):
         yy = y + i * rh
         s += f'<text x="0" y="{yy+34}" fill="{FG}" font-size="28">{a}</text>'
         s += f'<text x="500" y="{yy+34}" fill="{MUTED}" font-size="28">→</text>'
         s += f'<text x="550" y="{yy+34}" fill="{FG}" font-size="28">{b}</text>'
-        col = '#7fd18b' if ok else RED
-        s += f'<text x="1080" y="{yy+34}" fill="{col}" font-size="28" font-weight="700">{"✓" if ok else "✗"} {note}</text>'
+        if tag:  # [text, colour]: a label in place of ✓/✗ (e.g. 門牌「內部」vs「外牆」)
+            s += f'<text x="1080" y="{yy+34}" fill="{COL.get(tag[0][1], tag[0][1])}" font-size="28" font-weight="700">{tag[0][0]}</text>'
+            s += f'<text x="1230" y="{yy+34}" fill="{MUTED}" font-size="28">{note}</text>'
+        else:
+            col = '#7fd18b' if ok else RED
+            s += f'<text x="1080" y="{yy+34}" fill="{col}" font-size="28" font-weight="700">{"✓" if ok else "✗"} {note}</text>'
         if i < len(rows) - 1: s += f'<line x1="0" x2="{W}" y1="{yy+rh-6}" y2="{yy+rh-6}" stroke="{GRID}"/>'
     return s
 

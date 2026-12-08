@@ -1,0 +1,396 @@
+{
+ "report_label": "〈門牌寫著內部的門 — 91APP 被駭事件續報〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "幣安被盜 63 億美元，起點是假面試",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "幣安今年被盜轉了六十多億美元",
+     "top": "幣安今年被盜轉",
+     "value": "六十多億美元",
+     "label": "駭客從哪裡進去的？",
+     "source": "CoinDesk"
+    },
+    {
+     "type": "number",
+     "anchor": "就只是一場假的求職面試",
+     "top": "起點",
+     "value": "一場假的求職面試",
+     "label": "不是什麼神級漏洞",
+     "source": "The Hacker News"
+    },
+    {
+     "type": "number",
+     "anchor": "第十四集我們聊過九一 APP 跟永豐銀行",
+     "top": "第十四集",
+     "value": "九一 APP・永豐",
+     "label": "門不會認人，只認有沒有鎖",
+     "source": "深夜 Debug 第十四集"
+    },
+    {
+     "type": "number",
+     "anchor": "最常沒鎖的，反而就是門牌寫著內部的那扇",
+     "top": "最常沒鎖的",
+     "value": "門牌寫著內部",
+     "label": "這份續報的結論",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_recap",
+   "chapter": "回顧第十四集",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "最多波及四百多萬人",
+     "top": "九一 APP 訂單資料庫被讀走",
+     "value": "四百多萬人",
+     "label": "最多波及",
+     "source": "91APP 調查報告"
+    },
+    {
+     "type": "number",
+     "anchor": "一個上午轉走四千多萬",
+     "top": "永豐銀行",
+     "value": "一個上午四千多萬",
+     "label": "供應商系統的瑕疵跳過驗證",
+     "source": "深夜 Debug 第十四集"
+    },
+    {
+     "type": "number",
+     "anchor": "把 AI 兩個字拿掉，每一環都還是會發生",
+     "top": "第十四集的結論",
+     "value": "拿掉 AI 也會發生",
+     "label": "每一環都會",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_update",
+   "chapter": "一週後填了哪幾格：全在善後",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "答案是，全都在善後那一側",
+     "top": "快一個禮拜後",
+     "value": "全在善後那一側",
+     "label": "門怎麼開的：一格沒填",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "大概十八萬名會員受影響",
+     "top": "台灣無印良品",
+     "value": "約十八萬名會員",
+     "label": "受影響",
+     "source": "無印良品（官方說法）"
+    },
+    {
+     "type": "number",
+     "anchor": "那門到底怎麼被打開的",
+     "top": "哪一個漏洞、後台有沒有對外",
+     "value": "還沒公布",
+     "label": "這一側一格都沒填",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s03_doors",
+   "chapter": "門窗表：兩家排出 7 扇門",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "叫門窗表",
+     "top": "建築業的工具",
+     "value": "門窗表",
+     "label": "每扇門：在哪、通到哪、用什麼鎖",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "總共排出七扇門",
+     "image": "visuals/chart-doors.png",
+     "caption": "7 扇門裡，5 扇門牌寫內部或只給自己人用",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_binance",
+   "chapter": "幣安：被動過手腳的 AI 開發工具",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "有位工程師裝了一個 AI 開發工具",
+     "top": "六月",
+     "value": "AI 開發工具被動過",
+     "label": "換了裝置，名冊已外流",
+     "source": "幣安自述（CoinDesk、The Hacker News）"
+    },
+    {
+     "type": "number",
+     "anchor": "下載了一份求職面試的程式作業",
+     "top": "另一位工程師",
+     "value": "假面試的程式作業",
+     "label": "一安裝，惡意程式就執行",
+     "source": "幣安自述（CoinDesk、The Hacker News）"
+    },
+    {
+     "type": "number",
+     "anchor": "今年已經攔下大約五十七起疑似的攻擊",
+     "top": "幣安今年攔下",
+     "value": "約五十七起",
+     "label": "疑似的攻擊",
+     "source": "幣安自述（CoinDesk、The Hacker News）"
+    }
+   ]
+  },
+  {
+   "id": "s05_binance2",
+   "chapter": "最關鍵的一扇：幣安自己的內部 AI 工具",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "十月二十號，駭客動到了幣安自己的內部 AI 工具",
+     "image": "visuals/chart-binance.png",
+     "caption": "從被竄改的安裝程式，到內部 AI 工具，到資產轉出",
+     "source": "幣安自述（CoinDesk、The Hacker News）"
+    },
+    {
+     "type": "number",
+     "anchor": "TRM Labs 和 FBI 都指向北韓",
+     "top": "歸因",
+     "value": "指向北韓",
+     "label": "北韓否認",
+     "source": "TRM Labs、FBI"
+    }
+   ]
+  },
+  {
+   "id": "s06_contrast",
+   "chapter": "兩種敲門法，同一種門",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "是兩種敲門法，同一種門",
+     "image": "visuals/chart-knock.png",
+     "caption": "兩種敲門法，同一種門",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "在幣安，AI 是防守方自己牆內的一條走廊",
+     "top": "在幣安",
+     "value": "AI 是牆內的走廊",
+     "label": "在九一 APP，AI 是攻擊者的工具",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_why",
+   "chapter": "為什麼內部最常沒鎖",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "內部講的是誰平常在用它",
+     "top": "內部",
+     "value": "說的是誰在用",
+     "label": "不是誰碰得到",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第一，接得越多越好用",
+     "top": "共同特徵一",
+     "value": "接得越多越好用",
+     "label": "天生跟最小權限拉扯",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，權限是照方便給的",
+     "top": "共同特徵二",
+     "value": "權限照方便給",
+     "label": "同事嘛，預設信任",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "現在攻擊者用 AI 工具很快就能讀懂",
+     "top": "沒有說明文件這道鎖",
+     "value": "不算鎖了",
+     "label": "AI 工具很快就讀懂",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s08_why2",
+   "chapter": "換了鎖，收不回已抄走的門牌",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第三，內部工具常常不在修補和監控的名單上",
+     "top": "共同特徵三",
+     "value": "不在監控名單上",
+     "label": "不對外，更新就一直拖",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "管錢包的是誰、跟誰同組",
+     "top": "幣安六月就換了鎖",
+     "value": "名冊早就外流",
+     "label": "幾個月後照名冊找上門",
+     "source": "幣安自述（CoinDesk、The Hacker News）"
+    },
+    {
+     "type": "number",
+     "anchor": "換了鎖，收不回已經被抄走的門牌",
+     "top": "這份報告說",
+     "value": "收不回門牌",
+     "label": "換鎖沒有用",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s09_d08",
+   "chapter": "用 AI 自我檢視弱點，權限要多大",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "用 AI 工具自我檢視弱點並修正",
+     "top": "九一 APP 的新防護",
+     "value": "AI 自我檢視弱點",
+     "label": "方向沒錯",
+     "source": "91APP 調查報告"
+    },
+    {
+     "type": "number",
+     "anchor": "這不就等於多開了一扇門牌寫著內部的新門",
+     "top": "可是它的權限",
+     "value": "又是一扇內部的門",
+     "label": "碰程式碼、部署、正式環境",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "這份報告給了四個問題",
+     "image": "visuals/chart-fourq.png",
+     "caption": "新加的 AI 工具，先答這四題",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s10_sinopac",
+   "chapter": "永豐是哪一種門：買來的門",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "銀行已經確認是外部的單一駭客",
+     "top": "永豐銀行",
+     "value": "外部的單一駭客",
+     "label": "不是 AI 群攻",
+     "source": "第十四集用的整理"
+    },
+    {
+     "type": "number",
+     "anchor": "這就是買來的門",
+     "top": "新網銀跟國外廠商買",
+     "value": "買來的門",
+     "label": "驗收安全設定時有例外",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "永豐的系統是買來的",
+     "top": "自己架的沒人盯",
+     "value": "買來的以為有人盯",
+     "label": "九一 APP vs 永豐",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s11_advice",
+   "chapter": "照碰得到什麼，重畫門窗表",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "照碰得到什麼，重畫一次門窗表",
+     "top": "建議",
+     "value": "照碰得到什麼重畫",
+     "label": "不是照誰在用",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "正式環境的金鑰別放進程式碼平台",
+     "top": "平台",
+     "value": "金鑰別放程式碼平台",
+     "label": "改用短效的憑證",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "內部 AI 工具要給它自己的身分",
+     "top": "內部 AI 工具",
+     "value": "給它自己的身分",
+     "label": "限制它的權限",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "那工程師自己呢",
+     "top": "工程師自己",
+     "value": "別在工作電腦上跑",
+     "label": "求職作業、搜到的安裝檔",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s12_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，最常沒鎖的",
+     "top": "breakpoint 1",
+     "value": "門牌寫內部的那扇",
+     "label": "內部說的是誰在用",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，換了鎖",
+     "top": "breakpoint 2",
+     "value": "收不回門牌",
+     "label": "換了鎖也一樣",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，新加進來的 AI 工具",
+     "top": "breakpoint 3",
+     "value": "下一扇內部的門",
+     "label": "先答那四題",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ]
+}

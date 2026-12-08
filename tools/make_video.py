@@ -214,6 +214,9 @@ def strip_end(s):
     return s.strip().rstrip("，。；：、").strip()
 
 
+KEEP_TOGETHER = ("九一 APP",)  # names a line break must not cut (EP23: 「九／一 APP」)
+
+
 def split_line(s):
     """Break a clause that is too long for one line into two, near the middle, not inside 《》 or an ASCII word."""
     if text_width(s) <= LINE_CHARS: return [s]
@@ -224,6 +227,7 @@ def split_line(s):
         depth += (prev in "《「（") - (prev in "》」）")
         if depth > 0: continue
         if prev.isascii() and prev.isalnum() and ch.isascii() and ch.isalnum(): continue
+        if any(j < i < j + len(w) for w in KEEP_TOGETHER for j in range(len(s)) if s.startswith(w, j)): continue
         a, b = s[:i].strip(), s[i:].strip()
         if text_width(a) > LINE_CHARS or text_width(b) > LINE_CHARS: continue
         score = abs(text_width(a) - text_width(b)) - (3 if prev in "、的是了在和跟" else 0)
