@@ -2880,22 +2880,35 @@
    "title": "（Q71 續篇）OpenAI 和 Anthropic 證實「前沿 AI 公司發現的密碼學弱點」是自己測新模型時找到的，Chrome 定 2027-03-15 封鎖 P-256 CA（約四分之一憑證、但九成九本來就會先到期），比特幣 35 分",
    "stage": "等你看",
    "series": "錢",
-   "updatedAt": "2026-12-07T21:47:32+08:00",
-   "updatedBy": "auto-research thread",
+   "updatedAt": "2026-12-08T11:22:17+08:00",
+   "updatedBy": "api_draft.py",
    "priority": 30,
-   "version": "v1",
+   "version": "v1.1",
    "files": {
-    "report": "research/runs/2026-W50/api/Q120-report.html"
+    "report": "research/runs/2026-W50/api/Q120-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q120 報告 v1",
+    "what": "看 Q120 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q120 可以上（或說要改哪裡）",
-    "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM",
-    "group": "研究等你看"
+    "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM"
    },
-   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM"
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q120-report.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "Q121": {
    "kind": "report",
