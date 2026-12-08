@@ -1,0 +1,132 @@
+{
+ "segment": "s02_card",
+ "position": "第 3 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "941731c94d52c9b7d4e7dd4137d1f67aacb96285e46d23a8262984ebfebee0eb",
+ "previous_context": "產業融化之前聊過，今天我們只看個人。然後把流程拆開，看看哪些麻煩早就解了，哪些根本無解。",
+ "original": {
+  "text": "先看這張流程卡。playbook 的六站是規劃、設計、實作、測試、部署、維運。每一站都 commit 一份檔案給下一站讀，例如規劃寫 intent.md，設計寫 spec.md，實作先寫 plan.md。維運發現的問題，再寫回第一站。文章裡有一句話：程式不再是瓶頸，瓶頸是周圍那些照人的速度走的步驟。換成一個人的尺寸就是：你一天讀得完多少，決定你出貨多少。然後你會開始出現「看起來沒問題，就合併吧」的時刻。",
+  "lint": {
+   "chars": 197,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 27.1,
+   "max_sentence_len": 57,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.5,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "我們先看這份指南切出來的流程卡。它把軟體開發分成六個站。每一站都要 commit 一份檔案給下一站。最後維運發現問題，再回頭丟給第一站。其實寫程式早就不是瓶頸了，<short pause>卡住的反而是周圍那些要人類蓋章的關卡。你想想看，代理寫程式這麼快，你一天能讀完多少，就決定出多少貨，對吧？而且每天被問要不要放行的次數越來越多。所以大家很容易出現一種狀況。看 diff 好像沒太大問題，就直接按合併了啦。",
+   "lint": {
+    "chars": 187,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 19.8,
+    "max_sentence_len": 33,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先看官方提出的一張流程卡。\n它把整個軟體開發切成六個關卡。\n從規劃、設計、實作，一路走到維運。\n每一站都要留一份檔案給下一站讀。<short pause>\n如果最後維運出事了，\n就再寫回第一站重新來過。\n其實這篇報告想說的，\n就是寫程式早就不是瓶頸了啦。\n卡住的反而是旁邊那些要等人蓋章的步驟。\n那換成我們個人的角度來看呢？\n講白了，\n你一天能讀完多少，就決定你出貨多少。\n然後你每天被問要不要放行的次數，\n其實只會越來越多，對吧？\n最後甚至會出現，看起來沒問題就合併吧。",
+   "lint": {
+    "chars": 211,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 27,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先從一張流程卡看起。這套新的開發流程切成六個站，從規劃、設計、實作、測試，一路到維運。每一站都要交出一份檔案給下一站，最後維運發現的問題，再繞回第一站。報告裡有一句話講得很直接，寫程式早就不是瓶頸了。<short pause>那真正的卡點是什麼？其實是周圍那些照著人類速度走的事情。對吧？換成個人的角度來看，你一天能讀完多少，就決定你能出貨多少。所以你應該也遇過這種狀況，看起來好像沒問題，就直接按合併放行了啦。",
+   "lint": {
+    "chars": 195,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 9,
+    "avg_sentence_len": 20.7,
+    "max_sentence_len": 32,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "我們先看這份指南切出來的流程卡。它把軟體開發分成六個站。每一站都要 commit 一份檔案給下一站。最後維運發現問題，再回頭丟給第一站。其實寫程式早就不是瓶頸了，<short pause>卡住的反而是周圍那些要人類蓋章的關卡。你想想看，代理寫程式這麼快，你一天能讀完多少，就決定出多少貨，對吧？而且每天被問要不要放行的次數越來越多。所以大家很容易出現一種狀況。看 diff 好像沒太大問題，就直接按合併了啦。",
+   "to": "先看這張流程卡。playbook 的六站是：規劃、設計、實作、測試、部署、維運。每一站都 commit 一份檔案給下一站讀，像規劃寫 intent.md，設計寫 spec.md，實作先寫 plan.md。維運發現的問題，再寫回第一站。<short pause>文章裡有一句話很關鍵：程式不再是瓶頸，瓶頸是周圍那些照人的速度走的步驟。換成一個人的尺寸，意思就是，你一天讀得完多少，就決定你出貨多少。然後你會開始出現一種時刻：看起來沒問題，就合併吧。你應該也有過，對吧？",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "先看這張流程卡。playbook 的六站是：規劃、設計、實作、測試、部署、維運。每一站都 commit 一份檔案給下一站讀，像規劃寫 intent.md，設計寫 spec.md，實作先寫 plan.md。維運發現的問題，再寫回第一站。<short pause>文章裡有一句話很關鍵：程式不再是瓶頸，瓶頸是周圍那些照人的速度走的步驟。換成一個人的尺寸，意思就是，你一天讀得完多少，就決定你出貨多少。然後你會開始出現一種時刻：看起來沒問題，就合併吧。你應該也有過，對吧？",
+   "to": "先看這張流程卡。playbook 的六站是：規劃、設計、實作、測試、部署、維運。每一站都 commit 一份檔案給下一站讀，像規劃寫 intent.md，設計寫 spec.md，實作先寫 plan.md。維運發現的問題，再寫回第一站。<short pause>文章裡有一句話很關鍵，程式不再是瓶頸，瓶頸是周圍那些照人的速度走的步驟。換成一個人的尺寸，意思就是，你一天讀得完多少，就決定你出貨多少。然後你會開始出現一種時刻：看起來沒問題，就合併吧。你應該也有過，對吧？",
+   "reason": "twtone：結論提示冒號、對舉"
+  },
+  {
+   "from": "先看這張流程卡。playbook 的六站是：規劃、設計、實作、測試、部署、維運。每一站都 commit 一份檔案給下一站讀，像規劃寫 intent.md，設計寫 spec.md，實作先寫 plan.md。維運發現的問題，再寫回第一站。<short pause>文章裡有一句話很關鍵，程式不再是瓶頸，瓶頸是周圍那些照人的速度走的步驟。換成一個人的尺寸，意思就是，你一天讀得完多少，就決定你出貨多少。然後你會開始出現一種時刻：看起來沒問題，就合併吧。你應該也有過，對吧？",
+   "to": "先看這張流程卡。playbook 的六站是：規劃、設計、實作、測試、部署、維護。每一站都 commit 一份檔案給下一站讀，像規劃寫 intent.md，設計寫 spec.md，實作先寫 plan.md。維護時發現的問題，再寫回第一站。<short pause>文章裡有一句話很關鍵，程式不再是瓶頸，瓶頸是周圍那些照人的速度走的步驟。換成一個人的尺寸，意思就是，你一天讀得完多少，就決定你出貨多少。然後你會開始出現一種時刻：看起來沒問題，就合併吧。你應該也有過，對吧？",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

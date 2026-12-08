@@ -1,0 +1,147 @@
+{
+ "segment": "s09_outro",
+ "position": "第 10 段，共 10 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "824a37ed54ec7ec2a8510999f271b2c2237c035c57e373814f088cab64db04ba",
+ "previous_context": "把範圍、理由跟期限都寫明白。時間到了，就重新檢查一次再蓋囉。",
+ "original": {
+  "text": "最後，新的瓶頸，是你一天能蓋幾個章。session 可以一直加，人判斷的速度不會跟著加。所以報告建議，能寫成測試的判斷，交給 hook 和測試；同一種錯出現第二次，就寫進 CLAUDE.md。好，今晚的 breakpoint。第一，程式寫得比人讀得快以後，瓶頸變成蓋章，平行的 session 照你審得完的數量開。第二，帽子可以借、員工可以請，章只有一顆：程式可以執行授權，不能承擔責任。第三，事先蓋的章要寫範圍、理由、期限，到期重蓋；沒有第二雙眼睛，就用時間當第二雙眼睛，重要的放行隔一段時間再看一次。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 282,
+   "precise_numbers": [],
+   "enumerations": [
+    "第二",
+    "第一",
+    "第二",
+    "第三",
+    "第二",
+    "第二"
+   ],
+   "sentences": 10,
+   "avg_sentence_len": 27.2,
+   "max_sentence_len": 57,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "講白了，新的瓶頸就是你一天能蓋幾個章啦。就算你開再多個 session，腦袋檢查的速度也不會變快，對吧？這就像爐火開得再大，你還是只有一雙手可以試味道。<short pause>所以能寫成測試的判斷，就直接交給 hook 跟 eval 去跑。要是同一種錯誤出現第二次，就把它寫進 CLAUDE.md 裡面。好，今晚的 breakpoint。<short pause>第一，session 照你審得完的數量開就好。第二，工具可以幫忙執行，但責任只有你能扛。第三，沒有第二雙眼睛，就拉開時間再看一次。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 250,
+    "precise_numbers": [],
+    "enumerations": [
+     "第二",
+     "第一",
+     "第二",
+     "第三",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 19.8,
+    "max_sentence_len": 30,
+    "sentences_over_20": 6,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說到底，現在真正的瓶頸，是你一天能審幾次。\n這就像流水線一直送零件過來，\n但最後品管蓋章的人，永遠只有你一個。\n你可以同時開好幾個 session，\n但人判斷的速度，可不會跟著翻倍，對吧？\n所以能寫成測試的，就交給 hook 跟 eval。\n同一個錯要是出現第二次，\n就順手寫進 CLAUDE.md 裡面啦。\n<short pause>\n好，今晚的 breakpoint。\n第一，AI 寫得比人快，瓶頸變成審查速度。\n再來，工具能幫忙跑，但責任只有你能扛。\n還有一個，沒第二雙眼睛，就隔段時間再看一次。\n<short pause>\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 255,
+    "precise_numbers": [],
+    "enumerations": [
+     "第二",
+     "第一",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 20.2,
+    "max_sentence_len": 35,
+    "sentences_over_20": 6,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "現在新的瓶頸，其實是你一天能蓋幾個章。\nsession 可以一直加。\n但你審查的速度不會變快，對吧？\n所以一人公司要訂好自己的權限表。\n能寫成測試的判斷，交給 hook 跟 eval。\n要做什麼、能不能上線，這兩格留給自己。\n同一個錯誤出現第二次，就寫進 CLAUDE.md。\n要是溜到正式環境，就做成永久的 eval 囉。\n\n<short pause>\n\n好，今晚的 breakpoint。\n第一，平行的 session 照你審得完的數量開。\n第二，程式可以幫忙執行，但不能替你扛責任。\n第三，沒有第二雙眼睛，就隔段時間再看一次。\n\n原文連結在節目資訊欄。\n我是 Ping，有收到的話，回我一個 pong。\n下次見。",
+   "lint": {
+    "chars": 266,
+    "precise_numbers": [],
+    "enumerations": [
+     "第二",
+     "第一",
+     "第二",
+     "第三",
+     "第二"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 16.7,
+    "max_sentence_len": 23,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "現在新的瓶頸，其實是你一天能蓋幾個章。session 可以一直加。但你審查的速度不會變快，對吧？所以一人公司要訂好自己的權限表。能寫成測試的判斷，交給 hook 跟 eval。要做什麼、能不能上線，這兩格留給自己。同一個錯誤出現第二次，就寫進 CLAUDE.md。要是溜到正式環境，就做成永久的 eval 囉。<short pause>好，今晚的 breakpoint。第一，平行的 session 照你審得完的數量開。第二，程式可以幫忙執行，但不能替你扛責任。第三，沒有第二雙眼睛，就隔段時間再看一次。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "最後，新的瓶頸，是你一天能蓋幾個章。session 可以一直加，人判斷的速度不會跟著加。所以報告建議，能寫成測試的判斷，交給 hook 和測試，不要佔你的章。同一種錯出現第二次，就寫進 CLAUDE.md。<short pause>好，今晚的 breakpoint。第一，程式寫得比人讀得快以後，瓶頸變成蓋章，同時開幾個 session，照你審得完的數量。第二，帽子可以借、員工可以請，章只有一顆：程式可以執行授權，但不能承擔責任。第三，事先蓋的章要寫範圍、理由、期限，到期重蓋；沒有第二雙眼睛，就用時間當第二雙眼睛。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "最後，新的瓶頸，是你一天能蓋幾個章。session 可以一直加，人判斷的速度不會跟著加。所以報告建議，能寫成測試的判斷，交給 hook 和測試，不要佔你的章。同一種錯出現第二次，就寫進 CLAUDE.md。<short pause>好，今晚的 breakpoint。第一，程式寫得比人讀得快以後，瓶頸變成蓋章，同時開幾個 session，照你審得完的數量。第二，帽子可以借、員工可以請，章只有一顆：程式可以執行授權，但不能承擔責任。第三，事先蓋的章要寫範圍、理由、期限，到期重蓋；沒有第二雙眼睛，就用時間當第二雙眼睛。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "最後，新的瓶頸，是你一天能蓋幾個章。session 可以一直加，人判斷的速度不會跟著加。所以報告建議，能寫成測試的判斷，交給 hook 和測試，不要佔你的章喔。同一種錯出現第二次，就寫進 CLAUDE.md。<short pause>好，今晚的 breakpoint。第一，程式寫得比人讀得快以後，瓶頸變成蓋章，同時開幾個 session，照你審得完的數量。第二，帽子可以借、員工可以請，章只有一顆：程式可以執行授權，但不能承擔責任。第三，事先蓋的章要寫範圍、理由、期限，到期重蓋；沒有第二雙眼睛，就用時間當第二雙眼睛。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "最後，新的瓶頸，是你一天能蓋幾個章。session 可以一直加，人判斷的速度不會跟著加。所以報告建議，能寫成測試的判斷，交給 hook 和測試，不要佔你的章喔。同一種錯出現第二次，就寫進 CLAUDE.md。<short pause>好，今晚的 breakpoint。第一，程式寫得比人讀得快以後，瓶頸變成蓋章，同時開幾個 session，照你審得完的數量。第二，帽子可以借、員工可以請，章只有一顆：程式可以執行授權，但不能承擔責任。第三，事先蓋的章要寫範圍、理由、期限，到期重蓋；沒有第二雙眼睛，就用時間當第二雙眼睛。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "最後，新的瓶頸，是你一天能蓋幾個章。session 可以一直加，人判斷的速度不會跟著加。所以報告建議，能寫成測試的判斷，交給 hook 和測試，不要佔你的章喔。同一種錯出現第二次，就寫進 CLAUDE.md。<short pause>好，今晚的 breakpoint。第一，程式寫得比人讀得快以後，瓶頸變成蓋章，同時開幾個 session，照你看得過來的數量。第二，帽子可以借、員工可以請，章只有一顆：程式可以執行授權，但不能承擔責任。第三，事先蓋的章要寫範圍、理由、期限，到期重蓋；沒有第二雙眼睛，就用時間當第二雙眼睛。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

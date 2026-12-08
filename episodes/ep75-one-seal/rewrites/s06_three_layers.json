@@ -1,0 +1,122 @@
+{
+ "segment": "s06_three_layers",
+ "position": "第 7 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "079def165791b9c7e56d97012180233a67acf4a65672801d60d59e64f1dc0234",
+ "previous_context": "寫規則的是你，按同意的是你。最後要扛責任的， 還是同一個人嘛。",
+ "original": {
+  "text": "那你在流程卡上是什麼角色？報告比較了三種說法。說你是老闆、請了數位員工？對一半：你確實在寫職務說明、訂核決權限。可是員工能負責、會累積經驗，AI 兩樣都沒有。說 AI 是你的分身？也對一半：產量確實是好幾個人。可是每個 session 都從空白開始，只讀得到你交出去的檔案，比較像拿著派工單的臨時工。報告最後分成三層：帽子是能力，skills、MCP 可以借、可以疊；員工是執行，可以請、可以平行；印章是判斷，核准要不要做、質詢計畫、放行上線，只有一顆，不能借，也不能平行。",
+  "lint": {
+   "chars": 231,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 9,
+   "avg_sentence_len": 24.7,
+   "max_sentence_len": 85,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 3,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那你在這張流程卡上，到底算什麼角色？\n報告裡整理了幾種說法。<short pause>\n有人說你是老闆，請了一堆數位員工。\n這只對了一半喔。\n你確實訂了權限，但 AI 沒辦法替你扛責任。\n那說 AI 是你的分身呢？\n產量看起來確實像，\n但它每次都從空白開始，沒有你的記憶，\n講白了，更像拿著派工單的臨時工嘛。\n所以這份報告把它拆成三層。\n第一層是帽子，也就是借來的能力，\n像掛上 skills，你看得懂的關卡就變多。\n第二層是員工，也就是執行層，\n可以同時開好幾個 session 幫你做事。\n最後一層是印章，代表你的判斷。<short pause>\n要質詢計畫、放行上線，\n這顆章只有你能蓋，誰也借不走。",
+   "lint": {
+    "chars": 254,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 20.2,
+    "max_sentence_len": 43,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那你在這張流程卡上，到底算什麼角色？有人說你是老闆，請了一堆數位員工。這只對了一半。你確實訂了權限、寫了工作說明。但真人員工能扛責任、會累積經驗，AI 兩樣都沒有嘛。<short pause>那 AI 算你的分身嗎？這也只對一半。產出確實變多了，但每個 session 都從空白開始。它們比較像拿著派工單的臨時工。其實這可以拆成三層來看。帽子是能力，像是 skills 還有 MCP，你可以到處借、一直疊上去。員工是執行層，可以平行請很多個。最後是印章，代表你的判斷。決定要不要做、能不能上線，章就只有一顆，只能你自己蓋喔。",
+   "lint": {
+    "chars": 241,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 16.2,
+    "max_sentence_len": 32,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那你在這張流程卡上，到底算什麼角色？\n有人說你是老闆，請了一堆數位員工。\n其實這只對了一半啦。\n你確實是在訂規則，\n可是 AI 員工不會替你扛責任，\n也不會自己累積經驗。\n那說 AI 是你的分身呢？\n這也只對了一半。\n因為每個 session 都是從空白開始嘛，\n它們其實比較像拿著派工單的臨時工。<short pause>\n這份報告把它拆成三層。\n一個是帽子，也就是能力。\n像是 skills 還有 MCP，\n可以借來戴，也能一直疊上去。\n再來是員工，也就是執行層。\n你可以開好幾個 session 平行做事。\n最後是印章，也就是你的判斷。\n負責決定要不要做、能不能放行上線。\n帽子跟員工可以很多，\n但能蓋章的，永遠只有你手上那一顆喔。",
+   "lint": {
+    "chars": 276,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 17.4,
+    "max_sentence_len": 36,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "那你在這張流程卡上，到底算什麼角色？有人說你是老闆，請了一堆數位員工。這只對了一半。你確實訂了權限、寫了工作說明。但真人員工能扛責任、會累積經驗，AI 兩樣都沒有嘛。<short pause>那 AI 算你的分身嗎？這也只對一半。產出確實變多了，但每個 session 都從空白開始。它們比較像拿著派工單的臨時工。其實這可以拆成三層來看。帽子是能力，像是 skills 還有 MCP，你可以到處借、一直疊上去。員工是執行層，可以平行請很多個。最後是印章，代表你的判斷。決定要不要做、能不能上線，章就只有一顆，只能你自己蓋喔。",
+   "to": "那你在流程卡上，是什麼角色？報告比了三種說法。說你是老闆，請了數位員工？對一半。你確實在寫工作說明、訂核准權限。可是員工能負責、會累積經驗，AI 兩樣都沒有。<short pause>說 AI 是你的分身？也對一半，產量確實像好幾個人。可是每個 session 都從空白開始，只讀得到你交出去的檔案，比較像拿著派工單的臨時工。所以報告分成三層。帽子是能力，skills、MCP，可以借、可以疊。員工是執行，可以請、可以同時跑好幾個。印章是判斷：要不要做、計畫對不對、能不能上線。章只有一顆，不能借，也不能同時蓋。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "那你在流程卡上，是什麼角色？報告比了三種說法。說你是老闆，請了數位員工？對一半。你確實在寫工作說明、訂核准權限。可是員工能負責、會累積經驗，AI 兩樣都沒有。<short pause>說 AI 是你的分身？也對一半，產量確實像好幾個人。可是每個 session 都從空白開始，只讀得到你交出去的檔案，比較像拿著派工單的臨時工。所以報告分成三層。帽子是能力，skills、MCP，可以借、可以疊。員工是執行，可以請、可以同時跑好幾個。印章是判斷：要不要做、計畫對不對、能不能上線。章只有一顆，不能借，也不能同時蓋。",
+   "to": "那你在流程卡上，是什麼角色？這份報告比了三種說法。說你是老闆，請了數位員工？對一半啦。你確實在寫工作說明、訂核准權限。可是員工能負責、會累積經驗，AI 兩樣都沒有。<short pause>說 AI 是你的分身？也對一半，產量確實像好幾個人。可是每個 session 都從空白開始，只讀得到你交出去的檔案，比較像拿著派工單的臨時工。所以報告分成三層。帽子是能力，skills、MCP，可以借、可以疊。員工是執行，可以請、可以同時跑好幾個。印章是判斷：要不要做、計畫對不對、能不能上線。章只有一顆，不能借，也不能同時蓋。",
+   "reason": "語助詞、這份報告（bare_report）"
+  }
+ ]
+}

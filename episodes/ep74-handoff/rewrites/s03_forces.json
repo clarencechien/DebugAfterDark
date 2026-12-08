@@ -1,0 +1,129 @@
+{
+ "segment": "s03_forces",
+ "position": "第 4 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "73e10c1a4e7440df6d4f14ae7711bbf47204bf5fa428be0f010c1446a57f0a25",
+ "previous_context": "其實你想想看，數學家跟 AI，都能讓機器機械化重跑。只有中間這半個世紀，校驗靠的是人啦。",
+ "original": {
+  "text": "那九十年什麼沒變？目的沒變：都是讓下一個腦袋不必從頭想。另一個沒變的，是建築師 Christopher Alexander 說的「力」，也就是互相拉扯、怎麼樣都會回來的麻煩。舉一個例子：兩個人同時改同一份資料，誰說了算？數學家那代叫它號誌、Actor 模型，工程師那代叫 Aggregate，現在叫 Durable Objects，或是各自有獨立 context 的 subagent。名字換了好幾次，解的是同一個麻煩。報告還挖到一個巧合：1943 年同一篇論文，一邊被整理成有限狀態機，一邊長成了神經網路。現在大家講的 workflow，就是用前者把後者框起來。",
+  "lint": {
+   "chars": 270,
+   "precise_numbers": [
+    "九十",
+    "1943"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 32.8,
+   "max_sentence_len": 75,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那這幾十年下來，到底什麼東西一直沒變？<short pause> 其實目的從來沒變過，都是要讓下一個接手的人，不必從頭想。另一個沒變的，是那些互相拉扯的麻煩。你想想看，兩個人同時想改同一筆資料，到底該聽誰的？對吧？數學家那一代叫它號誌或 Actor 模型，工程師那一代叫 Aggregate，現在數位同事這代，改叫 Durable Objects，或是獨立 context 的 subagent。你看，站名換了好幾次，但要解的麻煩根本同一件事。報告裡還提到一個巧合，八十幾年前同一篇論文，一邊被整理成有限自動機，另一邊長成了神經網路。現在大家常說的 workflow，講白了，就是用寫死的流程把模型框住啦。",
+   "lint": {
+    "chars": 280,
+    "precise_numbers": [
+     "八十"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 30.1,
+    "max_sentence_len": 82,
+    "sentences_over_20": 6,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那這幾十年下來，到底什麼東西沒變？\n\n其實目的沒變過，都是要讓下一個腦袋不必從頭想啦。\n\n另一個沒變的是互相拉扯的麻煩。比方說，兩個人同時改同一份資料，狀態到底歸誰管？<short pause>\n\n數學家那代叫它號誌或是 Actor 模型。後來工程師改叫 Aggregate。到了現在，大家又叫它 Durable Objects，或是各自獨立的 subagent。名字換了好幾次，解的都是同一件事對吧？\n\n然後這份報告裡還提到一個巧合。幾十年前有一篇老論文，一邊發展成有限狀態機，另一邊長成了現在的神經網路。\n\n現在大家常講的 workflow，說穿了，就是用前面那套寫死的流程，把後面的神經網路給框起來而已。",
+   "lint": {
+    "chars": 275,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 24.0,
+    "max_sentence_len": 47,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "話說回來，這幾十年到底有什麼一直沒變？<short pause>\n其實目的沒變過。\n就是為了跟下一個人協作，\n讓下一個腦袋不用從頭想嘛。\n另一個沒變的，是那些一直拉扯的麻煩。\n你想想看，\n兩個人同時要改同一筆資料，\n這時候狀態到底歸誰管？\n早期數學家叫它號誌或是 Actor 模型。\n後來工程師把它叫做 Aggregate。\n到了現在的 AI 時代，\n換成了各自獨立 context 的 subagent。\n名字換了好幾輪，\n其實解的都是同一件事啦。\n然後這份報告裡還提到一個巧合。\n一九四三年有篇老論文，\n一邊長成了狀態機，\n另一邊長成了神經網路。\n現在大家很常講的 workflow，\n說穿了，\n就是用寫死的狀態機，\n把隨機的模型框在裡面走流程而已。",
+   "lint": {
+    "chars": 284,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 22.7,
+    "max_sentence_len": 46,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "話說回來，這幾十年到底有什麼一直沒變？<short pause>其實目的沒變過。就是為了跟下一個人協作，讓下一個腦袋不用從頭想嘛。另一個沒變的，是那些一直拉扯的麻煩。你想想看，兩個人同時要改同一筆資料，這時候狀態到底歸誰管？早期數學家叫它號誌或是 Actor 模型。後來工程師把它叫做 Aggregate。到了現在的 AI 時代，換成了各自獨立 context 的 subagent。名字換了好幾輪，其實解的都是同一件事啦。然後這份報告裡還提到一個巧合。一九四三年有篇老論文，一邊長成了狀態機，另一邊長成了神經網路。現在大家很常講的 workflow，說穿了，就是用寫死的狀態機，把隨機的模型框在裡面走流程而已。",
+   "to": "那九十年來，什麼沒變？目的沒變，都是讓下一個腦袋不用從頭想。另一個沒變的，是建築師 Christopher Alexander 說的「力」，也就是那些互相拉扯、一直回來的麻煩。舉個例子嘛。兩個人同時改同一份資料，誰說了算？<short pause>數學家那一代叫它號誌、Actor 模型。工程師那一代叫 Aggregate。現在叫 Durable Objects，或是各自有獨立 context 的 subagent。名字換了好幾次，解的是同一個麻煩。報告還挖到一個巧合：一九四三年的同一篇論文，一邊被整理成有限狀態機，一邊長成了神經網路。現在大家講的 workflow，就是用寫死的流程，把模型框住。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "那九十年來，什麼沒變？目的沒變，都是讓下一個腦袋不用從頭想。另一個沒變的，是建築師 Christopher Alexander 說的「力」，也就是那些互相拉扯、一直回來的麻煩。舉個例子嘛。兩個人同時改同一份資料，誰說了算？<short pause>數學家那一代叫它號誌、Actor 模型。工程師那一代叫 Aggregate。現在叫 Durable Objects，或是各自有獨立 context 的 subagent。名字換了好幾次，解的是同一個麻煩。報告還挖到一個巧合：一九四三年的同一篇論文，一邊被整理成有限狀態機，一邊長成了神經網路。現在大家講的 workflow，就是用寫死的流程，把模型框住。",
+   "to": "那九十年來，什麼沒變？目的沒變，都是讓下一個腦袋不用從頭想。另一個沒變的，是建築師 Christopher Alexander 說的「力」，也就是那些互相拉扯、一直回來的麻煩。舉個例子嘛。兩個人同時改同一份資料，誰說了算？<short pause>數學家那一代叫它號誌、Actor 模型。工程師那一代叫 Aggregate。現在叫 Durable Objects，或是各自有獨立 context 的 subagent。名字換了好幾次，解的其實是同一個麻煩。這份報告還挖到一個巧合：一九四三年的同一篇論文，一邊被整理成有限狀態機，一邊長成了神經網路。現在大家講的 workflow，就是用寫死的流程，把模型框住。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "那九十年來，什麼沒變？目的沒變，都是讓下一個腦袋不用從頭想。另一個沒變的，是建築師 Christopher Alexander 說的「力」，也就是那些互相拉扯、一直回來的麻煩。舉個例子嘛。兩個人同時改同一份資料，誰說了算？<short pause>數學家那一代叫它號誌、Actor 模型。工程師那一代叫 Aggregate。現在叫 Durable Objects，或是各自有獨立 context 的 subagent。名字換了好幾次，解的其實是同一個麻煩。這份報告還挖到一個巧合：一九四三年的同一篇論文，一邊被整理成有限狀態機，一邊長成了神經網路。現在大家講的 workflow，就是用寫死的流程，把模型框住。",
+   "to": "那九十年來，什麼沒變？目的沒變，都是讓下一個腦袋不用從頭想。另一個沒變的，是建築師 Christopher Alexander 說的「力」，也就是那些互相拉扯、一直回來的麻煩。舉個例子嘛。兩個人同時改同一份資料，誰說了算？<short pause>數學家那一代叫它號誌、Actor 模型。工程師那一代叫 Aggregate。現在叫 Durable Objects，或是各自有獨立 context 的 subagent。名字換了好幾次，解的其實是同一個麻煩。這份報告還挖到一個巧合：一九四三年的同一篇論文，一邊被整理成狀態機，一邊長成了神經網路。現在大家講的 workflow，就是用固定好的流程，把模型框住。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

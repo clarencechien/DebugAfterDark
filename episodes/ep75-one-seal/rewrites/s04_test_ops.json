@@ -1,0 +1,130 @@
+{
+ "segment": "s04_test_ops",
+ "position": "第 5 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "3ebb6ddff6086d8b8ae7183512e5a539156817056917619b2c860ce5a4685ff4",
+ "previous_context": "上限就是你一個人審得完的數量。節奏要跟著你走，不是跟著機器跑喔。",
+ "original": {
+  "text": "測試站有一招很實用：修 bug 的時候，用 hook 擋住 AI 去改測試檔，免得它把考卷改簡單。這就是寫程式的人不能改考卷，只是換成機器來擋。一個人沒有同事幫你看，這種擋法比自律可靠。部署站，要你按同意的關卡集中在上線前，不要散在寫程式的途中。維運站用的是標準差：偏離一個標準差只記錄，兩個讓 AI 只讀不改地診斷，三個才讓它提修正或回滾。這其實就是工廠的管制圖，1924 年就有人提出了，現在拿來看你自己的服務。",
+  "lint": {
+   "chars": 199,
+   "precise_numbers": [
+    "1924"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 32.2,
+   "max_sentence_len": 45,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "再來看看測試這一段。<short pause>\n你修 bug 的時候，可以用 hook 擋住 AI 改測試檔。\n你想想看，寫程式的人怎麼能自己改考卷，對吧？\n自己一個人開發，靠機器擋比自律可靠多了。\n然後到了部署階段，要你按同意的關卡，就全部集中在上線前喔，不要卡在寫程式的途中。\n最後在維運的時候，系統偏離一點只記錄，偏離太多才讓 AI 去修。\n這其實是一百年前工廠用的管制圖，現在拿來管你自己的服務啦。",
+   "lint": {
+    "chars": 176,
+    "precise_numbers": [
+     "一百"
+    ],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 24.1,
+    "max_sentence_len": 39,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那流程要怎麼設，才能守住這條線？<short pause>\n在測試這關，修 bug 要用 hook 擋住 AI。\n免得它偷改測試檔，把考卷改簡單嘛。\n一個人開發沒有同事，靠機器擋比自律可靠。\n然後到部署的時候，要你按核准的關卡，\n集中在上線前就好，不要散在半路打擾你。\n再來維運呢，可以用標準差來盯著系統。\n偏離一點只做記錄，偏離很多才讓 AI 出手。\n這其實就是工廠在用的管制圖喔。\n這招是一九二四年發明的，\n拿來顧你自己的服務，很合理吧？",
+   "lint": {
+    "chars": 191,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 20.2,
+    "max_sentence_len": 36,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "節奏抓好之後，再來看看測試這一步。\n修 bug 的時候，用 hook 擋住代理改測試檔。<short pause>\n你想想看，讓它自己改考卷，不就穩過了嗎？\n自己一個人開發，用機器擋比靠自律可靠啦。\n然後到了部署這關。\n要你按同意的檢查，集中在上線前就好。\n不要散在寫程式途中，才不會一直被打斷。\n最後是維運。\n偏離一點點只要記錄，差很多才讓 AI 動手。\n這其實就像工廠的管制圖，一百年前就有了喔。",
+   "lint": {
+    "chars": 172,
+    "precise_numbers": [
+     "一百"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 16.2,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "那流程要怎麼設，才能守住這條線？<short pause>在測試這關，修 bug 要用 hook 擋住 AI。免得它偷改測試檔，把考卷改簡單嘛。一個人開發沒有同事，靠機器擋比自律可靠。然後到部署的時候，要你按核准的關卡，集中在上線前就好，不要散在半路打擾你。再來維運呢，可以用標準差來盯著系統。偏離一點只做記錄，偏離很多才讓 AI 出手。這其實就是工廠在用的管制圖喔。這招是一九二四年發明的，拿來顧你自己的服務，很合理吧？",
+   "to": "測試站有一招很實用。修 bug 的時候，用 hook 擋住 AI 去改測試檔，免得它把考卷改簡單。這就是寫程式的人不能改考卷，只是換成機器來擋。一個人沒有同事幫你看，這種擋法比自律可靠喔。<short pause>部署站呢，要你按同意的關卡，集中在上線前，不要散在寫程式的途中。維運站用的是標準差：偏離一個標準差只記下來，兩個讓 AI 只讀不改地診斷，三個才讓它提修正或回滾。這其實就是工廠的管制圖，一九二四年就有了，現在拿來顧你自己的服務。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "測試站有一招很實用。修 bug 的時候，用 hook 擋住 AI 去改測試檔，免得它把考卷改簡單。這就是寫程式的人不能改考卷，只是換成機器來擋。一個人沒有同事幫你看，這種擋法比自律可靠喔。<short pause>部署站呢，要你按同意的關卡，集中在上線前，不要散在寫程式的途中。維運站用的是標準差：偏離一個標準差只記下來，兩個讓 AI 只讀不改地診斷，三個才讓它提修正或回滾。這其實就是工廠的管制圖，一九二四年就有了，現在拿來顧你自己的服務。",
+   "to": "測試站有一招很實用。修 bug 的時候，用 hook 擋住 AI 去改測試檔，免得它把考卷改簡單。這就是寫程式的人不能改考卷，只是換成機器來擋。一個人沒有同事幫你看，這種擋法比自律可靠喔。<short pause>部署站呢，要你按同意的關卡，集中在上線前，不要散在寫程式的途中。維運站用的是標準差：偏離一個標準差只記下來，兩個讓 AI 只讀不改地診斷，三個才讓它提修正或回滾。這其實就是工廠的管制圖，一九二四年就有了，現在拿來顧你自己的服務啦。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "測試站有一招很實用。修 bug 的時候，用 hook 擋住 AI 去改測試檔，免得它把考卷改簡單。這就是寫程式的人不能改考卷，只是換成機器來擋。一個人沒有同事幫你看，這種擋法比自律可靠喔。<short pause>部署站呢，要你按同意的關卡，集中在上線前，不要散在寫程式的途中。維運站用的是標準差：偏離一個標準差只記下來，兩個讓 AI 只讀不改地診斷，三個才讓它提修正或回滾。這其實就是工廠的管制圖，一九二四年就有了，現在拿來顧你自己的服務啦。",
+   "to": "測試站有一招很實用。修 bug 的時候，用 hook 擋住 AI 去改測試檔，免得它把考卷改簡單。這就是寫程式的人不能改考卷，只是換成機器來擋。一個人沒有同事幫你看，這種擋法比自律可靠喔。<short pause>部署站呢，要你按同意的關卡，集中在上線前，不要散在寫程式的途中。維護站用的是標準差：偏離一個標準差只記下來，兩個讓 AI 只讀不改地診斷，三個才讓它提修正或回滾。這其實就是工廠的管制圖，一九二四年就有了，現在拿來顧你自己的服務啦。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

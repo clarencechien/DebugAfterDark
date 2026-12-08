@@ -1,0 +1,134 @@
+{
+ "segment": "s05_expire",
+ "position": "第 6 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "1eb8e174e0f1c83807751ba2d42bc68d58bc2f7a80b39ae4bd1fb614756e0386",
+ "previous_context": "像大家熟悉的 SOLID 原則，也是這樣打包出來的。幾位前輩各自提出的想法，後來才被整理成好記的縮寫啦。",
+ "original": {
+  "text": "而且這種交接會過期。1996 年 Peter Norvig 就指出，四人幫的二十三個模式裡，有十六個在 Lisp 這種語言裡簡單得多。後來 lambda、事件、middleware 這些東西，把大部分模式直接收進了語言和框架，你不用再自己刻。連四人幫的 Erich Gamma，2009 年都說想把 Singleton 刪掉。所以 pattern 從來不是永遠的真理，是一個年代的人，對下一個人寫的交接單。",
+  "lint": {
+   "chars": 188,
+   "precise_numbers": [
+    "1996",
+    "二十三",
+    "十六",
+    "2009"
+   ],
+   "enumerations": [],
+   "sentences": 5,
+   "avg_sentence_len": 36.6,
+   "max_sentence_len": 51,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "但這種前人留下的交接，其實會過期喔。早在二十多年前，Peter Norvig 就提過，二十多個模式裡面，其實有十六個在 Lisp 裡面簡單得多。<short pause>後來很多語言跟框架，直接把 lambda 還有事件收進去，連 middleware 也都包辦了。就像以前要自己刻的零件，現在出廠直接變標配，對吧？連作者之一的 Erich Gamma，十幾年前都說想把 Singleton 刪掉。<laugh>所以這些 pattern，本來就不是永遠不變的真理啦。說穿了，那只是一個年代的人留下來的交接單。",
+   "lint": {
+    "chars": 221,
+    "precise_numbers": [
+     "二十",
+     "二十",
+     "十六"
+    ],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 30.6,
+    "max_sentence_len": 49,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "可是這種交接，其實是會過期的。\n二十幾年前，Peter Norvig 就發現了一件事。\n原本二十三個設計模式裡面，\n有超過一半，在 Lisp 裡根本不用那麼麻煩。\n然後後來的 lambda、事件跟 middleware，\n把大部分模式，直接收進語言跟框架裡。\n你想想看，這是不是就像系統幫你內建了快捷鍵？\n你根本不用自己刻嘛。<short pause>\n連寫出模式的 Erich Gamma 自己，\n十幾年前都說過，想把 Singleton 刪掉耶。<laugh>\n所以這些 pattern，從來就不是永遠的真理。對吧？\n說穿了，它只是那個年代留下來的交接單啦。",
+   "lint": {
+    "chars": 238,
+    "precise_numbers": [
+     "二十",
+     "二十三"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 22.8,
+    "max_sentence_len": 43,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "但這種交接其實也是會過期的喔。\n大約三十年前，就有前輩指出來過。<short pause>\n書裡列的二十三個 pattern，\n超過一半在別的語言早就內建了。\n後來像是 lambda 還有 middleware 出現，\n很多寫法直接被收進語言跟框架裡。\n你現在根本不用自己手刻了，對吧？\n就連原作者 Erich Gamma，\n十幾年前也說過想把 Singleton 刪掉。\n所以 pattern 從來不是什麼永恆真理啦。\n講白了，它更像那個年代寫給你的交接單。",
+   "lint": {
+    "chars": 196,
+    "precise_numbers": [
+     "三十",
+     "二十三"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 23.5,
+    "max_sentence_len": 40,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "但這種交接其實也是會過期的喔。大約三十年前，就有前輩指出來過。<short pause>書裡列的二十三個 pattern，超過一半在別的語言早就內建了。後來像是 lambda 還有 middleware 出現，很多寫法直接被收進語言跟框架裡。你現在根本不用自己手刻了，對吧？就連原作者 Erich Gamma，十幾年前也說過想把 Singleton 刪掉。所以 pattern 從來不是什麼永恆真理啦。講白了，它更像那個年代寫給你的交接單。",
+   "to": "而且這種交接，是會過期的喔。一九九六年，Peter Norvig 就指出來，四人幫那些模式裡，有一大半在 Lisp 這種語言裡，簡單得多。後來 lambda、事件、middleware 出現，很多模式直接被收進語言和框架，你不用再自己手刻了，對吧？<short pause>連四人幫之一的 Erich Gamma，後來都說過想把 Singleton 刪掉。所以 pattern 從來不是永遠的真理。它比較像是一個年代的人，寫給下一個人的交接單。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "而且這種交接，是會過期的喔。一九九六年，Peter Norvig 就指出來，四人幫那些模式裡，有一大半在 Lisp 這種語言裡，簡單得多。後來 lambda、事件、middleware 出現，很多模式直接被收進語言和框架，你不用再自己手刻了，對吧？<short pause>連四人幫之一的 Erich Gamma，後來都說過想把 Singleton 刪掉。所以 pattern 從來不是永遠的真理。它比較像是一個年代的人，寫給下一個人的交接單。",
+   "to": "而且這種交接，是會過期的喔。一九九六年，Peter Norvig 就指出來，四人幫那些模式裡，有一大半在 Lisp 這種語言裡，簡單得多。後來 lambda、事件、middleware 出現，很多模式直接被收進語言和框架，你不用再自己從頭寫了，對吧？<short pause>連四人幫之一的 Erich Gamma，後來都說過想把 Singleton 刪掉。所以 pattern 從來不是永遠的真理。它比較像是一個年代的人，寫給下一個人的交接單。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

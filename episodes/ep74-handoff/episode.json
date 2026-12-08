@@ -1,0 +1,62 @@
+{
+ "id": "ep74-handoff",
+ "number": 74,
+ "type": "full",
+ "guid": "debug-after-dark:ep74",
+ "title": "EP74 AI 寫程式了，design pattern 還要學嗎？",
+ "description": "寫《Clean Code》的 Uncle Bob 說，他現在不讀代理寫的程式碼。那 SOLID、四人幫的 23 個 design pattern 還要學嗎？這份報告往回看了九十年，從 1936 年的定理、1994 年的《Design Patterns》，一路看到今天的 AGENTS.md：它們其實是同一種東西，都是寫給下一個同事的交接單。變的是讀的人，從數學家、工程師換成 AI 代理，以及對方憑什麼相信。\n\n00:00 Uncle Bob 不讀程式碼了，SOLID 還要學嗎？\n00:53 誰說這叫 pattern？沒有人發執照\n01:40 同一張交接單，讀的人換了三種\n02:36 九十年沒變的：目的與「力」\n03:33 工程師那一代：Alexander、四人幫、SOLID\n04:36 交接單會過期\n05:15 數位同事：寫得比人讀得快\n06:17 真正變的是誰付閱讀成本\n07:00 今天要學的三層：定理、邊界、護欄\n07:51 今晚的 breakpoint\n\n出處與但書：\n・原文是 imitator〈同事換了職業：從定理、pattern 到數位同事的九十年〉（說書版，2026-09-11）。Ping 只轉述報告。\n・Uncle Bob 那句話是 2026 年 7 月在 X 上的發言，依〈Uncle Bob 為何不讀 AI 寫的程式碼？〉整理。\n・《Design Patterns》賣出超過 50 萬本；Norvig 1996 年指出 23 個模式裡 16 個在 Lisp 裡簡單得多；Gamma 2009 年說想刪 Singleton。\n・OpenAI 2026 年 2 月的實驗：約一百萬行程式碼，人手寫 0 行，架構靠自訂 linter 強制依賴方向。\n・「至少三個已知用例」是 Hillside Group 社群的慣例；SOLID 的五條原則出自 Meyer、Liskov 與 Martin，2000 年由 Martin 整理，約 2004 年由 Michael Feathers 排成縮寫。\n・五股力的對照表、44 筆年表、三層清單（定理、邊界、護欄）的每一項出處與要記的 9 個模式，本集只挑重點，細節在原文。\n\n原文：〈同事換了職業：從定理、pattern 到數位同事的九十年〉https://imitator.ai-apps.work/r/pattern-story\n\n今晚的 breakpoint：\n1. 定理、pattern、AGENTS.md 是同一種東西，都是交接單，讓下一個同事不用從頭想。\n2. 九十年來變的，是對方憑什麼信：證明、大家都用過、跑得過的測試。\n3. 一條規矩值不值得學，看下一個同事能不能校驗它。\n\n延伸收聽：EP42 Clean Code 的作者不讀 AI 的程式碼，那他讀什麼？\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "pattern-story",
+ "source_url": "https://imitator.ai-apps.work/r/pattern-story",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "report_version": "說書版 2026-09-11",
+ "audio": {
+  "file": "ep74-handoff.mp3",
+  "bytes": 8449330,
+  "sha256": "8a0fd39ca68bb7fdf9bcd018ec821c96c6e1682c71efd256716f48212407ef6d",
+  "duration_s": 528.0,
+  "duration": "8:48",
+  "lufs": -17.2
+ },
+ "youtube": {
+  "title": "AI 寫程式了，design pattern 還要學嗎？九十年的交接單",
+  "thumbnail": [
+   [
+    "Uncle Bob 不讀程式",
+    "SOLID 還要學嗎？"
+   ],
+   [
+    "design pattern",
+    "清單變短了"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-13T20:00:00+08:00",
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-modal --consistency --neighbour ; 改稿重念（聽錯的詞）＋補錄 ; steady_pick ; 手動換 take（s05、s06，Clarence：s05、s06 落差太大）",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle --tame"
+ },
+ "qa": {
+  "breeze_cer_mean": 0.02,
+  "gemini_cer_mean": 0.01,
+  "jitter_semitones": 0.225,
+  "gates": "Flash-Lite Batch；聽錯的詞改說法重念 7 段（整潔、校驗、審稿人、手刻、證明、有限狀態機、寫死的流程、怎麼守）；兩套都標的只有虛詞「得／的」",
+  "manual_pick": "s05 take8、s06 take3（Clarence 12/8：兩段落差太大）",
+  "affect": "抽樣 s00、s06、s07、s08：Clarence 12/8 說語氣用我選的，沒套用 tags",
+  "fact_check": "Gemini 改寫加評語、交接單寫成驗收單、Norvig 16 個寫成超過一半在別的語言內建、mutation testing 講錯、breakpoint 改掉；整段照 sources 重寫",
+  "sibilance": "尖音 1 格、最尖 +3.2 dB、口哨 4 格",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Modal"
+ }
+}

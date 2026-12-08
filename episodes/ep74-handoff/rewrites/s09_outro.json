@@ -1,0 +1,146 @@
+{
+ "segment": "s09_outro",
+ "position": "第 10 段，共 10 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "ee840c000220a41135922743604b017a4bf0f58d7c16315289cb2075b01cabea",
+ "previous_context": "所以四人幫那些設計模式，不用全都背啦。記住九個常用的就夠，其他碰到再查就好。",
+ "original": {
+  "text": "收尾。判斷一條規矩值不值得學，報告說問一句就好：下一個同事能不能校驗它？數學家能驗算的、工程師看得懂的、機器能重跑的，會一路傳下去；三種同事都校驗不了的，多半只是習慣。今晚的 breakpoint。第一，定理、pattern、AGENTS.md 其實是同一種東西，都是交接單，目的是讓下一個同事不必從頭想。第二，九十年來變的是對方憑什麼信：證明、大家都用過、跑得過的測試。第三，一條規矩值不值得學，看下一個同事能不能校驗它。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 247,
+   "precise_numbers": [
+    "九十"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 10,
+   "avg_sentence_len": 23.7,
+   "max_sentence_len": 52,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "說穿了，要判斷一條規矩值不值得學？\n其實問一句就好：下一個同事能不能校驗它？\n這麼多年來，接手的同事其實一直在換喔。\n從數學家換成工程師，現在又換成 AI 代理。\n只要數學家能算、工程師看懂、機器能跑，\n這種好解法，就會一直安心傳下去啦。<short pause>\n你想想看，如果大家全都沒辦法校驗，\n講白了，多半就只是個人的習慣而已，對吧？\n好，今晚的 breakpoint。\n第一，模式跟定理，都是交接解法的格式。\n第二，九十年來，變的是接手的人憑什麼信。\n第三，規矩值不值得學，看同事能不能校驗。\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 261,
+    "precise_numbers": [
+     "九十"
+    ],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 13,
+    "avg_sentence_len": 19.1,
+    "max_sentence_len": 36,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說穿了，不管是定理還是 design pattern，\n或是現在寫的 AGENTS.md，\n其實都在做同一件事。\n就是把解法交接給下一個同事。<short pause>\n接手的人從數學家換成工程師，\n現在甚至換成了 AI 代理。\n目的都一樣，讓對方不必從頭想、敢直接用。\n那要怎麼判斷規矩值不值得學？\n關鍵在下一個同事能不能校驗它，對吧？\n機器能重跑、能驗算的就會留下來。\n驗證不了的，多半只是個人習慣啦。\n好，今晚的 breakpoint。\n第一，所有 pattern 都是交接給同事的格式。\n第二，接手同事換成 AI，變的是憑什麼相信。\n第三，規矩值不值得學，就看能不能被校驗。\n原文連結在節目資訊欄。\n我是 Ping，有收到的話，回我一個 pong。\n下次見。",
+   "lint": {
+    "chars": 292,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 18.5,
+    "max_sentence_len": 50,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那我們要怎麼判斷一條規矩值不值得學？其實問一句話就好，對吧？下一個接手的同事，到底能不能校驗它？數學家能驗算，工程師看得懂，機器能重跑。能過關的解法，就會一路傳下去。要是大家都沒法校驗，多半只是舊習慣啦。說穿了，那些 pattern，本質都是交接工具。目的就是讓對方敢直接用，不用重新摸索。<short pause>好，今晚的 breakpoint。第一，各種 pattern，都是給同事的交接單。第二，九十年來變的，是對方看到什麼才相信。第三，規矩值不值得學，看同事能不能校驗。原文連結在節目資訊欄。我是 Ping。有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 261,
+    "precise_numbers": [
+     "九十"
+    ],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 16,
+    "avg_sentence_len": 15.3,
+    "max_sentence_len": 22,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "說穿了，不管是定理還是 design pattern，或是現在寫的 AGENTS.md，其實都在做同一件事。就是把解法交接給下一個同事。<short pause>接手的人從數學家換成工程師，現在甚至換成了 AI 代理。目的都一樣，讓對方不必從頭想、敢直接用。那要怎麼判斷規矩值不值得學？關鍵在下一個同事能不能校驗它，對吧？機器能重跑、能驗算的就會留下來。驗證不了的，多半只是個人習慣啦。好，今晚的 breakpoint。第一，所有 pattern 都是交接給同事的格式。第二，接手同事換成 AI，變的是憑什麼相信。第三，規矩值不值得學，就看能不能被校驗。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "最後，開頭那個問題。一條規矩值不值得學，報告說只要問一句：下一個同事，能不能校驗它？數學家能驗算的、工程師看得懂的、機器能重跑的，會一路傳下去。三種同事都校驗不了的，多半只是習慣啦。<short pause>好，今晚的 breakpoint。第一，定理、pattern、AGENTS.md，其實是同一種東西，都是交接單，讓下一個同事不用從頭想。第二，九十年來變的，是對方憑什麼信：證明、大家都用過、跑得過的測試。第三，一條規矩值不值得學，看下一個同事能不能校驗它。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "最後，開頭那個問題。一條規矩值不值得學，報告說只要問一句：下一個同事，能不能校驗它？數學家能驗算的、工程師看得懂的、機器能重跑的，會一路傳下去。三種同事都校驗不了的，多半只是習慣啦。<short pause>好，今晚的 breakpoint。第一，定理、pattern、AGENTS.md，其實是同一種東西，都是交接單，讓下一個同事不用從頭想。第二，九十年來變的，是對方憑什麼信：證明、大家都用過、跑得過的測試。第三，一條規矩值不值得學，看下一個同事能不能校驗它。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "最後，開頭那個問題。一條規矩值不值得學，這份報告說只要問一句：下一個同事，能不能校驗它？數學家能驗算的、工程師看得懂的、機器能重跑的，會一路傳下去。三種同事都校驗不了的，多半只是習慣啦。<short pause>好，今晚的 breakpoint。第一，定理、pattern、AGENTS.md，其實是同一種東西，都是交接單，讓下一個同事不用從頭想。第二，九十年來變的，是對方憑什麼信：證明、大家都用過、跑得過的測試。第三，一條規矩值不值得學，看下一個同事能不能校驗它。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "最後，開頭那個問題。一條規矩值不值得學，這份報告說只要問一句：下一個同事，能不能校驗它？數學家能驗算的、工程師看得懂的、機器能重跑的，會一路傳下去。三種同事都校驗不了的，多半只是習慣啦。<short pause>好，今晚的 breakpoint。第一，定理、pattern、AGENTS.md，其實是同一種東西，都是交接單，讓下一個同事不用從頭想。第二，九十年來變的，是對方憑什麼信：證明、大家都用過、跑得過的測試。第三，一條規矩值不值得學，看下一個同事能不能校驗它。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "最後，開頭那個問題。一條規矩值不值得學，這份報告說只要問一句：下一個同事，能不能驗證它？數學家能驗算的、工程師看得懂的、機器能重跑的，會一路傳下去。三種同事都驗證不了的，多半只是習慣啦。<short pause>好，今晚的 breakpoint。第一，定理、pattern、AGENTS.md，其實是同一種東西，都是交接單，讓下一個同事不用從頭想。第二，九十年來變的，是對方憑什麼信：證明、大家都用過、跑得過的測試。第三，一條規矩值不值得學，看下一個同事能不能驗證它。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

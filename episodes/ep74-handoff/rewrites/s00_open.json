@@ -1,0 +1,140 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 10 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "1c23b828d2c62bacf68595d488b5468fac5d0692c8b496bd3be4025cf8c16d6c",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "2026 年七月，寫《Clean Code》的 Robert Martin，大家叫他 Uncle Bob，在 X 上說：他現在的做法，是不讀代理寫的程式碼。寫整潔程式碼聖經的人，自己不讀程式碼了。那我們以前背的 SOLID、四人幫那二十三個 design pattern，還要學嗎？這份報告沒有直接回答，而是往回看了九十年，從 1936 年一路看到今天。答案是：要學，但清單變短了。而且有一個問題，可以幫你判斷哪條規矩值得學。這集最後告訴你。",
+  "lint": {
+   "chars": 208,
+   "precise_numbers": [
+    "2026",
+    "二十三",
+    "九十",
+    "1936"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 28.7,
+   "max_sentence_len": 69,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "寫 Clean Code 的 Uncle Bob，居然不看程式碼了。<short pause>\n他在網路上說，現在完全不讀 AI 寫的 code。\n寫這本聖經的人都不讀了。\n那以前背的 design pattern 還要學嗎？\n你想想看，連 code 都不看了，學那些要幹嘛？\n其實這份報告往回看了九十年。\n接手的同事，從數學家換成工程師。\n現在又換成數位代理了，對吧？\n交接的格式一直在變，目的其實沒變過。\n答案是要學，但清單變短很多啦。\n而且你只要問一個問題，\n就能知道哪條規矩值得留下來喔。",
+   "lint": {
+    "chars": 211,
+    "precise_numbers": [
+     "九十"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 18.2,
+    "max_sentence_len": 28,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "寫 Clean Code 的作者，說了一句很驚人的話。\n他說自己現在，完全不讀代理寫的程式碼。<short pause>\n連最要求架構的大師都不看了，對吧？\n那我們以前苦練的 design pattern，\n還有 SOLID 原則，到底還要不要學？\n你可能會想，這些老規矩是不是該丟了？\n其實沒有喔。\n這份報告回頭看了九十年的歷史。\n答案是要學，只是該記的清單變短了。\n然後呢，裡面有一個很棒的判斷標準，\n能讓你看懂，哪條規矩才值得傳下去。\n我們今天就來聊這個話題吧。",
+   "lint": {
+    "chars": 203,
+    "precise_numbers": [
+     "九十"
+    ],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 19.3,
+    "max_sentence_len": 39,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "寫 Clean Code 的 Uncle Bob，公開說了一句話。他說他現在，完全不看 AI 寫的 code 了。教大家寫整潔程式碼的人，自己都不看了耶。<short pause>那以前苦練的 design pattern，還要學嗎？你想想看，連 code 都不看了，背那些要幹嘛？其實這份報告往回看了九十年。接手的同事，從數學家變成工程師，現在變成 AI。說穿了，交接本質沒變，只是同事換人了啦。所以答案還是要學，只是清單變短了。你只要問一個問題，就知道哪條規矩值得留下來。這集我們就來聊這個。",
+   "lint": {
+    "chars": 221,
+    "precise_numbers": [
+     "九十"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 19.1,
+    "max_sentence_len": 27,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "寫 Clean Code 的作者，說了一句很驚人的話。他說自己現在，完全不讀代理寫的程式碼。<short pause>連最要求架構的大師都不看了，對吧？那我們以前苦練的 design pattern，還有 SOLID 原則，到底還要不要學？你可能會想，這些老規矩是不是該丟了？其實沒有喔。這份報告回頭看了九十年的歷史。答案是要學，只是該記的清單變短了。然後呢，裡面有一個很棒的判斷標準，能讓你看懂，哪條規矩才值得傳下去。我們今天就來聊這個話題吧。",
+   "to": "寫《Clean Code》的 Uncle Bob，今年七月在 X 上說了一句話：他現在的做法，是不讀代理寫的程式碼。<short pause>寫整潔程式碼那本書的人，自己不讀程式碼了。那我們以前背的 SOLID，還有四人幫那二十三個 design pattern，還要學嗎？這份報告沒有直接回答，而是往回看了九十年，從一九三六年一路看到今天。先講答案：要學，只是清單變短了。而且有一個問題，可以幫你判斷哪條規矩值得學。這個問題，這集最後告訴你。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "寫《Clean Code》的 Uncle Bob，今年七月在 X 上說了一句話：他現在的做法，是不讀代理寫的程式碼。<short pause>寫整潔程式碼那本書的人，自己不讀程式碼了。那我們以前背的 SOLID，還有四人幫那二十三個 design pattern，還要學嗎？這份報告沒有直接回答，而是往回看了九十年，從一九三六年一路看到今天。先講答案：要學，只是清單變短了。而且有一個問題，可以幫你判斷哪條規矩值得學。這個問題，這集最後告訴你。",
+   "to": "寫《Clean Code》的 Uncle Bob，今年七月在 X 上說了一句話：他現在的做法，是不讀代理寫的程式碼。<short pause>寫整潔程式碼那本書的人，自己不讀程式碼了喔。那我們以前背的 SOLID，還有四人幫那二十三個 design pattern，還要學嗎？這份報告沒有直接回答，而是往回看了九十年，從一九三六年一路看到今天。先講答案：要學啦，只是清單變短了。而且有一個問題，可以幫你判斷哪條規矩值得學。這個問題，這集最後告訴你。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "寫《Clean Code》的 Uncle Bob，今年七月在 X 上說了一句話：他現在的做法，是不讀代理寫的程式碼。<short pause>寫整潔程式碼那本書的人，自己不讀程式碼了喔。那我們以前背的 SOLID，還有四人幫那二十三個 design pattern，還要學嗎？這份報告沒有直接回答，而是往回看了九十年，從一九三六年一路看到今天。先講答案：要學啦，只是清單變短了。而且有一個問題，可以幫你判斷哪條規矩值得學。這個問題，這集最後告訴你。",
+   "to": "寫《Clean Code》的 Uncle Bob，今年七月在 X 上說，他現在的做法，是不讀代理寫的程式碼。<short pause>寫整潔程式碼那本書的人，自己不讀程式碼了喔。那我們以前背的 SOLID，還有四人幫那二十三個 design pattern，還要學嗎？這份報告沒有直接回答，而是往回看了九十年，從一九三六年一路看到今天。先講答案，要學啦，只是清單變短了。而且有一個問題，可以幫你判斷哪條規矩值得學。這個問題，這集最後告訴你。",
+   "reason": "twtone：結論提示冒號、對舉"
+  },
+  {
+   "from": "寫《Clean Code》的 Uncle Bob，今年七月在 X 上說，他現在的做法，是不讀代理寫的程式碼。<short pause>寫整潔程式碼那本書的人，自己不讀程式碼了喔。那我們以前背的 SOLID，還有四人幫那二十三個 design pattern，還要學嗎？這份報告沒有直接回答，而是往回看了九十年，從一九三六年一路看到今天。先講答案，要學啦，只是清單變短了。而且有一個問題，可以幫你判斷哪條規矩值得學。這個問題，這集最後告訴你。",
+   "to": "寫《Clean Code》的 Uncle Bob，今年七月在 X 上說，他現在的做法，是不讀代理寫的程式碼。<short pause>寫那本教人把程式寫乾淨的書的人，自己不讀程式碼了喔。那我們以前背的 SOLID，還有四人幫那二十三個 design pattern，還要學嗎？這份報告沒有直接回答，而是往回看了九十年，從一九三六年一路看到今天。先講答案，要學啦，只是清單變短了。而且有一個問題，可以幫你判斷哪條規矩值得學。這個問題，這一集最後告訴你。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "segment": "s05_piles",
+ "position": "第 6 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "1416fbb2d24006de9e3454f40c8224d52b5f27acb8a1e441e195adcfc4885625",
+ "previous_context": "這其實就是工廠在用的管制圖喔。這招是一九二四年發明的，拿來顧你自己的服務，很合理吧？",
+ "original": {
+  "text": "六站走完，問題可以分成三堆。第一堆早有解方，只是換了名字：誰能核准什麼，以前是核決權限表，現在是 hook 的允許、詢問、擋下；稽核軌跡變成 commit 紀錄；管制圖變成監控門檻。第二堆還在發展：prompt 和 skill 改了要怎麼測、AI 審 AI 會不會有同樣的盲點、還有 session 之間怎麼記得事。第三堆是無解的：這個問題值不值得解、品味、規格永遠寫不完，還有一人公司沒有第二雙眼睛。無解那堆有個共同點：都需要一個會承擔後果的人。而一人公司的麻煩是，寫規則的、按同意的、承擔後果的，全是同一個人。",
+  "lint": {
+   "chars": 245,
+   "precise_numbers": [],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三",
+    "第二"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 39.8,
+   "max_sentence_len": 72,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "你看，一路走下來，這些問題其實可以分成三堆喔。第一堆早就有一套解法了，講白了只是換個名字而已。比方說以前公司的核決權限，現在換成用 hook 設定允許還是擋下。稽核軌跡就直接變成 commit 紀錄。這就像把管理制度搬進 repo 裡，對吧？<short pause>然後第二堆是還在長的問題。像是 prompt 或 skill 改了要怎麼測，還有跨 session 到底要怎麼記住事情。再來最後一堆，就是根本無解的。好比說這東西值不值得做、有沒有品味，還有你一個人不會有第二雙眼睛幫你看。你想想看，為什麼這堆無解？說穿了，它們都需要一個能承擔後果的人。但一人公司最麻煩的地方，就是寫規則、按確認，還有最後扛責任的，其實全部都只有你一個人啦。",
+   "lint": {
+    "chars": 296,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第二"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 23.7,
+    "max_sentence_len": 43,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實把這些問題攤開來看，可以分成三堆喔。第一堆是早就解決的，只是換了新名字。以前公司要看權限表，現在交給 hook 擋。以前翻稽核紀錄，現在看 commit 就好啦。\n\n然後第二堆，是目前還在發展中的。像是 prompt 怎麼測、跨 session 怎麼記。大家現在都在摸索，還沒有標準答案。\n\n最後一堆，則是根本無解。像是題目值不值得做、或是程式的品味。你有想過為什麼這堆解不開嗎？因為它們都需要一個會承擔後果的人。你想想看，一人公司最麻煩的是什麼？寫規則的是你，按同意的是你。最後要扛責任的，<short pause> 還是同一個人嘛。",
+   "lint": {
+    "chars": 244,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 14,
+    "avg_sentence_len": 16.4,
+    "max_sentence_len": 23,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "其實把這六站走完，<short pause>問題可以分成三堆。第一堆是早就有解法的，只是換個名字而已。像以前公司的核決權限，現在變成用 hook 去擋。稽核軌跡就是你的 commit 紀錄。這些都是把老制度搬進程式庫而已，對吧？再來第二堆，是目前還在發展中的。像是 prompt 跟 skill 改了要怎麼測？還有 AI 審 AI，盲點會不會重疊？這些都還沒有標準答案喔。最後一堆，結構上根本無解。你想想看，這個題目值不值得解？或是這個設計有沒有品味？這些東西沒辦法寫成測試啦。無解的這堆都有個共同點，就是都需要一個會承擔後果的人。但在一人公司裡面，寫規則的、按同意的、最後扛責任的，其實全都是同一個人嘛。<sigh>",
+   "lint": {
+    "chars": 279,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一",
+     "第二"
+    ],
+    "sentences": 15,
+    "avg_sentence_len": 17.6,
+    "max_sentence_len": 36,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 5,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "其實把這些問題攤開來看，可以分成三堆喔。第一堆是早就解決的，只是換了新名字。以前公司要看權限表，現在交給 hook 擋。以前翻稽核紀錄，現在看 commit 就好啦。然後第二堆，是目前還在發展中的。像是 prompt 怎麼測、跨 session 怎麼記。大家現在都在摸索，還沒有標準答案。最後一堆，則是根本無解。像是題目值不值得做、或是程式的品味。你有想過為什麼這堆解不開嗎？因為它們都需要一個會承擔後果的人。你想想看，一人公司最麻煩的是什麼？寫規則的是你，按同意的是你。最後要扛責任的，<short pause> 還是同一個人嘛。",
+   "to": "六站走完，問題可以分成三堆。第一堆早就有解法，只是換了名字。誰能核准什麼，以前是公司的核決權限表，現在是 hook 的允許、詢問、擋下。稽核紀錄變成 commit 紀錄，管制圖變成監控門檻。<short pause>第二堆還在發展：prompt 和 skill 改了要怎麼測、AI 審 AI 會不會有一樣的盲點、session 之間怎麼記得事情。第三堆是無解的：這個問題值不值得解、品味、規格永遠寫不完，還有，一人公司沒有第二雙眼睛。這一堆有個共同點，都需要一個會承擔後果的人。一人公司的麻煩就在這：寫規則的、按同意的、承擔後果的，全是同一個人嘛。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "六站走完，問題可以分成三堆。第一堆早就有解法，只是換了名字。誰能核准什麼，以前是公司的核決權限表，現在是 hook 的允許、詢問、擋下。稽核紀錄變成 commit 紀錄，管制圖變成監控門檻。<short pause>第二堆還在發展：prompt 和 skill 改了要怎麼測、AI 審 AI 會不會有一樣的盲點、session 之間怎麼記得事情。第三堆是無解的：這個問題值不值得解、品味、規格永遠寫不完，還有，一人公司沒有第二雙眼睛。這一堆有個共同點，都需要一個會承擔後果的人。一人公司的麻煩就在這：寫規則的、按同意的、承擔後果的，全是同一個人嘛。",
+   "to": "六站走完，問題可以分成三堆。第一堆早就有解法，只是換了名字。誰能核准什麼，以前是公司的核決權限表，現在是 hook 的允許、詢問、擋下。稽核紀錄變成 commit 紀錄，管制圖變成監控門檻。<short pause>第二堆還在發展：prompt 和 skill 改了要怎麼測、AI 檢查 AI 會不會有一樣的盲點、session 之間怎麼記得事情。第三堆是無解的：這個問題值不值得解、品味、規格永遠寫不完，還有，一個人的公司，沒有第二雙眼睛。這一堆有個共同點，都需要一個會承擔後果的人。一個人的公司，麻煩就在這：寫規則的、按同意的、承擔後果的，全是同一個人嘛。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

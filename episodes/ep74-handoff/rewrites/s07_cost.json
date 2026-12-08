@@ -1,0 +1,124 @@
+{
+ "segment": "s07_cost",
+ "position": "第 8 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0c3c1b299daa049186cedea55a5f0fe8ac01a75b18e32f3f9f9a9d72618f56e2",
+ "previous_context": "只是以前是大家要遵守的美德。現在變成數位同事繞不過去的自動檢查啦。",
+ "original": {
+  "text": "所以三代之間，真正變的是誰付閱讀成本。證明是寫的人付：推導很難，可是讀的人照步驟驗算就好。Pattern 是讀的人付：每一次 code review，都要有人真的讀懂。到了數位同事，程式產出得比人讀得快，人付不起了，成本只好交給機器付。辦法就是把規矩寫成每次都能重跑的關卡。這也是為什麼 Uncle Bob 可以不讀程式碼：不是不檢查，是檢查換人做了。",
+  "lint": {
+   "chars": 170,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 27.3,
+   "max_sentence_len": 35,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "所以這三代演進下來，<short pause>\n真正變的到底是什麼？\n說穿了，就是看程式碼的成本由誰來付。\n最早寫證明，是寫的人付，\n讀的人照著步驟驗算就好。\n後來用 pattern，就變成讀的人付，\n每次 code review，你都得用力讀懂。\n那現在數位同事寫得這麼快，誰來讀？\n人的眼睛根本追不上，\n這個成本只好交給機器付啦。\n把各種規矩，寫成自動重跑的關卡。\n連寫 Clean Code 的作者也不讀程式了。\n他不是不把關，而是換成讓機器去擋而已。",
+   "lint": {
+    "chars": 198,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 21.0,
+    "max_sentence_len": 39,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以這三代下來，真正變的是什麼？\n就是到底誰在付閱讀成本。\n你想想看嘛。\n以前寫數學證明，是寫的人最累。\n讀的人只要照著步驟驗算就好。\n後來流行 pattern，變成讀的人累了。<short pause>\n每次做 code review，都要有人花腦筋讀懂。\n那現在呢？\nAI 產出比人讀還快，你根本看不完啊。\n所以這個成本，只好轉交給機器去付。\n辦法就是把規矩，寫成每次都能重跑的關卡。\n人改去看規格跟架構，剩下的就交給工具擋啦。",
+   "lint": {
+    "chars": 188,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 14.7,
+    "max_sentence_len": 23,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "所以說，這三代之間到底變了什麼？\n其實就是閱讀的成本換人付了。<short pause>\n最早用數學證明，是寫的人最累。\n讀的人只要照著步驟驗算就好。\n後來的 Pattern，變成讀的人最累。\n每次做 code review 都得看懂，對吧？\n現在數位同事寫得比人讀得快太多。\n人類看不完了，成本只好交給機器。\n做法就是把規則寫成能重跑的關卡。\n所以寫 Clean Code 的作者才不讀程式碼。\n這不是不檢查，是換成工具幫忙擋啦。",
+   "lint": {
+    "chars": 186,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 15.9,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "所以這三代下來，真正變的是什麼？就是到底誰在付閱讀成本。你想想看嘛。以前寫數學證明，是寫的人最累。讀的人只要照著步驟驗算就好。後來流行 pattern，變成讀的人累了。<short pause>每次做 code review，都要有人花腦筋讀懂。那現在呢？AI 產出比人讀還快，你根本看不完啊。所以這個成本，只好轉交給機器去付。辦法就是把規矩，寫成每次都能重跑的關卡。人改去看規格跟架構，剩下的就交給工具擋啦。",
+   "to": "所以三代之間，真正變的是什麼？是誰付閱讀成本。證明，是寫的人付。推導很難，可是讀的人照著步驟驗算就好。pattern 呢，是讀的人付，每一次 code review，都要有人真的讀懂。<short pause>到了數位同事，程式產出得比人讀得快，人付不起了，對吧？成本只好交給機器付。辦法就是，把規矩寫成每次都能重跑的關卡。這也是為什麼 Uncle Bob 可以不讀程式碼。他不是不檢查，是檢查換機器做了。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "所以三代之間，真正變的是什麼？是誰付閱讀成本。證明，是寫的人付。推導很難，可是讀的人照著步驟驗算就好。pattern 呢，是讀的人付，每一次 code review，都要有人真的讀懂。<short pause>到了數位同事，程式產出得比人讀得快，人付不起了，對吧？成本只好交給機器付。辦法就是，把規矩寫成每次都能重跑的關卡。這也是為什麼 Uncle Bob 可以不讀程式碼。他不是不檢查，是檢查換機器做了。",
+   "to": "所以三代之間，真正變的是什麼？是誰付閱讀成本。證明，是寫的人付。推導很難，可是讀的人照著步驟驗算就好。pattern 呢，是讀的人付，每一次 code review，都要有人真的讀懂。<short pause>到了數位同事，程式產出得比人讀得快，人付不起了，對吧？成本只好交給機器付。辦法就是，把規矩寫成每次都能重跑的關卡。這也是為什麼 Uncle Bob 可以不讀程式碼。他還是有檢查，只是檢查換機器做了。",
+   "reason": "twtone：結論提示冒號、對舉"
+  },
+  {
+   "from": "所以三代之間，真正變的是什麼？是誰付閱讀成本。證明，是寫的人付。推導很難，可是讀的人照著步驟驗算就好。pattern 呢，是讀的人付，每一次 code review，都要有人真的讀懂。<short pause>到了數位同事，程式產出得比人讀得快，人付不起了，對吧？成本只好交給機器付。辦法就是，把規矩寫成每次都能重跑的關卡。這也是為什麼 Uncle Bob 可以不讀程式碼。他還是有檢查，只是檢查換機器做了。",
+   "to": "所以三代之間，真正變的是什麼？是誰付閱讀成本。數學證明，是寫的人付。推導很難，可是讀的人照著步驟驗算就好。pattern 呢，是讀的人付，每一次 code review，都要有人真的讀懂。<short pause>到了數位同事，程式產出得比人讀得快，人付不起了，對吧？成本只好交給機器付。辦法就是，把規矩寫成每次都能重跑的關卡。這也是為什麼 Uncle Bob 可以不讀程式碼。他還是有檢查，只是檢查換機器做了。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}
