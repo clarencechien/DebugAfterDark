@@ -1,0 +1,121 @@
+{
+ "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the podcast-timed srt (video/ep23-inner-doors.srt). Cue text = script.json s00. Audio is remuxed from the dewhistled mp3 after rendering. Not paced (tighten.py is for the long video only). Cues 11.5 and 14.1 moved earlier by hand to the speech onsets (podcast srt is ~0.7 s late there).",
+ "label": "EP23",
+ "audio": {
+  "start": 3.6,
+  "end": 42.4
+ },
+ "endcard_s": 2.0,
+ "cue_end": 38.46,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "幣安今年被盜轉",
+   "box": "60 多億美元",
+   "label": "起點是什麼？",
+   "source": "資料：CoinDesk（2026-11）"
+  },
+  {
+   "at": 6.16,
+   "type": "number",
+   "top": "不是神級漏洞",
+   "box": "一場假面試",
+   "label": "求職的程式作業",
+   "source": "資料：幣安自述"
+  },
+  {
+   "at": 14.1,
+   "type": "number",
+   "top": "第十四集",
+   "box": "九一 APP・永豐",
+   "label": "門不會認人，只認有沒有鎖"
+  },
+  {
+   "at": 27.44,
+   "type": "number",
+   "top": "攻擊者最後走進去的門",
+   "box": "門牌寫著內部",
+   "label": "最常沒鎖的就是它",
+   "source": "引用：〈門牌寫著內部的門〉"
+  }
+ ],
+ "cues": [
+  [
+   0.0,
+   "幣安今年被盜轉了\n六十多億美元"
+  ],
+  [
+   4.1,
+   "你猜起點是什麼？"
+  ],
+  [
+   6.16,
+   "不是什麼神級漏洞喔"
+  ],
+  [
+   8.2,
+   "就只是一場\n假的求職面試"
+  ],
+  [
+   11.5,
+   "我看到這邊整個傻眼"
+  ],
+  [
+   14.1,
+   "第十四集我們聊過\n九一 APP 跟永豐銀行"
+  ],
+  [
+   18.2,
+   "結論是\n門不會認人"
+  ],
+  [
+   20.76,
+   "它只認你有沒有鎖"
+  ],
+  [
+   23.0,
+   "這份續報\n再往下追一層"
+  ],
+  [
+   24.92,
+   "把九一 APP 跟幣安\n放在一起看"
+  ],
+  [
+   27.44,
+   "發現攻擊者\n最後走進去的門"
+  ],
+  [
+   29.52,
+   "大多被歸類成同一種"
+  ],
+  [
+   32.61,
+   "內部"
+  ],
+  [
+   33.3,
+   "對，最常沒鎖的"
+  ],
+  [
+   35.44,
+   "反而就是\n門牌寫著內部的那扇啦"
+  ]
+ ],
+ "end": {
+  "title": "門是怎麼被打開的",
+  "box": "EP23・8 分鐘",
+  "lines": [
+   "7 扇門，5 扇寫著內部",
+   "整理公開資料，不是鑑識報告"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "1.5": "01-billions",
+  "9.0": "02-interview",
+  "16.0": "03-ep14",
+  "30.0": "04-inside",
+  "37.0": "05-end-speech"
+ }
+}
