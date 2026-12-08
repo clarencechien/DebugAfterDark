@@ -3034,22 +3034,36 @@
   "Q129": {
    "kind": "report",
    "title": "（延伸〈都做電源，差在賺來的錢留不留得住〉）中國幾家號稱「最強最小」的充電器，還加上螢幕顯示功率：真的比較強嗎？現在代工白牌也都有螢幕了，差多少？真那麼強，有賺錢嗎，還是又像掃地機器人一樣卷到賺不到錢？（Clarence 12/7 投稿）",
-   "stage": "研究中",
+   "stage": "等你看",
    "series": "錢",
-   "updatedAt": "2026-12-08T15:28:26+08:00",
-   "updatedBy": "auto-research thread",
+   "updatedAt": "2026-12-08T15:39:29+08:00",
+   "updatedBy": "api_draft.py",
    "priority": 60,
-   "version": "v1",
+   "version": "v2",
    "files": {
-    "report": "research/runs/2026-W50/api/Q129-report.html"
+    "report": "research/runs/2026-W50/api/Q129-report-v2.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q129 報告 v1",
+    "what": "看 Q129 報告 v2",
     "where": "自動研究 thread",
     "say": "Q129 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q129-report.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "Q111": {
    "kind": "report",
