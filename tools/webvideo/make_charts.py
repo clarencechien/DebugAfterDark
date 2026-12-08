@@ -13,7 +13,8 @@ video/charts.json: {"charts": [{"file": "chart-x.png", "kind": "hbars|stacked|li
   table   : rows [[claim, origin, ok (bool), note]]
   hbars also takes negatives (bars grow left of a zero line), "log": true, and an optional 4th row item = the text shown
   lines   : also ymin, ymax, yticks, ysuf (tick suffix), vsuf / vfmt (end label), and a 4th series item = label dy (px)
-  steps   : boxes [[kicker, head, line1, line2, colour]] left to right with arrows, optional note under them
+  steps   : boxes [[kicker, head, line1, line2, colour]] left to right with arrows, optional note under them;
+            "arrows": false for side-by-side options that are not a sequence (scenarios)
 colour: "acc" (highlight), "red" (the point of the chart), "dim" (the rest), "blue", "green", or any CSS colour.
 Every number must come from the report (or script.json); write the report section in "from" so a reviewer can check.
 Needs Node + Playwright and fonts-noto-cjk.
@@ -118,7 +119,7 @@ def lines(t, sub, xs, series, extra_points, ymin=0, ymax=100, yticks=(0, 25, 50,
         a, b = X(i), Y(v); s += f'<circle cx="{a}" cy="{b}" r="9" fill="{col}"/><text x="{a+24}" y="{b+10}" fill="{col}" font-size="30" font-weight="700">{vfmt.format(v)}{vsuf}  {name}</text>'
     return s
 
-def steps(t, sub, boxes, note=''):
+def steps(t, sub, boxes, note='', arrows=True):
     """Boxes left to right with arrows: a protocol's rounds, or a scale's levels. box = [kicker, head, line1, line2, colour]."""
     s = title(t, sub); n = len(boxes); gap = 50; bw = (W - gap * (n - 1)) / n; y, h = 130, 250 if note else 290
     for i, (k, head, l1, l2, col) in enumerate(boxes):
@@ -128,7 +129,7 @@ def steps(t, sub, boxes, note=''):
         s += f'<text x="{x+24}" y="{y+100}" fill="{FG}" font-size="38" font-weight="700">{head}</text>'
         s += f'<text x="{x+24}" y="{y+160}" fill="{MUTED}" font-size="27">{l1}</text>'
         s += f'<text x="{x+24}" y="{y+200}" fill="{MUTED}" font-size="27">{l2}</text>'
-        if i < n - 1:
+        if arrows and i < n - 1:
             ax = x + bw + 8; ay = y + h / 2
             s += f'<path d="M{ax},{ay} L{ax+gap-16},{ay}" stroke="{MUTED}" stroke-width="3"/><path d="M{ax+gap-16},{ay-9} L{ax+gap-4},{ay} L{ax+gap-16},{ay+9} z" fill="{MUTED}"/>'
     if note: s += f'<text x="0" y="{y+h+44}" fill="{ACC}" font-size="28">{note}</text>'
@@ -161,7 +162,7 @@ def draw(ch):
                      [(n, i, v, c(col)) for n, i, v, col in ch.get('points', [])],
                      **{k: (tuple(ch[k]) if k == 'yticks' else ch[k]) for k in ('ymin', 'ymax', 'yticks', 'ysuf', 'vsuf', 'vfmt') if k in ch})
     if k == 'steps':
-        return steps(ch['title'], ch.get('sub', ''), ch['boxes'], ch.get('note', ''))
+        return steps(ch['title'], ch.get('sub', ''), ch['boxes'], ch.get('note', ''), ch.get('arrows', True))
     if k == 'table':
         return table(ch['title'], ch.get('sub', ''), ch['rows'])
     sys.exit(f'unknown chart kind {k}')

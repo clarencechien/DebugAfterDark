@@ -1,0 +1,20 @@
+{
+ "_note": "報告 ownership-token 的數字重畫成深色（tools/webvideo/make_charts.py）。",
+ "charts": [
+  {"file": "chart-q3.png", "kind": "hbars", "title": "SpaceX 第三季營收：算力第一次超過 Starlink", "sub": "2026 Q3，十億美元；括號是年增率",
+   "from": "報告第 02 條「SpaceX 第三季營收結構」圖表（SpaceX Q3 2026 財報）",
+   "rows": [["算力（Super Intelligence）", 7.56, "red", "7.56（+830%）"], ["Starlink", 5.25, "acc", "5.25（+69%）"], ["發射", 1.77, "dim", "1.77（+6%）"]],
+   "labelw": 420},
+  {"file": "chart-vote.png", "kind": "hbars", "title": "股權和投票權不是同一件事", "sub": "創辦人持股占總股數 vs 掌握的投票權（%）",
+   "from": "報告第 03 條「股權和投票權不是同一件事」圖表（SpaceX S-1/A、Alphabet 股東會資料）",
+   "rows": [["馬斯克・股權", 42, "dim", "42%"], ["馬斯克・投票權", 82, "red", "82%"], ["Page + Brin・股權", 11.8, "dim", "11.8%"], ["Page + Brin・投票權", 52.7, "acc", "52.7%"]],
+   "labelw": 380},
+  {"file": "chart-futures.png", "kind": "steps", "title": "四種未來：持股的意義不一樣", "sub": "作者認為 B 最可能，而且已經在發生",
+   "from": "報告第 05 條「四種未來」表", "arrows": false,
+   "boxes": [["A", "真正的豐裕", "東西近乎免費", "不持股也過得好", "dim"], ["B", "漫長的過渡期", "薪水越來越吃力", "股票是救生艇", "red"], ["C", "豐裕但集中", "產能在少數人手上", "有持股才拿得到", "acc"], ["D", "持有但兌現不了", "被稀釋、重稅", "換不到東西", "dim"]]},
+  {"file": "chart-share.png", "kind": "hbars", "title": "大家都在談分股票，規模差了兩個數量級", "sub": "分出去的股份占比（%，對數刻度）",
+   "from": "報告第 06 條：馬斯克送出約占 SpaceX 市值 0.5%，Sanders 要 50%，Anthropic Public Benefit Fund 5%",
+   "rows": [["馬斯克・每個美國小孩一股", 0.5, "dim", "約 0.5%"], ["Anthropic・公益基金", 5, "acc", "5%（起）"], ["Sanders・股票稅", 50, "red", "50%"]],
+   "labelw": 440, "log": true}
+ ]
+}

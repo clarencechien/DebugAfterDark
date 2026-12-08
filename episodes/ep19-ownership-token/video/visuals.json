@@ -1,0 +1,420 @@
+{
+ "report_label": "〈錢不重要之後，誰握著產能〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "馬斯克：2036 年錢就不重要了",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "馬斯克說，到了二〇三六年，錢就不重要了。",
+     "top": "馬斯克：到了二〇三六年",
+     "value": "錢就不重要了",
+     "label": "",
+     "source": "Business Insider（The Builders 訪談）"
+    },
+    {
+     "type": "number",
+     "anchor": "價值改用物理量算，像是瓦數跟噸數",
+     "top": "價值改用物理量算",
+     "value": "瓦數・噸數",
+     "label": "大家像退休一樣：種菜、做藝術",
+     "source": "Business Insider（The Builders 訪談）"
+    },
+    {
+     "type": "number",
+     "anchor": "就算他說對了，什麼東西還留在你手上？",
+     "top": "就算他說對了",
+     "value": "什麼還留在你手上？",
+     "label": "這集談股票，不是投資建議",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_two",
+   "chapter": "兩個主詞：錢是量尺，產能才值錢",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "產能才是真正值錢的東西",
+     "top": "一句話，兩個主詞",
+     "value": "錢是量尺，產能值錢",
+     "label": "",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "自己手上抓著八成以上的投票權耶",
+     "top": "說錢不重要的人",
+     "value": "握八成以上投票權",
+     "label": "SpaceX",
+     "source": "SpaceX S-1/A（SEC）"
+    },
+    {
+     "type": "number",
+     "anchor": "他宣布要送每個美國小孩一股 SpaceX 股票",
+     "top": "他能給的",
+     "value": "是股份，不是錢",
+     "label": "每個美國小孩一股 SpaceX",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "但對稀缺的東西，所有權反而更重要",
+     "top": "對滿街都是的東西，錢可能不重要",
+     "value": "稀缺的：所有權更重要",
+     "label": "",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_spacex",
+   "chapter": "買一股 SpaceX 買到什麼",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "今年第三季，算力營收第一次超車 Starlink",
+     "image": "visuals/chart-q3.png",
+     "caption": "今年第三季：算力第一次超過 Starlink（還有 1,360 萬個網路訂戶）",
+     "source": "SpaceX Q3 財報（Fortune、CNBC）"
+    }
+   ]
+  },
+  {
+   "id": "s03_halves",
+   "chapter": "一股兩半：經濟權和治理權",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "一半是分錢的經濟權，一半是做決定的治理權",
+     "top": "一股的兩半",
+     "value": "經濟權＋治理權",
+     "label": "SpaceX 把兩樣分開賣",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "你在市場上買到的股票，一股只有一票",
+     "top": "市場買到的 A 股",
+     "value": "一股一票",
+     "label": "馬斯克的 B 股：一股十票",
+     "source": "SpaceX S-1/A（SEC）"
+    },
+    {
+     "type": "figure",
+     "anchor": "他明明只出四成左右的錢",
+     "image": "visuals/chart-vote.png",
+     "caption": "股權和投票權不是同一件事",
+     "source": "SpaceX S-1/A、Alphabet 股東會資料"
+    },
+    {
+     "type": "number",
+     "anchor": "外部股東想改回一股一票，你猜結果怎樣？",
+     "top": "Alphabet「一股一票」提案",
+     "value": "過不了",
+     "label": "拿得到分紅，管不到公司",
+     "source": "Alphabet 2026 股東會"
+    }
+   ]
+  },
+  {
+   "id": "s04_texas",
+   "chapter": "搬到德州：提案門檻 3%",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "門檻居然要持有百分之三",
+     "top": "提案或代位訴訟：要持有百分之三",
+     "value": "好幾百億美元",
+     "label": "換算下來",
+     "source": "SpaceX 章程（TechCrunch）"
+    },
+    {
+     "type": "number",
+     "anchor": "今年就有一位只持有一百股的股東",
+     "top": "持有一百股的股東在德州提告",
+     "value": "連是非都沒審",
+     "label": "直接駁回；章程還禁止集體訴訟",
+     "source": "德州聯邦法院"
+    },
+    {
+     "type": "number",
+     "anchor": "它是用 Anthropic 的 Claude 整理的",
+     "top": "利益揭露",
+     "value": "報告用 Claude 整理",
+     "label": "提到 Anthropic 的部分請自己查核",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s05_labor",
+   "chapter": "薪水占產出的比例探到最低",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "二戰後那幾十年，大概還能分到三分之二",
+     "top": "二戰後幾十年・薪水占產出",
+     "value": "約三分之二",
+     "label": "",
+     "source": "Moody's（Zandi）"
+    },
+    {
+     "type": "number",
+     "anchor": "到了今年初，只剩下百分之五十三點七。",
+     "top": "今年初・薪水占產出",
+     "value": "百分之五十三點七",
+     "label": "有統計以來最低",
+     "source": "美國勞工統計局（BLS）"
+    },
+    {
+     "type": "number",
+     "anchor": "但兩派都同意，果實會先流向資本那一邊。",
+     "top": "MIT Autor：工資搞不好還會漲",
+     "value": "果實先流向資本",
+     "label": "兩派都同意這一點",
+     "source": "MIT David Autor（2026-01）"
+    }
+   ]
+  },
+  {
+   "id": "s06_futures",
+   "chapter": "四種未來",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "這份報告把未來分成了四種",
+     "image": "visuals/chart-futures.png",
+     "caption": "四種未來，持股的意義",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "這份報告的作者認為是第二種",
+     "top": "作者認為最可能",
+     "value": "漫長的過渡期",
+     "label": "而且現在就正在發生",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "持股只是基本門票，但還不夠",
+     "top": "持股是基本門票",
+     "value": "但還不夠",
+     "label": "經濟權最後得靠政治來守",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_share",
+   "chapter": "分股票給大眾的各種方案",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "Sanders 更猛，他提案對大型 AI 公司",
+     "top": "Sanders：大型 AI 公司",
+     "value": "一次課一半股票稅",
+     "label": "放進主權基金",
+     "source": "Sanders 法案（2026-06）"
+    },
+    {
+     "type": "figure",
+     "anchor": "挪威把石油收入放進國家基金",
+     "image": "visuals/chart-share.png",
+     "caption": "大家都在談分股票，規模差兩個數量級",
+     "source": "各提案公開資料"
+    },
+    {
+     "type": "number",
+     "anchor": "原來現在連分股票都變成政治戰場了",
+     "top": "從川普到 Sanders 都在談",
+     "value": "分股票",
+     "label": "連分股票都變成政治戰場",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s08_vote",
+   "chapter": "最後的工具：選票",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "最難被自動化的東西，就是一人一票",
+     "top": "最難被自動化的",
+     "value": "一人一票",
+     "label": "罷工可能根本沒人理",
+     "source": "Gradual Disempowerment（ICML 2025）"
+    },
+    {
+     "type": "number",
+     "anchor": "它超依賴政府合約，還有發射許可耶",
+     "top": "SpaceX 怕誰？",
+     "value": "政府",
+     "label": "合約、頻譜、發射許可",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "真正能管住它們的，反而還是你的選票",
+     "top": "股票分到錢",
+     "value": "選票管得住",
+     "label": "",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s09_midterm",
+   "chapter": "期中選舉之後",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "結果民主黨直接拿下參眾兩院",
+     "top": "期中選舉",
+     "value": "民主黨拿下兩院",
+     "label": "報告寫完三週後",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "馬斯克給共和黨差不多五億美元的獻金",
+     "top": "馬斯克給共和黨的獻金",
+     "value": "約五億美元",
+     "label": "報導說幾乎什麼都沒換到",
+     "source": "TechCrunch"
+    },
+    {
+     "type": "number",
+     "anchor": "限制蓋資料中心，結果那些限制案居然幾乎都通過了",
+     "top": "資料中心公投",
+     "value": "限制案幾乎都通過",
+     "label": "選票用在「擋」，不是「分」",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "至於公共持股，根本連議程都沒排進去啦。",
+     "top": "公共持股",
+     "value": "沒排進議程",
+     "label": "",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s10_block",
+   "chapter": "擋下興建只有壞處嗎",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "如果新的資料中心蓋得更慢",
+     "top": "新資料中心蓋得更慢",
+     "value": "現有算力變貴",
+     "label": "Chamath 在 All-In 的推估",
+     "source": "All-In Podcast"
+    },
+    {
+     "type": "number",
+     "anchor": "只要提前九十天通知",
+     "top": "SpaceX 和 Anthropic 的算力合約",
+     "value": "提前九十天可終止",
+     "label": "合約沒公開，這只是他的推估",
+     "source": "All-In Podcast"
+    },
+    {
+     "type": "number",
+     "anchor": "在賭場裡面，兩邊都不准哭啦",
+     "top": "馬斯克的回應",
+     "value": "兩邊都不准哭",
+     "label": "No crying in the casino",
+     "source": "馬斯克（X）"
+    },
+    {
+     "type": "number",
+     "anchor": "傷到的是還沒蓋好的新產能",
+     "top": "擋下興建",
+     "value": "保護蓋好的人",
+     "label": "傷到還沒蓋的新產能",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s11_action",
+   "chapter": "抓緊兩隻手",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "一手是經濟權，就是買股票。",
+     "top": "第一隻手・經濟權",
+     "value": "用籃子，不單押",
+     "label": "在 AI 硬體廠上班，薪水已押同一邊",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "上市一個月就跌掉一半耶",
+     "top": "SpaceX 上市一個月",
+     "value": "跌掉一半",
+     "label": "方向對、買太貴一樣賠",
+     "source": "市場行情"
+    },
+    {
+     "type": "number",
+     "anchor": "那另一手政治權呢？就是選票。",
+     "top": "第二隻手・政治權",
+     "value": "選票",
+     "label": "盯著退休金、主權基金怎麼運作",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "跟擋下新的廠，是兩回事喔",
+     "top": "把果實分出去",
+     "value": "和擋新廠是兩回事",
+     "label": "兩隻手都要抓",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s12_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，說錢不重要的人，沒有說所有權不重要",
+     "top": "breakpoint 1",
+     "value": "所有權沒有不重要",
+     "label": "東西越稀缺，所有權比錢更重要",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，散戶只拿得到分紅，拿不到治理權",
+     "top": "breakpoint 2",
+     "value": "一股只拿到半股",
+     "label": "散戶拿得到分紅，拿不到治理權",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，產能歸誰看股票",
+     "top": "breakpoint 3",
+     "value": "股票之外還有選票",
+     "label": "產能蓋不蓋、果實怎麼分，靠選票",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ]
+}

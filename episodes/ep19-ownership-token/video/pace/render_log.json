@@ -1,0 +1,618 @@
+{
+ "episode": "ep19-ownership-token",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 35.288,
+   "gap_silence": [
+    2.836,
+    3.455
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 35.833,
+   "end": 44.124,
+   "method": "cross-correlation, peak ratio 11.5",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_two",
+   "start": 44.669,
+   "fit": 44.669,
+   "end": 83.329,
+   "gap_silence": [
+    43.797,
+    44.997
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_spacex",
+   "start": 83.465,
+   "fit": 83.465,
+   "end": 125.552,
+   "gap_silence": [
+    83.156,
+    83.628
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_halves",
+   "start": 125.772,
+   "fit": 125.772,
+   "end": 168.806,
+   "gap_silence": [
+    125.357,
+    125.945
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_texas",
+   "start": 168.84,
+   "fit": 168.84,
+   "end": 222.309,
+   "gap_silence": [
+    168.605,
+    169.003
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_labor",
+   "start": 222.518,
+   "fit": 222.518,
+   "end": 272.478,
+   "gap_silence": [
+    222.105,
+    222.772
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_futures",
+   "start": 272.58,
+   "fit": 272.58,
+   "end": 314.02,
+   "gap_silence": [
+    272.284,
+    272.843
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_share",
+   "start": 314.328,
+   "fit": 314.346,
+   "end": 360.638,
+   "gap_silence": [
+    313.756,
+    314.328
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_vote",
+   "start": 360.848,
+   "fit": 360.848,
+   "end": 393.716,
+   "gap_silence": [
+    360.45,
+    361.057
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_midterm",
+   "start": 393.849,
+   "fit": 393.849,
+   "end": 430.007,
+   "gap_silence": [
+    393.518,
+    393.921
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_block",
+   "start": 430.057,
+   "fit": 430.057,
+   "end": 475.37,
+   "gap_silence": [
+    429.813,
+    430.203
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_action",
+   "start": 475.577,
+   "fit": 475.595,
+   "end": 522.466,
+   "gap_silence": [
+    475.171,
+    475.577
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_outro",
+   "start": 522.637,
+   "fit": 522.637,
+   "end": 555.55,
+   "gap_silence": [
+    522.271,
+    522.882
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "馬斯克說／到了二〇三六年",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.21,
+     "error_s": 0.21
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 631.81,
+     "speech_onset_video_t": 631.8,
+     "error_s": 0.01
+    },
+    {
+     "point": "數字句",
+     "cue": "包含了一千三百六十萬個網路訂戶／剛把衛星送上軌道的 Starship",
+     "video_t": 121.91,
+     "speech_onset_video_t": 121.9,
+     "error_s": 0.01
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "這份報告裡提到／馬斯克說以後錢不重要了",
+     "video_t": 46.82,
+     "speech_onset_video_t": 47.18,
+     "error_s": 0.36
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "產能蓋不蓋、果實怎麼分／靠選票",
+     "video_t": 615.09,
+     "speech_onset_video_t": 615.12,
+     "error_s": 0.03
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 189,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 13,
+   "shortest_s": 37.1,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 38,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s02_spacex",
+     "figure": "visuals/chart-q3.png",
+     "t": 114.93,
+     "source": "SpaceX Q3 財報（Fortune、CNBC）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_halves",
+     "figure": "visuals/chart-vote.png",
+     "t": 166.11,
+     "source": "SpaceX S-1/A、Alphabet 股東會資料",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_futures",
+     "figure": "visuals/chart-futures.png",
+     "t": 309.36,
+     "source": "〈錢不重要之後，誰握著產能〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_share",
+     "figure": "visuals/chart-share.png",
+     "t": 386.28,
+     "source": "各提案公開資料",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "錢就不重要了",
+   "t": -0.0,
+   "source": "Business Insider（The Builders 訪談）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "瓦數・噸數",
+   "t": 14.279,
+   "source": "Business Insider（The Builders 訪談）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "什麼還留在你手上？",
+   "t": 25.692,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_two",
+   "value": "錢是量尺，產能值錢",
+   "t": 51.488,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_two",
+   "value": "握八成以上投票權",
+   "t": 56.47,
+   "source": "SpaceX S-1/A（SEC）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_two",
+   "value": "是股份，不是錢",
+   "t": 64.217,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_two",
+   "value": "稀缺的：所有權更重要",
+   "t": 76.574,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_spacex",
+   "figure": "visuals/chart-q3.png",
+   "t": 100.491,
+   "source": "SpaceX Q3 財報（Fortune、CNBC）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_halves",
+   "value": "經濟權＋治理權",
+   "t": 130.857,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_halves",
+   "value": "一股一票",
+   "t": 138.415,
+   "source": "SpaceX S-1/A（SEC）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_halves",
+   "figure": "visuals/chart-vote.png",
+   "t": 145.623,
+   "source": "SpaceX S-1/A、Alphabet 股東會資料",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_halves",
+   "value": "過不了",
+   "t": 156.776,
+   "source": "Alphabet 2026 股東會",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_texas",
+   "value": "好幾百億美元",
+   "t": 180.912,
+   "source": "SpaceX 章程（TechCrunch）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_texas",
+   "value": "連是非都沒審",
+   "t": 186.855,
+   "source": "德州聯邦法院",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_texas",
+   "value": "報告用 Claude 整理",
+   "t": 212.487,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_labor",
+   "value": "約三分之二",
+   "t": 230.378,
+   "source": "Moody's（Zandi）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_labor",
+   "value": "百分之五十三點七",
+   "t": 233.614,
+   "source": "美國勞工統計局（BLS）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_labor",
+   "value": "果實先流向資本",
+   "t": 257.532,
+   "source": "MIT David Autor（2026-01）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_futures",
+   "figure": "visuals/chart-futures.png",
+   "t": 272.262,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_futures",
+   "value": "漫長的過渡期",
+   "t": 297.646,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_futures",
+   "value": "但還不夠",
+   "t": 304.774,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_share",
+   "value": "一次課一半股票稅",
+   "t": 331.416,
+   "source": "Sanders 法案（2026-06）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_share",
+   "figure": "visuals/chart-share.png",
+   "t": 340.07,
+   "source": "各提案公開資料",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_share",
+   "value": "分股票",
+   "t": 354.668,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_vote",
+   "value": "一人一票",
+   "t": 370.155,
+   "source": "Gradual Disempowerment（ICML 2025）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_vote",
+   "value": "政府",
+   "t": 376.907,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_vote",
+   "value": "選票管得住",
+   "t": 387.649,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_midterm",
+   "value": "民主黨拿下兩院",
+   "t": 397.369,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_midterm",
+   "value": "約五億美元",
+   "t": 400.46,
+   "source": "TechCrunch",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_midterm",
+   "value": "限制案幾乎都通過",
+   "t": 418.613,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_midterm",
+   "value": "沒排進議程",
+   "t": 423.367,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_block",
+   "value": "現有算力變貴",
+   "t": 433.902,
+   "source": "All-In Podcast",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_block",
+   "value": "提前九十天可終止",
+   "t": 442.08,
+   "source": "All-In Podcast",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_block",
+   "value": "兩邊都不准哭",
+   "t": 460.667,
+   "source": "馬斯克（X）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_block",
+   "value": "保護蓋好的人",
+   "t": 467.625,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_action",
+   "value": "用籃子，不單押",
+   "t": 483.6,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_action",
+   "value": "跌掉一半",
+   "t": 498.909,
+   "source": "市場行情",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_action",
+   "value": "選票",
+   "t": 504.837,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_action",
+   "value": "和擋新廠是兩回事",
+   "t": 513.612,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "所有權沒有不重要",
+   "t": 522.261,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "一股只拿到半股",
+   "t": 530.538,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "股票之外還有選票",
+   "t": 534.132,
+   "source": "〈錢不重要之後，誰握著產能〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "馬斯克：2036 年錢就不重要了"
+  },
+  {
+   "t": 32.56,
+   "name": "兩個主詞：錢是量尺，產能才值錢"
+  },
+  {
+   "t": 80.192,
+   "name": "買一股 SpaceX 買到什麼"
+  },
+  {
+   "t": 122.499,
+   "name": "一股兩半：經濟權和治理權"
+  },
+  {
+   "t": 165.567,
+   "name": "搬到德州：提案門檻 3%"
+  },
+  {
+   "t": 219.245,
+   "name": "薪水占產出的比例探到最低"
+  },
+  {
+   "t": 269.307,
+   "name": "四種未來"
+  },
+  {
+   "t": 311.055,
+   "name": "分股票給大眾的各種方案"
+  },
+  {
+   "t": 357.575,
+   "name": "最後的工具：選票"
+  },
+  {
+   "t": 390.576,
+   "name": "期中選舉之後"
+  },
+  {
+   "t": 426.784,
+   "name": "擋下興建只有壞處嗎"
+  },
+  {
+   "t": 472.304,
+   "name": "抓緊兩隻手"
+  },
+  {
+   "t": 519.364,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep19-dewhistle.wav",
+  "tempo": 1.1,
+  "tempo_measured": 1.09999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 139,
+  "removed_s": 24.49,
+  "duration_in_s": 639.78,
+  "duration_out_s": 558.79,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
