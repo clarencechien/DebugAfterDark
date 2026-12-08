@@ -1,0 +1,124 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 10 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "0ade67ff9bf12008c752f1cf15d0c8ff2ab89f4ed6972c1cfe314a4d22107987",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "一個人，帶著一群 AI 代理做產品。程式寫得比你讀得還快。這時候，你每天被問最多次的一句話，會是什麼？是「要不要放行」。今年八月，Anthropic 發表了一份 AI-native SDLC playbook，把軟體開發切成六站，每一站都有人蓋章。這份報告拿它一站一站走，但只用一個人的尺寸看。先講結論：帽子可以借，員工可以請，章甚至可以事先蓋好，可是最後那顆章，只能落在一個人身上。這集講為什麼，還有那顆章事先蓋好的話，出事算誰。",
+  "lint": {
+   "chars": 210,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 25.2,
+   "max_sentence_len": 59,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "如果你一個人帶著一群 AI 代理做產品。<short pause>\n程式寫得比你讀得還要快。\n這時候你被問最多次的一句話是什麼？\n其實就是問你要不要放行。\n現在寫程式早就不是瓶頸了。\n蓋章才是。\nAnthropic 八月發表了一份開發指南。\n把整個軟體開發切成了六站。\n每一站都要確認過才能往下走。\n那如果整條流程就只有你一個人呢？<short pause>\n說穿了，AI 就像可以到處借的帽子。\n不管是寫扣還是找問題都能幫忙。\n可是最後那個負責的印章，\n永遠只能落在你一個人身上啦。\n要是章事先蓋好了，出事到底算誰？",
+   "lint": {
+    "chars": 215,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 14.4,
+    "max_sentence_len": 25,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "想像你一個人，帶著一群 AI 代理做產品。<short pause>\n程式寫得比你看得還要快。\n這時候你每天被問最多次的一句話是什麼？\n其實就是問你要不要放行。<short pause>\n寫程式不再是瓶頸，蓋章才是。\nAnthropic 在八月發表了一份開發指南，\n把整個開發流程切成六個站點。\n然後每一站都要有人蓋章確認。\n這份指南用一個人的角度來看這件事。\n說穿了，帽子可以借，員工也可以請，\n甚至連印章都可以事先蓋好嘛。\n可是最後那顆責任章，只能落在一個人身上。\n那印章事先蓋好的話，出事算誰，對吧？\n這集我們就來看這個問題。",
+   "lint": {
+    "chars": 224,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 17.7,
+    "max_sentence_len": 35,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你一個人帶著一群 AI 代理做產品。\n程式寫得比你讀得還要快很多。\n這時候你每天被問最多次的是哪一句？\n其實就是「要不要放行」啦。<short pause>\nAnthropic 八月發表了一份開發指南，\n他們把軟體開發切成六個關卡。\n每一站都在等著你確認蓋章喔。\n說穿了，帽子可以借，員工可以請，\n印章甚至可以事先蓋好。\n可是最後那顆大印章，\n終究只能落在一個人身上。<short pause>\n如果章都事先蓋好了，出事到底算誰的？\n這集我們就來看這個問題。",
+   "lint": {
+    "chars": 188,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 17.8,
+    "max_sentence_len": 34,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "如果你一個人帶著一群 AI 代理做產品。<short pause>程式寫得比你讀得還要快。這時候你被問最多次的一句話是什麼？其實就是問你要不要放行。現在寫程式早就不是瓶頸了。蓋章才是。Anthropic 八月發表了一份開發指南。把整個軟體開發切成了六站。每一站都要確認過才能往下走。那如果整條流程就只有你一個人呢？<short pause>說穿了，AI 就像可以到處借的帽子。不管是寫扣還是找問題都能幫忙。可是最後那個負責的印章，永遠只能落在你一個人身上啦。要是章事先蓋好了，出事到底算誰？",
+   "to": "一個人，帶著一群 AI 代理做產品。程式寫得比你讀得還快。這時候，你每天被問最多次的一句話是什麼？<short pause>是「要不要放行」。今年八月，Anthropic 發表了一份 AI-native SDLC playbook，把軟體開發切成六站，每一站都有人蓋章。這份報告拿它一站一站走，但只用一個人的尺寸來看。先講結論：帽子可以借，員工可以請，章甚至可以事先蓋好。可是最後那顆章，只能落在一個人身上。為什麼？還有，章事先蓋好的話，出事算誰？這集慢慢講。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "一個人，帶著一群 AI 代理做產品。程式寫得比你讀得還快。這時候，你每天被問最多次的一句話是什麼？<short pause>是「要不要放行」。今年八月，Anthropic 發表了一份 AI-native SDLC playbook，把軟體開發切成六站，每一站都有人蓋章。這份報告拿它一站一站走，但只用一個人的尺寸來看。先講結論：帽子可以借，員工可以請，章甚至可以事先蓋好。可是最後那顆章，只能落在一個人身上。為什麼？還有，章事先蓋好的話，出事算誰？這集慢慢講。",
+   "to": "一個人，帶著一群 AI 代理做產品。程式寫得比你讀得還快。這時候，你每天被問最多次的一句話是什麼？<short pause>是「要不要放行」。今年八月，Anthropic 發表了一份 AI-native SDLC playbook，把軟體開發切成六站，每一站都有人蓋章。這份報告拿它一站一站走，但只用一個人的尺寸來看。先講結論。帽子可以借，員工可以請，章甚至可以事先蓋好。可是最後那顆章，只能落在一個人身上。為什麼？還有，章事先蓋好的話，出事算誰？這集慢慢講。",
+   "reason": "twtone：結論提示冒號、對舉"
+  },
+  {
+   "from": "一個人，帶著一群 AI 代理做產品。程式寫得比你讀得還快。這時候，你每天被問最多次的一句話是什麼？<short pause>是「要不要放行」。今年八月，Anthropic 發表了一份 AI-native SDLC playbook，把軟體開發切成六站，每一站都有人蓋章。這份報告拿它一站一站走，但只用一個人的尺寸來看。先講結論。帽子可以借，員工可以請，章甚至可以事先蓋好。可是最後那顆章，只能落在一個人身上。為什麼？還有，章事先蓋好的話，出事算誰？這集慢慢講。",
+   "to": "一個人，帶著一群 AI 代理做產品。程式寫得比你讀得還快。這時候，你每天被問最多次的一句話是什麼？<short pause>是「要不要放行」。今年八月，Anthropic 發表了一份 AI-native SDLC playbook，把軟體開發切成六站，每一站都有人蓋章。這份報告拿它一站一站走，但只用一個人的尺寸來看。先講結論。帽子可以借，員工可以請，章甚至可以事先蓋好。可是最後那顆章，只能落在一個人身上。為什麼？還有，章事先蓋好的話，出了問題要算誰的？這集慢慢講。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

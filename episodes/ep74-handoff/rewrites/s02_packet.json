@@ -1,0 +1,133 @@
+{
+ "segment": "s02_packet",
+ "position": "第 3 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "8557205e3878da0feb6737e5a2657a18d86aeb6c6df464ec34401b95c95b3645",
+ "previous_context": "與其問是誰規定的，不如問是講給誰聽、對方憑什麼相信。今晚我們就來看看，讀扣的人換了三次，大家到底憑什麼相信。",
+ "original": {
+  "text": "報告把每一次交接，都看成一張交接單，上面寫三件事：叫什麼、怎麼做、憑什麼信。讀這張單的同事換過三種。第一種是數學家，從 1936 年 Church 和 Turing 開始：定理靠證明，任何人照步驟驗算，驗一次永久有效。第二種是工程師：pattern 和原則靠共識，要有幾個真的用過的例子、要有人審稿，而且每次 code review 都要有人讀。第三種是數位同事，也就是 AI 代理：AGENTS.md、skill、linter，靠的是證據，測試、型別、依賴檢查，每次改動都自動重跑。第一種和第三種都能讓機器重跑，只有中間那半個世紀，信任靠的是人。",
+  "lint": {
+   "chars": 262,
+   "precise_numbers": [
+    "1936"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三",
+    "第一",
+    "第三"
+   ],
+   "sentences": 6,
+   "avg_sentence_len": 42.7,
+   "max_sentence_len": 66,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "其實你可以把每次交接，看成一張單子。\n上面寫著三件事。叫什麼、怎麼做，還有憑什麼相信。\n這張單子傳了快九十年。讀單子的同事換了三批喔。\n最早期是一九三六年的數學家。\n他們只相信推導跟證明。\n只要驗算過一次，對所有人就永久有效。\n<short pause>\n再來換成我們工程師。\n我們不看證明，看的是共識。\n像是 pattern 或是 code review。大家看過才算數。\n那現在換成數位同事，也就是 AI 呢？\n它們要的是證據啦。\n不管是型別檢查還是測試，每次改動機器都會重跑。\n<short pause>\n你想想看，這代表什麼？\n數學家的推導跟 AI 的測試，機器都能自己跑。\n只有中間這半個世紀，信任是靠人肉在撐的耶。",
+   "lint": {
+    "chars": 263,
+    "precise_numbers": [
+     "九十"
+    ],
+    "enumerations": [],
+    "sentences": 18,
+    "avg_sentence_len": 13.6,
+    "max_sentence_len": 22,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份報告把每次交接，都看成一張驗收單。\n單子上只問三件事。\n叫什麼、怎麼做，還有憑什麼信。\n讀這張單子的同事，這幾十年換了三輪喔。\n第一種是一九三六年開始的數學家。\n他們信的是推導。\n證明只要算過一次，對所有人永久有效。<short pause>\n再來換成我們人類工程師。\n大家信的叫做共識。\n你的 pattern 要有人用過。\n每次 code review 也都要有人讀，對吧？\n然後是現在的數位同事，也就是 AI。\nAI 要的是具體證據。\n像是測試或型別檢查，每次改動就自動重跑。\n其實你想想看，\n數學家跟 AI，都能讓機器機械化重跑。\n只有中間這半個世紀，校驗靠的是人啦。",
+   "lint": {
+    "chars": 252,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 16,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 24,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這份資料把每一次交接，\n都看成一張交接單。<short pause>\n單子上其實就填這幾欄：\n叫什麼、怎麼做，還有憑什麼相信。\n讀單子的同事，這幾十年換了幾輪。\n第一種是數學家，從一九三六年就開始了。\n他們相信的是推導跟證明，\n照著步驟驗算過，就永久有效嘛。\n再來是工程師同事，\n他們相信的是大家的共識。\n用的 pattern 要有實際例子，\n每次 code review 也都要有人讀過。\n然後現在換成了數位同事，也就是 AI。\n你想想看，AI 憑什麼相信？\nAI 要的是證據，<short pause>\n像是測試有沒有跑過、型別對不對。\n只要程式一改，機器就會自動重跑。\n所以你看，\n數學家跟 AI 都能讓機器去驗證，\n只有中間這幾十年，信任完全是靠人啦。",
+   "lint": {
+    "chars": 275,
+    "precise_numbers": [],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 12,
+    "avg_sentence_len": 21.9,
+    "max_sentence_len": 37,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "這份報告把每次交接，都看成一張驗收單。單子上只問三件事。叫什麼、怎麼做，還有憑什麼信。讀這張單子的同事，這幾十年換了三輪喔。第一種是一九三六年開始的數學家。他們信的是推導。證明只要算過一次，對所有人永久有效。<short pause>再來換成我們人類工程師。大家信的叫做共識。你的 pattern 要有人用過。每次 code review 也都要有人讀，對吧？然後是現在的數位同事，也就是 AI。AI 要的是具體證據。像是測試或型別檢查，每次改動就自動重跑。其實你想想看，數學家跟 AI，都能讓機器機械化重跑。只有中間這半個世紀，校驗靠的是人啦。",
+   "to": "這份報告把每一次交接，都看成一張交接單。上面只寫三件事：叫什麼、怎麼做、憑什麼信。讀這張單的同事，換過三種。第一種是數學家，從一九三六年 Church 和 Turing 開始。定理靠證明，任何人照著步驟驗算，驗一次就永遠有效。<short pause>第二種是工程師。pattern 靠的是共識，要有人真的用過，要有人審稿，每次 code review 也都要有人讀。第三種是數位同事，也就是 AI 代理。AGENTS.md、skill、linter，靠的是證據：測試、型別檢查，每次改動都自動重跑。你發現了嗎？第一種跟第三種，都可以交給機器重跑。只有中間那半個世紀，信任靠的是人。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "這份報告把每一次交接，都看成一張交接單。上面只寫三件事：叫什麼、怎麼做、憑什麼信。讀這張單的同事，換過三種。第一種是數學家，從一九三六年 Church 和 Turing 開始。定理靠證明，任何人照著步驟驗算，驗一次就永遠有效。<short pause>第二種是工程師。pattern 靠的是共識，要有人真的用過，要有人審稿，每次 code review 也都要有人讀。第三種是數位同事，也就是 AI 代理。AGENTS.md、skill、linter，靠的是證據：測試、型別檢查，每次改動都自動重跑。你發現了嗎？第一種跟第三種，都可以交給機器重跑。只有中間那半個世紀，信任靠的是人。",
+   "to": "這份報告把每一次交接，都看成一張交接單。上面只寫三件事：叫什麼、怎麼做、憑什麼信。讀這張單的同事，換過三種。第一種是數學家，從一九三六年 Church 和 Turing 開始。定理靠證明，任何人照著步驟驗算，驗一次就永遠有效。<short pause>第二種是工程師。pattern 靠的是共識嘛，要有人真的用過，要有人審稿，每次 code review 也都要有人讀。第三種是數位同事，也就是 AI 代理。AGENTS.md、skill、linter，靠的是證據：測試、型別檢查，每次改動都自動重跑。你發現了嗎？第一種跟第三種，都可以交給機器重跑。只有中間那半個世紀，信任靠的是人。",
+   "reason": "語助詞、這份報告（bare_report）"
+  }
+ ]
+}

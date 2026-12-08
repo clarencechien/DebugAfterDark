@@ -1,0 +1,17 @@
+第一站 · 一張流程卡
+  程式碼不再是瓶頸，
+蓋章才是
+  2026 年 8 月 21 日，Anthropic 在 Claude 部落格發表〈The AI-native SDLC playbook〉。它把軟體開發切成六站，每一站都 commit 一個檔案給下一站讀，最後一站發現的問題再寫回第一站：
+    流程卡：六站、六份檔案、六格簽章
+    依〈AI-native SDLC playbook〉整理，每站下方是蓋章的人。
+        01 · PLAN規劃intent.md章PO 核准問題陳述，才能往下走
+        02 · DESIGN設計spec.md章需求與設計一次寫完，受 skills 約束；有疑慮先交給政策負責人
+        03 · BUILD實作plan.md → diff章工程師先質詢 plan，才讓代理寫程式
+        04 · TEST測試tests · evals章代理先自我驗證；改 CLAUDE.md 或 skill 要先過 eval
+        05 · DEPLOY部署PR · REVIEW.md章code owner 最後核准；正式上線要具名授權的 hook
+        06 · MAINTAIN維運事件紀錄章服務負責人分派；偏離三個標準差，才讓代理提修正或回滾
+      06 → 01　維運發現的問題由代理寫成新的 intent.md，從第一站重新走起。
+  “Build is no longer the constraint — the human-speed steps around it are.”
+  〈The AI-native SDLC playbook〉，2026-08-21
+  文章說，程式寫得比流程快之後，三件事會同時成立：瓶頸移到實作的前後，也就是規劃、審查與測試、部署這些還照人的速度走的步驟；原本的管控跟不上，逐行 review 在人寫程式時合理，代理寫大部分 diff 之後就追不上；治理變貴，因為例外還是要等每週或每月的會議。
+  換成一個人的尺寸，這三件事是：你一天讀得完多少，決定你出貨多少；你開始出現「看起來沒問題就合併」的時刻；你每天被問「要不要放行」的次數越來越多。文章也寫明，每個需要判斷的決定仍然由人負責。

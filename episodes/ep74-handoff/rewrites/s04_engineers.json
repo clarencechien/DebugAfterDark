@@ -1,0 +1,137 @@
+{
+ "segment": "s04_engineers",
+ "position": "第 5 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "cfa4f72249f49c3eb30093becbaa5d4545cb2c61524a8be523326df072ca8753",
+ "previous_context": "一九四三年有篇老論文，一邊長成了狀態機，另一邊長成了神經網路。現在大家很常講的 workflow，說穿了，就是用寫死的狀態機，把隨機的模型框在裡面走流程而已。",
+ "original": {
+  "text": "再看工程師同事那一代。1968 年北約開會談軟體危機，程式大到要很多人一起寫，交接開始需要大家讀得懂的詞彙。後來建築師 Alexander 寫了《A Pattern Language》，說 pattern 是反覆出現的問題，加上解法的核心。這個用法被帶進軟體，四人幫在 1994 年出版《Design Patterns》，賣了超過五十萬本。那誰說算數？是 Hillside Group 這個社群的慣例：至少三個已知的用例，照固定格式寫出情境、力和後果，再經過審稿人一對一陪著改。SOLID 則是打包出來的：五條原則分別來自 Meyer、Liskov 和 Martin 本人，大約 2004 年才被排成這五個字母。",
+  "lint": {
+   "chars": 286,
+   "precise_numbers": [
+    "1968",
+    "1994",
+    "五十萬",
+    "2004"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 39.9,
+   "max_sentence_len": 59,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "除了狀態機，我們接著看工程師同事那一代。\n五十幾年前，大家開會認真談軟體危機。<short pause>\n因為程式越寫越大，多人合寫交接超麻煩。\n大家需要彼此都聽得懂的詞彙，對吧？\n後來有位建築師提出 pattern 這個詞。\n也就是反覆出現的問題，配上核心解法。\n這套想法很快就被軟體工程師借過來。\n四人幫寫的那本設計模式，賣了超過五十萬本。\n那到底怎樣才算符合呢？\n社群其實有一套嚴格的慣例。<short pause>\n你得先拿出好幾種真實案例，照格式寫。\n然後還要審稿人一對一陪著修改。\n就連大家常講的 SOLID，也是打包出來的。\n幾位前輩各自提出原則。\n後來才有人把縮寫排成這五個字母啦。",
+   "lint": {
+    "chars": 256,
+    "precise_numbers": [
+     "五十",
+     "五十萬"
+    ],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "接着看以前工程師怎麼協作。六零年代大家開始聊軟體危機，程式大到必須很多人合寫。那交接的時候，總需要大家聽得懂的詞彙嘛。<short pause>後來有人把建築界的 pattern 借過來，說這就是常見問題的核心解法。就像大家踩過雷之後，整理出來的公版解答。到了九零年代，四人幫出的 Design Patterns，賣了超過五十萬本。那怎樣才能被算成 pattern？社群其實有自己的慣例喔。至少要有三個用過的案例，還要照格式寫出情境跟後果，最後由審稿人一對一陪著修改。大家常聽到的 SOLID 也是醬。<short pause>五條原則本來散在不同人手上，兩千年前後才被整理成文章，最後排成這五個字母方便記憶而已啦。",
+   "lint": {
+    "chars": 275,
+    "precise_numbers": [
+     "五十萬",
+     "兩千"
+    ],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 24.0,
+    "max_sentence_len": 43,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "這部分也是講求規範。六零年代末期，北約開會談軟體危機。程式大到要好多人一起寫，交接就變得很麻煩，對吧？大家需要一套聽得懂的共同詞彙。<short pause> 後來有人把建築界的概念借過來，也就是大家常聽到的 pattern。說穿了，這就像蓋房子的現成範本，拿來解反覆出現的難題。九零年代四人幫寫了一本書，一口氣賣了超過五十萬本。那怎樣才算及格的 pattern 呢？其實社群有一套慣例喔。至少要有三個實際用過的案例，還要經過審稿人一對一陪著修改。像大家熟悉的 SOLID 原則，也是這樣打包出來的。幾位前輩各自提出的想法，後來才被整理成好記的縮寫啦。",
+   "lint": {
+    "chars": 257,
+    "precise_numbers": [
+     "五十萬"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 20.4,
+    "max_sentence_len": 31,
+    "sentences_over_20": 7,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "這部分也是講求規範。六零年代末期，北約開會談軟體危機。程式大到要好多人一起寫，交接就變得很麻煩，對吧？大家需要一套聽得懂的共同詞彙。<short pause> 後來有人把建築界的概念借過來，也就是大家常聽到的 pattern。說穿了，這就像蓋房子的現成範本，拿來解反覆出現的難題。九零年代四人幫寫了一本書，一口氣賣了超過五十萬本。那怎樣才算及格的 pattern 呢？其實社群有一套慣例喔。至少要有三個實際用過的案例，還要經過審稿人一對一陪著修改。像大家熟悉的 SOLID 原則，也是這樣打包出來的。幾位前輩各自提出的想法，後來才被整理成好記的縮寫啦。",
+   "to": "再看工程師同事那一代。六零年代末，北約開會談軟體危機。程式大到要很多人一起寫，交接開始需要大家都聽得懂的詞彙。後來建築師 Alexander 寫了一本《A Pattern Language》，說 pattern 就是反覆出現的問題，加上解法的核心。<short pause>這個說法被帶進軟體，四人幫在一九九四年出了《Design Patterns》，賣了超過五十萬本。那怎樣才算數？是一個叫 Hillside Group 的社群定的慣例：至少要有三個真的用過的例子，照固定格式寫出情境、力和後果，再由審稿人一對一陪著改。SOLID 呢，是後來打包出來的。五條原則來自三個不同的人，過了好幾年，才被排成這五個字母。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "再看工程師同事那一代。六零年代末，北約開會談軟體危機。程式大到要很多人一起寫，交接開始需要大家都聽得懂的詞彙。後來建築師 Alexander 寫了一本《A Pattern Language》，說 pattern 就是反覆出現的問題，加上解法的核心。<short pause>這個說法被帶進軟體，四人幫在一九九四年出了《Design Patterns》，賣了超過五十萬本。那怎樣才算數？是一個叫 Hillside Group 的社群定的慣例：至少要有三個真的用過的例子，照固定格式寫出情境、力和後果，再由審稿人一對一陪著改。SOLID 呢，是後來打包出來的。五條原則來自三個不同的人，過了好幾年，才被排成這五個字母。",
+   "to": "再看工程師同事那一代。六零年代末，北約開會談軟體危機。程式大到要很多人一起寫，交接開始需要大家都聽得懂的詞彙。後來建築師 Alexander 寫了一本《A Pattern Language》，說 pattern 就是反覆出現的問題，加上解法的核心。<short pause>這個說法被帶進軟體，四人幫在一九九四年出了《Design Patterns》，賣了超過五十萬本喔。那怎樣才算數？是一個叫 Hillside Group 的社群定的慣例：至少要有三個真的用過的例子，照固定格式寫出情境、力和後果，再由審稿人一對一陪著改。SOLID 呢，是後來打包出來的。五條原則來自三個不同的人，過了好幾年，才被排成這五個字母。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "再看工程師同事那一代。六零年代末，北約開會談軟體危機。程式大到要很多人一起寫，交接開始需要大家都聽得懂的詞彙。後來建築師 Alexander 寫了一本《A Pattern Language》，說 pattern 就是反覆出現的問題，加上解法的核心。<short pause>這個說法被帶進軟體，四人幫在一九九四年出了《Design Patterns》，賣了超過五十萬本喔。那怎樣才算數？是一個叫 Hillside Group 的社群定的慣例：至少要有三個真的用過的例子，照固定格式寫出情境、力和後果，再由審稿人一對一陪著改。SOLID 呢，是後來打包出來的。五條原則來自三個不同的人，過了好幾年，才被排成這五個字母。",
+   "to": "再看工程師同事那一代。六零年代末，北約開會談軟體危機。程式大到要很多人一起寫，交接開始需要大家都聽得懂的詞彙。後來建築師 Alexander 寫了一本《A Pattern Language》，說 pattern 就是反覆出現的問題，加上解法的核心。<short pause>這個說法被帶進軟體，四人幫在一九九四年出了《Design Patterns》，賣了超過五十萬本喔。那怎樣才算數？是一個叫 Hillside Group 的社群定的慣例：至少要有三個真的用過的例子，照固定格式寫出情境、力和後果，再由審稿的人一對一陪著改。SOLID 呢，是後來打包出來的。五條原則來自三個不同的人，過了好幾年，才被排成這五個字母。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

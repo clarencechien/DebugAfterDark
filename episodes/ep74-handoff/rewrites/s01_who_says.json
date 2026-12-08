@@ -1,0 +1,128 @@
+{
+ "segment": "s01_who_says",
+ "position": "第 2 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "c8d709a12d7f60446a763c13b90c3e646827d4492da16a55bc9fa75e2727d696",
+ "previous_context": "然後呢，裡面有一個很棒的判斷標準，能讓你看懂，哪條規矩才值得傳下去。我們今天就來聊這個話題吧。",
+ "original": {
+  "text": "先問一個怪問題：誰說這些東西算 pattern？答案是沒有人。Actor 是一個數學模型，SOLID 是 Uncle Bob 整理的原則，四人幫的二十三個模式，是從真實系統觀察到的經驗。沒有任何機構替它們蓋章、發執照。它們能流傳，是因為接手的同事願意相信、願意照著用。所以報告換了一個問法：與其問誰說的，不如問說給誰聽、對方憑什麼信。今晚講三件事：這種交接九十年沒變的是什麼、讀的人換了三次各憑什麼相信、還有今天非學不可的清單。",
+  "lint": {
+   "chars": 208,
+   "precise_numbers": [
+    "二十三",
+    "九十"
+   ],
+   "enumerations": [],
+   "sentences": 7,
+   "avg_sentence_len": 28.7,
+   "max_sentence_len": 56,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "先來問一個怪問題。<short pause>\n到底誰規定這些東西算 pattern 啦？\n其實答案是沒有人。\n像 Actor 原本只是數學模型。\nSOLID 是 Uncle Bob 自己整理的原則。\n四人幫的二十三個模式，\n也是從真實系統觀察出來的經驗。\n根本沒有任何機構幫它們蓋章發執照。\n你想想看，那它們憑什麼流傳下來？\n講白了，就是接手的同事願意買單照著用嘛。\n所以這份報告換了一個問法。\n與其問誰說的，\n不如問是說給誰聽，\n還有對方憑什麼信，對吧？\n今天就來搞懂這套交接背後的邏輯。",
+   "lint": {
+    "chars": 210,
+    "precise_numbers": [
+     "二十三"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 16.5,
+    "max_sentence_len": 27,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "我們先來問一個問題。<short pause>像 Actor、SOLID 還有 design pattern 這些東西，到底誰規定它們算 pattern 的？你想想看，答案其實是沒有人喔。Actor 原本是數學模型。SOLID 是 Uncle Bob 整理的原則。四人幫的二十三個模式，也只是從真實系統觀察到的經驗。根本沒有任何機構會去幫它們蓋章嘛。那為什麼能流傳下來？講白了，就是接手的同事願意相信，然後願意照著用。<short pause>所以與其問是誰說的，不如問是說給誰聽。對方又憑什麼相信，對吧？今天我們就來看，讀程式的人換了幾次，大家到底憑什麼相信。",
+   "lint": {
+    "chars": 243,
+    "precise_numbers": [
+     "二十三"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 19.2,
+    "max_sentence_len": 48,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "你有沒有想過一個問題？\n到底誰規定那些招式算 pattern 啦？\n其實答案是，根本沒有人。<short pause>\n像 Actor 本來是個數學模型。\nSOLID 是 Uncle Bob 整理的原則。\n四人幫寫出二十三個模式。\n其實也只是看以前的系統歸納出來的。\n從來沒有任何機構幫它們發過執照，對吧？\n那它們到底憑什麼流傳下來？\n講白了，就是接手的同事願意買單照著寫。\n所以這份報告換了一個問法。\n與其問是誰規定的，\n不如問是講給誰聽、對方憑什麼相信。\n今晚我們就來看看，\n讀扣的人換了三次，大家到底憑什麼相信。",
+   "lint": {
+    "chars": 224,
+    "precise_numbers": [
+     "二十三"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 16.2,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "你有沒有想過一個問題？到底誰規定那些招式算 pattern 啦？其實答案是，根本沒有人。<short pause>像 Actor 本來是個數學模型。SOLID 是 Uncle Bob 整理的原則。四人幫寫出二十三個模式。其實也只是看以前的系統歸納出來的。從來沒有任何機構幫它們發過執照，對吧？那它們到底憑什麼流傳下來？講白了，就是接手的同事願意買單照著寫。所以這份報告換了一個問法。與其問是誰規定的，不如問是講給誰聽、對方憑什麼相信。今晚我們就來看看，讀扣的人換了三次，大家到底憑什麼相信。",
+   "to": "先問一個怪問題：到底是誰說，這些東西算 pattern 的？答案是，沒有人。Actor 是一個數學模型，SOLID 是 Uncle Bob 整理的原則。四人幫的那些模式，是從真實的系統觀察出來的經驗。<short pause>沒有任何機構幫它們蓋章、發執照喔。那它們憑什麼傳下來？講白了，就是接手的同事願意相信，願意照著用。所以這份報告換了一個問法：與其問誰說的，不如問是說給誰聽、對方憑什麼信。今晚就講三件事：九十年沒變的是什麼、讀的人換了三種、還有今天非學不可的清單。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "先問一個怪問題：到底是誰說，這些東西算 pattern 的？答案是，沒有人。Actor 是一個數學模型，SOLID 是 Uncle Bob 整理的原則。四人幫的那些模式，是從真實的系統觀察出來的經驗。<short pause>沒有任何機構幫它們蓋章、發執照喔。那它們憑什麼傳下來？講白了，就是接手的同事願意相信，願意照著用。所以這份報告換了一個問法：與其問誰說的，不如問是說給誰聽、對方憑什麼信。今晚就講三件事：九十年沒變的是什麼、讀的人換了三種、還有今天非學不可的清單。",
+   "to": "先問一個怪問題，到底是誰說，這些東西算 pattern 的？答案是，沒有人。Actor 是一個數學模型，SOLID 是 Uncle Bob 整理的原則。四人幫的那些模式，是從真實的系統觀察出來的經驗。<short pause>沒有任何機構幫它們蓋章、發執照喔。那它們憑什麼傳下來？講白了，就是接手的同事願意相信，願意照著用。所以這份報告換了一個問法：與其問誰說的，不如問是說給誰聽、對方憑什麼信。今晚就講三件事：九十年沒變的是什麼、讀的人換了三種、還有今天非學不可的清單。",
+   "reason": "twtone：結論提示冒號、對舉"
+  }
+ ]
+}

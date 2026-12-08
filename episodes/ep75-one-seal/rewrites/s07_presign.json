@@ -1,0 +1,124 @@
+{
+ "segment": "s07_presign",
+ "position": "第 8 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "fe5e5e324c5631b3f2c77084a0c45f4a61fd635d0effbf2e6190c4a601440cef",
+ "previous_context": "最後是印章，代表你的判斷。決定要不要做、能不能上線，章就只有一顆，只能你自己蓋喔。",
+ "original": {
+  "text": "章只有一顆，那事先蓋好行不行？playbook 部署站就有一個例子：指令裡同時有 deploy 和 production，hook 就檢查有沒有設定上線授權，沒有就擋下來。這等於把放行那顆章，事先蓋在一個環境變數上。問題來了：出事的時候，算蓋章的人，還是寫 hook 的人？人類其實回答過。飛機上，機長直接對飛航負責，沒有自動駕駛開著就例外。IT 的標準變更，核准的是一類變更，像重設密碼，不是每一次。報告的結論是：章可以事先蓋，但責任會往上游走，從這一次，走到這條規則；一路往上追，最後一定停在某個人。",
+  "lint": {
+   "chars": 244,
+   "precise_numbers": [],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 29.5,
+   "max_sentence_len": 65,
+   "sentences_over_20": 6,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "既然章只有一顆，那能不能事先蓋好啊？\n其實是可以的。<short pause>\n像部署的時候，可以寫個 hook 來檢查。\n如果指令裡有 deploy 跟 production，\n沒有授權，hook 就直接擋下來。\n這等於是把章事先蓋在環境變數上嘛。\n那要是出事了，責任到底算誰的？\n你想想看，飛機就算開著自動駕駛，\n出事的時候，責任依然在機長身上對吧？\n所以章可以事先蓋，但責任會往上游走。\n核准這條規則的人，就得替規則負責。\n這樣一路往上追，\n最後一定停在某個人身上，\n程式可不會替你扛責任喔。",
+   "lint": {
+    "chars": 217,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 20.7,
+    "max_sentence_len": 39,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "既然章只有一顆，那能不能事先蓋好？\n其實可以喔。<short pause>\n像部署的 hook 就可以先寫好規則。\n只要指令同時有 deploy 跟 production，\n它就檢查有沒有拿到上線授權。\n沒有的話，就直接擋下來。\n這等於把章，先蓋在環境變數上嘛。\n那要是出事了，責任到底算誰的？\n是算蓋章的人，還是寫 hook 的人？\n你看飛機就算開自動駕駛，責任還是機長的。\nIT 的標準變更也是核准一整類，不是每一次。\n所以這份報告說，章可以事先蓋。\n但責任會直接往上游走。\n它會從這一次操作，移到核准規則的人。\n一路追上去，最後一定停在某個人身上啦。\n因為程式本身，是不會替你背責任的。",
+   "lint": {
+    "chars": 260,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 16.3,
+    "max_sentence_len": 38,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那你想想看，如果章只有一顆，<short pause> 能不能事先蓋好放著？\n\n其實可以喔。像部署腳本裡面的 hook 就會這樣做。只要指令裡有 deploy 跟 production，hook 就會去檢查有沒有上線授權。要是沒有，就直接擋下來。這等於把放行的章，先蓋在一個環境變數上嘛。\n\n那出事的時候算誰的？算蓋章的人，還是算寫 hook 的人？其實飛機上的自動駕駛早就回答過了。就算開著自動駕駛，飛機出事還是機長要負責。\n\n這份報告的結論就是，章可以事先蓋，但是責任會一直往上游走。<short pause> 從這一次的執行，移到核准這條規則的人。所以一路往上追，最後一定還是停在某個人身上。",
+   "lint": {
+    "chars": 257,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 18.8,
+    "max_sentence_len": 40,
+    "sentences_over_20": 4,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "既然章只有一顆，那能不能事先蓋好？其實可以喔。<short pause>像部署的 hook 就可以先寫好規則。只要指令同時有 deploy 跟 production，它就檢查有沒有拿到上線授權。沒有的話，就直接擋下來。這等於把章，先蓋在環境變數上嘛。那要是出事了，責任到底算誰的？是算蓋章的人，還是寫 hook 的人？你看飛機就算開自動駕駛，責任還是機長的。IT 的標準變更也是核准一整類，不是每一次。所以這份報告說，章可以事先蓋。但責任會直接往上游走。它會從這一次操作，移到核准規則的人。一路追上去，最後一定停在某個人身上啦。因為程式本身，是不會替你背責任的。",
+   "to": "章只有一顆，那事先蓋好行不行？playbook 部署站就有一個例子：指令裡同時有 deploy 跟 production，hook 就檢查有沒有設定上線授權，沒有就擋下來。這等於把放行那顆章，事先蓋在一個環境變數上。<short pause>問題來了。出事的時候，算蓋章的人，還是寫 hook 的人？其實人類回答過。飛機上，機長直接對飛航負責，沒有說自動駕駛開著就例外。IT 的標準變更，核准的是一類事情，像重設密碼，不是每一次。所以報告的結論是：章可以事先蓋，但責任會往上游走，從這一次，走到這條規則。一路往上追，最後一定停在某個人身上。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "章只有一顆，那事先蓋好行不行？playbook 部署站就有一個例子：指令裡同時有 deploy 跟 production，hook 就檢查有沒有設定上線授權，沒有就擋下來。這等於把放行那顆章，事先蓋在一個環境變數上。<short pause>問題來了。出事的時候，算蓋章的人，還是寫 hook 的人？其實人類回答過。飛機上，機長直接對飛航負責，沒有說自動駕駛開著就例外。IT 的標準變更，核准的是一類事情，像重設密碼，不是每一次。所以報告的結論是：章可以事先蓋，但責任會往上游走，從這一次，走到這條規則。一路往上追，最後一定停在某個人身上。",
+   "to": "章只有一顆，那事先蓋好行不行？playbook 部署站就有一個例子：指令裡同時有 deploy 跟 production，hook 就檢查有沒有設定上線授權，沒有就擋下來。這等於把放行那顆章，事先蓋在一個環境變數上。<short pause>那問題來了。出事的時候，算蓋章的人，還是寫 hook 的人？其實人類回答過。飛機上，機長直接對飛航負責，沒有說自動駕駛開著就例外。IT 的標準變更，核准的是一類事情，像重設密碼，不是每一次。所以報告的結論是：章可以事先蓋，但責任會往上游走，從這一次，走到這條規則。一路往上追，最後一定停在某個人身上喔。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "章只有一顆，那事先蓋好行不行？playbook 部署站就有一個例子：指令裡同時有 deploy 跟 production，hook 就檢查有沒有設定上線授權，沒有就擋下來。這等於把放行那顆章，事先蓋在一個環境變數上。<short pause>那問題來了。出事的時候，算蓋章的人，還是寫 hook 的人？其實人類回答過。飛機上，機長直接對飛航負責，沒有說自動駕駛開著就例外。IT 的標準變更，核准的是一類事情，像重設密碼，不是每一次。所以報告的結論是：章可以事先蓋，但責任會往上游走，從這一次，走到這條規則。一路往上追，最後一定停在某個人身上喔。",
+   "to": "章只有一顆，那事先蓋好行不行？playbook 部署站就有一個例子：指令裡同時有 deploy 跟 production，hook 就檢查有沒有拿到放行的授權，沒有就擋下來。這等於把放行那顆章，事先蓋在一個環境變數上。<short pause>那問題來了。出事的時候，算蓋章的人，還是寫 hook 的人？其實人類回答過。飛機上，機長直接對飛航負責，沒有說自動駕駛開著就例外。IT 的標準變更，核准的是一類事情，像重設密碼，不是每一次。所以報告的結論是：章可以事先蓋，但責任會往上游走，從這一次，走到這條規則。一路往上追，最後一定停在某個人身上喔。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

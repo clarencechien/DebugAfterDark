@@ -1,0 +1,136 @@
+{
+ "segment": "s01_recap",
+ "position": "第 2 段，共 10 段",
+ "avoid": [],
+ "recap": "EP74〈AI 寫程式了，design pattern 還要學嗎？〉：上一集看定理、pattern 到 AGENTS.md 九十年，結論是它們都是交接單，變的是對方憑什麼信；結尾留一個問題：AGENTS.md 和 skills，會不會就是 2026 年版的《A Pattern Language》？這集拿 Anthropic 的 AI-native SDLC playbook 回答，而且只看一個人的尺寸。",
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "b9bc79fd03e5b2af653b74ff8c3b858368e294e15f1b216eec577e697ccf4057",
+ "previous_context": "可是最後那個負責的印章，永遠只能落在你一個人身上啦。要是章事先蓋好了，出事到底算誰？",
+ "original": {
+  "text": "上一集講定理、pattern 到 AGENTS.md，其實都是交接單，最後留了一個問題：AGENTS.md 和 skills，會不會就是 2026 年版的《A Pattern Language》？這集用 playbook 來回答。順便說一下，整個產業怎麼分層、怎麼融化，第六十六集聊過；這集只看一個人。今晚三件事：六站流程縮成一個人的尺寸、一路上遇到的問題分成三堆、還有那顆章能不能事先蓋。",
+  "lint": {
+   "chars": 185,
+   "precise_numbers": [
+    "2026",
+    "六十六"
+   ],
+   "enumerations": [
+    "第六十六"
+   ],
+   "sentences": 4,
+   "avg_sentence_len": 45.2,
+   "max_sentence_len": 89,
+   "sentences_over_20": 3,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "上一集聊到交接單，\n最後留了一個問題。\nAGENTS.md 和 skills，\n會不會是兩千零二十六年版的新模式？\n對，這集就用 playbook 來回答，\n看 Anthropic 發表的內容。\n大環境怎麼融化，之前聊過，\n今天我們只看一個人的尺寸，對吧？<short pause>\n你想想看，\n一個人帶著一群 AI 代理做產品，\n帽子可以借，\n員工也可以請。\n然後一路上遇到的麻煩，\n哪些有人解過、哪些根本無解？\n還有前面提到的，\n那顆負責的章到底能不能事先蓋？\n我們一步一步來看啦。",
+   "lint": {
+    "chars": 206,
+    "precise_numbers": [
+     "兩千零二十六"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 24.8,
+    "max_sentence_len": 33,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集我們聊過，\n那些 design pattern 說穿了都是交接單。\n當時最後留了一個問題，\n這些 skills 會不會是未來的設計模式？\n這集用 Anthropic 的 playbook 回答。<short pause>\n而且這次只看一個人的尺寸喔。\n產業怎麼變化，之前聊過了，\n今天只看個人的部分。\n你想想看，\n一個人帶一群代理做產品，\n哪些麻煩早就有人解過？\n然後哪些問題根本無解？\n其實帽子可以借，員工可以請，\n但最後負責的印章永遠借不走，對吧？",
+   "lint": {
+    "chars": 194,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 23.2,
+    "max_sentence_len": 31,
+    "sentences_over_20": 6,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 4,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "上一集我們聊到，\n那些 pattern 其實都是交接單。\n當時最後問了一句，\nAGENTS.md 跟 skills，\n會不會變成未來的 pattern 語言？\n這集我們拿 playbook 來回答。\n<short pause>\n不過這次我們只看一個人的尺寸喔。\n你想想看，\n一個人帶一群代理做產品，\n帽子可以到處借，對吧？\n但最後負責蓋章的，\n還是只能落在你一個人身上啦。\n產業融化之前聊過，\n今天我們只看個人。\n然後把流程拆開，\n看看哪些麻煩早就解了，\n哪些根本無解。",
+   "lint": {
+    "chars": 197,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 23.6,
+    "max_sentence_len": 43,
+    "sentences_over_20": 5,
+    "particles_per_100": 1.5,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "上一集我們聊到，那些 pattern 其實都是交接單。當時最後問了一句，AGENTS.md 跟 skills，會不會變成未來的 pattern 語言？這集我們拿 playbook 來回答。<short pause>不過這次我們只看一個人的尺寸喔。你想想看，一個人帶一群代理做產品，帽子可以到處借，對吧？但最後負責蓋章的，還是只能落在你一個人身上啦。產業融化之前聊過，今天我們只看個人。然後把流程拆開，看看哪些麻煩早就解了，哪些根本無解。",
+   "to": "上一集講定理、pattern 到 AGENTS.md，其實都是交接單。最後留了一個問題：AGENTS.md 和 skills，會不會就是二零二六年版的《A Pattern Language》？這集就用這份 playbook 來回答。<short pause>對了，整個產業怎麼分層、怎麼融化，第六十六集聊過，這集只看一個人。今晚講三件事：六站流程縮成一個人的尺寸、一路上的問題分成三堆、還有那顆章能不能事先蓋。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "上一集講定理、pattern 到 AGENTS.md，其實都是交接單。最後留了一個問題：AGENTS.md 和 skills，會不會就是二零二六年版的《A Pattern Language》？這集就用這份 playbook 來回答。<short pause>對了，整個產業怎麼分層、怎麼融化，第六十六集聊過，這集只看一個人。今晚講三件事：六站流程縮成一個人的尺寸、一路上的問題分成三堆、還有那顆章能不能事先蓋。",
+   "to": "上一集講定理、pattern 到 AGENTS.md，其實都是交接單。最後留了一個問題：AGENTS.md 和 skills，會不會就是二零二六年版的《A Pattern Language》？這集就用這份 playbook 來回答。<short pause>對了，整個產業怎麼分層、怎麼融化，第六十六集聊過，這集只看一個人喔。今晚講三件事：六站流程縮成一個人的尺寸、一路上的問題分成三堆、還有那顆章能不能事先蓋。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "上一集講定理、pattern 到 AGENTS.md，其實都是交接單。最後留了一個問題：AGENTS.md 和 skills，會不會就是二零二六年版的《A Pattern Language》？這集就用這份 playbook 來回答。<short pause>對了，整個產業怎麼分層、怎麼融化，第六十六集聊過，這集只看一個人喔。今晚講三件事：六站流程縮成一個人的尺寸、一路上的問題分成三堆、還有那顆章能不能事先蓋。",
+   "to": "上一集講定理、pattern 到 AGENTS.md，其實都是交接單。最後留了一個問題，AGENTS.md 和 skills，會不會就是二零二六年版的《A Pattern Language》？這集就用這份 playbook 來回答。<short pause>對了，整個產業怎麼分層、怎麼融化，第六十六集聊過，這集只看一個人喔。今晚講三件事：六站流程縮成一個人的尺寸、一路上的問題分成三堆、還有那顆章能不能事先蓋。",
+   "reason": "twtone：結論提示冒號、對舉"
+  },
+  {
+   "from": "上一集講定理、pattern 到 AGENTS.md，其實都是交接單。最後留了一個問題，AGENTS.md 和 skills，會不會就是二零二六年版的《A Pattern Language》？這集就用這份 playbook 來回答。<short pause>對了，整個產業怎麼分層、怎麼融化，第六十六集聊過，這集只看一個人喔。今晚講三件事：六站流程縮成一個人的尺寸、一路上的問題分成三堆、還有那顆章能不能事先蓋。",
+   "to": "上一集講定理、pattern 到 AGENTS.md，其實都是交接單。最後留了一個問題，AGENTS.md 和 skills，會不會就是二零二六年版的《A Pattern Language》？這集就用這份 playbook 來回答。<short pause>對了，整個產業怎麼分層、怎麼融化，第六十六集聊過，這集只看一個人喔。今晚講三件事：六站流程縮成一個人的尺寸、一路上的問題分成三堆、還有那個印章，能不能事先蓋好。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

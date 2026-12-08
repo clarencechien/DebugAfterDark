@@ -1,0 +1,125 @@
+{
+ "segment": "s08_layers",
+ "position": "第 9 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "acadef9ab0c80e18c51145a2b47b447d01998de6eacbe4f86e6cf72ca65572f2",
+ "previous_context": "辦法就是把規矩，寫成每次都能重跑的關卡。人改去看規格跟架構，剩下的就交給工具擋啦。",
+ "original": {
+  "text": "那今天到底要學什麼？報告整理成三層，一層包一層。最裡面是定理，數學家那代留下的，例如冪等，就是同一件事做兩次，結果跟做一次一樣；還有狀態機、契約和型別。這層不會過期，也最容易寫成測試。中間是邊界，工程師那代留下的：狀態只有一個擁有者、誰依賴誰、出錯了要不要重試。形式一直換，但還在。最外面是護欄，給 AI 代理的規矩，像 hooks、先產生再驗證的迴圈，這層還在快速變。四人幫那二十三個，報告說當詞彙記住九個就夠，清單在原文。",
+  "lint": {
+   "chars": 210,
+   "precise_numbers": [
+    "二十三"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 25.2,
+   "max_sentence_len": 51,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 2,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "那今天到底有哪些是非學不可的？\n這份報告把規矩拆成三層。\n一層包一層，你想想看。\n最裡面的核心是定理。<short pause>\n那是數學家留下來的規矩喔。\n它不會過期，也最容易寫成測試。\n像是冪等，做兩次跟做一次結果都一樣嘛。\n再來中間這層是邊界，這是工程師留下來的。\n它決定誰依賴誰、壞掉會波及多遠。\n形式雖然一直換，但其實一直都在。\n最外層則是護欄，專門替數位同事把關。<short pause>\n這層現在變超快，是用機器來擋住問題。\n所以四人幫那些設計模式，不用全都背啦。\n記住九個常用的就夠，其他碰到再查就好。",
+   "lint": {
+    "chars": 221,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 14,
+    "avg_sentence_len": 14.8,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "說到這裡，那我們現在到底該學什麼？\n這份報告把該學的架構，分成三層包起來。\n最裡面叫定理，是以前數學家留下來的。<short pause>\n像是大家常聽到的冪等。\n講白了就是做兩次跟做一次，結果完全一樣。\n這層最不容易過期，也最好寫成測試。\n然後中間那層是邊界。\n用來決定東西放哪裡、出錯要不要重試。\n形式雖然一直在換，但這層一直都在喔。\n最外面這層才是護欄，專門用來管 AI。\n像是檢查用的 hooks，現在還在快速變動。\n那四人幫的二十三個設計模式呢？\n報告裡說，先當單字記住幾個常見的就夠啦。",
+   "lint": {
+    "chars": 222,
+    "precise_numbers": [
+     "二十三"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 16.1,
+    "max_sentence_len": 20,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "那今天到底還有什麼非學不可？\n這份報告把清單整理成三層，一層包一層。\n最裡面叫定理，是數學家留下來的。<short pause>\n像冪等，做兩次跟做一次結果都一樣。\n這層最不容易過期，也最容易寫成測試。\n中間那層是邊界，決定東西放哪、誰依賴誰。\n其實工程師常碰的逾時、重試，都算這層。\n最外面則是護欄，專門用來管 AI 代理。\n像是先產生再驗證的迴圈，還有 hooks。\n你想想看，這不就像一層層保險？<short pause>\n外面護欄一直在變，核心定理根本沒變過嘛。\n至於四人幫那二十三個設計模式，\n當成詞彙記幾個常用的就夠啦。",
+   "lint": {
+    "chars": 225,
+    "precise_numbers": [
+     "二十三"
+    ],
+    "enumerations": [],
+    "sentences": 12,
+    "avg_sentence_len": 17.8,
+    "max_sentence_len": 28,
+    "sentences_over_20": 1,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "那今天到底有哪些是非學不可的？這份報告把規矩拆成三層。一層包一層，你想想看。最裡面的核心是定理。<short pause>那是數學家留下來的規矩喔。它不會過期，也最容易寫成測試。像是冪等，做兩次跟做一次結果都一樣嘛。再來中間這層是邊界，這是工程師留下來的。它決定誰依賴誰、壞掉會波及多遠。形式雖然一直換，但其實一直都在。最外層則是護欄，專門替數位同事把關。<short pause>這層現在變超快，是用機器來擋住問題。所以四人幫那些設計模式，不用全都背啦。記住九個常用的就夠，其他碰到再查就好。",
+   "to": "那今天到底要學什麼？報告整理成三層，一層包一層。最裡面是定理，數學家那一代留下來的。像冪等，就是同一件事做兩次，結果跟做一次一樣。還有狀態機、型別。這一層不會過期，也最容易寫成測試。<short pause>中間是邊界，工程師那一代留下來的：資料只有一個主人、誰依賴誰、出錯了要不要重試。形式一直換，但一直都在。最外面是護欄，專門寫給 AI 代理的規矩，像 hooks、先產生再驗證的迴圈，這一層還在快速變。至於四人幫那些模式，報告說當詞彙記住九個就夠了，其他碰到再查，清單在原文。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "那今天到底要學什麼？報告整理成三層，一層包一層。最裡面是定理，數學家那一代留下來的。像冪等，就是同一件事做兩次，結果跟做一次一樣。還有狀態機、型別。這一層不會過期，也最容易寫成測試。<short pause>中間是邊界，工程師那一代留下來的：資料只有一個主人、誰依賴誰、出錯了要不要重試。形式一直換，但一直都在。最外面是護欄，專門寫給 AI 代理的規矩，像 hooks、先產生再驗證的迴圈，這一層還在快速變。至於四人幫那些模式，報告說當詞彙記住九個就夠了，其他碰到再查，清單在原文。",
+   "to": "那今天到底要學什麼？這份報告整理成三層，一層包一層。最裡面是定理，數學家那一代留下來的。像冪等，就是同一件事做兩次，結果跟做一次一樣。還有狀態機、型別。這一層不會過期，也最容易寫成測試。<short pause>中間是邊界，是工程師那一代留下來的。像是資料只有一個主人、誰依賴誰、出錯了要不要重試。形式一直換，但一直都在喔。最外面是護欄，專門寫給 AI 代理的規矩，像 hooks、先產生再驗證的迴圈，這一層還在快速變。至於四人幫那些模式，這份報告說當詞彙記住九個就夠了，其他碰到再查，清單在原文。",
+   "reason": "語助詞、這份報告（bare_report）"
+  }
+ ]
+}

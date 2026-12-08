@@ -1,0 +1,134 @@
+{
+ "segment": "s06_digital",
+ "position": "第 7 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "41d4a0aa6af9b8a5eefd0515a826f7f0fefb68bbe8802049a15cb52f8dec624e",
+ "previous_context": "所以 pattern 從來不是什麼永恆真理啦。講白了，它更像那個年代寫給你的交接單。",
+ "original": {
+  "text": "到了數位同事這一代，2024 年 Anthropic 整理了幾種代理模式，像 prompt chaining、routing。報告說，拆開來大多是舊模式換了新名字。真正新的是速度：AI 產出程式碼，比人類同事讀得還快。2026 年二月 OpenAI 公布一個實驗，大約一百萬行程式碼，人手寫的是零行，架構靠自己寫的 linter 強制依賴方向。回到 Uncle Bob，他不讀程式碼，可是他沒有取消檢查：人讀驗收規格和架構，AI 寫實作，再用 mutation testing 擋，也就是故意把程式改壞，看測試抓不抓得到。SOLID 還在，只是從請同事遵守的美德，變成 AI 繞不過去的 linter。",
+  "lint": {
+   "chars": 280,
+   "precise_numbers": [
+    "2024",
+    "2026",
+    "一百萬"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 45.7,
+   "max_sentence_len": 82,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 1,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "現在到了數位同事這一代。\nAnthropic 整理過幾種代理模式。\n像是 prompt chaining 還有 routing。\n其實拆開來看，大多是老架構換了新名字。\n真正改變的是速度喔。\nAI 產出 code 的速度，比人類讀得還要快。\nOpenAI 做過一個實驗。\n整整一百萬行程式碼，人寫的行數是零。\n那架構要怎麼管？<short pause>\n他們自己寫 linter，強制規定依賴方向。\n連寫 Clean Code 的 Uncle Bob，現在都不讀了。\n那品質怎麼辦？\n其實他只是換了方法，沒有取消檢查。\n人負責看規格跟架構，AI 負責寫實作。\n後面再用 mutation testing 擋著。\n這就像故意把開關弄壞，看警報器會不會叫。\n所以 SOLID 這些原則一直都在啦。\n以前是拜託同事遵守的美德。\n現在變成 AI 繞不過去的自動檢查了。",
+   "lint": {
+    "chars": 326,
+    "precise_numbers": [
+     "一百萬"
+    ],
+    "enumerations": [],
+    "sentences": 19,
+    "avg_sentence_len": 16.2,
+    "max_sentence_len": 27,
+    "sentences_over_20": 3,
+    "particles_per_100": 0.6,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "交接單現在交給數位同事了。\nAnthropic 整理過一些代理模式，\n像是 prompt chaining 還有 routing，\n拆開來看，很多只是老架構換了新名字。\n那真正改變的是什麼？\n說穿了，其實就是速度。<short pause>\n數位同事寫 code 的速度，\n早就比人類讀得還要快了。對吧？\nOpenAI 之前做過一個實驗，\n產出一百萬行程式碼，\n人手寫的行數是零。\n他們靠自己寫的 linter，\n直接在背後盯著架構的方向。\n連寫 Clean Code 的 Uncle Bob，\n現在也公開說他不讀 AI 寫的 code 了。\n但他可沒有取消檢查喔。\n人去讀驗收規格和架構，\n實作交給數位同事去衝。\n然後用 mutation testing 去擋，\n也就是故意把程式改壞，\n看測試能不能抓得出來。\n所以 SOLID 原則依然在，\n只是從以前請同事遵守的美德，\n變成數位同事繞不過去的 linter 啦。",
+   "lint": {
+    "chars": 348,
+    "precise_numbers": [
+     "一百萬"
+    ],
+    "enumerations": [],
+    "sentences": 13,
+    "avg_sentence_len": 25.8,
+    "max_sentence_len": 62,
+    "sentences_over_20": 8,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "交接單交到現在，換成數位同事接手了。\n前陣子 Anthropic 整理出幾種代理模式。\n像是 prompt chaining 還有 routing。\n其實拆開來看，大多是老架構換新名字。\n真正不一樣的地方，說穿了就是速度。<short pause>\n數位同事產出程式碼，比人類讀得快太多了。\n這時候要怎麼管？\n你想想看，你讀得過機器嗎？\n當然讀不過嘛。\nOpenAI 之前做過一個實驗。\n整套系統大約一百萬行程式碼。\n人手寫的，其實一行都沒有喔。\n架構全靠檢查工具，強制約束依賴方向。\n連寫 Clean Code 的 Uncle Bob 都說，\n他現在也不讀數位同事寫的程式碼了。\n那他不檢查了嗎？\n沒有喔，人負責看規格跟架構。\n實作交給數位同事寫。\n然後用測試故意把程式改壞，看抓不抓得到。\n所以 SOLID 原則一直都還在。\n只是以前是大家要遵守的美德。\n現在變成數位同事繞不過去的自動檢查啦。",
+   "lint": {
+    "chars": 350,
+    "precise_numbers": [
+     "一百萬"
+    ],
+    "enumerations": [],
+    "sentences": 21,
+    "avg_sentence_len": 15.7,
+    "max_sentence_len": 39,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 2,
+ "manual_edits": [
+  {
+   "from": "交接單交到現在，換成數位同事接手了。前陣子 Anthropic 整理出幾種代理模式。像是 prompt chaining 還有 routing。其實拆開來看，大多是老架構換新名字。真正不一樣的地方，說穿了就是速度。<short pause>數位同事產出程式碼，比人類讀得快太多了。這時候要怎麼管？你想想看，你讀得過機器嗎？當然讀不過嘛。OpenAI 之前做過一個實驗。整套系統大約一百萬行程式碼。人手寫的，其實一行都沒有喔。架構全靠檢查工具，強制約束依賴方向。連寫 Clean Code 的 Uncle Bob 都說，他現在也不讀數位同事寫的程式碼了。那他不檢查了嗎？沒有喔，人負責看規格跟架構。實作交給數位同事寫。然後用測試故意把程式改壞，看抓不抓得到。所以 SOLID 原則一直都還在。只是以前是大家要遵守的美德。現在變成數位同事繞不過去的自動檢查啦。",
+   "to": "到了數位同事這一代。兩年前 Anthropic 整理了幾種代理模式，像 prompt chaining、routing。報告說，拆開來看，大多是舊模式換了新名字。真正新的是速度：AI 產出程式碼，比人讀得還快。<short pause>今年二月，OpenAI 公布一個實驗，大約一百萬行程式碼，人手寫的是零行。架構怎麼守？靠自己寫的 linter，強制誰可以依賴誰。回到 Uncle Bob。他不讀程式碼，可是他沒有取消檢查。人讀驗收規格和架構，AI 寫實作，再用 mutation testing 來擋，也就是故意把程式改壞，看測試抓不抓得到。所以 SOLID 還在，只是從請同事遵守的美德，變成 AI 繞不過去的 linter。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "到了數位同事這一代。兩年前 Anthropic 整理了幾種代理模式，像 prompt chaining、routing。報告說，拆開來看，大多是舊模式換了新名字。真正新的是速度：AI 產出程式碼，比人讀得還快。<short pause>今年二月，OpenAI 公布一個實驗，大約一百萬行程式碼，人手寫的是零行。架構怎麼守？靠自己寫的 linter，強制誰可以依賴誰。回到 Uncle Bob。他不讀程式碼，可是他沒有取消檢查。人讀驗收規格和架構，AI 寫實作，再用 mutation testing 來擋，也就是故意把程式改壞，看測試抓不抓得到。所以 SOLID 還在，只是從請同事遵守的美德，變成 AI 繞不過去的 linter。",
+   "to": "到了數位同事這一代。兩年前 Anthropic 整理了幾種代理模式，像 prompt chaining、routing。這份報告說，拆開來看，大多是舊模式換了新名字。真正新的是速度。AI 產出程式碼，比人讀得還快啦。<short pause>今年二月，OpenAI 公布一個實驗，大約一百萬行程式碼，人手寫的是零行。架構怎麼守？靠自己寫的 linter，強制誰可以依賴誰。回到 Uncle Bob。他不讀程式碼，可是他沒有取消檢查。人讀驗收規格和架構，AI 寫實作，再用 mutation testing 來擋，也就是故意把程式改壞，看測試抓不抓得到。所以 SOLID 還在，只是從請同事遵守的美德，變成 AI 繞不過去的 linter。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "到了數位同事這一代。兩年前 Anthropic 整理了幾種代理模式，像 prompt chaining、routing。這份報告說，拆開來看，大多是舊模式換了新名字。真正新的是速度。AI 產出程式碼，比人讀得還快啦。<short pause>今年二月，OpenAI 公布一個實驗，大約一百萬行程式碼，人手寫的是零行。架構怎麼守？靠自己寫的 linter，強制誰可以依賴誰。回到 Uncle Bob。他不讀程式碼，可是他沒有取消檢查。人讀驗收規格和架構，AI 寫實作，再用 mutation testing 來擋，也就是故意把程式改壞，看測試抓不抓得到。所以 SOLID 還在，只是從請同事遵守的美德，變成 AI 繞不過去的 linter。",
+   "to": "到了數位同事這一代。兩年前 Anthropic 整理了幾種代理模式，像 prompt chaining、routing。這份報告說，拆開來看，大多是舊模式換了新名字。真正新的是速度。AI 產出程式碼，比人讀得還快啦。<short pause>今年二月，OpenAI 公布一個實驗，大約一百萬行程式碼，人手寫的是零行。那架構誰來顧？靠自己寫的 linter，強制誰可以依賴誰。回到 Uncle Bob。他不讀程式碼，可是他沒有取消檢查。人讀驗收規格和架構，AI 寫實作，再用 mutation testing 來擋，也就是故意把程式改壞，看測試抓不抓得到。所以 SOLID 還在，只是從請同事遵守的美德，變成 AI 繞不過去的 linter。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

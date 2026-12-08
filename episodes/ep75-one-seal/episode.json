@@ -1,0 +1,62 @@
+{
+ "id": "ep75-one-seal",
+ "number": 75,
+ "type": "full",
+ "guid": "debug-after-dark:ep75",
+ "title": "EP75 一個人帶著 AI 做產品，什麼交不出去？",
+ "description": "一個人帶著一群 AI 代理做產品，程式寫得比你讀得還快，你每天被問最多次的是「要不要放行」。這集拿 Anthropic 2026 年 8 月的〈AI-native SDLC playbook〉一站一站走，只看一個人的尺寸：帽子可以借，員工可以請，章甚至可以事先蓋，但最後那顆章只能落在一個人身上。章事先蓋好，出事算誰？\n\n00:00 你每天被問最多次的一句話：要不要放行？\n01:00 上一集留下的問題\n01:36 六站流程卡：瓶頸變成蓋章\n02:25 規劃與實作：先寫為什麼、先審計畫\n03:18 測試、部署、維護：不能改考卷、管制圖\n04:06 問題分三堆：早有解方、還在長、無解\n05:00 帽子、員工、印章\n05:55 章能不能事先蓋？出了問題算誰\n06:51 三個月前的你：架構決策紀錄\n07:43 今晚的 breakpoint\n\n出處與但書：\n・原文是 imitator〈帽子可以借，印章借不走：一人公司裡的 AI-native SDLC〉（2026-09-11），續〈同事換了職業〉。Ping 只轉述報告。\n・六站流程、平行 session「從兩三個開始」、測試站擋改測試檔的 hook、部署站的上線授權 hook、維運站 1σ／2σ／3σ 的門檻，都出自 Anthropic〈The AI-native SDLC playbook〉（2026-08-21）。\n・管制圖：Shewhart 1924 年在 Bell Labs 提出。架構決策紀錄（ADR）：Michael Nygard 2011 年。\n・前例：美國聯邦航空法規 14 CFR 91.3（機長是最終決定者）、ITIL 的標準變更。原文另有 SAE L3 自駕車與 PCAOB AS 2201 財報稽核兩個前例，本集略過。這是報告的整理，不是法律意見。\n・「問題分三堆」的完整地圖、SKILL.md 對 pattern 欄位的對照、Economic Index 老手與新手的比較，細節在原文。\n\n原文：〈帽子可以借，印章借不走：一人公司裡的 AI-native SDLC〉https://imitator.ai-apps.work/r/sdlc-seal\n\n今晚的 breakpoint：\n1. 程式寫得比人讀得快以後，瓶頸變成蓋章；同時開幾個 session，照你審得完的數量。\n2. 帽子可以借、員工可以請，章只有一顆：程式可以執行授權，但不能承擔責任。\n3. 事先蓋的章要寫範圍、理由、期限，到期重蓋；沒有第二雙眼睛，就用時間當第二雙眼睛。\n\n上一集：EP74 AI 寫程式了，design pattern 還要學嗎？\n延伸收聽：EP66 沒人想填的 CRM，AI 拆掉了哪一半？\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "sdlc-seal",
+ "source_url": "https://imitator.ai-apps.work/r/sdlc-seal",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "report_version": "2026-09-11",
+ "audio": {
+  "file": "ep75-one-seal.mp3",
+  "bytes": 8405863,
+  "sha256": "16fea897d0371f4c87c46bf92355cadd197868839e803da101a1c73ede2c2488",
+  "duration_s": 525.3,
+  "duration": "8:45",
+  "lufs": -17.4
+ },
+ "youtube": {
+  "title": "一個人帶著 AI 做產品，什麼交不出去？帽子可以借，印章借不走",
+  "thumbnail": [
+   [
+    "一人公司＋AI",
+    "章只有一顆"
+   ],
+   [
+    "事先蓋好的章",
+    "出事算誰？"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-14T20:00:00+08:00",
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 3,
+  "selection": "select_takes.py --asr breeze-modal --consistency --neighbour ; 改稿重念（聽錯的詞）＋補錄 ; steady_pick ; 手動換 take（s01、s04、s07）",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle --tame"
+ },
+ "qa": {
+  "breeze_cer_mean": 0.017,
+  "gemini_cer_mean": 0.012,
+  "jitter_semitones": 0.228,
+  "gates": "Flash-Lite Batch；聽錯的詞改說法重念 9 段（維運、審得完、一人公司、AI 審 AI、上線授權、出事算誰、那顆章）；兩套都標的只有虛詞「地／的」和片尾句",
+  "manual_pick": "s01 take2（take4 把定理、六站念錯）、s04 take2（上線前→上限）、s07 take2",
+  "affect": "抽樣 s02、s03、s04、s07：Clarence 12/8 說語氣用我選的，沒套用 tags",
+  "fact_check": "Gemini 改寫加了寫扣、六站說成每一站都要確認、拿掉前例、breakpoint 改短；整段照 sources 重寫",
+  "sibilance": "尖音 0 格、最尖 +2.5 dB、口哨 3 格",
+  "twtone": "qa/twtone.md",
+  "terms": "Ping、pong 判英文念法",
+  "asr": "Modal"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "segment": "s08_adr",
+ "position": "第 9 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "7935d9a3058da1d5f232ef29207b4a0cffdcae0b84cc83df35451aaac617a40b",
+ "previous_context": "一路追上去，最後一定停在某個人身上啦。因為程式本身，是不會替你背責任的。",
+ "original": {
+  "text": "在一人公司裡，寫 hook 的、核准的、半夜接到警報的都是你，所以算誰沒有懸念。真正的問題變成：三個月前寫下這條規則的你，當時假設了什麼，現在的你還記得嗎？這剛好回到上一集的問題。skills 像半本《A Pattern Language》：有詞彙、有順序，缺的是「力」，也就是為什麼這樣做、取捨是什麼。2011 年就有現成的格式可以補，叫架構決策紀錄，每份固定寫標題、情境、決定、狀態、後果。所以事先蓋的章，要像一份授權書：寫明範圍、理由和期限，到期就重蓋。",
+  "lint": {
+   "chars": 224,
+   "precise_numbers": [
+    "2011"
+   ],
+   "enumerations": [],
+   "sentences": 6,
+   "avg_sentence_len": 36.3,
+   "max_sentence_len": 58,
+   "sentences_over_20": 5,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 0
+  }
+ },
+ "candidates": [
+  {
+   "text": "如果你是一人公司，<short pause>\n寫 hook 的是你，\n半夜爬起來看警報的也是你。\n所以責任在誰身上，根本不用查。\n問題其實是現在的你，\n還記不記得幾個月前的自己到底在想什麼？\n你當初做了什麼假設？\n<laugh> 你肯定早就忘光了對吧？\n其實十幾年前就有人想過這件事。\n軟體界有一種做法，\n叫做架構決策紀錄，簡稱 ADR。\n它把每次重大的決定寫下來，\n說清楚當下的情境、為什麼這樣選，\n還有之後要承擔什麼代價。\n所以事先蓋章不是給一張空白支票。\n它比較像是一份授權書，\n寫清楚範圍、理由還有期限，\n時間到了就要重新檢查一次啦。",
+   "lint": {
+    "chars": 230,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 10,
+    "avg_sentence_len": 22.0,
+    "max_sentence_len": 40,
+    "sentences_over_20": 5,
+    "particles_per_100": 0.9,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "在一人公司裡面，寫規則的是你。<short pause>\n按核准的是你，半夜被叫醒的也是你。\n所以要怪誰，其實根本沒有懸念啦。\n真正的問題，是過去的你跟現在的你。\n幾個月前寫規則時，你當時做了什麼假設？\n你現在自己還記得嗎？\n然後很多時候，規則只寫了要怎麼做嘛。\n最關鍵的為什麼要這樣做，完全沒寫。\n中間做了什麼取捨，也沒留下來。\n這就像只留了半本說明書。<short pause>\n二零一一年有人提出解法，叫架構決策紀錄。\n它固定把情境、決定跟後果都交代清楚。\n所以事先蓋章，就要像簽一份授權書。\n把範圍、理由跟期限都寫明白。\n時間到了，就重新檢查一次再蓋囉。",
+   "lint": {
+    "chars": 241,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 15,
+    "avg_sentence_len": 15.1,
+    "max_sentence_len": 19,
+    "sentences_over_20": 0,
+    "particles_per_100": 0.8,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "像在一人公司裡，寫 hook 的全都是你嘛。<short pause>半夜收警報的也是你，算誰完全沒有懸念。真正的問題，其實是過去的你對上現在的你。你想想看，幾個月前寫下這條規則的你，當時做了什麼假設，現在的你還記得嗎？很多規則只寫怎麼做，卻沒寫背後的取捨。其實二零一一年就有人提出解法了喔。那個格式叫架構決策紀錄。它會把當時的情境、決定還有後果寫下來。所以事先蓋章，要像簽一份授權書一樣。講清楚授權範圍、理由還有期限。時間到了就拿出來重蓋，對吧？",
+   "lint": {
+    "chars": 209,
+    "precise_numbers": [],
+    "enumerations": [],
+    "sentences": 11,
+    "avg_sentence_len": 18.0,
+    "max_sentence_len": 35,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.4,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "在一人公司裡面，寫規則的是你。<short pause>按核准的是你，半夜被叫醒的也是你。所以要怪誰，其實根本沒有懸念啦。真正的問題，是過去的你跟現在的你。幾個月前寫規則時，你當時做了什麼假設？你現在自己還記得嗎？然後很多時候，規則只寫了要怎麼做嘛。最關鍵的為什麼要這樣做，完全沒寫。中間做了什麼取捨，也沒留下來。這就像只留了半本說明書。<short pause>二零一一年有人提出解法，叫架構決策紀錄。它固定把情境、決定跟後果都交代清楚。所以事先蓋章，就要像簽一份授權書。把範圍、理由跟期限都寫明白。時間到了，就重新檢查一次再蓋囉。",
+   "to": "在一人公司裡，寫 hook 的、核准的、半夜接到警報的，都是你，所以算誰沒有懸念。真正的問題變成：三個月前寫下這條規則的你，當時假設了什麼？現在的你，還記得嗎？<short pause>這剛好回到上一集的問題。skills 像半本《A Pattern Language》，有詞彙、有順序，缺的是「力」，也就是為什麼這樣做、取捨是什麼。這個早就有現成的格式，叫架構決策紀錄，每一份固定寫標題、情境、決定、狀態、後果。所以事先蓋的章，要像一份授權書：寫清楚範圍、理由和期限，到期就重蓋。",
+   "reason": "整段照 sources 重寫：Gemini 改寫有評語、事實走樣、漏掉迴圈與出處"
+  },
+  {
+   "from": "在一人公司裡，寫 hook 的、核准的、半夜接到警報的，都是你，所以算誰沒有懸念。真正的問題變成：三個月前寫下這條規則的你，當時假設了什麼？現在的你，還記得嗎？<short pause>這剛好回到上一集的問題。skills 像半本《A Pattern Language》，有詞彙、有順序，缺的是「力」，也就是為什麼這樣做、取捨是什麼。這個早就有現成的格式，叫架構決策紀錄，每一份固定寫標題、情境、決定、狀態、後果。所以事先蓋的章，要像一份授權書：寫清楚範圍、理由和期限，到期就重蓋。",
+   "to": "在一人公司裡，寫 hook 的、核准的、半夜接到警報的，都是你，所以算誰沒有懸念。真正的問題變成：三個月前寫下這條規則的你，當時假設了什麼？現在的你，還記得嗎？大概很難吧。<short pause>這剛好回到上一集的問題。skills 像半本《A Pattern Language》，有詞彙、有順序，缺的是「力」，也就是為什麼這樣做、取捨是什麼。這個早就有現成的格式，叫架構決策紀錄，每一份固定寫標題、情境、決定、狀態、後果。所以事先蓋的章，要像一份授權書：寫清楚範圍、理由和期限，到期就重蓋。",
+   "reason": "語助詞、這份報告（bare_report）"
+  },
+  {
+   "from": "在一人公司裡，寫 hook 的、核准的、半夜接到警報的，都是你，所以算誰沒有懸念。真正的問題變成：三個月前寫下這條規則的你，當時假設了什麼？現在的你，還記得嗎？大概很難吧。<short pause>這剛好回到上一集的問題。skills 像半本《A Pattern Language》，有詞彙、有順序，缺的是「力」，也就是為什麼這樣做、取捨是什麼。這個早就有現成的格式，叫架構決策紀錄，每一份固定寫標題、情境、決定、狀態、後果。所以事先蓋的章，要像一份授權書：寫清楚範圍、理由和期限，到期就重蓋。",
+   "to": "在一個人的公司裡，寫 hook 的、核准的、半夜接到警報的，都是你，所以算誰沒有懸念。真正的問題變成：三個月前寫下這條規則的你，當時假設了什麼？現在的你，還記得嗎？大概很難吧。<short pause>這剛好回到上一集的問題。skills 像半本《A Pattern Language》，有詞彙、有順序，缺的是那股「力」，也就是為什麼這樣做、取捨是什麼。這個早就有現成的格式，叫架構決策紀錄，每一份固定寫標題、情境、決定、狀態、後果。所以事先蓋的章，要像一份授權書：寫清楚範圍、理由和期限，到期就重蓋。",
+   "reason": "ASR 兩套或三個 take 都聽錯的詞改說法（整潔、校驗、審、維運、一人公司…）"
+  }
+ ]
+}

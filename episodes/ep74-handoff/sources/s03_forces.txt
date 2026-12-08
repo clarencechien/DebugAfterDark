@@ -1,0 +1,33 @@
+不變 · 目的與力
+  同樣的麻煩一直回來，
+所以才需要交接
+  證明、review、cowork，哪一個才是真正的目的？
+    看點
+    目的一直是 cowork：讓下一個腦袋不必從頭想。證明和 review 不是目的，是不同年代建立信任的手段；到了數位同事這一代，手段變成可以重跑的關卡。
+  另一個沒變的是「力」。Alexander 說 pattern 解的是互相拉扯的力；軟體裡有幾股力從 1936 年一路拉到今天，每一代同事只是替同一個解法換了名字。下面每一條線是一股力，每一站是某個年代給它取的名字：
+    五股力，三個年代的名字
+    線沒斷過，站名一直在換。
+      數學家同事
+工程師同事
+數位同事
+        狀態歸誰管
+          數學家同事號誌、Actor 模型Dijkstra 1960 年代 · Hewitt 1973
+          工程師同事Aggregate、Actor 框架Evans 2003 · Akka 2009 · Orleans 2014
+          數位同事各自獨立 context 的 subagent、Durable Objects2025—
+        流程怎麼走
+          數學家同事有限自動機McCulloch · Pitts 1943 · Kleene 1951
+          工程師同事State 模式、狀態圖Harel 1987 · GoF 1994
+          數位同事Workflow：用寫死的流程把模型框住Anthropic 2024
+        變動怎麼隔離
+          數學家同事資訊隱藏、抽象資料型別Parnas 1972 · Liskov 1974
+          工程師同事開放封閉、依賴反轉、AdapterMeyer 1988 · GoF 1994 · Martin 1996
+          數位同事依賴方向寫進 linterOpenAI 2026 · Uncle Bob 2026
+        失敗了怎麼辦
+          數學家同事冪等Peirce 1870
+          工程師同事冪等接收者、Circuit BreakerHohpe · Woolf 2003 · Nygard 2007
+          數位同事產生—驗證迴圈、可中斷重跑的任務Anthropic 2024
+        對不對怎麼知道
+          數學家同事前置與後置條件Hoare 1969
+          工程師同事Design by Contract、測試先行、code reviewMeyer 1986 · Beck 1999
+          數位同事驗收規格＋mutation testing 當關卡Uncle Bob 2026
+  看狀態那條線：號誌、Actor、Aggregate、Durable Objects、各自獨立 context 的 subagent，名字換了好幾次，解的都是「兩個人同時改同一份資料」。流程那條線藏著一段巧合：1943 年 McCulloch 與 Pitts 的同一篇論文，一邊被 Kleene 整理成有限自動機，一邊長成了神經網路；2024 年 Anthropic 說的 workflow，就是用前者把後者框起來。

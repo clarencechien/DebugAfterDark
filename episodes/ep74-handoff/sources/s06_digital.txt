@@ -1,0 +1,5 @@
+數位同事2022—
+  2022 年 ChatGPT 上線。2024 年 Anthropic 整理出 prompt chaining、routing、orchestrator-workers 等代理模式，拆開來大多是 Pipes and Filters、Strategy、Master-Worker 換了新名字。真正新的是速度：數位同事產出程式碼，比人類同事讀得還快。2026 年 2 月 OpenAI 公布一個實驗，約一百萬行程式碼，人手寫的是 0 行，架構靠自訂 linter 強制依賴方向；4 月 Birgitta Böckeler 把這套做法拆成事前引導的 guides 和事後檢查的 sensors。
+  “My current strategy is to not read any of the code written by my agents.”
+  Robert C. Martin，2026 年 7 月於 X（依《Uncle Bob 為何不讀》整理）
+  寫《Clean Code》的人不讀程式碼了，但他沒有取消校驗：人讀驗收規格和架構，數位同事寫實作，mutation testing、coverage、依賴檢查負責擋。SOLID 還在，只是從請同事遵守的美德，變成數位同事繞不過去的 linter。
