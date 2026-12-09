@@ -1201,16 +1201,20 @@
    "kind": "video",
    "parent": "ep24",
    "title": "月租六萬住六千萬，你是盤子嗎？",
-   "stage": "排隊",
+   "stage": "已渲染",
    "line": "錢",
    "opening": {
     "planned": "A"
    },
-   "updatedAt": "2026-12-07T14:06:01+08:00",
-   "updatedBy": "state_bootstrap.py",
+   "updatedAt": "2026-12-09T10:41:16+08:00",
+   "updatedBy": "render.js",
    "publishAt": "2026-12-15T12:00+08:00",
    "files": {
     "dir": "episodes/ep24-rent-or-plate/video"
+   },
+   "render": {
+    "opening": "A",
+    "mp4": "/root/ep24/ep24-rent-or-plate-A.mp4"
    }
   },
   "ep24-short": {
