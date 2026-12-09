@@ -1,0 +1,152 @@
+{
+ "limits": {
+  "neighbour_sim": 0.93,
+  "pitch_hz": 6.0,
+  "centroid_hz": 350.0,
+  "lufs_db": 1.0,
+  "seam_hz": 400.0,
+  "pace": 0.1
+ },
+ "segments": [
+  {
+   "id": "s00_open",
+   "start": "0:03",
+   "pitch_hz": 97.6,
+   "centroid_hz": 2460,
+   "lufs": -20.0,
+   "sim_prev": null,
+   "sim_next": 0.972,
+   "sim_episode": 0.984,
+   "seam_hz": null,
+   "chars_per_s": 4.12,
+   "issues": []
+  },
+  {
+   "id": "s01_rack",
+   "start": "0:45",
+   "pitch_hz": 95.6,
+   "centroid_hz": 2433,
+   "lufs": -20.0,
+   "sim_prev": 0.972,
+   "sim_next": 0.974,
+   "sim_episode": 0.99,
+   "seam_hz": 425,
+   "chars_per_s": 3.91,
+   "issues": [
+    "接縫亮度跳 +425 Hz"
+   ]
+  },
+  {
+   "id": "s02_split",
+   "start": "1:35",
+   "pitch_hz": 96.0,
+   "centroid_hz": 2395,
+   "lufs": -20.0,
+   "sim_prev": 0.974,
+   "sim_next": 0.957,
+   "sim_episode": 0.981,
+   "seam_hz": -824,
+   "chars_per_s": 3.95,
+   "issues": [
+    "接縫亮度跳 -824 Hz"
+   ]
+  },
+  {
+   "id": "s03_margin",
+   "start": "2:24",
+   "pitch_hz": 97.6,
+   "centroid_hz": 2186,
+   "lufs": -20.0,
+   "sim_prev": 0.957,
+   "sim_next": 0.982,
+   "sim_episode": 0.987,
+   "seam_hz": -56,
+   "chars_per_s": 3.66,
+   "issues": [
+    "語速偏 -11%"
+   ]
+  },
+  {
+   "id": "s04_passthrough",
+   "start": "3:05",
+   "pitch_hz": 99.6,
+   "centroid_hz": 2212,
+   "lufs": -20.0,
+   "sim_prev": 0.982,
+   "sim_next": 0.983,
+   "sim_episode": 0.99,
+   "seam_hz": 194,
+   "chars_per_s": 4.12,
+   "issues": []
+  },
+  {
+   "id": "s05_cash",
+   "start": "4:01",
+   "pitch_hz": 99.2,
+   "centroid_hz": 2367,
+   "lufs": -20.0,
+   "sim_prev": 0.983,
+   "sim_next": 0.972,
+   "sim_episode": 0.988,
+   "seam_hz": -206,
+   "chars_per_s": 3.85,
+   "issues": []
+  },
+  {
+   "id": "s06_growing",
+   "start": "4:47",
+   "pitch_hz": 94.5,
+   "centroid_hz": 2294,
+   "lufs": -20.0,
+   "sim_prev": 0.972,
+   "sim_next": 0.977,
+   "sim_episode": 0.987,
+   "seam_hz": 103,
+   "chars_per_s": 4.22,
+   "issues": []
+  },
+  {
+   "id": "s07_tsmc",
+   "start": "5:44",
+   "pitch_hz": 92.3,
+   "centroid_hz": 2374,
+   "lufs": -20.0,
+   "sim_prev": 0.977,
+   "sim_next": 0.989,
+   "sim_episode": 0.988,
+   "seam_hz": 521,
+   "chars_per_s": 4.28,
+   "issues": [
+    "接縫亮度跳 +521 Hz"
+   ]
+  },
+  {
+   "id": "s08_you",
+   "start": "6:40",
+   "pitch_hz": 93.8,
+   "centroid_hz": 2526,
+   "lufs": -20.0,
+   "sim_prev": 0.989,
+   "sim_next": 0.97,
+   "sim_episode": 0.986,
+   "seam_hz": -346,
+   "chars_per_s": 4.41,
+   "issues": []
+  },
+  {
+   "id": "s09_outro",
+   "start": "7:47",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2514,
+   "lufs": -20.0,
+   "sim_prev": 0.97,
+   "sim_next": null,
+   "sim_episode": 0.984,
+   "seam_hz": -524,
+   "chars_per_s": 4.12,
+   "issues": [
+    "接縫亮度跳 -524 Hz"
+   ]
+  }
+ ]
+}

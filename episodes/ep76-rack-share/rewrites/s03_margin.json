@@ -1,0 +1,145 @@
+{
+ "segment": "s03_margin",
+ "position": "第 4 段，共 10 段",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "a7ff06eb6bb12b562462c3dd261ad146c04fb214f3c3e4f9e947fc19465a86b9",
+ "previous_context": "那剩下的錢去哪裡了？其實大多給了記憶體跟其他外國零件。",
+ "original": {
+  "text": "這九塊是推估，可是公司的財報是實的。拿同一季的財報擺在一起看，就很清楚了。<short pause>每一百塊營收，輝達留下大約六十七塊的營業利益，台積電大約五十九塊。那鴻海、廣達、緯創呢？三到四塊。所以台灣公司其實分成兩群：台積電跟輝達站在同一邊，組裝廠在另一頭，每一百塊留下來的，差了十五到二十倍。<short pause>那問題就來了。組裝廠賺得這麼薄，營收怎麼會衝到一季破兆？",
+  "lint": {
+   "chars": 165,
+   "precise_numbers": [
+    "一百",
+    "六十七",
+    "五十九",
+    "一百",
+    "十五",
+    "二十"
+   ],
+   "enumerations": [],
+   "sentences": 8,
+   "avg_sentence_len": 19.6,
+   "max_sentence_len": 50,
+   "sentences_over_20": 2,
+   "particles_per_100": 0.0,
+   "written_words": [
+    "推估"
+   ],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 2,
+   "tags": 2
+  }
+ },
+ "candidates": [
+  {
+   "text": "剛才拆零件只是抓個大概，那直接看財報呢？把同一季財報排在一起，其實超清楚的。<short pause>每賣一百塊的伺服器，Nvidia 可以留下大約六十七塊。台積電也很厲害，能留下快六十塊喔。組裝廠像鴻海跟廣達，就只能留三到四塊。<short pause>你想想看，這中間差了快二十倍耶。所以台灣公司其實分成了兩邊。台積電跟 Nvidia 站在同一邊，組裝廠被留在另一頭。那既然賺得這麼薄，營收到底怎麼衝上一季破兆的？",
+   "lint": {
+    "chars": 180,
+    "precise_numbers": [
+     "一百",
+     "六十七",
+     "六十",
+     "二十"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 19.0,
+    "max_sentence_len": 26,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "剛才講的機櫃只是推算，直接看財報最清楚。<short pause>你看每一百塊營收，本業真正能賺多少？其實 Nvidia 留了大約六十七塊，台積電也有將近六十塊喔。那鴻海、廣達這些組裝廠呢？大概只有三到四塊啦。所以台灣公司基本上分成了兩群，台積電跟 Nvidia 站一邊，跟組裝廠差了快二十倍。<short pause>那組裝廠利潤這麼薄，營收怎麼還能一季衝破一兆？",
+   "lint": {
+    "chars": 153,
+    "precise_numbers": [
+     "一百",
+     "六十七",
+     "六十",
+     "二十"
+    ],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 20.9,
+    "max_sentence_len": 39,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "如果不看零件，直接把財報攤開來看呢？\n把同一季數字排在一起就很清楚了喔。<short pause>\n營業利益率，就是賣一百塊本業留幾塊。\n像 Nvidia 每一百塊，能留下大約六十七塊。\n台積電也很強，能留差不多六十塊。\n那台灣的伺服器組裝廠呢？\n其實大概只有三到四塊啦。\n所以台灣公司其實分成了兩邊，\n台積電本業賺的比例，\n是組裝廠的十五到二十倍。<short pause>\n你想想看嘛，利潤既然這麼薄，\n他們的營收到底怎麼衝到破兆的？",
+   "lint": {
+    "chars": 180,
+    "precise_numbers": [
+     "一百",
+     "一百",
+     "六十七",
+     "六十",
+     "十五",
+     "二十"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 19.0,
+    "max_sentence_len": 35,
+    "sentences_over_20": 3,
+    "particles_per_100": 1.7,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 2
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 0,
+ "manual_edits": [
+  {
+   "from": "剛才拆零件只是抓個大概，那直接看財報呢？把同一季財報排在一起，其實超清楚的。<short pause>每賣一百塊的伺服器，Nvidia 可以留下大約六十七塊。台積電也很厲害，能留下快六十塊喔。組裝廠像鴻海跟廣達，就只能留三到四塊。<short pause>你想想看，這中間差了快二十倍耶。所以台灣公司其實分成了兩邊。台積電跟 Nvidia 站在同一邊，組裝廠被留在另一頭。那既然賺得這麼薄，營收到底怎麼衝上一季破兆的？",
+   "to": "這九塊是估的，可是公司的財報，是真正的數字喔。拿同一季的財報擺在一起看，就很清楚了。<short pause>每一百塊營收，輝達留下大約六十七塊營業利益，台積電將近六十塊。那鴻海、廣達、緯創呢？三到四塊而已。所以台灣公司其實分成兩群。台積電跟輝達站在同一邊，組裝廠在另一頭。每一百塊留下來的，差了十幾二十倍。<short pause>那問題就來了。組裝廠賺得這麼少，營收怎麼會一季就超過一兆台幣？",
+   "reason": "整段改回照 sources 寫的草稿：Gemini 改寫拿掉名詞解釋、加評語和「講白了／你想想看」、數字走樣（台灣「賺不到十塊」、五十三點五、百分之二十二）、把推論講成結論（薪水看市場行情）、零零五零那段偏向建議"
+  },
+  {
+   "from": "這九塊是估的，可是公司的財報，是真正的數字喔。拿同一季的財報擺在一起看，就很清楚了。<short pause>每一百塊營收，輝達留下大約六十七塊營業利益，台積電將近六十塊。那鴻海、廣達、緯創呢？三到四塊而已。所以台灣公司其實分成兩群。台積電跟輝達站在同一邊，組裝廠在另一頭。每一百塊留下來的，差了十幾二十倍。<short pause>那問題就來了。組裝廠賺得這麼少，營收怎麼會一季就超過一兆台幣？",
+   "to": "欸你可能會說，這是估的嘛，準不準？沒關係，我們換個角度，直接看財報。財報就是真的數字了。<short pause>同一季，每一百塊營收，輝達留下來大概六十七塊。台積電也不差，將近六十塊。那鴻海、廣達、緯創呢？三到四塊。你看，台灣公司其實分成兩邊。台積電跟輝達是同一掛的，組裝廠在另外一頭，中間差了十幾二十倍。那奇怪了，組裝廠賺這麼少，營收怎麼會一季就超過一兆台幣？",
+   "reason": "v2/v3：Clarence 12/9 試聽說整集像照本宣科、沒有 podcast 感（s06 停頓多像念書）→ 改成聊天口氣：短句、對聽眾說話、代購比喻、少「這份報告」開頭、少停頓標記"
+  }
+ ]
+}
