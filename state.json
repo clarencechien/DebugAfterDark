@@ -2788,20 +2788,34 @@
    "title": "AI 短劇真的打爆真人短劇了嗎？做一集的成本、產量、播放和營收差多少？中國對 AI 短劇加上審查（實際是誰發的、管什麼），接下來會怎樣？（Clarence 12/4 投稿）",
    "stage": "等你看",
    "series": "錢",
-   "updatedAt": "2026-12-08T22:04:40+08:00",
-   "updatedBy": "auto-research thread",
+   "updatedAt": "2026-12-09T08:22:19+08:00",
+   "updatedBy": "api_draft.py",
    "priority": 38,
-   "version": "v1",
+   "version": "v1.1",
    "files": {
-    "report": "research/runs/2026-W50/api/Q103-report.html"
+    "report": "research/runs/2026-W50/api/Q103-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q103 報告 v1",
+    "what": "看 Q103 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q103 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q103-report.html",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "Q104": {
    "kind": "report",
