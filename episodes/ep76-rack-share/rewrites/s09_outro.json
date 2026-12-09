@@ -1,0 +1,143 @@
+{
+ "segment": "s09_outro",
+ "position": "第 10 段，共 10 段（最後一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "1e85dc9dcca74b7fbfe61708591ead8bdf6a09573c3c3853050296ccfb6eae7b",
+ "previous_context": "而且看年終獎金的月數，做伺服器的反而還稍微多一點。說穿了，薪水看的是市場行情，不是看老闆利潤有多高啦。",
+ "original": {
+  "text": "好，今晚的 breakpoint。<short pause>第一，一台 AI 機櫃賣一百塊，台灣公司收進來大約二十幾塊，真正賺到的大約九塊，輝達賺五十幾塊。第二，組裝廠營收上兆，是因為晶片的錢從帳上經過；要看誰賺到，就看營業利益那一行。第三，台灣賺到的那一成，八成集中在台積電一家；說台灣是 AI 最大贏家之前，先問一句，說的是台積電，還是組裝廠。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+  "lint": {
+   "chars": 193,
+   "precise_numbers": [
+    "一百",
+    "二十",
+    "五十"
+   ],
+   "enumerations": [
+    "第一",
+    "第二",
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 26.6,
+   "max_sentence_len": 53,
+   "sentences_over_20": 4,
+   "particles_per_100": 0.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 0,
+   "tags": 1
+  }
+ },
+ "candidates": [
+  {
+   "text": "好，今晚的 breakpoint。<short pause>第一，一百塊的機櫃，台灣大概賺九塊。大頭還是被 Nvidia 拿走五十幾塊。再來，組裝廠營收衝那麼高，其實只是晶片的錢從帳上經過。你想想看，要看誰真的賺到，是不是看營業利益才準？最後，台灣留下來的利潤，其實大半都在台積電一家喔。講最大贏家前，要先分清楚是哪一家啦。原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 183,
+    "precise_numbers": [
+     "一百",
+     "五十"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 17.3,
+    "max_sentence_len": 26,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 1,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>\n第一，一台一百塊的機櫃，台灣賺不到十塊。\n大部分的利潤，其實都被輝達拿走了。\n第二，組裝廠營收衝很高，那錢去哪裡了？\n晶片的錢只是剛好路過，要看利潤才準啦。\n第三，台灣留下來的利潤，大半都在台積電。\n大家說台灣是最大贏家，到底是在講誰？對吧？\n原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 169,
+    "precise_numbers": [
+     "一百"
+    ],
+    "enumerations": [
+     "第一",
+     "第二",
+     "第三"
+    ],
+    "sentences": 11,
+    "avg_sentence_len": 14.4,
+    "max_sentence_len": 21,
+    "sentences_over_20": 1,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 3,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "好，今晚的 breakpoint。<short pause>第一個，一台 AI 機櫃如果賣一百塊，台灣公司收二十幾塊，真正賺到的不到十塊啦。其他一大半都被 Nvidia 賺走。再來，組裝廠營收衝很高，錢其實只是從帳上路過。想知道誰真的賺到，你看營業利益最準，對吧？最後，台灣留下來的利潤，其實大半都在台積電。大家說台灣是 AI 大贏家，到底是誰在贏啊？原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "lint": {
+    "chars": 193,
+    "precise_numbers": [
+     "一百",
+     "二十"
+    ],
+    "enumerations": [
+     "第一"
+    ],
+    "sentences": 10,
+    "avg_sentence_len": 18.3,
+    "max_sentence_len": 37,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.0,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "好，今晚的 breakpoint。<short pause>第一，一台一百塊的機櫃，台灣賺不到十塊。大部分的利潤，其實都被輝達拿走了。第二，組裝廠營收衝很高，那錢去哪裡了？晶片的錢只是剛好路過，要看利潤才準啦。第三，台灣留下來的利潤，大半都在台積電。大家說台灣是最大贏家，到底是在講誰？對吧？原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。<short pause>第一，一台 AI 機櫃賣一百塊，台灣公司收進來大約二十幾塊，真正賺到的大約九塊。輝達呢，賺五十幾塊。第二，組裝廠營收上兆，是因為晶片的錢從帳上經過。要看誰賺到，就看營業利益那一行。第三，台灣公司賺到的利潤，八成集中在台積電一家。所以說台灣是 AI 最大贏家之前，先問一句：說的是台積電，還是組裝廠？原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "整段改回照 sources 寫的草稿：Gemini 改寫拿掉名詞解釋、加評語和「講白了／你想想看」、數字走樣（台灣「賺不到十塊」、五十三點五、百分之二十二）、把推論講成結論（薪水看市場行情）、零零五零那段偏向建議"
+  },
+  {
+   "from": "好，今晚的 breakpoint。<short pause>第一，一台 AI 機櫃賣一百塊，台灣公司收進來大約二十幾塊，真正賺到的大約九塊。輝達呢，賺五十幾塊。第二，組裝廠營收上兆，是因為晶片的錢從帳上經過。要看誰賺到，就看營業利益那一行。第三，台灣公司賺到的利潤，八成集中在台積電一家。所以說台灣是 AI 最大贏家之前，先問一句：說的是台積電，還是組裝廠？原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "to": "好，今晚的 breakpoint。<short pause>第一，一台 AI 機櫃賣一百塊，台灣公司收進來二十幾塊，真正賺到的大概九塊，輝達賺五十幾塊。第二，組裝廠營收那麼大，是因為晶片的錢從它帳上經過，要看誰賺到，就看營業利益。第三，台灣公司賺的錢，八成在台積電一家。所以下次聽到台灣是 AI 最大贏家，可以先問一句，說的是台積電，還是組裝廠？原文連結在節目資訊欄。我是 Ping，有收到的話，回我一個 pong。下次見。",
+   "reason": "v2/v3：Clarence 12/9 試聽說整集像照本宣科、沒有 podcast 感（s06 停頓多像念書）→ 改成聊天口氣：短句、對聽眾說話、代購比喻、少「這份報告」開頭、少停頓標記"
+  }
+ ]
+}

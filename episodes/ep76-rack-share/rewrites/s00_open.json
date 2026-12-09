@@ -1,0 +1,131 @@
+{
+ "segment": "s00_open",
+ "position": "第 1 段，共 10 段（第一段）",
+ "avoid": [],
+ "recap": null,
+ "model": "gemini-3.8-flash",
+ "temperature": 0.8,
+ "prompt_sha256": "571852b81e9491a1df9f42a913f11f1ccc1284289d3a9507c952680f7d5bee5e",
+ "previous_context": "（這是第一段，沒有上一段）",
+ "original": {
+  "text": "鴻海、廣達、緯創這三家，今年第三季加起來賣出去的東西，比輝達同一季的營收還多四成。可是三家的營業利益加起來，只有輝達的十三分之一。<short pause>大家常說，台灣是 AI 最大的贏家，伺服器多半是台灣公司組的嘛。那今晚就來算一筆帳：一台 AI 機櫃如果賣一百塊，台灣公司到底賺幾塊？先講答案，錢經過台灣的很多，真正留下來當利潤的，大約一成。而且這一成，大半集中在同一家公司。是哪一家你大概想得到，不過比例可能比你想的還高喔。",
+  "lint": {
+   "chars": 199,
+   "precise_numbers": [
+    "十三",
+    "一百"
+   ],
+   "enumerations": [
+    "第三"
+   ],
+   "sentences": 7,
+   "avg_sentence_len": 27.4,
+   "max_sentence_len": 40,
+   "sentences_over_20": 6,
+   "particles_per_100": 1.0,
+   "written_words": [],
+   "jargon": [],
+   "self_corrections": 0,
+   "greeting": false,
+   "bare_report": 0,
+   "mainland_words": [],
+   "avoid_words": [],
+   "questions": 1,
+   "tags": 1
+  }
+ },
+ "candidates": [
+  {
+   "text": "鴻海、廣達和緯創三家加起來，賣出去的金額，比 Nvidia 還多四成。可是三家的利潤加在一起，只有 Nvidia 的十三分之一。<short pause>大家常說台灣是 AI 最大贏家，對吧？你想想看，如果一台機器賣一百塊，台灣公司到底能賺多少？講白了，很多錢只是從台灣過個水。真正留下來當利潤的，大約只有一成。然後這一成裡面，大半全都在台積電手裡。所以看似大家都在忙，大部分利潤其實只進了一家口袋喔。",
+   "lint": {
+    "chars": 182,
+    "precise_numbers": [
+     "十三",
+     "一百"
+    ],
+    "enumerations": [],
+    "sentences": 8,
+    "avg_sentence_len": 21.8,
+    "max_sentence_len": 32,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.1,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "鴻海、廣達加緯創，賣出去的金額比 Nvidia 還多四成。可是三家加起來的營業利益，只有 Nvidia 的十三分之一。<short pause>大家都說台灣是 AI 最大贏家，對吧？但這句話其實要分開來看。經過台灣公司的錢確實非常多。講白了就像水從水管流過去一樣。最後真正留下來當利潤的，大約只有一成左右。那這些利潤又跑到誰口袋了？其實大半都集中在台積電手裡喔。",
+   "lint": {
+    "chars": 162,
+    "precise_numbers": [
+     "十三"
+    ],
+    "enumerations": [],
+    "sentences": 9,
+    "avg_sentence_len": 17.0,
+    "max_sentence_len": 27,
+    "sentences_over_20": 2,
+    "particles_per_100": 1.2,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  },
+  {
+   "text": "鴻海、廣達加緯創賣出去的東西，\n單季營收比 Nvidia 還多四成。<short pause>\n可是這三家本業賺的錢加起來，\n只有 Nvidia 的十三分之一。\n大家都說台灣是 AI 最大贏家對吧？\n其實經過台灣公司的錢真的很多，\n但最後留下來當利潤的，\n大概只有一成。\n那這些利潤都去哪裡了？\n講白了，大半都在台積電手裡喔。\n這集我們就來算這筆帳，\n看看營收背後到底誰賺到錢。",
+   "lint": {
+    "chars": 159,
+    "precise_numbers": [
+     "十三"
+    ],
+    "enumerations": [],
+    "sentences": 7,
+    "avg_sentence_len": 21.7,
+    "max_sentence_len": 32,
+    "sentences_over_20": 4,
+    "particles_per_100": 1.3,
+    "written_words": [],
+    "jargon": [],
+    "self_corrections": 0,
+    "greeting": false,
+    "bare_report": 0,
+    "mainland_words": [],
+    "avoid_words": [],
+    "questions": 2,
+    "tags": 1
+   },
+   "round": 0,
+   "model_version": "gemini-3.8-flash"
+  }
+ ],
+ "chosen": 1,
+ "manual_edits": [
+  {
+   "from": "鴻海、廣達加緯創，賣出去的金額比 Nvidia 還多四成。可是三家加起來的營業利益，只有 Nvidia 的十三分之一。<short pause>大家都說台灣是 AI 最大贏家，對吧？但這句話其實要分開來看。經過台灣公司的錢確實非常多。講白了就像水從水管流過去一樣。最後真正留下來當利潤的，大約只有一成左右。那這些利潤又跑到誰口袋了？其實大半都集中在台積電手裡喔。",
+   "to": "鴻海、廣達、緯創這三家，今年第三季加起來賣出去的東西，比輝達同一季的營收還多四成。可是三家的營業利益加起來，只有輝達的十三分之一。<short pause>大家常說，台灣是 AI 最大的贏家嘛。伺服器多半是台灣公司組的，對吧？那今晚就來算一筆帳。一台 AI 機櫃如果賣一百塊，台灣公司到底賺幾塊？先講答案。錢經過台灣的很多，真正留下來當利潤的，大約一成。而且台灣賺到的利潤，大半集中在同一家公司。是哪一家，你大概想得到。不過比例，可能比你想的還高喔。",
+   "reason": "整段改回照 sources 寫的草稿：Gemini 改寫拿掉名詞解釋、加評語和「講白了／你想想看」、數字走樣（台灣「賺不到十塊」、五十三點五、百分之二十二）、把推論講成結論（薪水看市場行情）、零零五零那段偏向建議"
+  },
+  {
+   "from": "鴻海、廣達、緯創這三家，今年第三季加起來賣出去的東西，比輝達同一季的營收還多四成。可是三家的營業利益加起來，只有輝達的十三分之一。<short pause>大家常說，台灣是 AI 最大的贏家嘛。伺服器多半是台灣公司組的，對吧？那今晚就來算一筆帳。一台 AI 機櫃如果賣一百塊，台灣公司到底賺幾塊？先講答案。錢經過台灣的很多，真正留下來當利潤的，大約一成。而且台灣賺到的利潤，大半集中在同一家公司。是哪一家，你大概想得到。不過比例，可能比你想的還高喔。",
+   "to": "鴻海、廣達、緯創，這三家今年第三季加起來賣出去的東西，比輝達同一季還多四成喔。可是講到營業利益，三家加起來，只有輝達的十三分之一。<short pause>欸，大家不是常說，台灣是 AI 最大的贏家嗎？伺服器多半是台灣公司組的嘛。那今晚我們就來算一筆帳。一台 AI 機櫃，如果賣一百塊，台灣公司到底賺幾塊？先偷講答案，大概一成。而且這一成裡面，大部分都在同一家公司。是哪一家，你應該猜得到啦。不過比例，可能比你想的還誇張一點。",
+   "reason": "v2/v3：Clarence 12/9 試聽說整集像照本宣科、沒有 podcast 感（s06 停頓多像念書）→ 改成聊天口氣：短句、對聽眾說話、代購比喻、少「這份報告」開頭、少停頓標記"
+  }
+ ]
+}
