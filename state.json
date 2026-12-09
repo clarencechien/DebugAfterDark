@@ -2768,20 +2768,34 @@
    "title": "中國一直說算力被卡，為什麼影音、多模態模型還做得出來，有的還能量化後在自己的電腦跑？都是蒸餾出來的嗎？還是靠合成資料、架構效率、囤卡、海外租算力、國產晶片？（Clarence 12/4 投稿）（12/7 併入 Q46：不用中國模型的話，開放",
    "stage": "等你看",
    "series": "錢",
-   "updatedAt": "2026-12-08T21:08:56+08:00",
-   "updatedBy": "auto-research thread",
+   "updatedAt": "2026-12-09T08:22:26+08:00",
+   "updatedBy": "api_draft.py",
    "priority": 31,
-   "version": "v1",
+   "version": "v1.1",
    "files": {
-    "report": "research/runs/2026-W50/api/Q102-report.html"
+    "report": "research/runs/2026-W50/api/Q102-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q102 報告 v1",
+    "what": "看 Q102 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q102 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q102-report.html",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "Q103": {
    "kind": "report",
