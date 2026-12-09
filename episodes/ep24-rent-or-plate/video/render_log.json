@@ -1,0 +1,634 @@
+{
+ "episode": "ep24-rent-or-plate",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 56.22,
+   "gap_silence": [
+    3.12,
+    3.86
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 56.82,
+   "end": 65.94,
+   "method": "cross-correlation, peak ratio 10.7",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_couple",
+   "start": 66.54,
+   "fit": 66.54,
+   "end": 111.83,
+   "gap_silence": [
+    65.59,
+    66.67
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_floor",
+   "start": 112.43,
+   "fit": 112.46,
+   "end": 151.67,
+   "gap_silence": [
+    111.37,
+    112.43
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_plate",
+   "start": 152.27,
+   "fit": 152.27,
+   "end": 193.12,
+   "gap_silence": [
+    151.4,
+    152.48
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_renters",
+   "start": 193.72,
+   "fit": 193.72,
+   "end": 235.33,
+   "gap_silence": [
+    192.85,
+    193.89
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_owners",
+   "start": 235.93,
+   "fit": 235.94,
+   "end": 275.72,
+   "gap_silence": [
+    235.08,
+    235.93
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_ruler",
+   "start": 276.32,
+   "fit": 276.32,
+   "end": 335.21,
+   "gap_silence": [
+    275.47,
+    276.44
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_threshold",
+   "start": 335.81,
+   "fit": 335.81,
+   "end": 389.21,
+   "gap_silence": [
+    334.9,
+    335.99
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_scale",
+   "start": 389.81,
+   "fit": 389.81,
+   "end": 432.77,
+   "gap_silence": [
+    388.93,
+    389.96
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_pain",
+   "start": 433.37,
+   "fit": 433.37,
+   "end": 472.33,
+   "gap_silence": [
+    432.45,
+    433.37
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_weak",
+   "start": 472.93,
+   "fit": 472.93,
+   "end": 526.74,
+   "gap_silence": [
+    471.95,
+    473.08
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_certainty",
+   "start": 527.34,
+   "fit": 527.35,
+   "end": 575.54,
+   "gap_silence": [
+    526.5,
+    527.34
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_three",
+   "start": 576.14,
+   "fit": 576.15,
+   "end": 630.83,
+   "gap_silence": [
+    575.12,
+    576.14
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_outro",
+   "start": 631.43,
+   "fit": 631.43,
+   "end": 678.72,
+   "gap_silence": [
+    630.44,
+    631.64
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "月租六萬／住一間六千萬的房子",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.28,
+     "error_s": 0.28
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 674.23,
+     "speech_onset_video_t": 674.22,
+     "error_s": 0.01
+    },
+    {
+     "point": "數字句",
+     "cue": "主角是一對六十五歲的退休夫妻",
+     "video_t": 71.66,
+     "speech_onset_video_t": 71.72,
+     "error_s": 0.06
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先說好喔／這集只是模擬結果的整理",
+     "video_t": 62.94,
+     "speech_onset_video_t": 63.14,
+     "error_s": 0.2
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／租屋的弱點是房租上漲跟老了租不到",
+     "video_t": 654.67,
+     "speech_onset_video_t": 654.67,
+     "error_s": 0.0
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 192,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 14,
+   "shortest_s": 39.6,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 34,
+   "problems": []
+  },
+  "figures": {
+   "count": 7,
+   "rows": [
+    {
+     "seg": "s03_plate",
+     "figure": "visuals/chart-thousand.png",
+     "t": 151.03,
+     "source": "深夜 Debug EP26（勞保、勞退、國保）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_plate",
+     "figure": "visuals/chart-plate.png",
+     "t": 166.23,
+     "source": "〈租屋沒有比較差，差的是盤子〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_renters",
+     "figure": "visuals/chart-renters.png",
+     "t": 211.6,
+     "source": "〈租屋沒有比較差，差的是盤子〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_owners",
+     "figure": "visuals/chart-owners.png",
+     "t": 243.73,
+     "source": "〈租屋沒有比較差，差的是盤子〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_ruler",
+     "figure": "visuals/chart-cost.png",
+     "t": 307.08,
+     "source": "〈租屋沒有比較差，差的是盤子〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_threshold",
+     "figure": "visuals/chart-threshold.png",
+     "t": 343.89,
+     "source": "〈租屋沒有比較差，差的是盤子〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_scale",
+     "figure": "visuals/chart-scale.png",
+     "t": 415.61,
+     "source": "〈租屋沒有比較差，差的是盤子〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "住六千萬的房子",
+   "t": 0.0,
+   "source": "bysq 租買專題",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "被坑的人叫盤子",
+   "t": 9.08,
+   "source": "台灣俗語",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "能租就租",
+   "t": 38.61,
+   "source": "bysq 租買專題",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "全部資產",
+   "t": 18.24,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_couple",
+   "value": "模擬結果的整理",
+   "t": 64.44,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_couple",
+   "value": "六十五歲的夫妻",
+   "t": 71.66,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_couple",
+   "value": "過了一萬次",
+   "t": 94.18,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_floor",
+   "value": "年金",
+   "t": 111.47,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_floor",
+   "value": "生活費＋住房−年金",
+   "t": 118.95,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_floor",
+   "value": "每月補兩萬八",
+   "t": 143.85,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_plate",
+   "figure": "visuals/chart-thousand.png",
+   "t": 151.03,
+   "source": "深夜 Debug EP26（勞保、勞退、國保）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_plate",
+   "figure": "visuals/chart-plate.png",
+   "t": 166.23,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_renters",
+   "value": "破產率三點八",
+   "t": 197.68,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_renters",
+   "figure": "visuals/chart-renters.png",
+   "t": 211.6,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_owners",
+   "value": "百分之一以下",
+   "t": 233.83,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_owners",
+   "figure": "visuals/chart-owners.png",
+   "t": 243.73,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_owners",
+   "value": "盤子不小",
+   "t": 258.69,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_ruler",
+   "value": "租金收益率",
+   "t": 279.72,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_ruler",
+   "figure": "visuals/chart-cost.png",
+   "t": 307.08,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_ruler",
+   "value": "每年多漲三點二",
+   "t": 326.04,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_threshold",
+   "figure": "visuals/chart-threshold.png",
+   "t": 343.89,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_threshold",
+   "value": "超過年租三十倍就租",
+   "t": 370.01,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_threshold",
+   "value": "一點二到二點五",
+   "t": 381.81,
+   "source": "bysq 租買專題",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_scale",
+   "value": "收益率一點二",
+   "t": 394.33,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_scale",
+   "value": "勞保年金",
+   "t": 407.65,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_scale",
+   "figure": "visuals/chart-scale.png",
+   "t": 415.61,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_pain",
+   "value": "年金扛快七成",
+   "t": 439.15,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_pain",
+   "value": "比例決定租或買",
+   "t": 450.37,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_weak",
+   "value": "房租漲得比物價快",
+   "t": 478.01,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_weak",
+   "value": "三點八變七點九",
+   "t": 490.16,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_weak",
+   "value": "被拒絕四十次",
+   "t": 505.33,
+   "source": "Newtalk（2025-11-06）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_weak",
+   "value": "二點五到四點七",
+   "t": 517.61,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_certainty",
+   "value": "屋主破產率高估",
+   "t": 539.94,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_certainty",
+   "value": "一份確定",
+   "t": 550.58,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_certainty",
+   "value": "每年四十二萬",
+   "t": 564.62,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_three",
+   "value": "房子也是盤子",
+   "t": 579.62,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_three",
+   "value": "一千兩百到一千五",
+   "t": 595.06,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_three",
+   "value": "先算年租÷房價",
+   "t": 612.42,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_outro",
+   "value": "租屋的人不是盤子",
+   "t": 630.91,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_outro",
+   "value": "比例決定租或買",
+   "t": 641.39,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_outro",
+   "value": "買房買到的是確定",
+   "t": 654.67,
+   "source": "〈租屋沒有比較差，差的是盤子〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "月租 6 萬住 6000 萬，你是盤子嗎？"
+  },
+  {
+   "t": 53.22,
+   "name": "主角：一對 65 歲的退休夫妻"
+  },
+  {
+   "t": 108.83,
+   "name": "地板和缺口"
+  },
+  {
+   "t": 148.67,
+   "name": "盤子：全部資產，房子也算"
+  },
+  {
+   "t": 190.12,
+   "name": "租屋家庭：盤子小"
+  },
+  {
+   "t": 232.33,
+   "name": "有房的家庭：誰最辛苦"
+  },
+  {
+   "t": 272.72,
+   "name": "另一把尺：租金收益率"
+  },
+  {
+   "t": 332.21,
+   "name": "分界線：模擬再確認一次"
+  },
+  {
+   "t": 386.21,
+   "name": "回到開頭：月租 6 萬住 6000 萬"
+  },
+  {
+   "t": 429.77,
+   "name": "為什麼差這麼多：年金扛了多少"
+  },
+  {
+   "t": 469.33,
+   "name": "對租屋族還算客氣的三件事"
+  },
+  {
+   "t": 523.74,
+   "name": "屋主的退路模擬沒算"
+  },
+  {
+   "t": 572.54,
+   "name": "三種狀況怎麼選"
+  },
+  {
+   "t": 627.83,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}
