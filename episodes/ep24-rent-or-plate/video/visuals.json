@@ -1,0 +1,415 @@
+{
+ "report_label": "〈租屋沒有比較差，差的是盤子〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "月租 6 萬住 6000 萬，你是盤子嗎？",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "月租六萬，住一間六千萬的房子",
+     "top": "月租六萬",
+     "value": "住六千萬的房子",
+     "label": "佔便宜，還是被坑？",
+     "source": "bysq 租買專題"
+    },
+    {
+     "type": "number",
+     "anchor": "在台灣，被坑的人有個說法，叫做盤子",
+     "top": "台灣說法",
+     "value": "被坑的人叫盤子",
+     "label": "這份報告的盤子不一樣",
+     "source": "台灣俗語"
+    },
+    {
+     "type": "number",
+     "anchor": "能租就租，房價越貴越是如此",
+     "top": "同一個研究的另一份報告",
+     "value": "能租就租",
+     "label": "房價越貴越是如此",
+     "source": "bysq 租買專題"
+    },
+    {
+     "type": "number",
+     "anchor": "它把一個家庭的全部資產，連房子也算進去，叫做盤子",
+     "top": "這份報告的盤子",
+     "value": "全部資產",
+     "label": "連房子也算進去",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_couple",
+   "chapter": "主角：一對 65 歲的退休夫妻",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "這集只是模擬結果的整理",
+     "top": "先說好",
+     "value": "模擬結果的整理",
+     "label": "不是買房或投資建議",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "主角是一對六十五歲的退休夫妻",
+     "top": "主角",
+     "value": "六十五歲的夫妻",
+     "label": "勞保年金合計約四萬兩千",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "讓這對夫妻把退休生活過了一萬次",
+     "top": "美國將近九十年的報酬重排",
+     "value": "過了一萬次",
+     "label": "破產 = 人還在，帳戶先歸零",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_floor",
+   "chapter": "地板和缺口",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一個詞叫做地板",
+     "top": "地板",
+     "value": "年金",
+     "label": "活多久領多久",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二個詞叫做缺口",
+     "top": "缺口",
+     "value": "生活費＋住房−年金",
+     "label": "除以存款 = 缺口提領率",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "如果月租兩萬，每個月要從存款補的，就是兩萬八",
+     "top": "月租兩萬",
+     "value": "每月補兩萬八",
+     "label": "缺口幾乎全部來自住",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s03_plate",
+   "chapter": "盤子：全部資產，房子也算",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "租屋每個數字都會變差一級",
+     "image": "visuals/chart-thousand.png",
+     "caption": "雙薪夫妻都自提 6%、做滿 35 年，兩個勞退專戶約 1,060 萬",
+     "source": "深夜 Debug EP26（勞保、勞退、國保）"
+    },
+    {
+     "type": "figure",
+     "anchor": "那如果讓兩邊的盤子一樣大",
+     "image": "visuals/chart-plate.png",
+     "caption": "盤子一樣大：租屋的家庭破產率更低",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_renters",
+   "chapter": "租屋家庭：盤子小",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "算出來破產率大概是百分之三點八",
+     "top": "存款一千萬、月租兩萬",
+     "value": "破產率三點八",
+     "label": "盤子只有一千萬",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "那租屋到底要存多少才安全",
+     "image": "visuals/chart-renters.png",
+     "caption": "月租兩萬要存一千兩百萬；房租每多五千，存款多一百五到兩百萬",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s05_owners",
+   "chapter": "有房的家庭：誰最辛苦",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "那反過來看，自己有房子的人呢",
+     "top": "有房＋一千萬存款",
+     "value": "百分之一以下",
+     "label": "前三篇的主角",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "那哪種家庭最辛苦",
+     "image": "visuals/chart-owners.png",
+     "caption": "有房、存款只有三百萬：破產率四成二",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "叫做盤子不小，能動的太少",
+     "top": "這份報告說",
+     "value": "盤子不小",
+     "label": "能動的太少",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s06_ruler",
+   "chapter": "另一把尺：租金收益率",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "叫做租金收益率",
+     "top": "另一把尺",
+     "value": "租金收益率",
+     "label": "一年房租 ÷ 房價",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "算起來一年大約是房價的百分之四出頭",
+     "image": "visuals/chart-cost.png",
+     "caption": "買房拿不回來的錢，一年是房價的 4.4%",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "房價每年得比物價多漲百分之三點二",
+     "top": "買房要划算",
+     "value": "每年多漲三點二",
+     "label": "而且要一直漲下去",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_threshold",
+   "chapter": "分界線：模擬再確認一次",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "把房租一路往上調，跟直接買下來比",
+     "image": "visuals/chart-threshold.png",
+     "caption": "收益率 3% 以下租比較安全，4% 打平，5% 以上買比較安全",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "如果超過三十倍，就租",
+     "top": "好記的算法",
+     "value": "超過年租三十倍就租",
+     "label": "二十倍以內可以考慮買",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "台北的收益率只有百分之一點二到二點五",
+     "top": "台北的收益率",
+     "value": "一點二到二點五",
+     "label": "原專題的估計",
+     "source": "bysq 租買專題"
+    }
+   ]
+  },
+  {
+   "id": "s08_scale",
+   "chapter": "回到開頭：月租 6 萬住 6000 萬",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "兩間的收益率都只有百分之一點二",
+     "top": "月租三萬住三千萬、六萬住六千萬",
+     "value": "收益率一點二",
+     "label": "用租的不算被坑",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "就是勞保年金啦",
+     "top": "不會跟著變大的",
+     "value": "勞保年金",
+     "label": "投保薪資有上限",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "這份報告把年金固定住",
+     "image": "visuals/chart-scale.png",
+     "caption": "年金固定，買的破產率從 0.8% 升到 22.4%",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s09_pain",
+   "chapter": "為什麼差這麼多：年金扛了多少",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "對小資來說，年金扛了快七成的開銷喔",
+     "top": "對小資",
+     "value": "年金扛快七成",
+     "label": "放大四倍的家庭不到兩成",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "比例決定該租還是該買",
+     "top": "這份報告說",
+     "value": "比例決定租或買",
+     "label": "盤子決定買錯有多痛",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s10_weak",
+   "chapter": "對租屋族還算客氣的三件事",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "房租可能漲得比物價快",
+     "top": "第一件",
+     "value": "房租漲得比物價快",
+     "label": "每年多漲 2%",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "變成百分之七點九",
+     "top": "存款一千萬、月租兩萬",
+     "value": "三點八變七點九",
+     "label": "剛過門檻的人別壓線",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "連續被拒絕四十次",
+     "top": "台中，七十五歲長輩找房",
+     "value": "被拒絕四十次",
+     "label": "市議員公開的案例",
+     "source": "Newtalk（2025-11-06）"
+    },
+    {
+     "type": "number",
+     "anchor": "變成百分之二點五到四點七",
+     "top": "七十五歲被迫買",
+     "value": "二點五到四點七",
+     "label": "早買不到百分之一",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s11_certainty",
+   "chapter": "屋主的退路模擬沒算",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "所以屋主那邊的破產率其實是高估的",
+     "top": "第三件",
+     "value": "屋主破產率高估",
+     "label": "房子還在，還能賣或以房養老",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "就是買一份確定",
+     "top": "買房買到的",
+     "value": "一份確定",
+     "label": "房租漲不到你，房東趕不走你",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "每年大約是四十二萬的機會成本",
+     "top": "一千五百萬、月租兩萬",
+     "value": "每年四十二萬",
+     "label": "這份確定的價格",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s12_three",
+   "chapter": "三種狀況怎麼選",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "如果你已經有房",
+     "top": "已經有房",
+     "value": "房子也是盤子",
+     "label": "換小、賣掉改租、以房養老",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "那如果是沒房的租屋族呢",
+     "top": "租屋族，月租兩萬",
+     "value": "一千兩百到一千五",
+     "label": "破產率壓在 2% 以下",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "最後一種，是還在猶豫要不要買的人",
+     "top": "還在猶豫",
+     "value": "先算年租÷房價",
+     "label": "再問有多怕老了租不到",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s13_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，租屋的人不是盤子",
+     "top": "breakpoint 1",
+     "value": "租屋的人不是盤子",
+     "label": "差的是盤子夠不夠大",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，比例決定該租還是該買",
+     "top": "breakpoint 2",
+     "value": "比例決定租或買",
+     "label": "盤子決定買錯有多痛",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，租屋的弱點是房租上漲跟老了租不到",
+     "top": "breakpoint 3",
+     "value": "買房買到的是確定",
+     "label": "租屋存款要多抓一點",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ]
+}
