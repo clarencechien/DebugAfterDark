@@ -4078,12 +4078,20 @@
    "parent": "ep77",
    "stage": "已排程",
    "youtube": {
-    "id": "lZSggoMJztY",
+    "id": "m8q2hL4bspQ",
     "privacy": "private"
    },
    "publishAt": "2026-12-16T20:00+08:00",
-   "updatedAt": "2026-12-11T17:42:55+08:00",
-   "updatedBy": "yt_upload.py"
+   "updatedAt": "2026-12-11T19:15:40+08:00",
+   "updatedBy": "yt_upload.py",
+   "replaced": [
+    {
+     "field": "youtube.id",
+     "old": "lZSggoMJztY",
+     "at": "2026-12-11",
+     "why": "yt_upload 上傳成功（重傳）"
+    }
+   ]
   },
   "ep14-short": {
    "kind": "short",
