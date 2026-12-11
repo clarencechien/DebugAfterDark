@@ -7,116 +7,116 @@
    "id": "s00_open",
    "start": 3.273,
    "fit": 3.273,
-   "end": 36.517,
+   "end": 34.473,
    "gap_silence": [
-    2.855,
-    3.291
+    2.846,
+    3.282
    ],
    "error_s": 0.0
   },
   {
    "id": "ident",
-   "start": 37.063,
-   "end": 45.354,
-   "method": "cross-correlation, peak ratio 9.5",
+   "start": 35.019,
+   "end": 43.31,
+   "method": "cross-correlation, peak ratio 10.9",
    "error_s": 0.0
   },
   {
    "id": "s01_seller",
-   "start": 45.899,
-   "fit": 45.899,
-   "end": 94.581,
+   "start": 43.855,
+   "fit": 43.855,
+   "end": 92.579,
    "gap_silence": [
-    45.036,
-    46.027
+    42.992,
+    43.983
    ],
    "error_s": 0.0
   },
   {
    "id": "s02_who",
-   "start": 95.127,
-   "fit": 95.154,
-   "end": 142.547,
+   "start": 93.125,
+   "fit": 93.152,
+   "end": 151.177,
    "gap_silence": [
-    94.245,
-    95.127
+    92.243,
+    93.125
    ],
    "error_s": 0.0
   },
   {
    "id": "s03_one_fund",
-   "start": 142.839,
-   "fit": 142.839,
-   "end": 183.793,
+   "start": 151.452,
+   "fit": 151.452,
+   "end": 192.803,
    "gap_silence": [
-    142.474,
-    142.839
+    151.086,
+    151.452
    ],
    "error_s": 0.0
   },
   {
    "id": "s04_why",
-   "start": 183.99,
-   "fit": 184.026,
-   "end": 229.394,
+   "start": 193.348,
+   "fit": 193.384,
+   "end": 238.877,
    "gap_silence": [
-    183.607,
-    183.99
+    192.284,
+    193.348
    ],
    "error_s": 0.0
   },
   {
    "id": "s05_stock_flow",
-   "start": 229.627,
-   "fit": 229.645,
-   "end": 271.359,
+   "start": 239.111,
+   "fit": 239.138,
+   "end": 289.457,
    "gap_silence": [
-    229.276,
-    229.627
+    238.759,
+    239.111
    ],
    "error_s": 0.0
   },
   {
    "id": "s06_tsmc",
-   "start": 271.904,
-   "fit": 271.931,
-   "end": 306.633,
+   "start": 290.003,
+   "fit": 290.039,
+   "end": 326.567,
    "gap_silence": [
-    271.022,
-    271.904
+    289.239,
+    290.003
    ],
    "error_s": 0.0
   },
   {
    "id": "s07_crash",
-   "start": 306.831,
-   "fit": 306.858,
-   "end": 354.34,
+   "start": 326.767,
+   "fit": 326.794,
+   "end": 374.804,
    "gap_silence": [
-    306.445,
-    306.831
+    326.374,
+    326.767
    ],
    "error_s": 0.0
   },
   {
    "id": "s08_evidence",
-   "start": 354.562,
-   "fit": 354.562,
-   "end": 396.278,
+   "start": 375.026,
+   "fit": 375.026,
+   "end": 416.529,
    "gap_silence": [
-    354.152,
-    354.562
+    374.616,
+    375.026
    ],
    "error_s": 0.0
   },
   {
    "id": "s09_outro",
-   "start": 396.535,
-   "fit": 396.544,
-   "end": 431.664,
+   "start": 416.8,
+   "fit": 416.827,
+   "end": 458.513,
    "gap_silence": [
-    396.205,
-    396.535
+    416.466,
+    416.8
    ],
    "error_s": 0.0
   }
@@ -134,35 +134,35 @@
      "point": "開頭",
      "cue": "今年到十一月／外資在台股",
      "video_t": 0.0,
-     "speech_onset_video_t": 0.28,
-     "error_s": 0.28
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
     },
     {
      "point": "結尾",
      "cue": "下次見",
-     "video_t": 499.17,
-     "speech_onset_video_t": 499.19,
-     "error_s": 0.02
+     "video_t": 522.26,
+     "speech_onset_video_t": 522.3,
+     "error_s": 0.04
     },
     {
      "point": "數字句",
      "cue": "就是0050",
-     "video_t": 20.84,
-     "speech_onset_video_t": 20.88,
-     "error_s": 0.04
+     "video_t": 17.88,
+     "speech_onset_video_t": 17.91,
+     "error_s": 0.03
     },
     {
      "point": "固定開場後第一句",
      "cue": "先看賣的那一邊",
-     "video_t": 49.34,
-     "speech_onset_video_t": 49.52,
+     "video_t": 45.58,
+     "speech_onset_video_t": 45.76,
      "error_s": 0.18
     },
     {
      "point": "最後一段中間",
-     "cue": "第三／不管買哪一檔",
-     "video_t": 483.91,
-     "speech_onset_video_t": 483.93,
+     "cue": "不是看持股",
+     "video_t": 505.42,
+     "speech_onset_video_t": 505.44,
      "error_s": 0.02
     }
    ]
@@ -170,13 +170,13 @@
   "subtitle_text": {
    "pass": true,
    "identical_to_script": true,
-   "cues": 149,
+   "cues": 159,
    "too_long": []
   },
   "chapters": {
    "pass": true,
    "count": 10,
-   "shortest_s": 39.6,
+   "shortest_s": 35.9,
    "ident": "merged into chapter 2 (starts at the ident)"
   },
   "number_cards": {
@@ -190,28 +190,28 @@
     {
      "seg": "s01_seller",
      "figure": "visuals/chart-flows.png",
-     "t": 61.42,
+     "t": 57.66,
      "source": "證交所三大法人買賣統計",
      "scale": 1.075
     },
     {
      "seg": "s03_one_fund",
      "figure": "visuals/chart-units.png",
-     "t": 177.97,
+     "t": 185.38,
      "source": "集保結算所",
      "scale": 1.075
     },
     {
      "seg": "s05_stock_flow",
      "figure": "visuals/chart-holdings.png",
-     "t": 274.55,
+     "t": 280.48,
      "source": "元大投信、富邦投信、證交所",
      "scale": 1.075
     },
     {
      "seg": "s06_tsmc",
      "figure": "visuals/chart-weight.png",
-     "t": 317.39,
+     "t": 332.22,
      "source": "元大投信、富邦投信、期交所",
      "scale": 1.075
     }
@@ -230,161 +230,161 @@
   {
    "seg": "s00_open",
    "value": "誰接走的？",
-   "t": 9.094,
+   "t": 8.324,
    "source": "〈外資賣 3.2 兆，本國散戶接，新錢幾乎都進了 0050〉",
    "numbers_not_in_script": []
   },
   {
    "seg": "s00_open",
    "value": "新錢幾乎沒進",
-   "t": 19.345,
+   "t": 17.383,
    "source": "集保結算所",
    "numbers_not_in_script": []
   },
   {
    "seg": "s01_seller",
    "figure": "visuals/chart-flows.png",
-   "t": 53.519,
+   "t": 51.484,
    "source": "證交所三大法人買賣統計",
    "scale": 1.075
   },
   {
    "seg": "s01_seller",
    "value": "用減法算出來",
-   "t": 66.253,
+   "t": 64.238,
    "source": "〈外資賣 3.2 兆，本國散戶接，新錢幾乎都進了 0050〉",
    "numbers_not_in_script": []
   },
   {
    "seg": "s02_who",
    "value": "超過四百萬人",
-   "t": 99.132,
+   "t": 96.616,
    "source": "集保結算所",
    "numbers_not_in_script": []
   },
   {
    "seg": "s02_who",
    "value": "只拿了一成六",
-   "t": 111.266,
+   "t": 105.668,
    "source": "集保結算所",
    "numbers_not_in_script": []
   },
   {
    "seg": "s02_who",
-   "value": "九成是一次買進",
-   "t": 126.02,
-   "source": "〈外資賣 3.2 兆，本國散戶接，新錢幾乎都進了 0050〉",
+   "value": "一百三十億",
+   "t": 120.298,
+   "source": "投信投顧公會、鉅亨網（媒體轉述）",
    "numbers_not_in_script": []
   },
   {
    "seg": "s03_one_fund",
    "figure": "visuals/chart-units.png",
-   "t": 155.377,
+   "t": 164.188,
    "source": "集保結算所",
    "scale": 1.075
   },
   {
    "seg": "s03_one_fund",
    "value": "九成九",
-   "t": 162.08,
+   "t": 170.492,
    "source": "〈外資賣 3.2 兆，本國散戶接，新錢幾乎都進了 0050〉",
    "numbers_not_in_script": []
   },
   {
    "seg": "s04_why",
    "value": "八萬多",
-   "t": 190.356,
+   "t": 199.702,
    "source": "證交所",
    "numbers_not_in_script": []
   },
   {
    "seg": "s04_why",
    "value": "十二月十八號開票",
-   "t": 212.665,
+   "t": 222.054,
    "source": "富邦投信",
    "numbers_not_in_script": []
   },
   {
    "seg": "s05_stock_flow",
    "figure": "visuals/chart-holdings.png",
-   "t": 237.788,
+   "t": 246.103,
    "source": "元大投信、富邦投信、證交所",
    "scale": 1.075
   },
   {
    "seg": "s05_stock_flow",
    "value": "外資賣超的四分之一多",
-   "t": 244.756,
+   "t": 254.315,
    "source": "〈外資賣 3.2 兆，本國散戶接，新錢幾乎都進了 0050〉",
    "numbers_not_in_script": []
   },
   {
    "seg": "s06_tsmc",
    "figure": "visuals/chart-weight.png",
-   "t": 273.713,
+   "t": 291.914,
    "source": "元大投信、富邦投信、期交所",
    "scale": 1.075
   },
   {
    "seg": "s06_tsmc",
-   "value": "散戶照六成在接",
-   "t": 294.652,
+   "value": "ETF 照六成在買",
+   "t": 314.953,
    "source": "〈外資賣 3.2 兆，本國散戶接，新錢幾乎都進了 0050〉",
    "numbers_not_in_script": []
   },
   {
    "seg": "s07_crash",
    "value": "指數跌了兩成",
-   "t": 308.575,
+   "t": 328.532,
    "source": "證交所",
    "numbers_not_in_script": []
   },
   {
    "seg": "s07_crash",
    "value": "多了三十幾萬人次",
-   "t": 323.116,
+   "t": 343.087,
    "source": "集保結算所",
    "numbers_not_in_script": []
   },
   {
    "seg": "s07_crash",
    "value": "一半以上在中間那層",
-   "t": 331.295,
+   "t": 351.759,
    "source": "集保結算所",
    "numbers_not_in_script": []
   },
   {
    "seg": "s08_evidence",
    "value": "研究說會",
-   "t": 360.515,
+   "t": 380.569,
    "source": "美國學術研究",
    "numbers_not_in_script": []
   },
   {
    "seg": "s08_evidence",
    "value": "美國兩成",
-   "t": 382.233,
+   "t": 402.456,
    "source": "ICI Fact Book、投信投顧公會",
    "numbers_not_in_script": []
   },
   {
    "seg": "s09_outro",
    "value": "新錢九成九",
-   "t": 396.475,
+   "t": 417.343,
    "source": "〈外資賣 3.2 兆，本國散戶接，新錢幾乎都進了 0050〉",
    "numbers_not_in_script": []
   },
   {
    "seg": "s09_outro",
    "value": "看買賣，不是看持股",
-   "t": 405.397,
+   "t": 428.167,
    "source": "〈外資賣 3.2 兆，本國散戶接，新錢幾乎都進了 0050〉",
    "numbers_not_in_script": []
   },
   {
    "seg": "s09_outro",
    "value": "六成看台積電",
-   "t": 415.332,
+   "t": 442.535,
    "source": "元大投信、富邦投信",
    "numbers_not_in_script": []
   }
@@ -395,39 +395,39 @@
    "name": "外資賣了三兆多，誰在接？"
   },
   {
-   "t": 33.79,
+   "t": 31.746,
    "name": "賣的是誰，接的是誰"
   },
   {
-   "t": 91.854,
+   "t": 89.852,
    "name": "人數翻倍，錢在中間那層"
   },
   {
-   "t": 139.566,
+   "t": 148.179,
    "name": "同一個指數，錢只進一檔"
   },
   {
-   "t": 180.717,
+   "t": 190.075,
    "name": "為什麼是0050：三個猜測"
   },
   {
-   "t": 226.354,
+   "t": 235.838,
    "name": "手上的水和倒進來的水"
   },
   {
-   "t": 268.631,
+   "t": 286.73,
    "name": "買0050不等於買大盤"
   },
   {
-   "t": 303.558,
+   "t": 323.494,
    "name": "十一月大跌：誰撐住買盤"
   },
   {
-   "t": 351.289,
+   "t": 371.753,
    "name": "會不會把大公司越推越大"
   },
   {
-   "t": 393.262,
+   "t": 413.527,
    "name": "今晚的 breakpoint"
   }
  ],
@@ -435,13 +435,13 @@
   "tool": "tools/webvideo/tighten.py",
   "src": "ep77-who-catches.mp3",
   "tempo": 1.1,
-  "tempo_measured": 1.09997,
+  "tempo_measured": 1.09998,
   "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
-  "silence_db": -34,
-  "cuts": 148,
-  "removed_s": 28.19,
-  "duration_in_s": 507.14,
-  "duration_out_s": 434.78,
+  "silence_db": -35,
+  "cuts": 132,
+  "removed_s": 21.42,
+  "duration_in_s": 529.94,
+  "duration_out_s": 461.74,
   "note": "times in this file are mapped from the original render_log through the cut list"
  }
 }
