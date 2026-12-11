@@ -545,12 +545,19 @@ def render(ep_dir, out_dir, args):
            "boundaries": bounds, "checks": {}}
 
     # ---- subtitles
+    # visuals.json "display": spoken form -> on-screen form, e.g. {"零零五零": "0050"}. The script spells fund codes out
+    # so TTS reads them right; viewers know them as digits (Clarence 12/11). Applied to subtitles and chapter names;
+    # the subtitle_text and number_cards checks compare against the script with the same map applied.
+    disp = vis.get("display", {})
+    def shown(s):
+        for k_, v_ in disp.items(): s = s.replace(k_, v_)
+        return s
     cues, ctimes = [], {}
     for k, s in enumerate(segs):
         txt, times, knots = char_times(s["text"], phr[s["id"]], S[s["id"]], E[s["id"]])
         ctimes[s["id"]] = (txt, times)
         for c in cues_for(txt, times):
-            c["seg"] = s["id"]; cues.append(c)
+            c["seg"] = s["id"]; c["lines"] = [shown(l) for l in c["lines"]]; cues.append(c)
     for i, c in enumerate(cues):
         nxt = cues[i + 1] if i + 1 < len(cues) else None
         segend = E[c["seg"]]
@@ -562,7 +569,7 @@ def render(ep_dir, out_dir, args):
     chap = []
     for k, sid in enumerate(ids):
         t = 0.0 if k == 0 else (info["ident_at"] - TRIM if k == 1 else S[sid] - TRIM)
-        chap.append((t, vseg.get(sid, {}).get("chapter", sid)))
+        chap.append((t, shown(vseg.get(sid, {}).get("chapter", sid))))
 
     # ---- visual events (video time): (t, key)
     layers, events, items = {}, [], {}
@@ -585,7 +592,7 @@ def render(ep_dir, out_dir, args):
             if it["type"] == "number":
                 if it.get("source") == "report": it = {**it, "source": report}
                 layers[key] = number_card(it); items[key] = it
-                bad = check_card(it, clean(s["text"]))
+                bad = check_card(it, shown(clean(s["text"])))
                 card_rows.append({"seg": sid, "value": it["value"], "t": round(t, 2), "source": it.get("source", ""),
                                   "numbers_not_in_script": bad})
             elif it["type"] == "figure":
@@ -795,7 +802,7 @@ def render(ep_dir, out_dir, args):
                      "speech_onset_video_t": round(near - TRIM, 2), "error_s": round(abs(near - t), 2)})
     C["subtitle_sync"] = {"pass": all(r["error_s"] <= 0.3 for r in rows), "points": rows}
     sub_all = "".join("".join(c["lines"]) for c in cues)
-    scr_all = "".join(clean(s["text"]) for s in segs)
+    scr_all = "".join(shown(clean(s["text"])) for s in segs)
     same = norm_chars(sub_all) == norm_chars(scr_all)
     over = [c["lines"] for c in cues if len(c["lines"]) > MAX_LINES or any(text_width(l) > LINE_CHARS for l in c["lines"])]
     C["subtitle_text"] = {"pass": same and not over, "identical_to_script": same, "cues": len(cues), "too_long": over}
