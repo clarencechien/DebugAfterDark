@@ -3136,20 +3136,34 @@
    "title": "（Q100 下篇）SpaceX 併了 xAI 又上市之後，到底是太空公司還是 AI 公司？營收、花錢、估值各有多少是 AI？xAI 那些當初被說做不到、現在被叫做「Elon speed」的事（Colossus 122 天蓋好、GPU 規模翻",
    "stage": "等你看",
    "series": "錢",
-   "updatedAt": "2026-12-09T21:11:40+08:00",
+   "updatedAt": "2026-12-11T17:24:16+08:00",
    "updatedBy": "api_draft.py",
    "priority": 32,
-   "version": "v1",
+   "version": "v1.1",
    "files": {
-    "report": "research/runs/2026-W50/api/Q127-report.html"
+    "report": "research/runs/2026-W50/api/Q127-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q127 報告 v1",
+    "what": "看 Q127 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q127 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q127-report.html",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "Q128": {
    "kind": "report",
