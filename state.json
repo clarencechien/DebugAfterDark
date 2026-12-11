@@ -3284,13 +3284,21 @@
    "title": "【ETF 系列 1／被動市值型】大家都買被動市值型 ETF（0050、006208），台股會變成什麼樣子？",
    "stage": "已上線",
    "series": "ETF 系列",
-   "updatedAt": "2026-12-07T14:22:08+08:00",
-   "updatedBy": "state_bootstrap.py --research",
+   "updatedAt": "2026-12-11T19:20:00+08:00",
+   "updatedBy": "EP77/78 thread",
    "url": "https://imitator.ai-apps.work/r/etf-passive-market-cap",
    "files": {
     "report": "research/runs/2026-W47/api/Q13-report-v4.html"
    },
-   "version": "v4"
+   "version": "v4.1",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v4",
+     "at": "2026-12-11",
+     "why": "更正「新錢九成是單筆買進」，imitator PR 118 合併，/r/ 200"
+    }
+   ]
   },
   "Q29": {
    "kind": "report",
