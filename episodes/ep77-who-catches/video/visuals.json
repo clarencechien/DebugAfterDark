@@ -1,0 +1,264 @@
+{
+ "_note": "EP77 畫面設定（docs/video-web.md「每集的配方」）。錢的新集，12/16 12:00 影片版，開場 B（experiments inserts）；節奏用 tighten.py（12/7 定）。",
+ "report_label": "〈外資賣 3.2 兆，本國散戶接，新錢幾乎都進了 0050〉",
+ "figures_note": "圖表用報告數字重畫成深色：video/charts.json → tools/webvideo/make_charts.py",
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "外資賣了三兆多，誰在接？",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "今年到十一月，外資在台股，賣掉了三兆多。",
+     "top": "今年到十一月",
+     "value": "外資賣超三兆多",
+     "label": "有人賣，就一定有人買",
+     "source": "證交所三大法人買賣統計"
+    },
+    {
+     "type": "number",
+     "anchor": "那是誰接走的？",
+     "top": "對面是誰",
+     "value": "誰接走的？",
+     "label": "答案可能是本國的散戶",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "奇怪的是，同樣追台灣五十的",
+     "top": "同樣追台灣五十",
+     "value": "新錢幾乎沒進",
+     "label": "006208那邊",
+     "source": "集保結算所"
+    }
+   ]
+  },
+  {
+   "id": "s01_seller",
+   "chapter": "賣的是誰，接的是誰",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "作者把今年每個月加起來，外資賣超三兆多。",
+     "image": "visuals/chart-flows.png",
+     "caption": "今年累計買賣超：外資賣、投信買、對面用減法算",
+     "source": "證交所三大法人買賣統計"
+    },
+    {
+     "type": "number",
+     "anchor": "那對面是誰？",
+     "top": "三大法人以外的本國投資人",
+     "value": "用減法算出來",
+     "label": "個人、壽險、銀行、政府基金沒有分開",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_who",
+   "chapter": "人數翻倍，錢在中間那層",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "零零五零的受益人，就是持有這檔 ETF 的人，一年翻倍",
+     "top": "0050的受益人",
+     "value": "超過四百萬人",
+     "label": "一年翻倍",
+     "source": "集保結算所"
+    },
+    {
+     "type": "number",
+     "anchor": "零零五零有八成的人，每個人手上都不到四十二萬塊",
+     "top": "八成的人手上不到四十二萬塊",
+     "value": "只拿了一成六",
+     "label": "錢集中在中間那層",
+     "source": "集保結算所"
+    },
+    {
+     "type": "number",
+     "anchor": "十月進零零五零的新錢",
+     "top": "十月進0050的新錢",
+     "value": "九成是一次買進",
+     "label": "每月固定扣款的不到一成",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s03_one_fund",
+   "chapter": "同一個指數，錢只進一檔",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "今年零零五零的單位數，多了六成多喔",
+     "image": "visuals/chart-units.png",
+     "caption": "今年集保登記單位數的增減：單位數變多，才是新錢進來",
+     "source": "集保結算所"
+    },
+    {
+     "type": "number",
+     "anchor": "兩檔今年的新錢，加起來快九千億，九成九進了零零五零。",
+     "top": "兩檔今年的新錢快九千億",
+     "value": "九成九",
+     "label": "進了0050",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_why",
+   "chapter": "為什麼是0050：三個猜測",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "零零五零去年分割過一次",
+     "top": "0050一張",
+     "value": "八萬多",
+     "label": "006208一張將近二十萬",
+     "source": "證交所"
+    },
+    {
+     "type": "number",
+     "anchor": "十二月十八號",
+     "top": "006208提案分割",
+     "value": "十二月十八號開票",
+     "label": "受益人會議，這集播出後兩天",
+     "source": "富邦投信"
+    }
+   ]
+  },
+  {
+   "id": "s05_stock_flow",
+   "chapter": "手上的水和倒進來的水",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "兩檔加起來，只持有台積電不到百分之三",
+     "image": "visuals/chart-holdings.png",
+     "caption": "台積電的股東：外資三分之二，兩檔 ETF 不到百分之三",
+     "source": "元大投信、富邦投信、證交所"
+    },
+    {
+     "type": "number",
+     "anchor": "兩檔今年的新錢，大概是外資賣超的四分之一多",
+     "top": "今年買了多少",
+     "value": "外資賣超的四分之一多",
+     "label": "兩檔淨申購 ÷ 外資賣超",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s06_tsmc",
+   "chapter": "買0050不等於買大盤",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "台灣五十只買最大的五十家，台積電在裡面占了六成。",
+     "image": "visuals/chart-weight.png",
+     "caption": "台積電在各自裡面的比重",
+     "source": "元大投信、富邦投信、期交所"
+    },
+    {
+     "type": "number",
+     "anchor": "外資這兩年一直在減的，剛好也是台積電。",
+     "top": "外資在賣的那一家",
+     "value": "散戶照六成在接",
+     "label": "靠 ETF，照權重買",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_crash",
+   "chapter": "十一月大跌：誰撐住買盤",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "前三週，指數跌了兩成。",
+     "top": "十一月前三週",
+     "value": "指數跌了兩成",
+     "label": "國安基金十一月六號進場",
+     "source": "證交所"
+    },
+    {
+     "type": "number",
+     "anchor": "兩檔的受益人反而多了三十幾萬人次",
+     "top": "這三週兩檔的受益人",
+     "value": "多了三十幾萬人次",
+     "label": "兩檔都有的人算兩次",
+     "source": "集保結算所"
+    },
+    {
+     "type": "number",
+     "anchor": "一半以上停在中間那層帳戶",
+     "top": "新增的單位",
+     "value": "一半以上在中間那層",
+     "label": "小帳戶只占一點點",
+     "source": "集保結算所"
+    }
+   ]
+  },
+  {
+   "id": "s08_evidence",
+   "chapter": "會不會把大公司越推越大",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "美國有研究說會",
+     "top": "第一層：美國",
+     "value": "研究說會",
+     "label": "之後可能退回一部分",
+     "source": "美國學術研究"
+    },
+    {
+     "type": "number",
+     "anchor": "美國的被動資金，大概持有美股的兩成",
+     "top": "被動資金占股市",
+     "value": "美國兩成",
+     "label": "台灣大概只有美國的四分之一",
+     "source": "ICI Fact Book、投信投顧公會"
+    }
+   ]
+  },
+  {
+   "id": "s09_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "外資今年賣了三兆多，接手的是本國的投資人",
+     "top": "第一",
+     "value": "新錢九成九",
+     "label": "都進了0050這一檔",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "ETF 手上的台積電很少",
+     "top": "第二",
+     "value": "看買賣，不是看持股",
+     "label": "今年買進的量是外資賣超的四分之一多",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "不管買哪一檔，漲跌有六成看台積電一家",
+     "top": "第三",
+     "value": "六成看台積電",
+     "label": "不管買哪一檔",
+     "source": "元大投信、富邦投信"
+    }
+   ]
+  }
+ ],
+ "display": {
+  "零零六二零八": "006208",
+  "零零五零": "0050"
+ }
+}
