@@ -1255,14 +1255,18 @@
    "kind": "video",
    "parent": "ep77",
    "title": "",
-   "stage": "排隊",
+   "stage": "已渲染",
    "line": "錢・新集",
    "opening": {
     "planned": "B"
    },
-   "updatedAt": "2026-12-07T14:06:01+08:00",
-   "updatedBy": "state_bootstrap.py",
-   "publishAt": "2026-12-16T12:00+08:00"
+   "updatedAt": "2026-12-11T17:03:49+08:00",
+   "updatedBy": "render.js",
+   "publishAt": "2026-12-16T12:00+08:00",
+   "render": {
+    "opening": "B",
+    "mp4": "/tmp/vb/ep77-who-catches-B.mp4"
+   }
   },
   "ep14-video": {
    "kind": "video",
