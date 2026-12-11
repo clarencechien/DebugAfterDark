@@ -1,0 +1,36 @@
+{
+ "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the podcast-timed srt (video/ep14-91app-doors.srt). Cue text = script.json s00. Audio is remuxed from the dewhistled mp3 after rendering. Not paced (tighten.py is for the long video only).",
+ "label": "EP14",
+ "audio": {"start": 3.6, "end": 44.6},
+ "endcard_s": 2.0,
+ "cue_end": 41.1,
+ "cards": [
+  {"at": 0.0, "type": "number", "top": "台灣資安圈兩件大事", "box": "479 萬人", "label": "91APP 訂單資料庫被讀走（上限）", "source": "資料：91APP 18 天調查報告"},
+  {"at": 9.52, "type": "number", "top": "永豐銀行・一個上午", "box": "4,176 萬", "label": "418 個帳戶被轉走", "source": "資料：金管會、永豐銀"},
+  {"at": 16.32, "type": "number", "top": "兩家公司的解釋", "box": "是不是 AI？", "label": "一家說 AI 自動化攻擊，一家說單一駭客"},
+  {"at": 22.76, "type": "number", "top": "這份報告的實驗", "box": "把 AI 拿掉", "label": "再讀一次，每一步都照樣發生", "source": "引用：〈門沒換，只是敲門的變多了〉"},
+  {"at": 33.24, "type": "number", "top": "結論", "box": "門不會認人", "label": "它只認你有沒有鎖好"}
+ ],
+ "cues": [
+  [0.0, "最近台灣資安圈\n出了兩件大事"],
+  [3.64, "九一 APP 的訂單資料庫\n被讀走"],
+  [6.3, "最多可能影響\n四百七十九萬人"],
+  [9.52, "然後永豐銀行\n一個上午被轉走四千多萬"],
+  [14.0, "你猜兩家公司怎麼解釋？"],
+  [16.32, "一家說是 AI 自動化攻擊"],
+  [19.25, "另一家說不是 AI\n是單一駭客"],
+  [22.76, "但這份報告做了一個實驗"],
+  [25.16, "把 AI 這兩個字拿掉之後\n再讀一次"],
+  [28.96, "結果勒？"],
+  [29.48, "每一步都還是會照樣發生"],
+  [33.24, "我看到這句結論\n真的起雞皮疙瘩"],
+  [36.88, "門不會認人\n它只認你有沒有鎖好啦"]
+ ],
+ "end": {
+  "title": "答案在完整版",
+  "box": "EP14・10 分鐘",
+  "lines": ["攻擊鏈、時間線一步步拆", "AI 真正改變了什麼"],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {"1.5": "01-479", "11.0": "02-sinopac", "18.0": "03-ai", "26.0": "04-remove", "38.0": "05-door"}
+}

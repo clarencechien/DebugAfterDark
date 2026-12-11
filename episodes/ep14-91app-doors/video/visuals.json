@@ -1,0 +1,418 @@
+{
+ "report_label": "〈門沒換，只是敲門的變多了 — 91APP 與永豐銀兩案調查整理〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "91APP 與永豐銀：一家說 AI，一家說不是",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "最多可能影響四百七十九萬人",
+     "top": "91APP 訂單資料庫被讀走",
+     "value": "最多四百七十九萬人",
+     "label": "這是上限",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "一個上午被轉走四千多萬",
+     "top": "永豐銀行",
+     "value": "一個上午四千多萬",
+     "label": "四百一十八個帳戶",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "一家說是 AI 自動化攻擊",
+     "top": "兩家的解釋",
+     "value": "一家說是 AI",
+     "label": "一家說是單一駭客",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "門不會認人，它只認你有沒有鎖好啦",
+     "top": "這份報告的結論",
+     "value": "門不會認人",
+     "label": "它只認有沒有鎖",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_read",
+   "chapter": "資料分級：已證實、官方說法、推論",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "裡面每件事都有分等級喔",
+     "top": "先說好",
+     "value": "每件事分等級",
+     "label": "已證實／官方說法／推論／不知道",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "放了最近十八個月的交易紀錄",
+     "top": "被拿走的",
+     "value": "短期訂單資料庫",
+     "label": "放了十八個月",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "姓名、電話、配送地址跟訂單明細",
+     "top": "可能外洩",
+     "value": "姓名電話地址",
+     "label": "密碼跟信用卡號沒掉",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "估計有一千三百多家品牌受影響",
+     "top": "抓最大範圍",
+     "value": "一千三百多家品牌",
+     "label": "查不出偷了哪些",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_timeline",
+   "chapter": "時間線：拖了 11 天才找到破口",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "來看一下時間線",
+     "image": "visuals/chart-timeline.png",
+     "caption": "從第一次品牌通報到找到破口：11 天",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "竟然是那些收到詐騙簡訊的消費者耶",
+     "top": "誰先發現",
+     "value": "收到詐騙的消費者",
+     "label": "不是內部監控",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s03_chain",
+   "chapter": "攻擊鏈：Appsmith 漏洞、GitLab 上的金鑰、CI 主機",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "公司公布的攻擊鏈是醬的",
+     "image": "visuals/chart-chain.png",
+     "caption": "Appsmith → GitLab 金鑰 → CI 主機 → 短期訂單資料庫",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "看官方事後補了什麼洞，就知道事發時漏了什麼",
+     "top": "報告的角度",
+     "value": "看事後補了什麼",
+     "label": "就知道當時漏了什麼",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "測試跟正式環境，那時候搞不好根本沒切開",
+     "top": "推論",
+     "value": "測試正式沒切開",
+     "label": "事後才限制連線",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_artex",
+   "chapter": "ARTEX 是什麼：自動化流程，不是模型",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "ARTEX 其實不是模型喔",
+     "top": "ARTEX",
+     "value": "不是模型",
+     "label": "是一套自動化流程",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "後面插的 AI 大腦，你要換哪一家都可以",
+     "top": "AI 大腦",
+     "value": "換哪一家都可以",
+     "label": "模型是插上去的",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "韓國的金融機構遇過",
+     "top": "九月、十月的調查",
+     "value": "韓國、日本都看到",
+     "label": "連國家級組織也在用",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "拿一樣的工具，不代表背後是同一個人嘛",
+     "top": "報告說",
+     "value": "同工具≠同一人",
+     "label": "攻擊者是誰沒有公開資料",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s05_sinopac",
+   "chapter": "永豐新網銀：418 個帳戶、一個上午",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "四百一十八個帳戶，錢突然被轉走",
+     "top": "十一月三號上午",
+     "value": "四百一十八個帳戶",
+     "label": "全部轉進同一個帳戶",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "老實說，危機處理算非常快啦",
+     "image": "visuals/chart-sinopac.png",
+     "caption": "中午決定先全額退還，13:47 App 下架，14:51 全數退還",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "這不是代理式 AI 群攻，是單一駭客發動的",
+     "top": "永豐總經理",
+     "value": "不是 AI 群攻",
+     "label": "是單一駭客",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s06_remove",
+   "chapter": "把 AI 拿掉，每一步都還做得到",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "報告裡對每個步驟都問同一題",
+     "image": "visuals/chart-remove.png",
+     "caption": "八個步驟，沒有一個需要 AI",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "九一 APP 的工具是自己架的，沒人盯",
+     "top": "兩家唯一的差別",
+     "value": "沒人盯／以為對方盯",
+     "label": "91APP 自己架的／永豐跟廠商買的",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_weather",
+   "chapter": "AI 是天候：公開漏洞變 2.2 倍",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "這份報告列了幾個改變",
+     "image": "visuals/chart-weather.png",
+     "caption": "漏洞找得更快、修得更慢，空窗就是攻擊者的工作時間",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "連納骨塔的系統都有人打",
+     "top": "試一次幾乎不花錢",
+     "value": "連納骨塔都有人打",
+     "label": "以前懶得打的後台",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "它把 AI 比喻成天候",
+     "top": "報告的比喻",
+     "value": "AI 是天候",
+     "label": "不會替小偷開鎖",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s08_ledger",
+   "chapter": "讀取也要有帳本",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "這兩家最先發現問題的都是客戶",
+     "top": "兩家都一樣",
+     "value": "客戶先發現",
+     "label": "內部監控沒先抓到",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "差別在客戶反應之後",
+     "image": "visuals/chart-ledger.png",
+     "caption": "永豐 4 小時 18 分下架；91APP 11 天才找到破口",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "要是只留半年，訂單大概只剩三分之一",
+     "top": "保留期",
+     "value": "只留半年",
+     "label": "訂單約剩三分之一",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s09_notify",
+   "chapter": "「已確認」和「足以通知」是兩個門檻",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "個資法規定要查明後通知當事人",
+     "top": "個資法",
+     "value": "查明後通知",
+     "label": "對消費者在條文上說得通",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "品牌中間有十幾天，完全沒收到警示",
+     "top": "品牌端",
+     "value": "十幾天沒收到警示",
+     "label": "只能拿詐騙信去猜範圍",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "已經確認跟足以通知客戶，根本是兩個不同的門檻",
+     "top": "報告說",
+     "value": "兩個不同的門檻",
+     "label": "已經確認 ≠ 足以通知",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "這是條文整理，不是法律意見喔",
+     "top": "提醒",
+     "value": "條文整理",
+     "label": "不是法律意見",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s10_label",
+   "chapter": "為什麼大家愛說是 AI 攻擊",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "推給 AI，聽起來就像不可抗力的天災嘛",
+     "top": "推給 AI",
+     "value": "像不可抗力的天災",
+     "label": "媒體新鮮、廠商好賣",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "工具再新，公司該負的責任都不會變",
+     "top": "91APP 自己也說",
+     "value": "責任不會變",
+     "label": "工具再新也一樣",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "那種基本功，就沒那麼好用錢買到了",
+     "top": "沒修補、沒驗收",
+     "value": "基本功",
+     "label": "沒那麼好用錢買到",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s11_check",
+   "chapter": "給工程團隊和消費者的檢查清單",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "像放程式碼的平台或 CI 主機，修補時限都要比照對外系統",
+     "top": "檢查清單・一",
+     "value": "內部工具照樣修",
+     "label": "比照對外系統",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "正式資料庫的帳密，絕對不能放進程式碼平台",
+     "top": "檢查清單・二",
+     "value": "帳密不進程式碼平台",
+     "label": "正式資料庫",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "安全設定一定要自己驗收",
+     "top": "檢查清單・三",
+     "value": "買來的自己驗收",
+     "label": "不能廠商說交付就信",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "那百分之百是詐騙啦",
+     "top": "消費者",
+     "value": "叫你操作網銀或ATM",
+     "label": "百分之百是詐騙",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s12_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，把 AI 拿掉再讀一次",
+     "top": "breakpoint 1",
+     "value": "把 AI 拿掉再讀",
+     "label": "每一環都還成立",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，AI 改變的是有多少扇門被試",
+     "top": "breakpoint 2",
+     "value": "AI 是天候",
+     "label": "改變的是被試的門",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，讀取也要有帳本",
+     "top": "breakpoint 3",
+     "value": "讀取也要有帳本",
+     "label": "保留期就是影響半徑",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ]
+}
