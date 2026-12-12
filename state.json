@@ -3860,19 +3860,33 @@
    "stage": "等你看",
    "priority": 63,
    "source": "Clarence 投稿",
-   "updatedAt": "2026-12-12T12:29:13+08:00",
+   "updatedAt": "2026-12-12T14:51:47+08:00",
    "updatedBy": "api_draft.py",
-   "version": "v1",
+   "version": "v1.1",
    "files": {
-    "report": "research/runs/2026-W50/api/Q142-report.html"
+    "report": "research/runs/2026-W50/api/Q142-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q142 報告 v1",
+    "what": "看 Q142 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q142 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-12",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q142-report.html",
+     "at": "2026-12-12",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "Q143": {
    "kind": "report",
