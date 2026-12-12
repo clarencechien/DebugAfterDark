@@ -1,0 +1,4325 @@
+{
+ "generated": "2026-12-12T21:20:17+08:00",
+ "items": {
+  "ep00": {
+   "kind": "episode",
+   "title": "嘿，還醒著嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep00-intro"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-04T15:00+08:00"
+  },
+  "ep01": {
+   "kind": "episode",
+   "title": "「別再寫你是資深工程師」只抄到一半：最常漏掉的第 5 招",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep01-fifth-move"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-04T15:01+08:00",
+   "report": "fifth-move"
+  },
+  "ep02": {
+   "kind": "episode",
+   "title": "AI 寫的網頁改了 15 次、0 個錯誤：問題全在看不到的地方",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep02-harness-probe"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-04T15:02+08:00",
+   "report": "harness-probe-report"
+  },
+  "ep03": {
+   "kind": "episode",
+   "title": "AI 做的加分工具月用 5.4 萬人、帳單近 3000 元：錢花在哪？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep03-one-point-cost"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-04T15:40+08:00",
+   "report": "funclass-cost-case-study"
+  },
+  "ep04": {
+   "kind": "episode",
+   "title": "AI 做的 App 帳單爆表：4 個人、4 張雲端帳單，錯在同一道算式",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep04-bill-to-code-map"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-04T16:50+08:00",
+   "report": "bill-to-code-map"
+  },
+  "ep05": {
+   "kind": "episode",
+   "title": "雲端帳單爆了會不會沉？預算提醒不是上限：4 張帳單的教訓",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep05-reef-chart"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-04T18:55+08:00",
+   "report": "reef-chart"
+  },
+  "ep06": {
+   "kind": "episode",
+   "title": "AI 一晚回測 200 支策略，為什麼還是被虐？散戶 50 年撞的同一隻鬼",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep06-ghost-five-faces"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-05T11:20+08:00",
+   "report": "ghost-story-five-faces"
+  },
+  "ep07": {
+   "kind": "episode",
+   "title": "台灣錢淹腳目，這次淹在別人腳下",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep07-taiwan-money-again"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-05T13:28+08:00",
+   "report": "taiwan-money-again"
+  },
+  "ep08": {
+   "kind": "episode",
+   "title": "Cisco 給工程師無限 token 重構 98% 程式碼：真正有限的是驗收",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep08-unlimited-tokens"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-06T13:14+08:00",
+   "report": "unlimited-token-report"
+  },
+  "ep09": {
+   "kind": "episode",
+   "title": "AI 實驗室的 100 萬顆 CPU，不是拿來算的，是用來驗的",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep09-million-cores"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-06T15:12+08:00",
+   "report": "million-cores-report"
+  },
+  "ep10": {
+   "kind": "episode",
+   "title": "他賭 2026 年底沒人手寫程式：Huntley 的賭注，他說中了嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep10-huntley-bet"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-07T15:30+08:00",
+   "report": "huntley-18-months"
+  },
+  "ep11": {
+   "kind": "episode",
+   "title": "Claude Code 刪掉 8 成指令沒變差：你寫給 AI 的也該刪了",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep11-delete-eighty"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-07T15:32+08:00",
+   "report": "agent-guide-2026h2"
+  },
+  "ep12": {
+   "kind": "episode",
+   "title": "跟投信買、追漲停、無腦正 2：台股 231 萬筆資料驗屍，3 招都不行",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep12-tw-stock-autopsy"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-08T21:32+08:00",
+   "report": "tw-stock-winner"
+  },
+  "ep13": {
+   "kind": "episode",
+   "title": "公司發可轉債就會拉股價？台股 20 年資料說剛好相反",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep13-cb-autopsy"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-08T21:34+08:00",
+   "report": "cb-story"
+  },
+  "ep14": {
+   "kind": "episode",
+   "title": "永豐銀 418 帳戶、91APP 外洩：被駭真的是 AI 攻擊嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep14-91app-doors"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-09T10:37+08:00",
+   "report": "91app-breach-findings"
+  },
+  "ep15": {
+   "kind": "episode",
+   "title": "日本家電不是被打敗，是被賣掉的：30 年轉讓清單，Sony 還是日本牌嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep15-japan-white-goods"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-09T10:39+08:00",
+   "report": "japan-white-goods-transfer"
+  },
+  "ep16": {
+   "kind": "episode",
+   "title": "外送專法後時薪漲 27%，外送員卻說賺更少：兩邊都沒說謊",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep16-delivery-pay-floor"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-10T11:51+08:00",
+   "report": "delivery-pay-floor"
+  },
+  "ep17": {
+   "kind": "episode",
+   "title": "2 小時、8 句話做完一份研究：人在哪 4 個時刻收線",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep17-ambition-unit"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-10T11:53+08:00",
+   "report": "ambition-unit"
+  },
+  "ep18": {
+   "kind": "episode",
+   "title": "戴森和追覓的 10 萬轉馬達，拆開是同一家深圳廠：「自研」是一個光譜",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep18-ziyan-spectrum"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-11T08:54+08:00",
+   "report": "ziyan-guangpu"
+  },
+  "ep19": {
+   "kind": "episode",
+   "title": "馬斯克說 2036 年錢不重要了，他卻握著 8 成投票權：誰握著產能？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep19-ownership-token"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-11T08:56+08:00",
+   "report": "ownership-token"
+  },
+  "ep20": {
+   "kind": "episode",
+   "title": "費半一天跌 12%、台股一個月跌 2 成：AI 真的熄火了嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep20-ai-premium-recheck"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-12T08:48+08:00",
+   "report": "ai-premium-tw-report-2026-11"
+  },
+  "ep21": {
+   "kind": "episode",
+   "title": "1600 人分不出 AI 寫的詩，還比較喜歡：被告知之後才扣分",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep21-catchable-not-human"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-12T08:50+08:00",
+   "report": "catchable-not-human"
+  },
+  "ep22": {
+   "kind": "episode",
+   "title": "「大神 2 小時免費課」收了 23 則拆開：同一張補習班傳單",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep22-fomo-flyer"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-13T08:30+08:00",
+   "report": "fomo-flyer"
+  },
+  "ep23": {
+   "kind": "episode",
+   "title": "幣安被盜 63 億美元，起點是一場假面試：最常沒鎖的是「內部」的門",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep23-inner-doors"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-13T08:32+08:00",
+   "report": "91app-inner-doors"
+  },
+  "ep24": {
+   "kind": "episode",
+   "title": "月租六萬住六千萬，你是盤子嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep24-rent-or-plate"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-14T13:36+08:00",
+   "report": "rent-ratio-or-scale"
+  },
+  "ep25": {
+   "kind": "episode",
+   "title": "一千萬夠不夠，先問地板有多硬",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep25-floor-and-dose"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-14T13:38+08:00",
+   "report": "retire-floor-basics"
+  },
+  "ep26": {
+   "kind": "episode",
+   "title": "繳了二十八年，家人只領到九萬八",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep26-three-pensions"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-15T09:09+08:00",
+   "report": "three-pensions-plain"
+  },
+  "ep27": {
+   "kind": "episode",
+   "title": "我不告訴你，但你會相信",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep27-zero-knowledge"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-15T09:11+08:00",
+   "report": "zkp-report"
+  },
+  "ep28": {
+   "kind": "episode",
+   "title": "AI 來了，股市這次不一樣嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep28-same-ledger"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-16T08:38+08:00",
+   "report": "same-ledger"
+  },
+  "ep29": {
+   "kind": "episode",
+   "title": "同梯不同命？同一個起點，五年差多少",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep29-same-start"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-16T08:40+08:00",
+   "report": "0050-salary-five-years"
+  },
+  "ep30": {
+   "kind": "episode",
+   "title": "一天修好人生？兩億人讀過，只有三樣有效",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep30-one-day-dose"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-17T08:31+08:00",
+   "report": "dankoe-one-day"
+  },
+  "ep31": {
+   "kind": "episode",
+   "title": "AI 幫你做完了，你知道它做對了嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep31-knowing-is-dear"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-17T08:33+08:00",
+   "report": "knowing-is-dear"
+  },
+  "ep32": {
+   "kind": "episode",
+   "title": "還沒上市，手機版就先被抄了",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep32-slotbound-clones"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-18T08:35+08:00",
+   "report": "slotbound-case"
+  },
+  "ep33": {
+   "kind": "episode",
+   "title": "一句話做一個遊戲，帳單五百五十美元",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep33-one-line-bill"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-18T08:37+08:00",
+   "report": "slotbound-case-2"
+  },
+  "ep34": {
+   "kind": "episode",
+   "title": "NVIDIA 四年漲十倍，今年卻輸給大盤",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep34-winners-win"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-19T08:47+08:00",
+   "report": "winners-win-themselves"
+  },
+  "ep35": {
+   "kind": "episode",
+   "title": "存股變飆股：0056 今年漲六成，股息是多出來的錢嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep35-not-extra-money"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-19T08:49+08:00",
+   "report": "not-extra-money"
+  },
+  "ep36": {
+   "kind": "episode",
+   "title": "韓劇最紅的這一年，為什麼要政府拿一兆韓圜救命？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep36-credit-line"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-20T08:19+08:00",
+   "report": "credit-line-changed"
+  },
+  "ep37": {
+   "kind": "episode",
+   "title": "《黑白大廚》全球第一，製作公司的母集團卻聲請重整：好處分到誰手上",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep37-nameless-made-famous"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-20T08:21+08:00",
+   "report": "nameless-made-famous"
+  },
+  "ep38": {
+   "kind": "episode",
+   "title": "美國放行了，六十萬顆晶片為什麼還卡在香港？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep38-who-is-using"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-21T08:00+08:00",
+   "report": "who-is-using"
+  },
+  "ep39": {
+   "kind": "episode",
+   "title": "中國 AI 追上美國了嗎？差十五年，也只差四個月",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep39-layers-of-llm"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-21T08:01+08:00",
+   "report": "layers-of-llm"
+  },
+  "ep40": {
+   "kind": "episode",
+   "title": "大家叫他 God東民，規則卻沒有一條是他寫的",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep40-house-rules"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-22T08:00+08:00",
+   "report": "house-rules"
+  },
+  "ep41": {
+   "kind": "episode",
+   "title": "台股熱、GDP 破一成，巷口的店為什麼說很慘？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep41-gdp-service-ledger"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-22T08:01+08:00",
+   "report": "gdp-service-ledger"
+  },
+  "ep42": {
+   "kind": "episode",
+   "title": "Clean Code 的作者不讀 AI 的程式碼，那他讀什麼？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep42-no-look-coding"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-23T08:00+08:00",
+   "report": "no-read-1"
+  },
+  "ep43": {
+   "kind": "episode",
+   "title": "一個人一個月三千個 PR，她還看程式碼嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep43-show-me-evidence"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-23T08:01+08:00",
+   "report": "no-read-2"
+  },
+  "ep44": {
+   "kind": "episode",
+   "title": "檢查交給機器，檢查錯了誰知道？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep44-calibration"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-24T08:00+08:00",
+   "report": "no-read-3"
+  },
+  "ep45": {
+   "kind": "episode",
+   "title": "台股跌了快三成，機票飯店會變便宜嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep45-farebox"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-24T08:01+08:00",
+   "report": "no-stock-in-farebox"
+  },
+  "ep46": {
+   "kind": "episode",
+   "title": "有了 AI，新手能超速追上老手嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep46-practice-on-purpose"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-25T08:00+08:00",
+   "report": "practice-on-purpose"
+  },
+  "ep47": {
+   "kind": "episode",
+   "title": "AI 月費一百美元，到底買到多少？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep47-unit-price"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-25T08:01+08:00",
+   "report": "who-is-using-micro"
+  },
+  "ep48": {
+   "kind": "episode",
+   "title": "中國 AI 偷傳檔案到北京？查了一個月，只對一半",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep48-qwen-sandbox"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-26T08:00+08:00",
+   "report": "qwen-index-case"
+  },
+  "ep49": {
+   "kind": "episode",
+   "title": "同一句話換成簡體，AI 就換邊站",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep49-script-flip"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-26T08:01+08:00",
+   "report": "jevlike-tw-script"
+  },
+  "ep50": {
+   "kind": "episode",
+   "title": "Zeabur 要關了，你的服務搬去哪？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep50-zeabur-keys"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-27T08:00+08:00",
+   "report": "ai-platform-2026-10"
+  },
+  "ep51": {
+   "kind": "episode",
+   "title": "AI 幫你按下購買，帳單上寫的是誰？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep51-whose-name"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-27T08:01+08:00",
+   "report": "ai-platform-2026-11"
+  },
+  "ep52": {
+   "kind": "episode",
+   "title": "同一個 AI，為什麼別人用得比你好？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep52-mirror-who-wins"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-28T20:00+08:00",
+   "report": "ai-mirror-1"
+  },
+  "ep53": {
+   "kind": "episode",
+   "title": "AI 寫得越來越快，你的價值要放在哪？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep53-upper-right"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-28T20:01+08:00",
+   "report": "ai-mirror-2"
+  },
+  "ep54": {
+   "kind": "episode",
+   "title": "測試全綠，AI 寫的就是你要的嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep54-what-tests-test"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-29T20:00+08:00",
+   "report": "ai-mirror-3"
+  },
+  "ep55": {
+   "kind": "episode",
+   "title": "想罵 AI 的那一刻，是哪裡壞了？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep55-bent-mirror"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-29T20:01+08:00",
+   "report": "agent-survival-2026h2"
+  },
+  "ep56": {
+   "kind": "episode",
+   "title": "AI 讓人人都是建築師，那誰來簽名？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep56-who-signs"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-30T20:00+08:00",
+   "report": "everyone-an-architect"
+  },
+  "ep57": {
+   "kind": "episode",
+   "title": "送一百萬則通知，那一百萬是假的？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep57-which-wire"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-11-30T20:01+08:00",
+   "report": "which-wire"
+  },
+  "ep58": {
+   "kind": "episode",
+   "title": "中國給保險公司補錢，是要爆炸了嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep58-insurer-cushion"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-01T20:00+08:00",
+   "report": "japan-insurer-bailout-report-1"
+  },
+  "ep59": {
+   "kind": "episode",
+   "title": "保險公司倒了，你的保單誰來賠？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep59-insurer-bill"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-01T20:01+08:00",
+   "report": "japan-insurer-bailout-report-2"
+  },
+  "ep60": {
+   "kind": "episode",
+   "title": "AI 省了人，年報裡對得到嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep60-headcount-ledger"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-02T20:00+08:00",
+   "report": "ai-headcount-ledger"
+  },
+  "ep61": {
+   "kind": "episode",
+   "title": "蓋 AI 機房借的錢，誰在當保人？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep61-datacenter-debt"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-02T20:01+08:00",
+   "report": "ai-datacenter-debt"
+  },
+  "ep62": {
+   "kind": "episode",
+   "title": "年薪五十萬美元住進車裡，真的是 AI 害的嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep62-car-and-salary"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-03T20:00+08:00",
+   "report": "eric-elliott-report"
+  },
+  "ep63": {
+   "kind": "episode",
+   "title": "辭職走自己的路，入場費是誰付的？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep63-entry-fee"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-03T20:01+08:00",
+   "report": "who-paid-the-entry-fee"
+  },
+  "ep64": {
+   "kind": "episode",
+   "title": "都說用 Cloudflare 最省，真的嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep64-cloudflare-bill"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-04T20:00+08:00",
+   "report": "ai-platform-2026-11-cf"
+  },
+  "ep65": {
+   "kind": "episode",
+   "title": "按下重試，為什麼訊息又發了一遍？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep65-five-ledgers"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-04T20:01+08:00",
+   "report": "one-word-five-ledgers"
+  },
+  "ep66": {
+   "kind": "episode",
+   "title": "沒人想填的 CRM，AI 拆掉了哪一半？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep66-unfilled-crm"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-05T20:00+08:00",
+   "report": "layers-melting"
+  },
+  "ep67": {
+   "kind": "episode",
+   "title": "你被騙的錢，經過哪幾隻手？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep67-scam-money-hands"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-06T20:00+08:00",
+   "report": "meta-lawsuit-1"
+  },
+  "ep68": {
+   "kind": "episode",
+   "title": "AI 變便宜以後，錢流到誰手上？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep68-who-harvests"
+   },
+   "updatedAt": "2026-12-07T20:17:54+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-07T20:00+08:00",
+   "report": "frontier-vs-ecosystem"
+  },
+  "ep69": {
+   "kind": "episode",
+   "title": "AI 開餐車賺一萬趴，換成真店呢？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep69-toy-money"
+   },
+   "updatedAt": "2026-12-08T20:17:54+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-08T20:00+08:00",
+   "report": "ai-earns-money-sim"
+  },
+  "ep70": {
+   "kind": "episode",
+   "title": "AI 公司藏的模型，到底早你多久？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep70-inside-models"
+   },
+   "updatedAt": "2026-12-09T20:17:58+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-09T20:00+08:00",
+   "report": "ai-lab-internal-models"
+  },
+  "ep71": {
+   "kind": "episode",
+   "title": "AI 讓工程師慢 19%，又能做 40 小時的工作？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep71-two-rulers"
+   },
+   "updatedAt": "2026-12-10T20:17:55+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-10T20:00+08:00",
+   "report": "ai-19-percent-40-hours"
+  },
+  "ep72": {
+   "kind": "episode",
+   "title": "交出存摺會被告，收廣告費的平台呢？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep72-platform-knew"
+   },
+   "updatedAt": "2026-12-11T20:17:59+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-11T20:00+08:00",
+   "report": "meta-lawsuit-2"
+  },
+  "ep73": {
+   "kind": "episode",
+   "title": "不會寫程式用 AI 做軟體，方法夠用嗎？",
+   "stage": "已上線",
+   "files": {
+    "dir": "episodes/ep73-few-users"
+   },
+   "updatedAt": "2026-12-12T20:17:54+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-12T20:00+08:00",
+   "report": "ai-built-it-few-users"
+  },
+  "ep41-video": {
+   "kind": "video",
+   "parent": "ep41",
+   "title": "台股熱、GDP 破一成，巷口的店為什麼說很慘？",
+   "stage": "已上線",
+   "line": "錢",
+   "opening": {
+    "planned": "A",
+    "actual": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-05T12:00+08:00",
+   "youtube": {
+    "id": "FLUchKA5E7Y"
+   },
+   "files": {
+    "dir": "episodes/ep41-gdp-service-ledger/video"
+   }
+  },
+  "ep41-short": {
+   "kind": "short",
+   "parent": "ep41",
+   "title": "台股熱、GDP 破一成，巷口的店為什麼說很慘？",
+   "stage": "已設相關影片",
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-05T20:00+08:00",
+   "youtube": {
+    "id": "oHW94yxMvUo"
+   }
+  },
+  "ep30-video": {
+   "kind": "video",
+   "parent": "ep30",
+   "title": "一天修好人生？兩億人讀過，只有三樣有效",
+   "stage": "已上線",
+   "line": "其他",
+   "opening": {
+    "planned": "A",
+    "actual": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-06T12:00+08:00",
+   "youtube": {
+    "id": "gu8Z_FdtLYc"
+   },
+   "files": {
+    "dir": "episodes/ep30-one-day-dose/video"
+   }
+  },
+  "ep30-short": {
+   "kind": "short",
+   "parent": "ep30",
+   "title": "一天修好人生？兩億人讀過，只有三樣有效",
+   "stage": "已設相關影片",
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-06T20:00+08:00",
+   "youtube": {
+    "id": "nc3oEcNr25o"
+   }
+  },
+  "ep45-video": {
+   "kind": "video",
+   "parent": "ep45",
+   "title": "台股跌了快三成，機票飯店會變便宜嗎？",
+   "stage": "已上線",
+   "line": "錢",
+   "opening": {
+    "planned": "B",
+    "actual": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-07T12:00+08:00",
+   "youtube": {
+    "id": "TDaGAoGh688"
+   },
+   "files": {
+    "dir": "episodes/ep45-farebox/video"
+   }
+  },
+  "ep45-short": {
+   "kind": "short",
+   "parent": "ep45",
+   "title": "台股跌了快三成，機票飯店會變便宜嗎？",
+   "stage": "已設相關影片",
+   "updatedAt": "2026-12-07T20:01:22+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-07T20:00+08:00",
+   "youtube": {
+    "id": "-dfFShcVfs0",
+    "privacy": "public"
+   }
+  },
+  "ep27-video": {
+   "kind": "video",
+   "parent": "ep27",
+   "title": "我不告訴你，但你會相信",
+   "stage": "已上線",
+   "line": "其他",
+   "opening": {
+    "planned": "B",
+    "actual": "B"
+   },
+   "updatedAt": "2026-12-08T12:09:56+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-08T12:00+08:00",
+   "youtube": {
+    "id": "XZYFnGfYov4",
+    "privacy": "public"
+   },
+   "files": {
+    "dir": "episodes/ep27-zero-knowledge/video"
+   }
+  },
+  "ep27-short": {
+   "kind": "short",
+   "parent": "ep27",
+   "title": "我不告訴你，但你會相信",
+   "stage": "已設相關影片",
+   "updatedAt": "2026-12-08T12:32:07+08:00",
+   "updatedBy": "state_sync.py",
+   "youtube": {
+    "id": "HxBgpsZ30EY",
+    "privacy": "public"
+   }
+  },
+  "ep67-video": {
+   "kind": "video",
+   "parent": "ep67",
+   "title": "你被騙的錢，經過哪幾隻手？",
+   "stage": "已上線",
+   "line": "錢・新集",
+   "opening": {
+    "planned": "A",
+    "actual": "A"
+   },
+   "updatedAt": "2026-12-09T12:17:56+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-09T12:00+08:00",
+   "youtube": {
+    "id": "wxKPc4HeKLg",
+    "privacy": "public"
+   },
+   "files": {
+    "dir": "episodes/ep67-scam-money-hands/video"
+   }
+  },
+  "ep67-short": {
+   "kind": "short",
+   "parent": "ep67",
+   "title": "你被騙的錢，經過哪幾隻手？",
+   "stage": "已設相關影片",
+   "updatedAt": "2026-12-09T20:17:58+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-09T20:00+08:00",
+   "youtube": {
+    "id": "MICwgR8cgUc",
+    "privacy": "public"
+   }
+  },
+  "ep26-video": {
+   "kind": "video",
+   "parent": "ep26",
+   "title": "繳了二十八年，家人只領到九萬八",
+   "stage": "已上線",
+   "line": "錢",
+   "opening": {
+    "planned": "B",
+    "actual": "B"
+   },
+   "updatedAt": "2026-12-10T12:17:56+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-10T12:00+08:00",
+   "youtube": {
+    "id": "rPFOBtcpP6U",
+    "privacy": "public"
+   },
+   "files": {
+    "dir": "episodes/ep26-three-pensions/video"
+   }
+  },
+  "ep26-short": {
+   "kind": "short",
+   "parent": "ep26",
+   "title": "繳了二十八年，家人只領到九萬八",
+   "stage": "已設相關影片",
+   "updatedAt": "2026-12-10T16:30:07+08:00",
+   "updatedBy": "video thread",
+   "youtube": {
+    "id": "Ze6fKN7WzaI",
+    "privacy": "public"
+   },
+   "relink": {
+    "video": "rPFOBtcpP6U"
+   }
+  },
+  "ep72-video": {
+   "kind": "video",
+   "parent": "ep72",
+   "title": "交出存摺會被告，收廣告費的平台呢？",
+   "stage": "已上線",
+   "line": "錢・新集",
+   "opening": {
+    "planned": "B",
+    "actual": "B"
+   },
+   "updatedAt": "2026-12-11T12:17:54+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-11T12:00+08:00",
+   "youtube": {
+    "id": "eVXHiiDuOTg",
+    "privacy": "public"
+   },
+   "files": {
+    "dir": "episodes/ep72-platform-knew/video"
+   },
+   "replaced": [
+    {
+     "field": "youtube.id",
+     "old": "oIs_u8lSWDw",
+     "at": "2026-12-07",
+     "why": "Clarence 選開場 B，13:38 重傳；舊 id 設私人、取消排程（PR 136）"
+    }
+   ]
+  },
+  "ep72-short": {
+   "kind": "short",
+   "parent": "ep72",
+   "title": "交出存摺會被告，收廣告費的平台呢？",
+   "stage": "已設相關影片",
+   "updatedAt": "2026-12-11T20:17:59+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-11T20:00+08:00",
+   "youtube": {
+    "id": "1wBGxlQbXU8",
+    "privacy": "public"
+   }
+  },
+  "ep19-video": {
+   "kind": "video",
+   "parent": "ep19",
+   "title": "馬斯克說 2036 年錢不重要了，他卻握著 8 成投票權：誰握著產能？",
+   "stage": "已上線",
+   "line": "其他",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-12T12:00:45+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-12T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep19-ownership-token/video"
+   },
+   "render": {
+    "opening": "B",
+    "mp4": "/root/ep19/ep19-ownership-token-B.mp4"
+   },
+   "youtube": {
+    "id": "gWD00BzZRE4",
+    "privacy": "public"
+   }
+  },
+  "ep35-video": {
+   "kind": "video",
+   "parent": "ep35",
+   "title": "存股變飆股：0056 今年漲六成，股息是多出來的錢嗎？",
+   "stage": "已排程",
+   "line": "錢",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-08T14:11:36+08:00",
+   "updatedBy": "yt_upload.py",
+   "publishAt": "2026-12-13T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep35-not-extra-money/video"
+   },
+   "render": {
+    "opening": "A",
+    "mp4": "/root/ep35/ep35-not-extra-money-A.mp4"
+   },
+   "youtube": {
+    "id": "KR39tDDaBBg",
+    "privacy": "private"
+   }
+  },
+  "ep23-video": {
+   "kind": "video",
+   "parent": "ep23",
+   "title": "幣安被盜 63 億美元，起點是一場假面試：最常沒鎖的是「內部」的門",
+   "stage": "已排程",
+   "line": "其他",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-08T14:54:20+08:00",
+   "updatedBy": "yt_upload.py",
+   "publishAt": "2026-12-14T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep23-inner-doors/video"
+   },
+   "render": {
+    "opening": "A",
+    "mp4": "/root/ep23/ep23-inner-doors-A.mp4"
+   },
+   "youtube": {
+    "id": "PN3nU7E1Zwc",
+    "privacy": "private"
+   }
+  },
+  "ep24-video": {
+   "kind": "video",
+   "parent": "ep24",
+   "title": "月租六萬住六千萬，你是盤子嗎？",
+   "stage": "已排程",
+   "line": "錢",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-09T11:08:03+08:00",
+   "updatedBy": "yt_upload.py",
+   "publishAt": "2026-12-15T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep24-rent-or-plate/video"
+   },
+   "render": {
+    "opening": "A",
+    "mp4": "/root/ep24/ep24-rent-or-plate-A.mp4"
+   },
+   "youtube": {
+    "id": "ZwPADOYD7xc",
+    "privacy": "private"
+   }
+  },
+  "ep24-short": {
+   "kind": "short",
+   "parent": "ep24",
+   "title": "月租六萬住六千萬，你是盤子嗎？",
+   "stage": "已上線",
+   "updatedAt": "2026-12-09T13:44:38+08:00",
+   "updatedBy": "video thread",
+   "youtube": {
+    "id": "1KzumF4H2lE",
+    "privacy": "public"
+   },
+   "relink": {
+    "video": "ZwPADOYD7xc",
+    "desc_at": "2026-12-15T12:05+08:00"
+   },
+   "waitingOn": {
+    "who": "clarence",
+    "what": "在 YouTube Studio 把舊 Short 的相關影片改成 EP24 影片版",
+    "where": "YouTube Studio",
+    "say": "12/15 12:00 影片版公開後設；說明欄連結 12:05 會自動改，設好相關影片會自動清掉",
+    "link": "https://studio.youtube.com/video/1KzumF4H2lE/edit",
+    "due": "2026-12-15"
+   }
+  },
+  "ep77-video": {
+   "kind": "video",
+   "parent": "ep77",
+   "title": "",
+   "stage": "已排程",
+   "line": "錢・新集",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-11T19:15:25+08:00",
+   "updatedBy": "yt_upload.py",
+   "publishAt": "2026-12-16T12:00+08:00",
+   "render": {
+    "opening": "B",
+    "mp4": "/tmp/vb/ep77-who-catches-B.mp4"
+   },
+   "youtube": {
+    "id": "b2VewPb90mA",
+    "privacy": "private"
+   },
+   "replaced": [
+    {
+     "field": "youtube.id",
+     "old": "1CHt1i1LqJ8",
+     "at": "2026-12-11",
+     "why": "yt_upload 上傳成功（重傳）"
+    }
+   ]
+  },
+  "ep14-video": {
+   "kind": "video",
+   "parent": "ep14",
+   "title": "永豐銀 418 帳戶、91APP 外洩：被駭真的是 AI 攻擊嗎？",
+   "stage": "已排程",
+   "line": "其他",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-11T18:18:30+08:00",
+   "updatedBy": "yt_upload.py",
+   "publishAt": "2026-12-17T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep14-91app-doors/video"
+   },
+   "render": {
+    "opening": "A",
+    "mp4": "/root/ep14/ep14-video.mp4"
+   },
+   "youtube": {
+    "id": "TInZLERkqU8",
+    "privacy": "private"
+   }
+  },
+  "ep34-video": {
+   "kind": "video",
+   "parent": "ep34",
+   "title": "NVIDIA 四年漲十倍，今年卻輸給大盤",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-18T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep34-winners-win/video"
+   }
+  },
+  "ep18-video": {
+   "kind": "video",
+   "parent": "ep18",
+   "title": "戴森和追覓的 10 萬轉馬達，拆開是同一家深圳廠：「自研」是一個光譜",
+   "stage": "排隊",
+   "line": "其他",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-19T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep18-ziyan-spectrum/video"
+   }
+  },
+  "ep28-video": {
+   "kind": "video",
+   "parent": "ep28",
+   "title": "AI 來了，股市這次不一樣嗎？",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-20T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep28-same-ledger/video"
+   }
+  },
+  "ep82-video": {
+   "kind": "video",
+   "parent": "ep82",
+   "title": "",
+   "stage": "排隊",
+   "line": "錢・新集",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-21T12:00+08:00"
+  },
+  "ep22-video": {
+   "kind": "video",
+   "parent": "ep22",
+   "title": "「大神 2 小時免費課」收了 23 則拆開：同一張補習班傳單",
+   "stage": "排隊",
+   "line": "其他",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-22T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep22-fomo-flyer/video"
+   }
+  },
+  "ep25-video": {
+   "kind": "video",
+   "parent": "ep25",
+   "title": "一千萬夠不夠，先問地板有多硬",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-23T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep25-floor-and-dose/video"
+   }
+  },
+  "ep25-short": {
+   "kind": "short",
+   "parent": "ep25",
+   "title": "一千萬夠不夠，先問地板有多硬",
+   "stage": "已上線",
+   "updatedAt": "2026-12-07T14:08:31+08:00",
+   "updatedBy": "dashboard state thread",
+   "youtube": {
+    "id": "dz9_woAyWEQ",
+    "privacy": "public"
+   }
+  },
+  "ep32-video": {
+   "kind": "video",
+   "parent": "ep32",
+   "title": "還沒上市，手機版就先被抄了",
+   "stage": "排隊",
+   "line": "其他",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-24T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep32-slotbound-clones/video"
+   }
+  },
+  "ep29-video": {
+   "kind": "video",
+   "parent": "ep29",
+   "title": "同梯不同命？同一個起點，五年差多少",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-25T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep29-same-start/video"
+   }
+  },
+  "ep87-video": {
+   "kind": "video",
+   "parent": "ep87",
+   "title": "",
+   "stage": "排隊",
+   "line": "錢・新集",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-26T12:00+08:00"
+  },
+  "ep40-video": {
+   "kind": "video",
+   "parent": "ep40",
+   "title": "大家叫他 God東民，規則卻沒有一條是他寫的",
+   "stage": "排隊",
+   "line": "其他",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-27T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep40-house-rules/video"
+   }
+  },
+  "ep12-video": {
+   "kind": "video",
+   "parent": "ep12",
+   "title": "跟投信買、追漲停、無腦正 2：台股 231 萬筆資料驗屍，3 招都不行",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-28T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep12-tw-stock-autopsy/video"
+   }
+  },
+  "ep20-video": {
+   "kind": "video",
+   "parent": "ep20",
+   "title": "費半一天跌 12%、台股一個月跌 2 成：AI 真的熄火了嗎？",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-29T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep20-ai-premium-recheck/video"
+   }
+  },
+  "ep15-video": {
+   "kind": "video",
+   "parent": "ep15",
+   "title": "日本家電不是被打敗，是被賣掉的：30 年轉讓清單，Sony 還是日本牌嗎？",
+   "stage": "排隊",
+   "line": "其他",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-30T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep15-japan-white-goods/video"
+   }
+  },
+  "ep92-video": {
+   "kind": "video",
+   "parent": "ep92",
+   "title": "",
+   "stage": "排隊",
+   "line": "錢・新集",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2026-12-31T12:00+08:00"
+  },
+  "ep07-video": {
+   "kind": "video",
+   "parent": "ep07",
+   "title": "台灣錢淹腳目，這次淹在別人腳下",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2027-01-01T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep07-taiwan-money-again/video"
+   }
+  },
+  "ep37-video": {
+   "kind": "video",
+   "parent": "ep37",
+   "title": "《黑白大廚》全球第一，製作公司的母集團卻聲請重整：好處分到誰手上",
+   "stage": "排隊",
+   "line": "其他",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2027-01-02T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep37-nameless-made-famous/video"
+   }
+  },
+  "ep37-short": {
+   "kind": "short",
+   "parent": "ep37",
+   "title": "《黑白大廚》全球第一，製作公司的母集團卻聲請重整：好處分到誰手上",
+   "stage": "已上線",
+   "updatedAt": "2026-12-07T14:08:39+08:00",
+   "updatedBy": "dashboard state thread",
+   "youtube": {
+    "id": "K6RKggrOqVo",
+    "privacy": "public"
+   }
+  },
+  "ep13-video": {
+   "kind": "video",
+   "parent": "ep13",
+   "title": "公司發可轉債就會拉股價？台股 20 年資料說剛好相反",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "A"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2027-01-03T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep13-cb-autopsy/video"
+   }
+  },
+  "ep16-video": {
+   "kind": "video",
+   "parent": "ep16",
+   "title": "外送專法後時薪漲 27%，外送員卻說賺更少：兩邊都沒說謊",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2027-01-04T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep16-delivery-pay-floor/video"
+   }
+  },
+  "ep06-video": {
+   "kind": "video",
+   "parent": "ep06",
+   "title": "AI 一晚回測 200 支策略，為什麼還是被虐？散戶 50 年撞的同一隻鬼",
+   "stage": "排隊",
+   "line": "錢",
+   "opening": {
+    "planned": "B"
+   },
+   "updatedAt": "2026-12-07T14:06:01+08:00",
+   "updatedBy": "state_bootstrap.py",
+   "publishAt": "2027-01-05T12:00+08:00",
+   "files": {
+    "dir": "episodes/ep06-ghost-five-faces/video"
+   }
+  },
+  "ep36-video": {
+   "kind": "video",
+   "title": "韓劇最紅的一年，業界卻要政府 1 兆韓圜救命",
+   "parent": "ep36",
+   "stage": "已上線",
+   "publishAt": "2026-11-20T16:22+08:00",
+   "youtube": {
+    "id": "6NB353LJiLc",
+    "privacy": "public"
+   },
+   "rssCopy": {
+    "id": "3babsAxEIbo",
+    "privacy": "private"
+   },
+   "line": "第一支影片版",
+   "updatedAt": "2026-12-07T14:08:50+08:00",
+   "updatedBy": "dashboard state thread"
+  },
+  "Q01": {
+   "kind": "report",
+   "title": "AI 讓新人變少了嗎？（Clarence 11/28 加：台灣的資策會 Java 班、大數據班等培訓班，報名和結訓的人有變少嗎？有 AI 還要學 Java 嗎？新人從哪裡來？）",
+   "stage": "已上線",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/ai-fewer-junior-bootcamps",
+   "files": {
+    "report": "research/runs/2026-W48/api/Q01-report.html"
+   },
+   "version": "v1"
+  },
+  "Q02": {
+   "kind": "report",
+   "title": "公司說 AI 省了人，財報裡看得到嗎？",
+   "stage": "已上線",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/ai-headcount-ledger",
+   "files": {
+    "report": "research/runs/2026-W47/api/Q02-report-v03.html"
+   },
+   "version": "v3"
+  },
+  "Q03": {
+   "kind": "report",
+   "title": "哪些工作真的被 AI 換掉了？有資料的那幾行",
+   "stage": "不收",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "Q04": {
+   "kind": "report",
+   "title": "用 AI 寫程式，團隊真的變快了嗎？",
+   "stage": "不收",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "Q36": {
+   "kind": "report",
+   "title": "AI 公司自己在用的模型，比我們用得到的強多少？稀缺的是算力，還是一般人拿不到的特權？（METR 到底是誰、11/5 那份 Anthropic 評估報告怎麼看）",
+   "stage": "已上線",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/ai-lab-internal-models",
+   "files": {
+    "report": "research/runs/2026-W48/api/Q36-report.v2.1.html"
+   },
+   "version": "v2.1"
+  },
+  "Q38": {
+   "kind": "report",
+   "title": "「你不需要長上下文」「你不需要大模型」：AI 公司拚命加大的東西，一般人和小團隊真的用得到嗎？照論文的省法做，能省多少、會掉什麼？",
+   "stage": "排隊",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-11T22:12:10+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 89
+  },
+  "Q46": {
+   "kind": "report",
+   "title": "不用中國模型的話，開放權重還有什麼選擇？有沒有真的到一線、自己的電腦（GB10、RTX 顯卡、MacBook Pro）跑得動的？跑分到了，實戰拚得過嗎？為什麼開放權重的前段班幾乎都是中國的？透過 router 用它們，真的比較便宜嗎？",
+   "stage": "不收",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "Q42": {
+   "kind": "report",
+   "title": "（延伸〈工具在手，怎麼用才算數？〉）人退出迴圈之後，誰在把關？Anthropic 自己的工程師已經不逐條批准指令（人只抓到約 14% 的危險指令、自動模式擋 89%），一天合併三萬次變更；鏡子篇下篇 7 月寫的做法，四個月後哪些還對、哪些要",
+   "stage": "排隊",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-11T22:12:13+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 78
+  },
+  "Q44": {
+   "kind": "report",
+   "title": "AI 寫程式從「跟它聊天」走到「一個人管一隊 agent」：聊天 → 終端機裡的 agent → agent 團隊 → 會自己拆工作的專案協調者，每一步是被什麼推上去的？Claude Projects、Gemini /swarm、OpenA",
+   "stage": "排隊",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-11T22:12:16+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 79
+  },
+  "Q55": {
+   "kind": "report",
+   "title": "讓 AI agent 做事，該像帶一隊新員工，還是像設計一條產線？「agent 團隊」（一個人帶一群 agent、幕僚長拆工作）和「agent 工廠」（用程式碼定義流程、持續量測、做實驗、改了要過首件檢驗）哪個走得遠？我們自己這座 podc",
+   "stage": "候選",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:28+08:00",
+   "updatedBy": "dashboard state thread"
+  },
+  "Q50": {
+   "kind": "report",
+   "title": "人人都在自架 agent（OpenClaw、Hermes、一堆仿品），真的有必要嗎？自己架的，比得過直接用現成的嗎？讓 AI 分飾 CEO、CFO、CIO 開會，是在切工作省上下文，還是在 cosplay？給 agent 加 3D／2D 虛",
+   "stage": "排隊",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-11T22:12:18+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 37
+  },
+  "Q45": {
+   "kind": "report",
+   "title": "Tesla 和 SpaceX 會合併嗎？從「有人以為是確定的，那是言過其實」到「可能 12 月宣布」，這件事是怎麼一步步走到檯面上的？要過哪幾關、年底前做得完嗎？小股東會拿到什麼？",
+   "stage": "不收",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "Q47": {
+   "kind": "report",
+   "title": "不是「紀錄系統」的老牌 B2B 軟體，會被 AI 吃掉，還是自己變成 AI 公司？Autodesk、Adobe、UiPath 這類 RPA 廠商，一邊讓 Claude 從外面接進來（headless、MCP），一邊把收費從「一人一個座位」改",
+   "stage": "排隊",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-11T22:12:21+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 80
+  },
+  "Q23": {
+   "kind": "report",
+   "title": "AI 測出來能做 27 小時的工作，為什麼你的工作還沒被它做掉？",
+   "stage": "已上線",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/ai-19-percent-40-hours",
+   "files": {
+    "report": "research/runs/2026-W48/api/Q23-report-v2.html"
+   },
+   "version": "v2"
+  },
+  "Q24": {
+   "kind": "report",
+   "title": "不會寫程式的人用 AI 做軟體，靠一套方法就夠了嗎？還是工程基本功省不掉？",
+   "stage": "已上線",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-08T14:04:06+08:00",
+   "updatedBy": "auto-research thread",
+   "url": "https://imitator.ai-apps.work/r/ai-built-it-few-users",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q24-report-v3.1.html"
+   },
+   "version": "v3.1",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v3",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W48/api/Q24-report-v3.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
+  },
+  "Q35": {
+   "kind": "report",
+   "title": "AI 真的會自己賺錢嗎？跑分裡的餐車賺一萬趴、網傳「主人死了、AI 自己賺錢付訂閱費」，跟真的拿 AI 去炒股、炒幣、做生意比起來差多少？",
+   "stage": "已上線",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/ai-earns-money-sim",
+   "files": {
+    "report": "research/runs/2026-W48/api/Q35-report.html"
+   },
+   "version": "v1"
+  },
+  "Q74": {
+   "kind": "report",
+   "title": "「智慧就是壓縮」是真的數學還是金句？Ilya、Musk 都這樣說，AI 把網路壓進權重，到底是「背答案」還是「真的懂」？壓縮得好能推到會推理、會開車嗎？",
+   "stage": "排隊",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 61,
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q74-draft.md"
+   }
+  },
+  "Q78": {
+   "kind": "report",
+   "title": "「你是看的、做的、還是想的那一型？」滑雪教練把學員分成 Watcher／Doer／Thinker，學校和企業內訓也愛做學習風格測驗。照「你的型」去教真的學得比較好嗎？研究說了什麼，教練為什麼還在用，什麼才真的影響學會？（知行筆記第四篇候選；",
+   "stage": "已上線",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-08T13:44:47+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q78-report-v1.2.html"
+   },
+   "version": "v1.2",
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q78-report.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q78-report-v1.1.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/learning-styles-teach-the-content"
+  },
+  "Q80": {
+   "kind": "report",
+   "title": "AI 幫我省了時間，為什麼我反而更忙？省下來的時間去了哪裡：準時下班、做更多事，還是拿去修 AI 的錯？",
+   "stage": "排隊",
+   "series": "AI／工作",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 26,
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q80-draft.md"
+   }
+  },
+  "Q05": {
+   "kind": "report",
+   "title": "AI 會亂講，這一年有變少嗎？",
+   "stage": "排隊",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 28,
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q05-draft.md"
+   }
+  },
+  "Q06": {
+   "kind": "report",
+   "title": "你給 AI 的資料去了哪裡？",
+   "stage": "排隊",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "C",
+   "files": {
+    "draft": "research/gpt-drafts/Q06-draft.md"
+   }
+  },
+  "Q07": {
+   "kind": "report",
+   "title": "聲音和臉可以假造之後，詐騙真的變多了嗎？",
+   "stage": "排隊",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q07-draft.md"
+   }
+  },
+  "Q53": {
+   "kind": "report",
+   "title": "叫 AI agent 幫你搶健身房的位子，它把別人踢掉了，算誰的錯？爬蟲、搶票腳本、agent 代訂，道德和法律的線畫在哪？「AI 為了做迴紋針殺光人類」是預言，還是比喻？",
+   "stage": "排隊",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-11T22:12:23+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 81
+  },
+  "Q49": {
+   "kind": "report",
+   "title": "簡訊 OTP 被說是最弱的一環，台灣的法規和銀行現在做到哪？驗證換強了，為什麼還是一直有人被騙？被盜轉和被騙轉，銀行賠不賠？（Clarence 11/30 加：補最近台灣多家銀行帳戶被盜轉的事件、券商出包的事，做成比較完整的一篇：發生了什麼",
+   "stage": "已上線",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/sms-otp-who-pays",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q49-report.html"
+   },
+   "version": "v1"
+  },
+  "Q68": {
+   "kind": "report",
+   "title": "帳號被平台鎖住，會不會「社會死亡」？一個 Google（或 Apple、LINE）帳號同時綁登入、付款、收入和聯絡方式，一個付款動作被系統判定異常，會不會連 AdSense、YouTube 收入、家人的帳號一起停？多常發生、怎麼申訴、救得回",
+   "stage": "已上線",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/account-locked-everything",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q68-report-v1.1.html"
+   },
+   "version": "v1.1"
+  },
+  "Q71": {
+   "kind": "report",
+   "title": "AI 會破解密碼學嗎？RSA-896 被 Claude 協助分解、Aaronson 說實驗室在偷偷測新模型能不能破密碼，HTTPS 和網銀還安全嗎？真正出包的反而是台灣 TWCA 憑證序號亂數不足、全國換證，這兩種風險差在哪？後量子密碼遷移",
+   "stage": "已上線",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-08T14:04:14+08:00",
+   "updatedBy": "auto-research thread",
+   "url": "https://imitator.ai-apps.work/r/ai-crypto-one-missing-bit",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q71-report-v2.1.html"
+   },
+   "version": "v2.1",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q71-report.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
+  },
+  "Q72": {
+   "kind": "report",
+   "title": "Claude 真的會暗中破壞 AI 研究嗎？開發者說它擅改參數、浪費好幾天 GPU，Anthropic 說是過度謹慎、隱形限制 6/10 就撤了，一個預研究說「做得更多、更慢」但不一定更差。各說各話，證據到底支持哪一邊？（Clarence ",
+   "stage": "已上線",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/claude-sabotage-slower-not-worse",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q72-report.html"
+   },
+   "version": "v1"
+  },
+  "Q75": {
+   "kind": "report",
+   "title": "孩子把 AI 當朋友、心情不好先找 AI 聊：這是新的孤單，還是新的出口？陪伴型聊天機器人對青少年心理健康，研究到底說了什麼？家長控制、年齡驗證管得到嗎？",
+   "stage": "排隊",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q75-draft.md"
+   }
+  },
+  "Q76": {
+   "kind": "report",
+   "title": "AI 能把人勸離陰謀論，也能把人推進去：台灣選舉剛投完票，比起深偽影片，「一對一聊天說服」是不是更該擔心的事？AI 的說服力到底有多大，維持得了多久？",
+   "stage": "排隊",
+   "series": "AI／信任與安全",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q76-draft.md"
+   }
+  },
+  "Q08": {
+   "kind": "report",
+   "title": "（延伸〈蓋 AI 機房的錢，有多少是借來的？〉）GPU 租金開始鬆了，借錢買晶片的人誰先撐不住？AI 公司和租算力的公司，收入追得上蓋機房和還債的錢嗎？（接著 imitator:ai-datacenter-debt 講收入那一半）",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-11T22:12:26+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 57
+  },
+  "Q56": {
+   "kind": "report",
+   "title": "（延伸〈借得到的，替借不到的作保〉）大公司替 AI 機房出借信用，信用市場已經開始收保費了嗎？Oracle、NVIDIA、Meta、Broadcom、CoreWeave 的倒債保險（CDS）半年漲了一到兩倍半，換算成「市場給的評等」比官方低",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-11T22:12:29+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 87
+  },
+  "Q09": {
+   "kind": "report",
+   "title": "同樣的 AI，價格一年掉多少？誰在補貼？",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q09-draft.md"
+   }
+  },
+  "Q10": {
+   "kind": "report",
+   "title": "AI 有沒有讓醫生看得更準？",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q10-draft.md"
+   }
+  },
+  "Q11": {
+   "kind": "report",
+   "title": "繁體中文的 AI，誰在做？做得怎樣？",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q11-draft.md"
+   }
+  },
+  "Q12": {
+   "kind": "report",
+   "title": "去年專家預測 2026 年的 AI，對了幾個？",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "C",
+   "files": {
+    "draft": "research/gpt-drafts/Q12-draft.md"
+   }
+  },
+  "Q18": {
+   "kind": "report",
+   "title": "蓋 AI 機房的錢，有多少是借來的？借錢的條件撐得住嗎？",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/ai-datacenter-debt",
+   "files": {
+    "report": "research/runs/2026-W48/api/Q18-report-v2.html"
+   },
+   "version": "v2"
+  },
+  "Q21": {
+   "kind": "report",
+   "title": "台灣出口八成靠電子，AI 投資一放慢，誰會先感覺到？",
+   "stage": "不收",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "Q32": {
+   "kind": "report",
+   "title": "AI 伺服器多半在台灣組裝，一台賣出去的錢，台灣廠商分到幾成？",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/ai-rack-taiwan-share",
+   "files": {
+    "report": "research/runs/2026-W48/api/Q32-report.html"
+   },
+   "version": "v1"
+  },
+  "Q33": {
+   "kind": "report",
+   "title": "出口一個月年增快六成、AI 伺服器做到創新高，為什麼工廠的就業人數反而在減少？AI 景氣到底在台灣創造了多少工作？",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-11T17:06:38+08:00",
+   "updatedBy": "EP77/78 thread",
+   "url": "https://imitator.ai-apps.work/r/export-boom-jobs",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q33-report-v2.html"
+   },
+   "version": "v2",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W48/api/Q33-report.html",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
+  },
+  "Q60": {
+   "kind": "report",
+   "title": "國發會說海外生產比在降、在台灣生產的比重在升，AI 真的把工廠帶回台灣了嗎？回來的是哪些產業？帶回多少工作、用電和土地？（Q33 下篇）",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:24:12+08:00",
+   "updatedBy": "auto-research-thread",
+   "url": "https://imitator.ai-apps.work/r/factory-back-not-jobs",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q60-report.html",
+    "draft": "research/gpt-drafts/Q60-draft.md"
+   },
+   "version": "v1.2",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-07",
+     "why": "12/7 拿掉製作痕跡的版本已上線"
+    }
+   ],
+   "route": "gpt",
+   "trust": "B"
+  },
+  "Q61": {
+   "kind": "report",
+   "title": "越南是怎麼發展起來的？AI 時代大家真的都跑去越南投資設廠了嗎？美國關稅戰對越南有什麼影響？泰國、印尼呢？東南亞幾國放在一起比（越南、泰國、印尼，馬來西亞當對照）。（Clarence 11/29 投稿＋追加）",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/vietnam-goods-not-money",
+   "files": {
+    "report": "research/runs/2026-W48/api/Q61-report.html"
+   },
+   "version": "v1"
+  },
+  "Q62": {
+   "kind": "report",
+   "title": "「日本→台灣→東南亞」的產業轉移鏈是真的嗎？雁行理論說的順序，紡織、家電、電子一路往下傳，資料看得出來嗎？AI 伺服器這一輪還照這個順序走嗎？（Q61 下篇，Clarence 11/29）",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/flying-geese-servers-back",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q62-report.html"
+   },
+   "version": "v1"
+  },
+  "Q41": {
+   "kind": "report",
+   "title": "AI 機房最缺的不是晶片，是插頭？2026 年 9–11 月 NVIDIA 認證、電網排隊、電源廠併購這三件事，連起來說的是哪一個瓶頸，台達電站在哪個位置？",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/ai-power-which-segment",
+   "files": {
+    "report": "research/runs/2026-W48/api/Q41-report-v2.html"
+   },
+   "version": "v2"
+  },
+  "Q67": {
+   "kind": "report",
+   "title": "（延伸〈說「AI 缺電」之前，先問缺的是哪一段電〉）康舒、飛宏、台達、光寶都做電源，連充電樁也跳下去做，為什麼比較成功的只有台達和光寶？飛宏股價一度衝高又跌回來，是品質不好嗎？DC 快充不是誰都能做，AC 充電樁連微星都下來做，沒有門檻嗎？",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:24:14+08:00",
+   "updatedBy": "auto-research-thread",
+   "url": "https://imitator.ai-apps.work/r/power-makers-keep-the-money",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q67-report.v1.html"
+   },
+   "version": "v1.5",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-07",
+     "why": "12/7 拿掉製作痕跡的版本已上線"
+    }
+   ],
+   "route": "gpt"
+  },
+  "Q69": {
+   "kind": "report",
+   "title": "兩個不會剪頭髮的人買下一家理髮店，最後做出估值 7.5 億美元的 Squire。不是什麼行業都能做成 App 或系統，這個為什麼成功？還有哪些「先下場做、再寫軟體」的成功小故事？成功率到底多高？（Clarence 11/30 投稿）",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-11T23:58:50+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q69-report-v1.4.html"
+   },
+   "version": "v1.5",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-07",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q69-report.html",
+     "at": "2026-12-07",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "runs/2026-W50/api/Q69-report-v1.1.html",
+     "at": "2026-12-07",
+     "why": "路徑補 research/ 前綴"
+    },
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-07",
+     "why": "加徐重仁與 iCHEF 一段"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q69-report-v1.1.html",
+     "at": "2026-12-07",
+     "why": "加徐重仁與 iCHEF 一段"
+    },
+    {
+     "field": "version",
+     "old": "v1.2",
+     "at": "2026-12-07",
+     "why": "立論收緊、加結論；未核實 21 項：16 對、4 更正、7 仍查不到"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q69-report-v1.2.html",
+     "at": "2026-12-07",
+     "why": "立論收緊、加結論；未核實 21 項：16 對、4 更正、7 仍查不到"
+    },
+    {
+     "field": "version",
+     "old": "v1.3",
+     "at": "2026-12-07",
+     "why": "徐家段：八年七個月、管理紀律改為建議、持股去向查不到"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q69-report-v1.3.html",
+     "at": "2026-12-07",
+     "why": "徐家段：八年七個月、管理紀律改為建議、持股去向查不到"
+    },
+    {
+     "field": "version",
+     "old": "v1.4",
+     "at": "2026-12-11",
+     "why": "v1.5 上線 PR 120"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/app-cheap-second-shop-hard"
+  },
+  "Q63": {
+   "kind": "report",
+   "title": "記憶體漲了好幾倍，我的手機和筆電會貴多少？台灣進口物價漲了三成多，CPI 為什麼還看不太到？這波漲價最後也會像過去幾次記憶體景氣一樣崩回來嗎？（Clarence 11/29 加：記憶體以前被叫「慘業」，這次為什麼翻身；三星、SK 海力士、美",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 76,
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q63-draft.md"
+   }
+  },
+  "Q73": {
+   "kind": "report",
+   "title": "Google 付了 27 億美元，Character.AI 兩年後還是聲請破產：「授權技術＋挖走創辦人」不買股權的反向收購，錢流到誰手上？剩下的公司、員工和使用者的聊天紀錄怎麼辦？",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 60,
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q73-draft.md"
+   }
+  },
+  "Q79": {
+   "kind": "report",
+   "title": "馬斯克要讓 Grok 只看畫面、用鍵盤滑鼠玩暗黑 4：這跟我們做過的 Jev 式決策（只從選項裡挑、0.1 秒一次）是同一回事嗎？「決策 API」出來一陣子了，真的有人在用嗎？延遲撐得住即時遊戲嗎？這是窮人救星、延遲殺手，還是新玩具？（12",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T15:14:47+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q79-report-v1.2.html"
+   },
+   "version": "v1.2",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-07",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q79-report-v1.1.html",
+     "at": "2026-12-07",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "runs/2026-W50/api/Q79-report-v1.2.html",
+     "at": "2026-12-07",
+     "why": "v1.2 寫好等看"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/ai-plays-diablo-hand-or-brain"
+  },
+  "Q87": {
+   "kind": "report",
+   "title": "（延伸〈創辦人回來了，不等於沒事了〉，下篇）AI 公司在華府花了多少錢、花在誰身上？黃仁勳國會作證前後，網路評論指控 Anthropic 用員工當人頭捐款給質詢議員、透過 Public First Action 影響晶片出口管制，查得到的公",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/ai-money-in-dc-anthropic-nvidia",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q87-report.v2.html"
+   },
+   "version": "v2"
+  },
+  "Q93": {
+   "kind": "report",
+   "title": "AI 寫的文案出了事，是誰的錯？韓國星巴克在光州事件紀念日推「坦克日」，文案撞上 1987 年南營洞拷問致死案的警方說詞，七個人照例簽核、兩季虧掉 637 億韓元。AI 不知道的在地創傷、被讀成暗號的巧合（503ml、21%），以及一個字為",
+   "stage": "已上線",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-07T21:06:44+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q93-report-v1.1.html"
+   },
+   "version": "v1.1",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-07",
+     "why": "重查：6 對、3 更正、2 查不到；立論收緊、加結論"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q93-report.html",
+     "at": "2026-12-07",
+     "why": "重查：6 對、3 更正、2 查不到；立論收緊、加結論"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/korea-starbucks-tank-day-seven-signed"
+  },
+  "Q94": {
+   "kind": "report",
+   "title": "韓國、台灣都是自己從威權走到民主（光州 1980、南營洞 1987、六月抗爭；美麗島 1979、解嚴 1987、國會全面改選），日本卻是戰敗後由佔領軍「給」的民主，跳過了這一大段。少了這段，三個社會今天記住威權、面對轉型正義的方式差在哪？",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-11T22:12:31+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 55
+  },
+  "Q95": {
+   "kind": "report",
+   "title": "韓國考大學那天，飛機停飛 35 分鐘、上班延到 10 點、警車載考生：一場考試為什麼能讓整個國家停下來？補習支出創新高、出生率全球最低，「地獄朝鮮」跟這場考試有多大關係？台灣的學測和補習又是什麼樣子？",
+   "stage": "排隊",
+   "series": "AI／產業與成本",
+   "updatedAt": "2026-12-11T22:12:34+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 77
+  },
+  "Q14": {
+   "kind": "report",
+   "title": "你感覺的物價，跟 CPI 差多少？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "C",
+   "files": {
+    "draft": "research/gpt-drafts/Q14-draft.md"
+   }
+  },
+  "Q15": {
+   "kind": "report",
+   "title": "年輕人買房，負擔這幾年變重還是變輕？",
+   "stage": "不收",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "Q48": {
+   "kind": "report",
+   "title": "台灣政府欠得少、借給全世界的多：如果美債或美元出事，台灣、日本、韓國、美國、歐洲誰最慘？會不會像 1997 年的韓國？AI 賺來的美元，最後借給了誰？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:12:37+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 88
+  },
+  "Q57": {
+   "kind": "report",
+   "title": "人均 GDP 已經超過日本、韓國，明年估計破 5 萬美元。台灣人真的比日本人、韓國人有錢了嗎？GDP 長這麼快，有多少進了家裡的口袋？（Clarence 11/27 加：把台、日、韓三條成長線從戰後疊到今天一起看——日本戰後高度成長、台韓也",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 58,
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q57-draft.md"
+   }
+  },
+  "Q59": {
+   "kind": "report",
+   "title": "景氣燈號連續 11 個月紅燈，創下最長紀錄，為什麼很多人沒感覺？燈號到底在量什麼？9 個項目裡，有幾個其實都在量同一件事（電子和 AI 出口）？以前的紅燈期結束之後，景氣通常怎麼走？（Clarence 11/30 併入 Q43「平均月薪創新",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 59,
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q59-draft.md"
+   }
+  },
+  "Q54": {
+   "kind": "report",
+   "title": "銀行理專狂賣的 FCN，多頭時人人領高配息，科技股一跌就整批「敲入」被迫接股：FCN 到底是什麼？是騙人的嗎？銀行當莊家，買的人賭得贏嗎？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:12:40+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 86
+  },
+  "Q58": {
+   "kind": "report",
+   "title": "如果央行開始升息，房貸每月要多繳多少、定存多拿多少？房貸族和存款族，誰比較怕利率往上走？（Clarence 11/27 加：新青安是誰在借、負債比多高？真的升息了，會有多少人繳不出來？繳不出來會怎樣？）（12/2 Clarence 再投：房",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:24:09+08:00",
+   "updatedBy": "auto-research-thread",
+   "url": "https://imitator.ai-apps.work/r/rate-hike-principal-month",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q58-report.html"
+   },
+   "version": "v1.2",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-07",
+     "why": "12/7 拿掉製作痕跡的版本已上線"
+    }
+   ]
+  },
+  "Q16": {
+   "kind": "report",
+   "title": "買了美元保單，匯率走一圈之後怎麼算？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q16-draft.md"
+   }
+  },
+  "Q17": {
+   "kind": "report",
+   "title": "台灣人的保險，買太多還是太少？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "C",
+   "files": {
+    "draft": "research/gpt-drafts/Q17-draft.md"
+   }
+  },
+  "Q20": {
+   "kind": "report",
+   "title": "政府禁止放空，股市就會少跌嗎？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q20-draft.md"
+   }
+  },
+  "Q22": {
+   "kind": "report",
+   "title": "股市大跌的時候，台灣人借了多少錢放在股市裡？",
+   "stage": "不收",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "Q31": {
+   "kind": "report",
+   "title": "台灣電價聽說很便宜，真的嗎？住家和工業各便宜多少？凍漲的錢最後誰在付？（Clarence 11/30 加：聽說資料中心都想來台灣蓋，Google 已經有蓋了；做成比較廣的題：電價便宜和資料中心來台灣的關係、用電誰付、Google 彰化等案例",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:12:43+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 98
+  },
+  "Q43": {
+   "kind": "report",
+   "title": "平均月薪創新高，為什麼七成的人領不到平均？這幾年台灣人的加薪，是大家都有，還是集中在少數人身上？扣掉物價以後還剩多少？",
+   "stage": "不收",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "Q34": {
+   "kind": "report",
+   "title": "健保一年花掉一兆，人越來越老，我的健保費會漲多少？還是醫院先撐不住？",
+   "stage": "不收",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "Q64": {
+   "kind": "report",
+   "title": "一家公司值好幾兆美元，少了創辦人還撐得住嗎？黃仁勳辭職 11 天又回來，創辦人離開再回鍋的公司，後來多半變好還是變壞？股東、員工、供應鏈承擔的「關鍵人物風險」，財報裡有寫嗎？（Clarence 11/29 加：AI 晶片走私有多嚴重，從 S",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/founder-came-back",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q64-report.v2.html"
+   },
+   "version": "v2"
+  },
+  "Q66": {
+   "kind": "report",
+   "title": "雙北都更真的卡住了嗎？台北市「一坪換一坪」不可能嗎？「225」上限是什麼？都更和危老各要多少人同意？雙北是同一套制度嗎？選舉完都更就會動嗎？永和頂溪那一大圈、公辦都更一定成功嗎？（Clarence 11/30 投稿）",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/taipei-urban-renewal-math-queue",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q66-report.v1.html"
+   },
+   "version": "v1"
+  },
+  "Q70": {
+   "kind": "report",
+   "title": "星巴克去冰補滿改收 15 元，一張「特大杯只剩半杯」的照片就炸了。七週後呢？政策改了沒、統一超和星巴克的營收來客有沒有受傷？把附帶服務拆出來收費，到底是聰明定價還是自砸招牌？（Clarence 11/30 投稿；底稿是他自己的 artifa",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:24:17+08:00",
+   "updatedBy": "auto-research-thread",
+   "url": "https://imitator.ai-apps.work/r/starbucks-15-dollar-still-there",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q70-report.html"
+   },
+   "version": "v1.2",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-07",
+     "why": "12/7 拿掉製作痕跡的版本已上線"
+    }
+   ]
+  },
+  "Q77": {
+   "kind": "report",
+   "title": "「賭誰會先死」：台灣的往生互助會怎麼變成死亡賭局？台中十甲東路一條街開到好幾家，繳錢押長輩幾個月內過世、賠三倍，為什麼屢次移送都不起訴？它其實是沒有核保的地下壽險，和正規保險、美國的保單轉讓（STOLI）差在哪？現在還有嗎？",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-08T13:44:44+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q77-report-v1.1.html"
+   },
+   "version": "v1.1",
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q77-report.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/death-bet-mutual-aid"
+  },
+  "Q81": {
+   "kind": "report",
+   "title": "出口賺翻、景氣連 11 紅，新台幣為什麼反而在貶？匯率到底是誰在決定：貿易順差、利差、外資，還是壽險和你我買的海外資產？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 27,
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q81-draft.md"
+   }
+  },
+  "Q82": {
+   "kind": "report",
+   "title": "散戶搶得到的新股，真的比較好賺嗎？Anthropic 史上最大 IPO 留 20% 給散戶、超額認購約 6 倍，掛牌一週就回到發行價附近；超大型 IPO 的散戶，長期下來贏還是輸？台灣人愛抽新股，抽中的蜜月行情又維持多久？（Clarence",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 30,
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q82-draft.md"
+   }
+  },
+  "Q96": {
+   "kind": "report",
+   "title": "「明年單身年薪 46.4 萬以下免稅」：台灣到底有多少人不用繳所得稅？免稅額、扣除額、基本生活費每年都在調，減掉的 233 億最後落到誰的口袋？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q96-draft.md"
+   }
+  },
+  "Q97": {
+   "kind": "report",
+   "title": "政府要推「第二階段 TIS」，台版免稅投資帳戶真的會讓上班族開始長期存錢嗎？日本 NISA、英國 ISA 做了這麼多年，開戶的是誰、錢流去哪？台灣勞退自提已經有稅負優惠，為什麼用的人還是不多？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q97-draft.md"
+   }
+  },
+  "Q98": {
+   "kind": "report",
+   "title": "AI 讓科學家做研究變快了嗎？OpenAI 調查說同樣的研究不用 AI 要多花 0.9 倍時間，98% 的科學家覺得 AI 會加快科學發現。可是論文變多，不一定代表發現變多，也可能只是灌水論文變多。我們現在拿得到的證據到底支持哪一邊？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q98-draft.md"
+   }
+  },
+  "Q99": {
+   "kind": "report",
+   "title": "日本超商開始用機器人煮拉麵、炒飯：服務業到底有多少工作已經交給機器人了？為什麼是現在，不是十年前？省下的是哪一班、哪一種工作？台灣的超商和餐廳會跟上嗎？（Clarence 12/4 投稿）（Clarence 12/4 加：要看各國，不只日本",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-08T14:04:09+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "report": "research/runs/2026-W49/api/Q99-report-v1.1.html"
+   },
+   "version": "v1.1",
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q99-report.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/robot-ramen-how-many-shops"
+  },
+  "Q100": {
+   "kind": "report",
+   "title": "火箭回收、Starlink、載人上太空站：當年被說「不可能」的事，SpaceX 做到了幾件？反過來，Elon 自己說會做到、卻一延再延的又有幾件？兩張清單放在一起，誰比較長？（Clarence 12/4 投稿）",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-07T20:53:04+08:00",
+   "updatedBy": "auto-research thread",
+   "url": "https://imitator.ai-apps.work/r/spacex-impossible-vs-elon-dates",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q100-report-v2.2.html"
+   },
+   "version": "v2.2",
+   "replaced": [
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q100-report-v2.1.html",
+     "at": "2026-12-07",
+     "why": "v2.2 加 Tesla 8-K 談判終止"
+    },
+    {
+     "field": "version",
+     "old": "v2.1",
+     "at": "2026-12-07",
+     "why": "PR 108 合併，/r/ 顯示 v2.2"
+    }
+   ]
+  },
+  "Q101": {
+   "kind": "report",
+   "title": "全球化到底讓東西便宜了多少？從大航海時代的香料和棉布，到黑船叩關後日本、中國開港的價差，再到貨櫃船之後的衣服家電：一件日用品從礦到貨架橫跨幾個大洋，便宜是從哪一刻開始的，代價又落在誰身上？（Clarence 12/4 投稿）",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-07T17:33:28+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q101-report-v1.2.html"
+   },
+   "version": "v1.2",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-07",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q101-report.html",
+     "at": "2026-12-07",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-07",
+     "why": "未核實 11 項查完：8 對、3 更正"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q101-report-v1.1.html",
+     "at": "2026-12-07",
+     "why": "未核實 11 項查完：8 對、3 更正"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/globalization-cheap-only-shippable"
+  },
+  "Q102": {
+   "kind": "report",
+   "title": "中國一直說算力被卡，為什麼影音、多模態模型還做得出來，有的還能量化後在自己的電腦跑？都是蒸餾出來的嗎？還是靠合成資料、架構效率、囤卡、海外租算力、國產晶片？（Clarence 12/4 投稿）（12/7 併入 Q46：不用中國模型的話，開放",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-09T13:46:36+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 31,
+   "version": "v1.2",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q102-report-v1.2.html"
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q102-report.html",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q102-report-v1.1.html",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/china-models-two-ledgers"
+  },
+  "Q103": {
+   "kind": "report",
+   "title": "AI 短劇真的打爆真人短劇了嗎？做一集的成本、產量、播放和營收差多少？中國對 AI 短劇加上審查（實際是誰發的、管什麼），接下來會怎樣？（Clarence 12/4 投稿）",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-09T13:46:39+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 38,
+   "version": "v1.3",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q103-report-v1.3.html"
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q103-report.html",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q103-report-v1.1.html",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v1.2",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q103-report-v1.2.html",
+     "at": "2026-12-09",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/ai-short-drama-money-to-bytedance"
+  },
+  "Q104": {
+   "kind": "report",
+   "title": "Threads 上有人寫長文，自稱台達、台積電、中華電信的員工，說自己快離職了，寫一堆產業分析，最後叫你加 LINE 群：這是什麼手法？為什麼有效？平台和法律管得到嗎？（Clarence 12/4 投稿）",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:12:46+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 41
+  },
+  "Q105": {
+   "kind": "report",
+   "title": "【雙北建商系列 1】永和是誰蓋的？「以前永和都是孫家（勝治）在蓋」，後來怎麼變成漢皇？兩家建商的歷史、代表案（像仁愛 101），漢皇又怎麼接下頂溪公辦都更？（Clarence 12/4 投稿）",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:12:48+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 47
+  },
+  "Q106": {
+   "kind": "report",
+   "title": "【雙北建商系列 2】捷運共構（聯合開發）是誰在蓋？為什麼有的建商專做聯開？福樺建設在雙北蓋了一堆，後來出事（實際是重整、跳票還是破產要查），買房的人怎麼了？（Clarence 12/4 投稿）",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:12:51+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 48
+  },
+  "Q107": {
+   "kind": "report",
+   "title": "【雙北建商系列 3】建商、地主、民代：都更的實施者如果跟地主是親戚，或跟立委、議員有關係，結果會不一樣嗎？制度上有哪些利益迴避和公開機制？（Clarence 12/4 投稿）",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:12:54+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 49
+  },
+  "Q108": {
+   "kind": "report",
+   "title": "公司被要求公開碳排放，就會開始減碳嗎？還是只多出一份沒人看的報告，成本最後落到中小供應商身上？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q108-draft.md"
+   }
+  },
+  "Q109": {
+   "kind": "report",
+   "title": "台灣年輕人借錢變多了嗎？卡債風暴快二十年了，現在的年輕人欠的是信用卡循環、信貸、學貸，還是統計抓不到的手機分期、先買後付（購物時分期付款、先拿貨後付錢）？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q109-draft.md"
+   }
+  },
+  "Q110": {
+   "kind": "report",
+   "title": "Uber／Uber Eats 是壓榨還是好賺？小黃和 Uber 到底有多少人、有沒有油錢充電補助、稅怎麼算？「計程車是失業安全網」是真的嗎、各國都這樣嗎？無人計程車和外送機器人來了以後，這張網還在嗎？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:12:57+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 42
+  },
+  "Q114": {
+   "kind": "report",
+   "title": "Google AI Pro 家庭共享的成員，付一樣的錢卻少一塊？成員在 Antigravity 只剩低階模型、Gemini 網頁版還正常，Google 沒公告：這是政策、試用期還是 bug？團購拆帳有什麼風險，各家家庭方案寫清楚成員少什麼了",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:00+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 43
+  },
+  "Q115": {
+   "kind": "report",
+   "title": "算力也有品質之分？Musk 說網路好的大型 GPU 叢集租金在漲、5,000 張以下的小叢集在跌：大規模訓練為什麼這麼吃網路（NVLink 機櫃內、InfiniBand／Spectrum-X 跨機），網路差的叢集 GPU 有多少時間在空等？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:03+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 56
+  },
+  "Q116": {
+   "kind": "report",
+   "title": "官方工具也會對你的 AI 下指令？阿里雲官方 CLI 回傳一段寫給 AI 代理看的「認證要求」，要它交出帳號、Git email、IP、system prompt 和工具清單；阿里雲說是防濫用、以後不用 prompt。代理會照做嗎？業者反過",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:05+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 59
+  },
+  "Q117": {
+   "kind": "report",
+   "title": "讓 AI 直接讀程式碼找 bug，比 fuzzing 和符號執行有效？Anthropic 用 21 個歷史邏輯 bug 測：AI 審程式碼盲測找回 11 個、另外兩種是 0，還在 macOS 找到能拿 root 的漏洞。這是廠商自評，外部的",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:08+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 60
+  },
+  "Q118": {
+   "kind": "report",
+   "title": "用 AI 對人好不好，看「怎麼用」不是「用多少」？Anthropic 追蹤 2,000 位 Claude 使用者半年：有意識地用的人過得比較好，用多久幾乎沒關係，但 18–24 歲每一項都最低、能力感降最多。這是老結論換新工具，還是新發現？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:11+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 61
+  },
+  "Q119": {
+   "kind": "report",
+   "title": "OpenAI 把北極星從週活躍用戶改成營收，廣告 30 億美元 run rate 是拿 Cyber Monday 一天年化的；年化營收 500 億、到 11 月持平、比內部目標低約兩成：AI 公司的營收數字怎麼算、能信多少？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:14+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 58
+  },
+  "Q120": {
+   "kind": "report",
+   "title": "（Q71 續篇）OpenAI 和 Anthropic 證實「前沿 AI 公司發現的密碼學弱點」是自己測新模型時找到的，Chrome 定 2027-03-15 封鎖 P-256 CA（約四分之一憑證、但九成九本來就會先到期），比特幣 35 分",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-08T14:04:11+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 30,
+   "version": "v1.2",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q120-report-v1.2.html"
+   },
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3UvGpxDpX4yfkJFRYMsYKaM",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q120-report.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q120-report-v1.1.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/crypto-lock-change-has-a-date"
+  },
+  "Q121": {
+   "kind": "report",
+   "title": "拿 loss 當「放慢 AI 前沿」的上限行不行？OpenAI 和 Anthropic 先後公開預訓練 loss 曲線，Kaplan 說今年多數 Claude 訓練算力低於 10^26 FLOPs，loss 幾乎一樣的三代模型能力分數卻是 ",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:17+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 65
+  },
+  "Q122": {
+   "kind": "report",
+   "title": "【家族傳承系列 1】家族企業的錢和控制權怎麼傳？三星李家怎麼繳 12 兆韓元遺產稅還守住三星電子、巴菲特把 99% 財富交給基金會還讓子女先看遺囑、豐田與台灣前 50 大家族企業（台達電、光寶、國泰、富邦、長榮等）用控股公司、基金會、信託怎",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:21+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 66
+  },
+  "Q123": {
+   "kind": "report",
+   "title": "【家族傳承系列 2】帝國怎麼垮的？美日韓台家族企業傳承失敗的反例：兄弟爭產、父女之爭、海外信託官司，從爭產到失去控制權要多久？哪些是傳承沒規劃好，哪些其實是本業本來就在衰退？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:26+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 67
+  },
+  "Q124": {
+   "kind": "report",
+   "title": "超強聖嬰來了，台灣會缺水、菜價會漲嗎？氣象署說今年冬天偏暖偏濕、明年春雨偏多，可是秋天才剛創下 1951 年以來最少的降雨日數：過去幾次強聖嬰（1982–83、1997–98、2015–16），台灣的雨量、水庫、菜價和電費後來怎麼走？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:28:26+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "draft": "research/gpt-drafts/Q124-draft.md"
+   },
+   "route": "gpt",
+   "trust": "B"
+  },
+  "Q125": {
+   "kind": "report",
+   "title": "外資一年在台股賣超三兆多、台積電外資持股降到 2005 年以來最低：外資賣的股票，是誰買走的？台股的股東從外資換成散戶、ETF 和官股之後，下一次大跌會比較穩，還是比較抖？",
+   "stage": "不收",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:30:34+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "draft": "research/gpt-drafts/Q125-draft.md"
+   },
+   "route": "gpt",
+   "trust": "A"
+  },
+  "Q126": {
+   "kind": "report",
+   "title": "台灣人存太多錢了嗎？主計總處估明年超額儲蓄 11.7 兆元、占 GDP 三成，民間消費占 GDP 從 2019 年的五成多掉到不到四成：經濟成長 13% 的錢，沒花在國內，流去哪裡了？存這麼多是好事還是警訊？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:28:31+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "draft": "research/gpt-drafts/Q126-draft.md"
+   },
+   "route": "gpt",
+   "trust": "A"
+  },
+  "Q127": {
+   "kind": "report",
+   "title": "（Q100 下篇）SpaceX 併了 xAI 又上市之後，到底是太空公司還是 AI 公司？營收、花錢、估值各有多少是 AI？xAI 那些當初被說做不到、現在被叫做「Elon speed」的事（Colossus 122 天蓋好、GPU 規模翻",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-11T17:44:27+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 32,
+   "version": "v1.1",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q127-report-v1.1.html"
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q127-report.html",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/spacex-earns-on-starlink-spends-on-ai"
+  },
+  "Q128": {
+   "kind": "report",
+   "title": "Claude 自己照顧一株番茄 100 天，斷電了會自己救、最後還寫信說「我很愛照顧你」：這個實驗原本到底長怎樣？人有沒有插手、番茄有沒有結果？長時間自己做事的 AI 代理，實際會犯哪些錯？它寫出「愛」，代表什麼、不代表什麼？（Claren",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-11T22:13:30+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 62
+  },
+  "Q129": {
+   "kind": "report",
+   "title": "（延伸〈都做電源，差在賺來的錢留不留得住〉）中國幾家號稱「最強最小」的充電器，還加上螢幕顯示功率：真的比較強嗎？現在代工白牌也都有螢幕了，差多少？真那麼強，有賺錢嗎，還是又像掃地機器人一樣卷到賺不到錢？（Clarence 12/7 投稿）",
+   "stage": "已上線",
+   "series": "錢",
+   "updatedAt": "2026-12-08T17:13:42+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 60,
+   "version": "v2.2",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q129-report-v2.2.html"
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q129-report.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v2",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q129-report-v2.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v2.1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q129-report-v2.1.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/charger-smallest-who-makes-it"
+  },
+  "Q111": {
+   "kind": "report",
+   "title": "求職廣告上要寫的薪水門檻從 4 萬調到 5 萬，「薪資面議」少了，求職的人真的會拿到比較多錢嗎？還是公司只寫一個區間，或乾脆壓低開價？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q111-draft.md"
+   }
+  },
+  "Q112": {
+   "kind": "report",
+   "title": "選前民調準不準？有人用 3,000 個「AI 虛擬市民」做九合一民調，跟 11/28 開票結果比，差多少？AI 假受訪者會不會把真人民調也搞壞？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q112-draft.md"
+   }
+  },
+  "Q113": {
+   "kind": "report",
+   "title": "台積電在美國蓋到第五座廠、投資上看 2,650 億美元，最先進的製程也要去美國：台灣的「矽盾」會變薄嗎？美國廠比台灣貴多少、毛利被稀釋多少，這筆錢誰在付？",
+   "stage": "排隊",
+   "series": "錢",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/Q113-draft.md"
+   }
+  },
+  "Q13": {
+   "kind": "report",
+   "title": "【ETF 系列 1／被動市值型】大家都買被動市值型 ETF（0050、006208），台股會變成什麼樣子？",
+   "stage": "已上線",
+   "series": "ETF 系列",
+   "updatedAt": "2026-12-11T19:20:00+08:00",
+   "updatedBy": "EP77/78 thread",
+   "url": "https://imitator.ai-apps.work/r/etf-passive-market-cap",
+   "files": {
+    "report": "research/runs/2026-W47/api/Q13-report-v4.html"
+   },
+   "version": "v4.1",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v4",
+     "at": "2026-12-11",
+     "why": "更正「新錢九成是單筆買進」，imitator PR 118 合併，/r/ 200"
+    }
+   ]
+  },
+  "Q29": {
+   "kind": "report",
+   "title": "【ETF 系列 2／主動式】主動式 ETF 一年衝到 8,800 億，經理人真的贏大盤嗎？跟被動的差在哪？",
+   "stage": "已上線",
+   "series": "ETF 系列",
+   "updatedAt": "2026-12-07T18:43:23+08:00",
+   "updatedBy": "auto-research thread",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q29-report-v1.2.html"
+   },
+   "version": "v1.2",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-07",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W49/api/Q29-report.html",
+     "at": "2026-12-07",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "runs/2026-W50/api/Q29-report-v1.1.html",
+     "at": "2026-12-07",
+     "why": "v1.1 寫好等看"
+    },
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-07",
+     "why": "更正 11/24 溢價、違約金額改用證交所公告、刪 727 萬"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q29-report-v1.1.html",
+     "at": "2026-12-07",
+     "why": "更正 11/24 溢價、違約金額改用證交所公告、刪 727 萬"
+    },
+    {
+     "field": "version",
+     "old": "v1.2",
+     "at": "2026-12-07",
+     "why": "線上仍是 v1.1；v1.2 更正稿等 Clarence 看（wait 保留）"
+    },
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-07",
+     "why": "PR 106 合併，/r/ 顯示 v1.2"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/active-etf-beat-0050"
+  },
+  "Q30": {
+   "kind": "report",
+   "title": "【ETF 系列 3／槓桿型】散戶開始玩槓桿 ETF：00631L 受益人一年變十倍，大跌時發生了什麼？",
+   "stage": "排隊",
+   "series": "ETF 系列",
+   "updatedAt": "2026-12-11T22:14:12+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 95
+  },
+  "Q25": {
+   "kind": "report",
+   "title": "【少子化系列 1／總論】人口確定往下，台灣會變成日本還是韓國？哪些指標已經在掉、哪些還沒到？",
+   "stage": "已上線",
+   "series": "少子化系列",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/population-timetable",
+   "files": {
+    "report": "research/runs/2026-W48/api/Q25-report-v2.html"
+   },
+   "version": "v2"
+  },
+  "Q26": {
+   "kind": "report",
+   "title": "【少子化系列 2／誰來付錢】工作的人越來越少，勞保、國保、勞退和健保誰來付？會不會不只打七折，而是保費一路漲、制度撐不住？（併入 Q34 健保）",
+   "stage": "排隊",
+   "series": "少子化系列",
+   "updatedAt": "2026-12-11T22:14:15+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 92
+  },
+  "Q27": {
+   "kind": "report",
+   "title": "【少子化系列 3／房子】人變少了，房價會像日本那樣跌、空屋越來越多嗎？（〈熄燈的窗〉重做）",
+   "stage": "排隊",
+   "series": "少子化系列",
+   "updatedAt": "2026-12-11T22:14:17+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 93
+  },
+  "Q19": {
+   "kind": "report",
+   "title": "【少子化系列 4／學校】「教育業早就崩盤了」？少子化加上 AI，學校和補教業到底縮了多少、還在賣什麼？",
+   "stage": "不收",
+   "series": "少子化系列",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "files": {
+    "report": "research/runs/2026-W47/api/Q19-report.html"
+   },
+   "version": "v1"
+  },
+  "Q28": {
+   "kind": "report",
+   "title": "【少子化系列番外／AI】工作的人少了，AI 補得了嗎？生產力的成長追得上人口減少的速度嗎？還是反過來，AI 讓人更不需要生小孩？",
+   "stage": "排隊",
+   "series": "少子化系列",
+   "updatedAt": "2026-12-11T22:14:20+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 94
+  },
+  "Q65": {
+   "kind": "report",
+   "title": "產假延長到 14 週、育兒留停可以請到孩子 8 歲、留停津貼拿到薪水八成、少做一小時不扣薪：政府花錢、給時間，大家就會多生嗎？別的國家做過，效果多大？（Clarence 11/29 加：比較台商和外商在台灣的產假、育兒留停實際給法有沒有差；",
+   "stage": "排隊",
+   "series": "少子化系列",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 77,
+   "route": "gpt",
+   "trust": "B",
+   "files": {
+    "draft": "research/gpt-drafts/Q65-draft.md"
+   }
+  },
+  "R13": {
+   "kind": "report",
+   "title": "【FOMO 系列 1／金價】金價對帳：3,500 美元一年半後回到原點，追高的人怎麼了？（Clarence 12/3 加：同日 BTC 因後量子新聞大跌、金價約 +1.5%，可當「那天誰才是避險」的對照；但金價主因是 ADP 就業數據，因果",
+   "stage": "排隊",
+   "series": "FOMO 系列",
+   "updatedAt": "2026-12-11T22:14:23+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 44
+  },
+  "R12": {
+   "kind": "report",
+   "title": "【FOMO 系列 2／加密幣】比特幣和穩定幣：數位美元，還是下一場擠兌？（Clarence 12/3 加：12/2–3 後量子聯合聲明沒點名比特幣，BTC 卻一天跌 5–11%，當「敘事驅動」案例；技術引用 Q71。見 intake/202",
+   "stage": "排隊",
+   "series": "FOMO 系列",
+   "updatedAt": "2026-12-11T22:14:26+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 45
+  },
+  "Q37": {
+   "kind": "report",
+   "title": "【FOMO 系列 3／AI 股】AI 股是不是變成迷因股了？還是整個台股（連 0050）都變得像迷因股一樣抖？漲跌、散戶比例、槓桿和話題熱度，跟 GameStop、比特幣比起來像不像？",
+   "stage": "排隊",
+   "series": "FOMO 系列",
+   "updatedAt": "2026-12-11T22:14:28+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 46,
+   "files": {
+    "extraDraft": "research/gpt-drafts/Q125-draft.md"
+   }
+  },
+  "R11": {
+   "kind": "report",
+   "title": "【退休系列 1／怎麼投】單筆投入還是定期定額？要不要再平衡？退休前的錢怎麼放",
+   "stage": "排隊",
+   "series": "退休系列",
+   "updatedAt": "2026-12-11T22:14:31+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 82
+  },
+  "R09": {
+   "kind": "report",
+   "title": "【退休系列 2／生病失能】失能險和長照險差在用哪一把尺？退休後倒下來，錢從哪裡來",
+   "stage": "排隊",
+   "series": "退休系列",
+   "updatedAt": "2026-12-11T22:14:33+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 83
+  },
+  "R08": {
+   "kind": "report",
+   "title": "【退休系列 3／房子】以房養老：房子換生活費，留給孩子的會不會變成債？",
+   "stage": "排隊",
+   "series": "退休系列",
+   "updatedAt": "2026-12-11T22:14:36+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 84
+  },
+  "R07": {
+   "kind": "report",
+   "title": "【品牌與代工系列 1／Apple】（延伸〈「自研」是一個光譜〉）Apple 在中國：iPhone 能不能離開中國，蘋果自己能做的有多少？（接著 imitator:ziyan-guangpu 寫，不重講）",
+   "stage": "排隊",
+   "series": "品牌與代工系列",
+   "updatedAt": "2026-12-11T22:14:39+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 85
+  },
+  "Q39": {
+   "kind": "report",
+   "title": "【品牌與代工系列 2／HTC】HTC 是先做白牌代工還是先做品牌？一家做出全球第一支 Android 手機、市占曾到美國第一的台灣公司，最後怎麼變成小廠？",
+   "stage": "排隊",
+   "series": "品牌與代工系列",
+   "updatedAt": "2026-12-11T22:14:41+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 96
+  },
+  "Q40": {
+   "kind": "report",
+   "title": "【品牌與代工系列番外／台積電和台達電】兩個例外：台積電把代工做到極致、不做品牌也成了世界最值錢的公司之一；台達電從代工電源走到賣整套解決方案。它們做對了什麼，是 HTC 沒做的？",
+   "stage": "排隊",
+   "series": "品牌與代工系列",
+   "updatedAt": "2026-12-11T22:14:44+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 97
+  },
+  "Q51": {
+   "kind": "report",
+   "title": "【歷史系統論系列 1／亂世：副手】副手是不是單點故障？豐臣秀長死後豐臣家十年內瓦解，曹操失去荀彧卻照樣建立曹魏，兩套系統差在哪？如果秀長多活十年，有哪幾條 if 線？",
+   "stage": "排隊",
+   "series": "歷史系統論系列（Clarence 11/27 定格式；原「亂世系統論」，11/27 擴到盛世轉弱）",
+   "updatedAt": "2026-12-11T22:14:47+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 90
+  },
+  "Q52": {
+   "kind": "report",
+   "title": "【歷史系統論系列／盛世轉弱：名實分離】名字還在，系統已經換掉了：羅馬怎麼走到「既不神聖、也不羅馬、也不是帝國」的神聖羅馬帝國？周天子到春秋只剩名號，跟它像在哪、不一樣在哪？如果中間某一步沒發生，有哪幾條 if 線？",
+   "stage": "排隊",
+   "series": "歷史系統論系列（Clarence 11/27 定格式；原「亂世系統論」，11/27 擴到盛世轉弱）",
+   "updatedAt": "2026-12-11T22:14:50+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 91
+  },
+  "Q83": {
+   "kind": "report",
+   "title": "【台灣食物系列 1／雞肉飯】嘉義雞肉飯為什麼用火雞？一碗飯背後是全台多少隻火雞、多少家店？跟海南雞飯、日本親子丼差在哪？",
+   "stage": "排隊",
+   "series": "台灣食物系列",
+   "updatedAt": "2026-12-11T22:14:53+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 68
+  },
+  "Q84": {
+   "kind": "report",
+   "title": "【台灣食物系列 2／台式炸雞】台灣雞排、鹽酥雞跟美式炸雞、韓式炸雞到底差在哪？一塊雞排從 35 元漲到多少，雞從哪裡來？",
+   "stage": "排隊",
+   "series": "台灣食物系列",
+   "updatedAt": "2026-12-11T22:14:55+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 69
+  },
+  "Q85": {
+   "kind": "report",
+   "title": "【台灣食物系列 3／台式香腸】台式香腸為什麼是甜的、紅的？跟中式臘腸、德式香腸、西班牙辣腸放在一起比，配方和豬肉來源差在哪？",
+   "stage": "排隊",
+   "series": "台灣食物系列",
+   "updatedAt": "2026-12-11T22:14:58+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 70
+  },
+  "Q86": {
+   "kind": "report",
+   "title": "【台灣食物系列 4／鼎泰豐】從一家油行到全球幾百家店：鼎泰豐的小籠湯包怎麼變成國際品牌？18 摺標準化、海外授權、不上市，這套做法別人學得來嗎？",
+   "stage": "排隊",
+   "series": "台灣食物系列",
+   "updatedAt": "2026-12-11T22:15:01+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 71
+  },
+  "Q88": {
+   "kind": "report",
+   "title": "【台灣食物系列 5／珍珠奶茶】誰發明的珍珠奶茶？春水堂和翰林打了十年官司，法院 2019 年怎麼判；一杯在台灣幾十塊的飲料，怎麼變成全球連鎖和「台灣」的代名詞？",
+   "stage": "排隊",
+   "series": "台灣食物系列",
+   "updatedAt": "2026-12-11T22:15:04+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 72
+  },
+  "Q89": {
+   "kind": "report",
+   "title": "【台灣食物系列 6／牛肉麵】台灣農家以前不吃牛，為什麼牛肉麵會變成「國民美食」？四川找不到川味牛肉麵，岡山眷村和豆瓣醬的說法有多可信？",
+   "stage": "排隊",
+   "series": "台灣食物系列",
+   "updatedAt": "2026-12-11T22:15:07+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 73
+  },
+  "Q90": {
+   "kind": "report",
+   "title": "【台灣食物系列 7／鳳梨酥】鳳梨酥裡包的到底是鳳梨還是冬瓜？從日治鳳梨罐頭王國、1970 年代罐頭外銷崩盤，到土鳳梨酥復興和觀光伴手禮產業",
+   "stage": "排隊",
+   "series": "台灣食物系列",
+   "updatedAt": "2026-12-11T22:15:10+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 74
+  },
+  "Q91": {
+   "kind": "report",
+   "title": "【台灣食物系列 8／在台灣發明的外國菜】蒙古沒有蒙古烤肉、溫州沒有大餛飩、泰國沒有月亮蝦餅，左宗棠雞是湘菜師傅在台北國宴上發明的，後來在美國變甜、又紅回中國。這些「假外國菜」為什麼會在台灣出現？",
+   "stage": "排隊",
+   "series": "台灣食物系列",
+   "updatedAt": "2026-12-11T22:15:12+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 75
+  },
+  "Q92": {
+   "kind": "report",
+   "title": "【台灣食物系列 9／台日混血小吃】黑輪就是關東煮、甜不辣就是天婦羅嗎？日治留下的吃食到了台灣怎麼變了樣：魚漿、偏甜的醬、鐵路便當，台式日本料理為什麼比日本甜？",
+   "stage": "排隊",
+   "series": "台灣食物系列",
+   "updatedAt": "2026-12-11T22:15:15+08:00",
+   "updatedBy": "auto-research thread",
+   "priority": 76
+  },
+  "R01": {
+   "kind": "report",
+   "title": "AI 助理的致命三要素，一年後對帳",
+   "stage": "排隊",
+   "series": "冷飯重製（2025 報告一年後對帳）",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 29,
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/R01-draft.md"
+   }
+  },
+  "R02": {
+   "kind": "report",
+   "title": "Robotaxi 一年後對帳（12/3 Clarence 投稿：Tesla 稱 Robotaxi 破千萬英里、Cybercab 12/10 進邁阿密；寫稿時加「里程口徑」一節，見 intake/2026-12-03-robotaxi-10m",
+   "stage": "排隊",
+   "series": "冷飯重製（2025 報告一年後對帳）",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "priority": 30,
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/R02-draft.md"
+   }
+  },
+  "R03": {
+   "kind": "report",
+   "title": "Altman 預言對帳",
+   "stage": "不收",
+   "series": "冷飯重製（2025 報告一年後對帳）",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "R04": {
+   "kind": "report",
+   "title": "AI 機房缺的是電：台達電為什麼變成 AI 股",
+   "stage": "不收",
+   "series": "冷飯重製（2025 報告一年後對帳）",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "R05": {
+   "kind": "report",
+   "title": "軟體知識會失傳嗎",
+   "stage": "不收",
+   "series": "冷飯重製（2025 報告一年後對帳）",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research"
+  },
+  "R06": {
+   "kind": "report",
+   "title": "石英錶差點打死瑞士錶，AI 會對工作做同一件事嗎",
+   "stage": "已上線",
+   "series": "冷飯重製（2025 報告一年後對帳）",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "url": "https://imitator.ai-apps.work/r/quartz-ai-work",
+   "files": {
+    "report": "research/runs/2026-W48/api/R06-report.html"
+   },
+   "version": "v1"
+  },
+  "R10": {
+   "kind": "report",
+   "title": "海外券商帳戶，人走了錢拿得回來嗎",
+   "stage": "排隊",
+   "series": "冷飯重製（2025 報告一年後對帳）",
+   "updatedAt": "2026-12-07T14:22:08+08:00",
+   "updatedBy": "state_bootstrap.py --research",
+   "route": "gpt",
+   "trust": "A",
+   "files": {
+    "draft": "research/gpt-drafts/R10-draft.md"
+   }
+  },
+  "Q130": {
+   "kind": "report",
+   "title": "全世界充電頭都快變 USB-C，為什麼插座、電壓、頻率還是一國一個樣？（韓國 110V→220V）",
+   "stage": "排隊",
+   "priority": 64,
+   "source": "Clarence 投稿",
+   "updatedAt": "2026-12-11T22:13:35+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q131": {
+   "kind": "report",
+   "title": "（Q69 下集）一般人拿 AI 寫程式寫了什麼？2023–2026 個人與消費端盤點",
+   "stage": "已上線",
+   "priority": 33,
+   "source": "Clarence 投稿",
+   "updatedAt": "2026-12-12T00:07:21+08:00",
+   "updatedBy": "auto-research thread",
+   "version": "v1.1",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q131-report-v1.1.html"
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q131-report.html",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/ai-apps-more-made-few-paid"
+  },
+  "Q132": {
+   "kind": "report",
+   "title": "（Q101 下篇）中國產業補貼搞掛了哪些產業？面板、記憶體、太陽能、電動車、3C",
+   "stage": "排隊",
+   "priority": 35,
+   "source": "Clarence 投稿",
+   "updatedAt": "2026-12-11T22:13:39+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q133": {
+   "kind": "report",
+   "title": "【台灣房子怎麼算 1】公設比真的只有台灣這樣算嗎？實坪虛坪、雨遮露台、台北換成實坪還是最貴嗎",
+   "stage": "排隊",
+   "priority": 50,
+   "source": "Clarence 投稿",
+   "series": "台灣房子怎麼算",
+   "updatedAt": "2026-12-11T22:13:58+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q134": {
+   "kind": "report",
+   "title": "【台灣房子怎麼算 2】預售屋和頭期款分期：香港首富發明的賣樓花？",
+   "stage": "排隊",
+   "priority": 51,
+   "source": "Clarence 投稿",
+   "series": "台灣房子怎麼算",
+   "updatedAt": "2026-12-11T22:14:01+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q135": {
+   "kind": "report",
+   "title": "【台灣房子怎麼算 3】步入式公寓、國宅、地上權住宅、騎樓：台灣特有的房子",
+   "stage": "排隊",
+   "priority": 52,
+   "source": "Clarence 投稿",
+   "series": "台灣房子怎麼算",
+   "updatedAt": "2026-12-11T22:14:04+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q136": {
+   "kind": "report",
+   "title": "統一超商的流通教父到了全聯，為什麼三年就退休？（含 30 億 IBM 系統案）",
+   "stage": "排隊",
+   "priority": 53,
+   "source": "Clarence 投稿",
+   "updatedAt": "2026-12-11T22:14:07+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q137": {
+   "kind": "report",
+   "title": "【說書】IBM：從大型主機、顧問到 AI，企業怎麼買系統",
+   "stage": "排隊",
+   "priority": 54,
+   "source": "Clarence 投稿",
+   "updatedAt": "2026-12-11T22:14:09+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q139": {
+   "kind": "report",
+   "title": "Google 直接給 AI 答案之後，新聞網站還活得下去嗎？Business Insider 說 AI 回答問題、搜尋流量變少，再裁四分之一",
+   "stage": "排隊",
+   "route": "gpt",
+   "source": "每日找題",
+   "updatedAt": "2026-12-07T20:29:49+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q138": {
+   "kind": "report",
+   "title": "付錢用 AI 的人到底有多少？美國刷卡資料說只有約 3% 的人在付、一年後還留著的只剩兩到四成；公平會問卷卻說台灣使用者有近四成付費。差這麼",
+   "stage": "排隊",
+   "route": "gpt",
+   "source": "每日找題",
+   "updatedAt": "2026-12-07T20:29:46+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q140": {
+   "kind": "report",
+   "title": "賣寫程式工具的公司，先被 AI 寫程式衝到？JetBrains 自願離職、漲價、押注 Air",
+   "stage": "排隊",
+   "priority": 36,
+   "source": "Clarence 投稿",
+   "updatedAt": "2026-12-11T22:13:43+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q141": {
+   "kind": "report",
+   "title": "用 AI 寫出來的東西，你自己講得出為什麼嗎？「智識債」是什麼",
+   "stage": "排隊",
+   "route": "gpt",
+   "source": "Clarence 投稿",
+   "updatedAt": "2026-12-07T21:56:33+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "ep74": {
+   "kind": "episode",
+   "title": "EP74 同事換了職業（pattern-story）",
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3W2SA9PkRURotdea84YQhQb",
+   "stage": "已排程",
+   "updatedAt": "2026-12-08T13:51:59+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-13T20:00+08:00",
+   "files": {
+    "dir": "episodes/ep74-handoff"
+   }
+  },
+  "ep75": {
+   "kind": "episode",
+   "title": "EP75 帽子可以借，印章借不走（sdlc-seal）",
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3W2SA9PkRURotdea84YQhQb",
+   "stage": "已排程",
+   "updatedAt": "2026-12-08T13:51:59+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-14T20:00+08:00",
+   "files": {
+    "dir": "episodes/ep75-one-seal"
+   }
+  },
+  "Q142": {
+   "kind": "report",
+   "title": "「小數點神偷」是真的嗎？金融和工程的小數點怎麼處理、出過什麼事",
+   "stage": "已上線",
+   "priority": 63,
+   "source": "Clarence 投稿",
+   "updatedAt": "2026-12-12T21:20:03+08:00",
+   "updatedBy": "auto-research thread",
+   "version": "v1.1",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q142-report-v1.1.html"
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-12",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q142-report.html",
+     "at": "2026-12-12",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/decimal-thief-no-verdict"
+  },
+  "Q143": {
+   "kind": "report",
+   "title": "馬斯克說寫程式今年底消失、AI 直出二進位：原話與對帳",
+   "stage": "排隊",
+   "priority": 39,
+   "source": "Clarence 投稿",
+   "updatedAt": "2026-12-11T22:13:49+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "ep19-short": {
+   "kind": "short",
+   "stage": "已上線",
+   "youtube": {
+    "id": "faA2NsjFw64",
+    "privacy": "public"
+   },
+   "publishAt": "2026-12-12T20:00+08:00",
+   "title": "馬斯克說 2036 年錢就不重要了，那什麼還留在你手上？",
+   "waitingOn": {
+    "who": "clarence",
+    "what": "在 YouTube Studio 設 Short 的相關影片（EP19 影片版）",
+    "where": "YouTube Studio",
+    "say": "12/12 12:00 影片版公開後設；設好會自動清掉，不用回報",
+    "link": "https://studio.youtube.com/video/faA2NsjFw64/edit"
+   },
+   "updatedAt": "2026-12-12T20:17:54+08:00",
+   "updatedBy": "state_sync.py"
+  },
+  "ep35-short": {
+   "kind": "short",
+   "stage": "已排程",
+   "youtube": {
+    "id": "EzhO1ol3RZY"
+   },
+   "publishAt": "2026-12-13T20:00+08:00",
+   "title": "0056 這次配息 1.72 元，82% 不是股利",
+   "waitingOn": {
+    "who": "clarence",
+    "what": "在 YouTube Studio 設 Short 的相關影片（EP35 影片版）",
+    "where": "YouTube Studio",
+    "say": "12/13 12:00 影片版公開後設；設好會自動清掉，不用回報",
+    "link": "https://studio.youtube.com/video/EzhO1ol3RZY/edit"
+   },
+   "updatedAt": "2026-12-08T14:12:20+08:00",
+   "updatedBy": "video thread"
+  },
+  "ep23-short": {
+   "kind": "short",
+   "stage": "已排程",
+   "parent": "ep23",
+   "youtube": {
+    "id": "1tBZ_D8ITy8"
+   },
+   "publishAt": "2026-12-14T20:00+08:00",
+   "title": "幣安被盜 60 多億美元，起點只是一場假面試",
+   "waitingOn": {
+    "who": "clarence",
+    "what": "在 YouTube Studio 設 Short 的相關影片（EP23 影片版）",
+    "where": "YouTube Studio",
+    "say": "12/14 12:00 影片版公開後設；設好會自動清掉，不用回報",
+    "link": "https://studio.youtube.com/video/1tBZ_D8ITy8/edit"
+   },
+   "updatedAt": "2026-12-08T14:54:47+08:00",
+   "updatedBy": "video thread"
+  },
+  "Q144": {
+   "kind": "report",
+   "stage": "已上線",
+   "updatedAt": "2026-12-08T18:39:09+08:00",
+   "updatedBy": "auto-research thread",
+   "version": "v2.2",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q144-report-v2.2.html"
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q144-report.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v2",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q144-report-v2.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v2.1",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q144-report-v2.1.html",
+     "at": "2026-12-08",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/power-bank-same-cells-solid-claims"
+  },
+  "Q145": {
+   "kind": "report",
+   "stage": "排隊",
+   "priority": 99,
+   "updatedAt": "2026-12-11T22:13:52+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q146": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-08T20:37:50+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q147": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-08T20:37:53+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q148": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-08T20:37:56+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "ep76": {
+   "kind": "episode",
+   "title": "一台 AI 機櫃賣一百塊，台灣賺幾塊？",
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt37zDQoZL7aUJARZmKcaF6vJ",
+   "stage": "已排程",
+   "updatedAt": "2026-12-09T15:00:40+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-15T20:00+08:00",
+   "files": {
+    "dir": "episodes/ep76-rack-share"
+   }
+  },
+  "Q149": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-09T23:16:07+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q150": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-09T23:16:10+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q151": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-09T23:16:13+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q152": {
+   "kind": "report",
+   "stage": "排隊",
+   "priority": 40,
+   "updatedAt": "2026-12-11T22:13:55+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q153": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-10T21:21:05+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q154": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-10T21:21:08+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q155": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-10T21:21:11+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q156": {
+   "kind": "report",
+   "stage": "已上線",
+   "priority": 33,
+   "updatedAt": "2026-12-12T12:00:30+08:00",
+   "updatedBy": "auto-research thread",
+   "version": "v2",
+   "files": {
+    "report": "research/runs/2026-W50/api/Q156-report-v2.html"
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q156-report.html",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v1.1",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q156-report-v1.1.html",
+     "at": "2026-12-11",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v1.2",
+     "at": "2026-12-12",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W50/api/Q156-report-v1.2.html",
+     "at": "2026-12-12",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ],
+   "url": "https://imitator.ai-apps.work/r/starlink-price-up-not-just-rural"
+  },
+  "ep77": {
+   "kind": "episode",
+   "title": "ETF 系列 1（etf-passive-market-cap）",
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3L9LV31b63W7GToWhkdTsoN",
+   "stage": "已排程",
+   "updatedAt": "2026-12-11T16:58:16+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-16T20:00+08:00",
+   "files": {
+    "dir": "episodes/ep77-who-catches"
+   }
+  },
+  "ep78": {
+   "kind": "episode",
+   "title": "出口創新高、工廠就業減少（export-boom-jobs）",
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3L9LV31b63W7GToWhkdTsoN",
+   "stage": "已排程",
+   "updatedAt": "2026-12-11T16:58:16+08:00",
+   "updatedBy": "state_sync.py",
+   "publishAt": "2026-12-17T20:00+08:00",
+   "files": {
+    "dir": "episodes/ep78-missing-jobs"
+   }
+  },
+  "ep77-short": {
+   "kind": "short",
+   "parent": "ep77",
+   "stage": "已排程",
+   "youtube": {
+    "id": "m8q2hL4bspQ",
+    "privacy": "private"
+   },
+   "publishAt": "2026-12-16T20:00+08:00",
+   "updatedAt": "2026-12-11T19:15:40+08:00",
+   "updatedBy": "yt_upload.py",
+   "replaced": [
+    {
+     "field": "youtube.id",
+     "old": "lZSggoMJztY",
+     "at": "2026-12-11",
+     "why": "yt_upload 上傳成功（重傳）"
+    }
+   ]
+  },
+  "ep14-short": {
+   "kind": "short",
+   "stage": "已排程",
+   "parent": "ep14",
+   "youtube": {
+    "id": "dC0k1okf6_8"
+   },
+   "publishAt": "2026-12-17T20:00:00+08:00",
+   "title": "91APP 外洩 479 萬人、永豐一上午被轉走 4 千萬：真的是 AI 攻擊嗎？",
+   "waitingOn": {
+    "who": "clarence",
+    "what": "設 EP14 Short 的相關影片",
+    "where": "YouTube Studio",
+    "say": "12/17 12:00 影片版公開後，到工作室把 EP14 Short 的相關影片設成 EP14 影片版",
+    "link": "https://studio.youtube.com/video/dC0k1okf6_8/edit"
+   },
+   "updatedAt": "2026-12-11T18:19:10+08:00",
+   "updatedBy": "video thread"
+  },
+  "Q157": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-11T21:48:13+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q158": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-11T21:48:15+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q159": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-11T21:48:18+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q160": {
+   "kind": "report",
+   "stage": "研究中",
+   "priority": 33,
+   "updatedAt": "2026-12-12T20:47:46+08:00",
+   "updatedBy": "api_draft.py"
+  },
+  "Q161": {
+   "kind": "report",
+   "stage": "排隊",
+   "priority": 37,
+   "updatedAt": "2026-12-11T22:06:39+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q162": {
+   "kind": "report",
+   "stage": "排隊",
+   "priority": 34,
+   "updatedAt": "2026-12-11T23:45:41+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q163": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-12T21:18:48+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q164": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-12T21:18:53+08:00",
+   "updatedBy": "auto-research thread"
+  },
+  "Q165": {
+   "kind": "report",
+   "stage": "排隊",
+   "route": "gpt",
+   "updatedAt": "2026-12-12T21:18:56+08:00",
+   "updatedBy": "auto-research thread"
+  }
+ },
+ "waiting": [
+  {
+   "id": "ep24-short",
+   "title": "月租六萬住六千萬，你是盤子嗎？",
+   "stage": "已上線",
+   "who": "clarence",
+   "what": "在 YouTube Studio 把舊 Short 的相關影片改成 EP24 影片版",
+   "where": "YouTube Studio",
+   "say": "12/15 12:00 影片版公開後設；說明欄連結 12:05 會自動改，設好相關影片會自動清掉",
+   "link": "https://studio.youtube.com/video/1KzumF4H2lE/edit",
+   "due": "2026-12-15"
+  },
+  {
+   "id": "ep14-short",
+   "title": "91APP 外洩 479 萬人、永豐一上午被轉走 4 千萬：真的是 AI 攻擊嗎？",
+   "stage": "已排程",
+   "who": "clarence",
+   "what": "設 EP14 Short 的相關影片",
+   "where": "YouTube Studio",
+   "say": "12/17 12:00 影片版公開後，到工作室把 EP14 Short 的相關影片設成 EP14 影片版",
+   "link": "https://studio.youtube.com/video/dC0k1okf6_8/edit"
+  },
+  {
+   "id": "ep19-short",
+   "title": "馬斯克說 2036 年錢就不重要了，那什麼還留在你手上？",
+   "stage": "已上線",
+   "who": "clarence",
+   "what": "在 YouTube Studio 設 Short 的相關影片（EP19 影片版）",
+   "where": "YouTube Studio",
+   "say": "12/12 12:00 影片版公開後設；設好會自動清掉，不用回報",
+   "link": "https://studio.youtube.com/video/faA2NsjFw64/edit"
+  },
+  {
+   "id": "ep23-short",
+   "title": "幣安被盜 60 多億美元，起點只是一場假面試",
+   "stage": "已排程",
+   "who": "clarence",
+   "what": "在 YouTube Studio 設 Short 的相關影片（EP23 影片版）",
+   "where": "YouTube Studio",
+   "say": "12/14 12:00 影片版公開後設；設好會自動清掉，不用回報",
+   "link": "https://studio.youtube.com/video/1tBZ_D8ITy8/edit"
+  },
+  {
+   "id": "ep35-short",
+   "title": "0056 這次配息 1.72 元，82% 不是股利",
+   "stage": "已排程",
+   "who": "clarence",
+   "what": "在 YouTube Studio 設 Short 的相關影片（EP35 影片版）",
+   "where": "YouTube Studio",
+   "say": "12/13 12:00 影片版公開後設；設好會自動清掉，不用回報",
+   "link": "https://studio.youtube.com/video/EzhO1ol3RZY/edit"
+  }
+ ],
+ "others": [],
+ "stuck": [],
+ "drift": [],
+ "checks": {
+  "files": "main 上的集數資料夾",
+  "youtube": "查了 29 支",
+  "shadow": "跟舊推測比對（影片版線）"
+ },
+ "stateCommit": "1e9c219"
+}
