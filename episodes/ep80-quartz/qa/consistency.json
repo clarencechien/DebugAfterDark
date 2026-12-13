@@ -1,0 +1,124 @@
+{
+ "limits": {
+  "neighbour_sim": 0.93,
+  "pitch_hz": 6.0,
+  "centroid_hz": 350.0,
+  "lufs_db": 1.0,
+  "seam_hz": 400.0,
+  "pace": 0.1
+ },
+ "segments": [
+  {
+   "id": "s00_open",
+   "start": "0:03",
+   "pitch_hz": 94.9,
+   "centroid_hz": 2311,
+   "lufs": -20.0,
+   "sim_prev": null,
+   "sim_next": 0.955,
+   "sim_episode": 0.981,
+   "seam_hz": null,
+   "chars_per_s": 3.78,
+   "issues": []
+  },
+  {
+   "id": "s01_crash",
+   "start": "0:48",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2365,
+   "lufs": -20.0,
+   "sim_prev": 0.955,
+   "sim_next": 0.964,
+   "sim_episode": 0.982,
+   "seam_hz": 258,
+   "chars_per_s": 3.78,
+   "issues": []
+  },
+  {
+   "id": "s02_roads",
+   "start": "1:45",
+   "pitch_hz": 97.2,
+   "centroid_hz": 2707,
+   "lufs": -20.0,
+   "sim_prev": 0.964,
+   "sim_next": 0.963,
+   "sim_episode": 0.989,
+   "seam_hz": -1143,
+   "chars_per_s": 3.47,
+   "issues": [
+    "接縫亮度跳 -1143 Hz"
+   ]
+  },
+  {
+   "id": "s03_top",
+   "start": "2:37",
+   "pitch_hz": 102.6,
+   "centroid_hz": 2516,
+   "lufs": -20.0,
+   "sim_prev": 0.963,
+   "sim_next": 0.964,
+   "sim_episode": 0.982,
+   "seam_hz": 296,
+   "chars_per_s": 3.8,
+   "issues": []
+  },
+  {
+   "id": "s04_people",
+   "start": "3:28",
+   "pitch_hz": 100.8,
+   "centroid_hz": 2609,
+   "lufs": -20.0,
+   "sim_prev": 0.964,
+   "sim_next": 0.964,
+   "sim_episode": 0.985,
+   "seam_hz": -557,
+   "chars_per_s": 3.81,
+   "issues": [
+    "接縫亮度跳 -557 Hz"
+   ]
+  },
+  {
+   "id": "s05_ai",
+   "start": "4:26",
+   "pitch_hz": 102.1,
+   "centroid_hz": 2537,
+   "lufs": -20.0,
+   "sim_prev": 0.964,
+   "sim_next": 0.97,
+   "sim_episode": 0.984,
+   "seam_hz": 337,
+   "chars_per_s": 3.69,
+   "issues": []
+  },
+  {
+   "id": "s06_direction",
+   "start": "5:29",
+   "pitch_hz": 100.8,
+   "centroid_hz": 2370,
+   "lufs": -20.0,
+   "sim_prev": 0.97,
+   "sim_next": 0.969,
+   "sim_episode": 0.986,
+   "seam_hz": 645,
+   "chars_per_s": 3.92,
+   "issues": [
+    "接縫亮度跳 +645 Hz"
+   ]
+  },
+  {
+   "id": "s07_outro",
+   "start": "6:26",
+   "pitch_hz": 98.8,
+   "centroid_hz": 2440,
+   "lufs": -20.0,
+   "sim_prev": 0.969,
+   "sim_next": null,
+   "sim_episode": 0.99,
+   "seam_hz": 404,
+   "chars_per_s": 3.85,
+   "issues": [
+    "接縫亮度跳 +404 Hz"
+   ]
+  }
+ ]
+}
