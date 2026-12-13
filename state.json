@@ -1314,8 +1314,8 @@
    "opening": {
     "planned": "B"
    },
-   "updatedAt": "2026-12-13T18:44:39+08:00",
-   "updatedBy": "render.js",
+   "updatedAt": "2026-12-13T18:48:01+08:00",
+   "updatedBy": "yt_upload.py",
    "publishAt": "2026-12-18T12:00+08:00",
    "files": {
     "dir": "episodes/ep34-winners-win/video"
@@ -1325,9 +1325,17 @@
     "mp4": "/root/ep34/ep34-video-v2.mp4"
    },
    "youtube": {
-    "id": "rflPCKys9Qg",
+    "id": "S7JDe915kes",
     "privacy": "private"
-   }
+   },
+   "replaced": [
+    {
+     "field": "youtube.id",
+     "old": "rflPCKys9Qg",
+     "at": "2026-12-13",
+     "why": "yt_upload 上傳成功（重傳）"
+    }
+   ]
   },
   "ep18-video": {
    "kind": "video",
