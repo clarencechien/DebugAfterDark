@@ -1,0 +1,38 @@
+{
+ "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the podcast-timed srt (video/ep34-winners-win.srt), long cues split at pauses. Cue text = script.json s00. Audio is remuxed from the dewhistled mp3 after rendering. Not paced (tighten.py is for the long video only). On-screen tickers in digits (Clarence 12/11).",
+ "label": "EP34",
+ "audio": {"start": 3.6, "end": 46.8},
+ "endcard_s": 2.0,
+ "cue_end": 43.1,
+ "cards": [
+  {"at": 0.0, "type": "number", "top": "NVIDIA・2022 年底到今年 11 月", "box": "4 年漲 10 倍", "label": "+1,018%", "source": "資料：StatMuse 還原收盤價"},
+  {"at": 5.44, "type": "number", "top": "2026 年到 11/13", "box": "VTI +11.6%", "label": "美國整體股市"},
+  {"at": 11.12, "type": "number", "top": "NVDA 今年以來", "box": "−12.5%", "label": "輸給大盤 24 個百分點"},
+  {"at": 15.8, "type": "number", "top": "10/6 高點起，不到六週", "box": "−31.9%", "label": "執行長風波，辭去所有職務", "source": "資料：聯合報、自由財經（2026-11）"},
+  {"at": 32.44, "type": "number", "top": "單押一檔 vs 買下整個市場", "box": "差在哪？", "label": "用 2023–2026 的逐年數字看", "source": "引用：〈不用猜，贏家會自己贏〉"}
+ ],
+ "cues": [
+  [0.0, "NVIDIA 四年漲了十倍"],
+  [2.6, "今年居然輸給美股大盤"],
+  [5.44, "二〇二六年走到十一月中"],
+  [8.4, "美國整體股市漲了一成多"],
+  [11.12, "NVIDIA 卻是\n負百分之十二點五"],
+  [15.8, "十月初它今年\n原本還賺兩成八"],
+  [18.37, "結果不到六週"],
+  [19.7, "就從高點跌掉\n將近三分之一"],
+  [22.68, "原因是執行長\n黃仁勳的個人風波"],
+  [26.1, "董事會啟動調查"],
+  [28.16, "十一月十二號公司\n宣布他辭去所有職務"],
+  [32.44, "這份報告說\n這件事沒有人預料得到"],
+  [36.2, "而這正是要看的地方"],
+  [38.5, "單押一檔\n跟買下整個市場"],
+  [41.34, "差別到底在哪裡？"]
+ ],
+ "end": {
+  "title": "答案在完整版",
+  "box": "EP34・6 分鐘",
+  "lines": ["贏家會連莊、0050 算分散嗎", "資料整理，不是投資建議"],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {"1.5": "01-tenx", "7.0": "02-vti", "13.0": "03-minus", "20.0": "04-drop", "38.0": "05-question"}
+}
