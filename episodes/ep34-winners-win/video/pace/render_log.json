@@ -1,0 +1,474 @@
+{
+ "episode": "ep34-winners-win",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 41.911,
+   "gap_silence": [
+    2.836,
+    3.3
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 42.456,
+   "end": 50.747,
+   "method": "cross-correlation, peak ratio 12.3",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_scope",
+   "start": 51.293,
+   "fit": 51.293,
+   "end": 87.591,
+   "gap_silence": [
+    50.42,
+    51.547
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_transfer",
+   "start": 87.842,
+   "fit": 87.851,
+   "end": 127.481,
+   "gap_silence": [
+    87.318,
+    87.842
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_streak",
+   "start": 127.754,
+   "fit": 127.754,
+   "end": 178.495,
+   "gap_silence": [
+    127.399,
+    127.973
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_wrong",
+   "start": 178.7,
+   "fit": 178.7,
+   "end": 218.075,
+   "gap_silence": [
+    178.291,
+    178.864
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_index",
+   "start": 218.075,
+   "fit": 218.075,
+   "end": 266.322,
+   "gap_silence": [
+    217.866,
+    218.281
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_0050",
+   "start": 266.529,
+   "fit": 266.548,
+   "end": 312.23,
+   "gap_silence": [
+    266.12,
+    266.529
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_limits",
+   "start": 312.434,
+   "fit": 312.452,
+   "end": 351.884,
+   "gap_silence": [
+    312.032,
+    312.434
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_outro",
+   "start": 352.125,
+   "fit": 352.125,
+   "end": 389.495,
+   "gap_silence": [
+    351.547,
+    352.216
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "NVIDIA 四年漲了十倍／今年居然輸給美股大盤",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.04,
+     "error_s": 0.04
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 443.69,
+     "speech_onset_video_t": 443.68,
+     "error_s": 0.01
+    },
+    {
+     "point": "數字句",
+     "cue": "十一月十二號公司／宣布他辭去所有職務",
+     "video_t": 28.16,
+     "speech_onset_video_t": 28.22,
+     "error_s": 0.06
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先說好喔／這集是資料整理",
+     "video_t": 53.26,
+     "speech_onset_video_t": 53.55,
+     "error_s": 0.29
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／零零五零有一半以上是台積電",
+     "video_t": 428.13,
+     "speech_onset_video_t": 428.13,
+     "error_s": 0.0
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 115,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 9,
+   "shortest_s": 43.5,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 20,
+   "problems": []
+  },
+  "figures": {
+   "count": 7,
+   "rows": [
+    {
+     "seg": "s01_scope",
+     "figure": "visuals/chart-ytd.png",
+     "t": 66.46,
+     "source": "〈不用猜，贏家會自己贏〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_transfer",
+     "figure": "visuals/chart-transfer.png",
+     "t": 107.95,
+     "source": "〈不用猜，贏家會自己贏〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_streak",
+     "figure": "visuals/chart-streak.png",
+     "t": 150.68,
+     "source": "〈不用猜，贏家會自己贏〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_wrong",
+     "figure": "visuals/chart-wrong.png",
+     "t": 205.39,
+     "source": "〈不用猜，贏家會自己贏〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_index",
+     "figure": "visuals/chart-index.png",
+     "t": 260.23,
+     "source": "〈不用猜，贏家會自己贏〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_0050",
+     "figure": "visuals/chart-0050.png",
+     "t": 311.87,
+     "source": "〈不用猜，贏家會自己贏〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_limits",
+     "figure": "visuals/chart-few.png",
+     "t": 379.49,
+     "source": "〈不用猜，贏家會自己贏〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "四年漲了十倍",
+   "t": -0.0,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "負百分之十二點五",
+   "t": 10.018,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "不到六週跌三分之一",
+   "t": 17.801,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "單押 vs 買整個市場",
+   "t": 34.624,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_scope",
+   "value": "資料整理",
+   "t": 49.438,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_scope",
+   "figure": "visuals/chart-ytd.png",
+   "t": 59.935,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_transfer",
+   "figure": "visuals/chart-transfer.png",
+   "t": 96.581,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_transfer",
+   "value": "最賺的那段已過",
+   "t": 121.471,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_streak",
+   "value": "數字不支持",
+   "t": 128.176,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_streak",
+   "figure": "visuals/chart-streak.png",
+   "t": 134.046,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_streak",
+   "value": "結果好≠決定好",
+   "t": 153.799,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_streak",
+   "value": "直到某一年不對",
+   "t": 172.286,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_wrong",
+   "figure": "visuals/chart-wrong.png",
+   "t": 179.927,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_wrong",
+   "value": "跌快六成又翻十倍",
+   "t": 207.419,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_index",
+   "value": "選哪檔、哪年下車",
+   "t": 218.755,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_index",
+   "figure": "visuals/chart-index.png",
+   "t": 225.982,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_index",
+   "value": "連續猜中四次",
+   "t": 261.556,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_0050",
+   "figure": "visuals/chart-0050.png",
+   "t": 271.095,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_0050",
+   "value": "押中台積電的成績",
+   "t": 292.774,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_0050",
+   "value": "0050 被拖下十七點",
+   "t": 301.276,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_limits",
+   "value": "四年、一個多頭",
+   "t": 311.767,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_limits",
+   "value": "不支持買大盤賺比較多",
+   "t": 323.852,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_limits",
+   "figure": "visuals/chart-few.png",
+   "t": 330.432,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_outro",
+   "value": "贏家會連莊",
+   "t": 352.538,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "單押要答對兩題",
+   "t": 362.796,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "0050 一半是台積電",
+   "t": 372.394,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "不是投資建議",
+   "t": 378.63,
+   "source": "〈不用猜，贏家會自己贏〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "NVIDIA 4 年漲 10 倍，今年輸大盤"
+  },
+  {
+   "t": 39.183,
+   "name": "範圍：落後的是哪幾檔"
+  },
+  {
+   "t": 84.569,
+   "name": "進場時間：過戶日就是成本"
+  },
+  {
+   "t": 124.481,
+   "name": "選股像丟硬幣？贏家會連莊"
+  },
+  {
+   "t": 175.427,
+   "name": "選錯票會怎樣：廣達"
+  },
+  {
+   "t": 214.802,
+   "name": "單押要答對兩題，指數不用"
+  },
+  {
+   "t": 263.256,
+   "name": "0050 算分散嗎：一半以上是台積電"
+  },
+  {
+   "t": 309.161,
+   "name": "限制：4 年只夠當例子"
+  },
+  {
+   "t": 348.852,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep34-dewhistle.wav",
+  "tempo": 1.1,
+  "tempo_measured": 1.09996,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 113,
+  "removed_s": 19.32,
+  "duration_in_s": 451.7,
+  "duration_out_s": 392.62,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
