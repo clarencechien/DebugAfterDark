@@ -1,0 +1,548 @@
+{
+ "episode": "ep18-ziyan-spectrum",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 50.02,
+   "gap_silence": [
+    3.14,
+    3.62
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 50.62,
+   "end": 59.74,
+   "method": "cross-correlation, peak ratio 11.6",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_dreame",
+   "start": 60.34,
+   "fit": 60.34,
+   "end": 103.43,
+   "gap_silence": [
+    59.38,
+    60.37
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_turn",
+   "start": 104.03,
+   "fit": 104.03,
+   "end": 149.77,
+   "gap_silence": [
+    103.38,
+    104.03
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_motor",
+   "start": 150.37,
+   "fit": 150.38,
+   "end": 190.99,
+   "gap_silence": [
+    149.39,
+    150.37
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_dyson",
+   "start": 191.59,
+   "fit": 191.6,
+   "end": 243.58,
+   "gap_silence": [
+    190.59,
+    191.59
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_lineage",
+   "start": 244.18,
+   "fit": 244.18,
+   "end": 298.52,
+   "gap_silence": [
+    243.34,
+    244.41
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_brush",
+   "start": 299.12,
+   "fit": 299.12,
+   "end": 349.61,
+   "gap_silence": [
+    298.15,
+    299.32
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_rare",
+   "start": 350.21,
+   "fit": 350.24,
+   "end": 391.11,
+   "gap_silence": [
+    349.26,
+    350.21
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_process",
+   "start": 391.71,
+   "fit": 391.73,
+   "end": 438.59,
+   "gap_silence": [
+    390.77,
+    391.71
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_cars",
+   "start": 439.19,
+   "fit": 439.19,
+   "end": 481.99,
+   "gap_silence": [
+    438.23,
+    439.43
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_verdict",
+   "start": 482.59,
+   "fit": 482.59,
+   "end": 523.89,
+   "gap_silence": [
+    481.57,
+    482.78
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_outro",
+   "start": 524.49,
+   "fit": 524.51,
+   "end": 562.36,
+   "gap_silence": [
+    523.47,
+    524.49
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你有沒有去過國家鐵／道博物館的柴電工場？",
+     "video_t": 0.56,
+     "speech_onset_video_t": 0.41,
+     "error_s": 0.15
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 557.97,
+     "speech_onset_video_t": 557.97,
+     "error_s": 0.0
+    },
+    {
+     "point": "數字句",
+     "cue": "創辦人做了五千多個原型／英國卻沒人願意賣",
+     "video_t": 251.96,
+     "speech_onset_video_t": 251.96,
+     "error_s": 0.0
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "我們先來看追覓",
+     "video_t": 56.74,
+     "speech_onset_video_t": 56.78,
+     "error_s": 0.04
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／稀土的護城河在製程",
+     "video_t": 542.65,
+     "speech_onset_video_t": 542.65,
+     "error_s": 0.0
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 158,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 12,
+   "shortest_s": 41.2,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 20,
+   "problems": []
+  },
+  "figures": {
+   "count": 10,
+   "rows": [
+    {
+     "seg": "s01_dreame",
+     "figure": "visuals/chart-money.png",
+     "t": 81.26,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_turn",
+     "figure": "visuals/chart-collapse.png",
+     "t": 104.31,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_motor",
+     "figure": "visuals/chart-fill.png",
+     "t": 168.53,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_dyson",
+     "figure": "visuals/chart-spectrum.png",
+     "t": 217.07,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_lineage",
+     "figure": "visuals/chart-lineage.png",
+     "t": 259.48,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_brush",
+     "figure": "visuals/chart-dims.png",
+     "t": 309.78,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_rare",
+     "figure": "visuals/chart-norare.png",
+     "t": 356.49,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_process",
+     "figure": "visuals/chart-refine.png",
+     "t": 412.11,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_cars",
+     "figure": "visuals/chart-cars.png",
+     "t": 458.99,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_verdict",
+     "figure": "visuals/chart-verdict.png",
+     "t": 485.47,
+     "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "吊著一顆火車馬達",
+   "t": 5.2,
+   "source": "國家鐵道博物館柴電工場",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "三個月裁約一萬人",
+   "t": 29.52,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "十萬塊攻克戴森",
+   "t": 38.32,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_dreame",
+   "value": "營收翻快十倍",
+   "t": 70.74,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_dreame",
+   "figure": "visuals/chart-money.png",
+   "t": 81.26,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_turn",
+   "figure": "visuals/chart-collapse.png",
+   "t": 104.31,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_turn",
+   "value": "談不上壯士斷腕",
+   "t": 127.71,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_turn",
+   "value": "技術無邊界",
+   "t": 143.03,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_motor",
+   "value": "動平衡、控制、量產",
+   "t": 152.81,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_motor",
+   "figure": "visuals/chart-fill.png",
+   "t": 168.53,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_dyson",
+   "value": "馬達來自深圳中驅",
+   "t": 194.91,
+   "source": "ChargerLAB 拆解 HD19",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_dyson",
+   "figure": "visuals/chart-spectrum.png",
+   "t": 217.07,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_dyson",
+   "value": "沒有證據",
+   "t": 234.71,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_lineage",
+   "value": "旋風分離",
+   "t": 247.85,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_lineage",
+   "figure": "visuals/chart-lineage.png",
+   "t": 259.48,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_lineage",
+   "value": "做的人≠留名的人",
+   "t": 289.62,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_brush",
+   "figure": "visuals/chart-dims.png",
+   "t": 309.78,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_rare",
+   "value": "沒稀土就沒馬達？",
+   "t": 348.11,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_rare",
+   "figure": "visuals/chart-norare.png",
+   "t": 356.49,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_rare",
+   "value": "每公斤擠出的功率",
+   "t": 384.53,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_process",
+   "value": "製程才是護城河",
+   "t": 393.71,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_process",
+   "figure": "visuals/chart-refine.png",
+   "t": 412.11,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_process",
+   "value": "日本慢慢脫身",
+   "t": 430.47,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_cars",
+   "value": "賓士上一代外購",
+   "t": 444.47,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_cars",
+   "figure": "visuals/chart-cars.png",
+   "t": 458.99,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_verdict",
+   "figure": "visuals/chart-verdict.png",
+   "t": 485.47,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_verdict",
+   "value": "做的人、修的人",
+   "t": 514.59,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "自研是一個光譜",
+   "t": 524.05,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "供應鏈填平門檻",
+   "t": 532.47,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "護城河在製程",
+   "t": 542.65,
+   "source": "〈「自研」是一個光譜 — 從追覓裁員追到馬達、稀土與車廠〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "鐵道博物館的火車馬達，和追覓的傳奇"
+  },
+  {
+   "t": 47.02,
+   "name": "追覓：清華團隊、小米生態鏈、去造車"
+  },
+  {
+   "t": 100.43,
+   "name": "轉折：資金斷掉，造車歸零"
+  },
+  {
+   "t": 146.77,
+   "name": "10 萬轉馬達有多難：門檻被供應鏈填平"
+  },
+  {
+   "t": 187.99,
+   "name": "拆開戴森和追覓的吹風機：同一家深圳廠"
+  },
+  {
+   "t": 240.58,
+   "name": "戴森的家譜：鋸木廠、里茲大學、紐卡索大學"
+  },
+  {
+   "t": 295.52,
+   "name": "有刷、無刷、永磁：兩個維度"
+  },
+  {
+   "t": 346.61,
+   "name": "沒有稀土就做不出馬達？"
+  },
+  {
+   "t": 388.11,
+   "name": "稀土的護城河在製程，不在地底"
+  },
+  {
+   "t": 435.59,
+   "name": "雙 B、特斯拉、比亞迪：沒有全自研的車廠"
+  },
+  {
+   "t": 478.99,
+   "name": "自研要問三題：規格、系統、出事誰改得動"
+  },
+  {
+   "t": 520.89,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}
