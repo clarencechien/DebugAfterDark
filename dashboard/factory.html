@@ -135,6 +135,8 @@ function link(text,url){return '<a href="'+safeUrl(url)+'" target="_blank" rel="
 function chip(text,kind){return '<span class="chip'+(kind?" "+kind:"")+'">'+esc(text)+'</span>';}
 var fmtDay = new Intl.DateTimeFormat("zh-TW",{timeZone:TZ,month:"numeric",day:"numeric",weekday:"short"});
 var fmtTime = new Intl.DateTimeFormat("zh-TW",{timeZone:TZ,hour:"2-digit",minute:"2-digit",hour12:false});
+var fmtSec = new Intl.DateTimeFormat("zh-TW",{timeZone:TZ,hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
+var forceRender = false;   // 按「重新整理」：資料沒變也重畫，並說「沒變」
 var fmtKey = new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"});
 function dayKey(d){return fmtKey.format(d);}
 function ago(iso){
@@ -170,7 +172,8 @@ var CACHE_KEY = "factory-dashboard-last";
 function render(d, cached){
   var sig = JSON.stringify(d);
   if(!cached){ try { localStorage.setItem(CACHE_KEY, JSON.stringify({at: Date.now(), d: d})); } catch(e) {} }
-  if(sig === lastSig){ document.getElementById("loaded").textContent = fmtTime.format(new Date())+" 載入（沒變）"; return; }
+  var same = sig === lastSig, force = forceRender; forceRender = false;
+  if(same && !force){ document.getElementById("loaded").textContent = fmtSec.format(new Date())+" 載入（資料沒變）"; return; }
   lastSig = sig;
   function keys(){ var seen = {}; return Array.prototype.map.call(app.querySelectorAll("details"),function(el){ var k = detailsKey(el); seen[k] = (seen[k]||0)+1; return [k+"#"+seen[k], el]; }); }
   var state = {}, y = window.scrollY;
@@ -178,6 +181,7 @@ function render(d, cached){
   _render(d);
   keys().forEach(function(x){ if(x[0] in state) x[1].open = state[x[0]]; });
   window.scrollTo(0, y);
+  if(!cached) document.getElementById("loaded").textContent = fmtSec.format(new Date())+" 載入"+(same ? "（資料沒變）" : "");
   if(cached) document.getElementById("loaded").textContent = "先顯示 "+fmtTime.format(new Date(cached))+" 的資料，更新中…";
 }
 // 打開時先畫上次存在這台裝置上的資料，讀完專案檔案再換成最新的（讀檔要一個一個來，要等十幾秒）
@@ -686,7 +690,7 @@ function _render(d){
     '<details id="month"><summary>排程到 '+esc(mLabel)+'底（'+mDays.length+' 天，每天三條線）</summary>'+monthHtml+'</details></section>';
   html = dash + html;
   app.innerHTML = html;
-  document.getElementById("loaded").textContent = fmtTime.format(new Date())+" 載入";
+  document.getElementById("loaded").textContent = fmtSec.format(new Date())+" 載入";
 }
 
 // ── 讀專案資料夾 ──
@@ -1047,7 +1051,8 @@ function soft(p){return p.catch(function(e){ console.warn(e); return null; });}
 
 function load(){
   lastLoad = Date.now();
-  var btn = document.getElementById("reload"); btn.disabled = true;
+  var btn = document.getElementById("reload"); btn.disabled = true; btn.textContent = "更新中…";
+  if(forceRender) document.getElementById("loaded").textContent = "更新中…（讀專案檔案要十幾秒）";
   var start = files ? Promise.resolve() : window.claude.use("files").then(function(f){
     if(!f) throw {code: "unavailable", message: "這個畫面讀不到專案檔案（要在 Claude 裡、用專案成員的帳號打開）。"};
     files = f; return findBase();
@@ -1064,7 +1069,7 @@ function load(){
     var msg = e && e.code === "not_granted" ? "你沒有允許這個頁面讀專案檔案。到頁面右上角的權限設定打開，再按重新整理。" : (e && e.message) || String(e);
     app.innerHTML = '<div class="err">讀不到資料：'+esc(msg)+'</div>';
     lastSig = null;
-  }).then(function(){ btn.disabled = false; });
+  }).then(function(){ btn.disabled = false; btn.textContent = "重新整理"; });
 }
 // ── 在頁面內打開研究稿：.md 轉成簡單的 HTML，報告 .html 放在沒有腳本權限的 iframe ──
 function inline(t){
@@ -1136,7 +1141,7 @@ app.addEventListener("click",function(ev){ var j = ev.target.closest && ev.targe
 document.getElementById("vclose").addEventListener("click",function(){ viewer.hidden = true; vbody.innerHTML = ""; if(mediaUrl){ URL.revokeObjectURL(mediaUrl); mediaUrl = null; } vframe = null; vpath = null; setAudio(null); });
 document.getElementById("vdl").addEventListener("click",function(){ if(vpath && files) files.download(vpath).catch(function(){}); });
 document.addEventListener("keydown",function(e){ if(e.key === "Escape" && !viewer.hidden) document.getElementById("vclose").click(); });
-document.getElementById("reload").addEventListener("click",function(){ lastSig = null; load(); });  /* 按鈕一定重畫（狀態照樣保留） */
+document.getElementById("reload").addEventListener("click",function(){ forceRender = true; load(); });  /* 按鈕一定重畫（狀態照樣保留） */
 // 切回這個分頁時更新，但打開稿件時不動、上次更新不到 1 分鐘也不動
 document.addEventListener("visibilitychange",function(){if(document.visibilityState === "visible" && files && viewer.hidden && Date.now() - lastLoad > 60000) load();});
 if(window.claude && window.claude.use){ showCached(); load(); }
