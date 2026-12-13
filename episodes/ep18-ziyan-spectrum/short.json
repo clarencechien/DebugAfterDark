@@ -1,0 +1,40 @@
+{
+ "note": "Cut from s04_dyson, not the cold open (the cold open is the railway-museum scene; the hook is the teardown). Short time = master mp3 time - audio.start, audio.start = s04 start 191.59, so cue time = podcast srt time - 187.99, long cues split at pauses. Audio is remuxed from the dewhistled mp3 after rendering. Not paced.",
+ "label": "EP18",
+ "audio": {"start": 191.59, "end": 243.7},
+ "endcard_s": 2.0,
+ "cue_end": 52.0,
+ "cards": [
+  {"at": 0.0, "type": "number", "top": "講到供應鏈，最大的反轉", "box": "拆開吹風機", "label": "戴森 vs 追覓"},
+  {"at": 3.72, "type": "number", "top": "戴森 2026 年吹風機（HD19）", "box": "深圳中驅電機", "label": "高速無刷馬達，額定 11 萬轉", "source": "資料：ChargerLAB 拆解"},
+  {"at": 12.56, "type": "number", "top": "追覓 G20 吹風機", "box": "也是中驅", "label": "兩家都說是自己的馬達", "source": "資料：世鉅拆解"},
+  {"at": 27.64, "type": "number", "top": "這份報告說", "box": "自研是光譜", "label": "自己設計／自己做／代工／買現成", "source": "引用：〈「自研」是一個光譜〉"},
+  {"at": 41.0, "type": "number", "top": "追覓有沒有偷？", "box": "沒有證據", "label": "德國法院判未侵權，合法繞開專利"}
+ ],
+ "cues": [
+  [0.0, "講到供應鏈\n最大的反轉來了"],
+  [3.72, "有人去拆解戴森\n今年的一款吹風機"],
+  [6.84, "裡面的高速馬達"],
+  [9.4, "來自深圳的中驅電機"],
+  [12.56, "更扯的是\n另一份拆解"],
+  [15.12, "追覓的吹風機馬達\n也是中驅"],
+  [19.16, "兩家宣傳都講得超厲害"],
+  [21.38, "結果至少在吹風機這條線"],
+  [23.92, "裝的是同一家\n深圳供應商的馬達"],
+  [27.64, "這份報告說\n自研其實是一個光譜"],
+  [31.48, "自己設計、自己做\n找人代工、直接買現成"],
+  [35.48, "每家的位置都不一樣"],
+  [37.3, "行銷通常只挑\n最好看的那一端講"],
+  [41.0, "那追覓有沒有偷？"],
+  [43.2, "這份報告說要公平講\n沒有證據"],
+  [46.72, "德國法院判它沒侵權\n它是拿戴森當座標"],
+  [50.24, "合法繞開專利啦"]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP18・8 分鐘",
+  "lines": ["戴森的家譜、稀土、車廠", "自研要問的三題"],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {"1.5": "01-reversal", "6.0": "02-dyson", "16.0": "03-dreame", "30.0": "04-spectrum", "44.0": "05-fair"}
+}
