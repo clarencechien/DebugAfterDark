@@ -397,6 +397,35 @@ def shorts_program_metrics(x, A):
     return m, extra
 
 
+def end_screen_metrics(x, A):
+    """片尾畫面實驗：有／無片尾兩組，每組算上架後 7 天的「每千次自然觀看帶來的訂閱」。
+    訂閱用 video_totals（全期，不分流量來源，所以含少量廣告觀看帶來的訂閱；這段期間沒有投廣告）。"""
+    by_id = {r["id"]: r for r in A["rows"]}
+    link = by_id.get(x.get("link_to"))
+    groups = {True: [0, 0, 0], False: [0, 0, 0]}  # 觀看、訂閱、支數
+    trs = []
+    for v in x.get("videos", []):
+        r = by_id.get(v.get("video"))
+        arm = "有片尾" if v["end_screen"] else "沒片尾"
+        if not r:
+            trs.append([f"EP{v['ep']:02d}", arm, v["opening"], v["date"][5:].replace("-", "/"), "還沒上／還沒資料", "—", "—"])
+            continue
+        g = groups[v["end_screen"]]
+        g[0] += r["org_views"]; g[1] += r["subs"]; g[2] += 1
+        per = r["subs"] / r["org_views"] * 1000 if r["org_views"] else None
+        trs.append([f"EP{v['ep']:02d}", arm, v["opening"], v["date"][5:].replace("-", "/"),
+                    fmt(r["org_views"]), fmt(r["subs"]), f"{per:.1f}" if per is not None else "—"])
+    m = []
+    for k, label in ((True, "有片尾"), (False, "沒片尾")):
+        vws, sb, n = groups[k]
+        m.append((f"{label}（{n} 支有資料）", f"自然觀看 {fmt(vws)}、訂閱 {fmt(sb)}、每千次 {sb / vws * 1000:.1f}" if vws else "還沒有資料"))
+    if link:
+        m.append(("EP41 影片版從片尾畫面來的自然觀看", fmt(link["sources"].get("END_SCREEN", 0))))
+    m.append(("片尾元素點擊率", "只在 Studio 看得到"))
+    extra = table(["集", "組", "開場", "上架", "自然觀看", "訂閱", "每千次訂閱"], trs) if trs else ""
+    return m, extra
+
+
 def experiment_metrics(x, snap, A, reach):
     """回傳 [(標籤, 值)] 與可選的表格 HTML。"""
     by_ep = {r["ep"]: r for r in A["rows"] if r["ep"] is not None and r["style"] != "short"}
@@ -423,6 +452,8 @@ def experiment_metrics(x, snap, A, reach):
         m.append(("集數", "、".join(f"EP{e:02d}" for e in x["eps"])))
         m.append(("改標題日期", ch or "還沒改"))
         extra = table(["集", "目前標題", "改前點閱率", "改後點閱率", "自然觀看（累計）"], trs)
+    elif x["kind"] == "end_screen":
+        m, extra = end_screen_metrics(x, A)
     elif x["kind"] == "shorts_program":
         m, extra = shorts_program_metrics(x, A)
     elif x["kind"] == "shorts":
