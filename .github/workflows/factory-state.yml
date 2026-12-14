@@ -26,7 +26,7 @@ on:
   pull_request:
     types: [opened, closed, reopened, ready_for_review, converted_to_draft]
   schedule:
-    - cron: '5 0-23/4 * * *'   # 每 4 小時（台北 0、4、8、12、16、20 點 05 分；08:00／20:00 上架的集數幾分鐘內就會變「已上線」）
+    - cron: '5 0 * * *'   # 每天一次一致性檢查（台北 08:05）；平常靠 state 分支 push 與 yt-autofix 每小時的 state_sync 更新
   workflow_dispatch:
   workflow_call:   # state 分支的 state-push.yml 呼叫
 

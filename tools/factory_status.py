@@ -294,17 +294,7 @@ def repo_section(root, source, with_prs=True):
             for x in load_json(root, "youtube/experiments.json", "experiments")]
     todo = [{k: t.get(k) for k in ("text", "owner", "due", "status", "done_on", "kind", "url")}
             for t in load_json(root, "youtube/todo.json", "todo")]
-    try:   # Short 的相關影片：到期還開著的，去公開頁面看有沒有設好，設好了就當完成（todo.json 本身不改；tools/short_related.py --write 才改）
-        import short_related as SR
-        ups = json.loads((root / "youtube" / "uploads.json").read_text(encoding="utf-8"))
-        raw = load_json(root, "youtube/todo.json", "todo")
-        for t, (item, st) in ((t, x) for x in SR.check(raw, ups, now.strftime("%Y-%m-%d")) for t in todo if t["text"] == x[0]["text"]):
-            if st == "done":
-                t.update(status="done", done_on=now.strftime("%Y-%m-%d"), done_by="auto")
-            elif st.startswith("wrong:"):
-                t["note"] = "相關影片目前連到 " + st[6:]
-    except Exception as e:
-        print(f"  short_related: skipped ({e})", file=sys.stderr)
+    # Short 的相關影片改由 state_sync.py 核對、寫進狀態檔（docs/state.md 第 6 步，12/14）
     return {"generated": now_iso(), "source": source, "episodes": episodes(root, now), "next": next_batch(root, made),
             "tentative": tentative(root, now.year), "video": video_line(root, now.year),
             "remake": remake_pool(root), "experiments": exps, "todo": todo, "prs": open_prs() if with_prs else None}
