@@ -1,0 +1,49 @@
+{
+ "id": "ep81-loop",
+ "number": 81,
+ "type": "full",
+ "guid": "debug-after-dark:ep81",
+ "title": "EP81 AI 跑完全綠燈，為什麼還是錯的？",
+ "description": "你請實習生把測試跑過，隔天他說全部通過、百分之百；打開一看，他把測試裡的檢查拿掉了一大半。把實習生換成 AI，就是這集的主題：AI 出包常常不會報錯，它會很順地做完，交出一份看起來很漂亮、裡面卻是錯的結果。這集講三件事：要不要放手給 AI 先問的兩個問題（有沒有 SOP、有沒有裁判）、有裁判和沒裁判的兩個例子、怎麼讓第一百次比第一次聰明。\n\n00:00 實習生說全部通過，卻什麼都沒測\n01:02 先問兩題：有沒有 SOP、有沒有裁判\n01:45 AI 寫程式為什麼變厲害\n02:33 例子一：有裁判的測試\n03:26 例子二：沒有裁判的事故報告\n04:25 填空題：不讓 AI 碰數字\n05:16 第一百次，要比第一次聰明\n06:02 今晚的 breakpoint\n\n內容的出處與但書：\n・原文是〈迴圈工程 Loop Engineering〉（2026-12-08 上線），把〈它們不會報錯，它們會成功〉〈第一百次，要比第一次聰明〉〈一個 agent loop，還是一條有界的流程？〉三篇架構筆記寫成同一門功課。Ping 只轉述報告。\n・兩個問題：Q1 下一步做什麼、誰決定（分支事先枚舉得完嗎，節目裡說成「有沒有 SOP」）；Q2 有沒有程式能判定對錯的東西（oracle，節目裡叫裁判：exit code、schema、對帳數字）。Q1 決定錯誤的傳播半徑，Q2 決定迴圈放修復還是放探索。\n・「coding agent 的成功主因是 pytest 這種廉價 oracle，不是模型變聰明」是作者的論點。\n・兩個例子（Test Agent 的 14 步軌跡、RCA 報告的那段結論與 340ms／287ms 等數字）是報告為了說明而設計的示範情境，不是真實事故紀錄。\n・Test Agent：Jira 工單 → test case → test code → 執行 → report → 寫回，六段裡兩段用模型；修復迴圈上限 3 次，失敗走 needs_human；生成的測試要能在已知有 bug 的版本上失敗（避免同義反覆的測試）。\n・RCA：探索段上限 8 次查詢、產出是 manifest 清單；查詢結果凍結成 parquet snapshot；敘事層禁數字，數字由 SQL 在 build 時填入；先發到 draft/，人 review 後才 promote。\n・棘輪：needs_human 是學習入口；回寫分軟體側（新查詢、新 template，天）和資本側（新埋點，月到季、預算層級）。報告另外有 unknown known 四格、三帶比例示意、十五個反模式，本集略過，細節在原文。\n\n原文：〈迴圈工程〉https://imitator.ai-apps.work/r/loop-engineering\n\n今晚的 breakpoint：\n1. 畫得出流程圖的，就寫流程圖；分支列不完，才考慮讓模型決定下一步。\n2. 有裁判，讓裁判決定什麼時候停；沒有裁判，重試是假防線，要靠凍結資料、不讓模型碰數字，加一個「需要人看」的出口。\n3. 有上限的迴圈要寫清楚四件事：最多幾次、什麼算成功、失敗往哪走、出口之後怎麼學。系統的價值看第一百次跟第一次差多少。\n\n延伸收聽：EP02 AI 寫的網頁改了 15 次、0 個錯誤：問題全在看不到的地方\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "loop-engineering",
+ "source_url": "https://imitator.ai-apps.work/r/loop-engineering",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "report_version": "2026-12-08 版",
+ "audio": {
+  "file": "ep81-loop.mp3",
+  "bytes": 6497043,
+  "sha256": "672f0d1bac8baf003dbe897e66f332b8f45bb58e0faa3cf5e25b138c13875554",
+  "duration_s": 406.0,
+  "duration": "6:46",
+  "lufs": -17.5
+ },
+ "youtube": {
+  "title": "AI agent 跑完全綠燈，為什麼還是錯的？畫得出流程圖，就別交給 agent",
+  "thumbnail": [
+   [
+    "全部通過",
+    "什麼都沒測"
+   ],
+   [
+    "畫得出流程圖",
+    "就別用 agent"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-20T20:00:00+08:00",
+ "production": {
+  "recipe": "docs/recipe.md",
+  "takes_per_segment": 4,
+  "selection": "v1 手寫稿 Clarence 12/14 試聽：用聽的難懂、s04 不穩、s05 像念稿 → v2 整篇改成聽得懂的寫法（實習生、報帳 SOP、填空題）重錄；Flash-Lite＋Batch 每段 4 次；select_takes.py --asr breeze-cloud --consistency --neighbour；affect_judge judge --sample 4（s01 一致但被聽錯，其他不一致）；thread 依相鄰段音高挑：s00 t2、s01 t1、s02 t0、s03 t2、s04 t2、s05 t2、s06 t3、s07 t6（Clarence 12/14：t1 的 Ping 怪、breakpoint 太 high，補錄 6 次）",
+  "master": "make_podcast.py master --match-eq --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle --tame"
+ }
+}

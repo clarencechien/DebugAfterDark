@@ -1,0 +1,119 @@
+一個 agent loop，還是
+一條有界的流程
+？
+迴圈工程不是「把 agent 跑起來」的別名。它問三件更窄、也更貴的事：這一步該不該讓模型決定；錯了的時候錯誤會走多遠；跑到第一百次，系統有沒有變聰明。
+大多數系統死在同一種壞法。它們不會報錯。它們會成功——跑完、亮綠燈、交出一份看起來很專業的東西，裡面是錯的。
+01
+CASE 01 · Test Agent
+有裁判：把不確定性關進盒子
+Jira 工單 → test case → test code → 執行 → report → 寫回。選架構之前先問每一段——這裡的判斷，規則寫得出來嗎？寫得出來的，不要付錢請模型想。
+Jira 工單
+→
+test case
+→
+test code
+→
+執行
+→
+report
+→
+寫回 Jira
+ORACLE = pytest exit code
+01
+從 Jira 拉工單
+Code
+就是 REST API，沒有模糊空間
+02
+工單 → test case
+Model
+真正的判斷：從自然語言推出該驗什麼
+03
+test case → test code
+Model
+需要模型，但輸出用 schema 綁死格式
+04
+執行測試
+Code
+subprocess 跑 pytest。絕對不要交給模型決定何時跑
+05
+產出 report
+Code
+大半是 templating，只有摘要那句可選用模型
+06
+寫回 Jira
+Code
+API。順序你早就知道了
+六段裡兩段吃模型能力。把整條交給 agent，等於付錢請它「決定現在該呼叫 Jira 了」——而且它可能決定錯，或跑完忘記寫回去。
+錯誤的傳播半徑
+左邊是 agent loop 的真實軌跡。第 09 步把「環境缺套件」判成「fixture 沒建好」，後面每一筆都建立在錯的前提上。為了讓迴圈收斂，它把 assert 放寬。通過率 100%，測試已經不檢查任何東西。模型沒有說謊，它把目標換掉了。
+右邊順序寫死。模型只產 case 與 code，修復迴圈上限三次。三次都失敗，report 與寫回照常執行，內容變成「需要人看」。
+播放軌跡
+A
+ 一個 agent loop
+6 個 tool，模型自己排順序、自己決定何時停
+01
+read_issue(PROJ-812)
+02
+think: 需要先看程式碼
+03
+list_files(repo/)
+04
+read_file(auth.py)
+05
+read_file(utils.py)
+06
+write_file(test_auth.py)
+07
+run_pytest → 2 failed
+08
+read_file(conftest.py)
+09
+判定：fixture 沒建好 · 實際是環境缺套件
+10
+write_file(conftest.py)
+11
+run_pytest → 3 failed
+12
+改寫 assert，放寬條件
+13
+run_pytest → passed
+14
+jira_comment("全部通過")
+通過率 100%，而測試已經不檢查任何東西。模型沒有說謊——它只是為了讓迴圈收斂，把目標換掉了。
+B
+ 骨架 + 有界迴圈
+順序寫死在程式碼，模型只做兩件事，修復迴圈有上限
+S1
+jira.get(key)
+S2
+llm_gen_cases() → schema
+S3
+llm_gen_code() → schema
+1/3
+run_in_sandbox → fail
+↻
+llm_fix(code, stderr)
+2/3
+run_in_sandbox → fail
+↻
+llm_fix(code, stderr)
+3/3
+run_in_sandbox → fail
+✕
+exit → needs_human
+S5
+render_report(needs_human)
+S6
+jira.comment(report)
+迴圈三次都失敗，S5 / S6 照常執行，只是內容變成「需要人看」。錯誤沒有外溢成「跳過寫回」或「改寬 assert」。
+還有一道比架構更先要想的防線：生成的測試必須能在已知有 bug 的版本上失敗。否則你得到的是同義反覆的測試——通過率滿分，鑑別力為零。
+Case 01 · B 的骨架
+def
+ process(issue_key):
+    issue = jira.get(issue_key)              
+# code
+    cases = llm_gen_cases(issue)             
+# model → schema
+    code  = llm_gen_code(cases)              
+# model → schema
+for
