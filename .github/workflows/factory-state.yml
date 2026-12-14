@@ -40,7 +40,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     concurrency:   # 放在 job 上，被 workflow_call 呼叫時也有效；連續寫入只算最後一次
-      group: factory-state
+      # PR 事件分開一組：PR 合併時 push 和 PR closed 同時觸發，同一組會讓 PR 那次取消掉 main 那次，
+      # 而只有 main 那次會同步狀態（EP81 PR 164 合併後沒變「已排程」，12/14）
+      group: factory-state-${{ github.event_name == 'pull_request' && 'pr' || 'main' }}
       cancel-in-progress: true
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
