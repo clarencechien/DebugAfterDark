@@ -271,15 +271,19 @@ function _render(d){
   // ── Podcast：每集在哪一格 ──
   // Podcast 線的狀態機：每集的 stage 由 tools/factory_status.py 從檔案算（製作中 → 等試聽 → 已排程 → 已上線 → 成效）
   // 上線時間一到就在畫面上翻成「已上線」，不等 GitHub 每 4 小時重算
+  // 狀態正本有這集就以它的階段為準（寫稿／錄製＝製作中，等合併算等試聽＋PR）；沒有才用 repo.json 推的
+  var stEp = function(e){ var n = String(e.ep||"").replace(/\D/g,""); var it = n && d.view && d.view.items ? d.view.items["ep"+(n.length < 2 ? "0" : "")+n] : null; return it && it.kind === "episode" ? it.stage : null; };
   var stg = function(e){ var t = pubT(e);
     if(t && t <= now) return now - t < 7*DAY ? "已上線" : "成效";
+    var s = stEp(e);
+    if(s) return s === "寫稿" || s === "錄製" ? "製作中" : s === "等合併" ? "等試聽" : s === "已上線" ? "已上線" : s === "擱置" ? "製作中" : s;
     if(e.stage) return e.stage;
     return e.status === "final" ? "已排程" : e.audio ? "等試聽" : "製作中"; };
   // 試聽過、PR 已開但還沒合併：PR 標題或分支有這集的編號
   var openPrs = (repo && repo.prs) || [];
   var prOf = function(e){ var n = String(e.ep||"").replace(/\D/g,"").replace(/^0+/,""); if(!n) return null;
     var re = new RegExp("ep0*"+n+"(?!\\d)", "i");
-    return openPrs.filter(function(x){ return re.test(x.title||"") || re.test(x.branch||""); })[0] || null; };
+    return openPrs.filter(function(x){ return re.test(x.title||"") || re.test(x.branch||""); })[0] || (stEp(e) === "等合併" ? {title: "PR 等合併"} : null); };
   var making = eps.filter(function(e){ return stg(e) === "製作中"; });
   var listening = eps.filter(function(e){ return stg(e) === "等試聽" && !prOf(e); });
   var merging = eps.filter(function(e){ return stg(e) === "等試聽" && prOf(e); });
@@ -359,7 +363,7 @@ function _render(d){
   var view = d.view && d.view.items ? d.view : null, stWait = {};
   ((view && view.waiting) || []).forEach(function(w){ stWait[w.id] = 1; });
   // Short 改相關影片：到期的合成一條（一支一個按鈕），不然好幾支會把「接著試聽」擠出前 5 條
-  var sr = ((repo && repo.todo) || []).filter(function(i){ var m = /EP(\d+)/.exec(i.text || ""); return i.kind === "short-related" && i.status === "open" && i.due && i.due <= tmr && !(m && stWait["ep"+m[1]+"-short"]); })
+  var sr = ((repo && repo.todo) || []).filter(function(i){ var m = /EP(\d+)/.exec(i.text || ""); return i.kind === "short-related" && i.status === "open" && i.due && i.due <= tmr && !(m && (stWait["ep"+m[1]+"-short"] || (view && view.items["ep"+m[1]+"-short"]))); })   // 狀態正本有這支 Short 就交給它（state_sync 會掛等你的事）
     .sort(function(a,b){ return a.due < b.due ? -1 : 1; });
   if(sr.length){ var s0 = sr[0], epOf = function(i){ var m = /EP\d+/.exec(i.text); return m ? m[0] : i.due.slice(5); };
     todo.unshift({k: s0.due < today ? "過期" : s0.due === today ? "今天" : "明天", t: sr.length > 1 ? sr.length+" 支 Short 要改相關影片（"+sr.map(epOf).join("、")+"）" : s0.text,

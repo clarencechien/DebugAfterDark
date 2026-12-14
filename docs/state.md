@@ -73,4 +73,4 @@ python3 tools/state.py get ep72-video
 2. ✓ `state` 分支 push → state-push.yml 呼叫 factory-state.yml：一致性檢查、產生 dashboard 讀的檔；dashboard 改讀它，舊推測並排比對一週。
 3. ✓ 影片版線與 Short：yt_upload、渲染、yt_autofix（每小時 :17，順便把過了 publishAt 的推到「已上線」）、short_related 寫狀態。
 4. ✓ Podcast 線。 5. ✓ 研究線（questions.md 一次匯入 `state_bootstrap.py --research … --merge`，版本看 runs/ 實際的檔；imitator 發佈後等幾秒查網址，查不到就掛 waitingOn 請 Clarence 人工確認）。
-6. 拿掉舊推測與每 4 小時的 cron，留每天一次的一致性檢查。
+6. ✓（12/14）每 4 小時的 cron 改成每天 08:05 一次一致性檢查；Short 相關影片只由 state_sync 核對；dashboard 的 Podcast 階段先看狀態檔。shadow 比對一週 0 筆對不上，repo.json 只剩當作集數標題、排程表、實驗等資料來源。
