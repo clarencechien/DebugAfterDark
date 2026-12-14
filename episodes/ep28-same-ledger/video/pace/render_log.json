@@ -1,0 +1,604 @@
+{
+ "episode": "ep28-same-ledger",
+ "trim_start_s": 3.462,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.462,
+   "fit": 3.462,
+   "end": 47.719,
+   "gap_silence": [
+    3.0,
+    3.683
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 48.296,
+   "end": 57.065,
+   "method": "cross-correlation, peak ratio 12.8",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_counter",
+   "start": 57.642,
+   "fit": 57.642,
+   "end": 91.103,
+   "gap_silence": [
+    56.719,
+    57.815
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_four",
+   "start": 91.313,
+   "fit": 91.323,
+   "end": 131.895,
+   "gap_silence": [
+    90.897,
+    91.313
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_dotcom",
+   "start": 132.1,
+   "fit": 132.1,
+   "end": 175.421,
+   "gap_silence": [
+    131.673,
+    132.245
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_btc",
+   "start": 175.638,
+   "fit": 175.638,
+   "end": 217.437,
+   "gap_silence": [
+    175.211,
+    175.677
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_son",
+   "start": 217.746,
+   "fit": 217.746,
+   "end": 267.041,
+   "gap_silence": [
+    217.078,
+    217.909
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_claude",
+   "start": 267.251,
+   "fit": 267.28,
+   "end": 313.61,
+   "gap_silence": [
+    266.835,
+    267.251
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_scores",
+   "start": 313.703,
+   "fit": 313.703,
+   "end": 365.105,
+   "gap_silence": [
+    313.399,
+    313.847
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_witness",
+   "start": 365.317,
+   "fit": 365.317,
+   "end": 412.768,
+   "gap_silence": [
+    364.782,
+    365.539
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_weak",
+   "start": 412.983,
+   "fit": 413.205,
+   "end": 463.672,
+   "gap_silence": [
+    412.768,
+    413.205
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_sell",
+   "start": 463.889,
+   "fit": 463.908,
+   "end": 524.306,
+   "gap_silence": [
+    463.438,
+    463.889
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_taiwan",
+   "start": 524.614,
+   "fit": 524.614,
+   "end": 572.369,
+   "gap_silence": [
+    524.22,
+    524.777
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_outro",
+   "start": 572.453,
+   "fit": 572.453,
+   "end": 621.877,
+   "gap_silence": [
+    572.156,
+    572.587
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "AI 來了／股市這次不一樣嗎？",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.24,
+     "error_s": 0.24
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 666.08,
+     "speech_onset_video_t": 666.07,
+     "error_s": 0.01
+    },
+    {
+     "point": "數字句",
+     "cue": "一九八七年十月",
+     "video_t": 19.52,
+     "speech_onset_video_t": 19.57,
+     "error_s": 0.05
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "Howard Marks 是／橡樹資本的共同創辦人",
+     "video_t": 57.94,
+     "speech_onset_video_t": 58.12,
+     "error_s": 0.18
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "AI 的方向有六七分把握／報酬只有兩分",
+     "video_t": 640.76,
+     "speech_onset_video_t": 640.76,
+     "error_s": 0.0
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 197,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 13,
+   "shortest_s": 44.4,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 28,
+   "problems": []
+  },
+  "figures": {
+   "count": 8,
+   "rows": [
+    {
+     "seg": "s02_four",
+     "figure": "visuals/chart-two.png",
+     "t": 125.9,
+     "source": "〈不一樣的是東西，一樣的是帳〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_dotcom",
+     "figure": "visuals/chart-dotcom.png",
+     "t": 171.9,
+     "source": "〈不一樣的是東西，一樣的是帳〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_btc",
+     "figure": "visuals/chart-btc.png",
+     "t": 210.8,
+     "source": "〈不一樣的是東西，一樣的是帳〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_scores",
+     "figure": "visuals/chart-scores.png",
+     "t": 356.63,
+     "source": "〈不一樣的是東西，一樣的是帳〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_scores",
+     "figure": "visuals/chart-13.png",
+     "t": 378.11,
+     "source": "〈不一樣的是東西，一樣的是帳〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_witness",
+     "figure": "visuals/chart-witness.png",
+     "t": 392.48,
+     "source": "〈不一樣的是東西，一樣的是帳〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_sell",
+     "figure": "visuals/chart-sell.png",
+     "t": 511.15,
+     "source": "〈不一樣的是東西，一樣的是帳〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_taiwan",
+     "figure": "visuals/chart-tickets.png",
+     "t": 600.56,
+     "source": "〈不一樣的是東西，一樣的是帳〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "跌了兩成多",
+   "t": 8.702,
+   "source": "鉅亨網（2026-11-12）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "一天跌掉二十二％",
+   "t": 28.177,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "算帳方法沒動過",
+   "t": 41.994,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_counter",
+   "value": "真貨？敢借多少？",
+   "t": 63.909,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_counter",
+   "value": "當物／當金",
+   "t": 77.531,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_counter",
+   "value": "網路股、比特幣、AI",
+   "t": 84.8,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_four",
+   "value": "兩成是對的",
+   "t": 97.016,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_four",
+   "figure": "visuals/chart-two.png",
+   "t": 115.989,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_dotcom",
+   "value": "bubble.com",
+   "t": 135.744,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_dotcom",
+   "figure": "visuals/chart-dotcom.png",
+   "t": 158.682,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_btc",
+   "value": "not real",
+   "t": 179.349,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_btc",
+   "figure": "visuals/chart-btc.png",
+   "t": 195.493,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_son",
+   "value": "自己還不夠懂",
+   "t": 224.63,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_son",
+   "value": "從頭到尾空著",
+   "t": 244.34,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_son",
+   "value": "全都來自別人",
+   "t": 260.759,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_claude",
+   "value": "算不算泡沫？",
+   "t": 272.729,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_claude",
+   "value": "九個單元的課",
+   "t": 285.111,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_claude",
+   "value": "綜合起來也是原創",
+   "t": 302.102,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_scores",
+   "value": "潛力可能被低估",
+   "t": 314.2,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_scores",
+   "figure": "visuals/chart-scores.png",
+   "t": 331.735,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_scores",
+   "figure": "visuals/chart-13.png",
+   "t": 351.986,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_witness",
+   "figure": "visuals/chart-witness.png",
+   "t": 365.018,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_witness",
+   "value": "不能自己查自己",
+   "t": 397.284,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_witness",
+   "value": "寫的人有利害關係",
+   "t": 405.268,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_weak",
+   "value": "不是同一種東西",
+   "t": 414.733,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_weak",
+   "value": "適度是多少？",
+   "t": 428.402,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_weak",
+   "value": "以前不借，現在借",
+   "t": 450.168,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_sell",
+   "figure": "visuals/chart-sell.png",
+   "t": 475.028,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_sell",
+   "value": "跌了才賣更糟",
+   "t": 517.94,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_taiwan",
+   "value": "當金那一欄在動",
+   "t": 526.904,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_taiwan",
+   "value": "資本支出沒踩煞車",
+   "t": 540.881,
+   "source": "鉅亨網（2026-11-12）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_taiwan",
+   "figure": "visuals/chart-tickets.png",
+   "t": 557.131,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_outro",
+   "value": "這次不一樣是兩句話",
+   "t": 572.568,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "用過只驗得了貨",
+   "t": 591.071,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "賣的理由看當物",
+   "t": 598.338,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "不是投資建議",
+   "t": 609.746,
+   "source": "〈不一樣的是東西，一樣的是帳〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "台股兩個月跌兩成：這次不一樣嗎？"
+  },
+  {
+   "t": 44.834,
+   "name": "Howard Marks：借錢的人看什麼"
+  },
+  {
+   "t": 87.851,
+   "name": "「這次不一樣」四個字"
+  },
+  {
+   "t": 128.638,
+   "name": "第一張當票：2000 年網路股"
+  },
+  {
+   "t": 172.176,
+   "name": "第二張當票：比特幣，不收"
+  },
+  {
+   "t": 214.284,
+   "name": "兒子和三年半"
+  },
+  {
+   "t": 263.789,
+   "name": "第三張當票：AI，跟 Claude 上了 9 個單元"
+  },
+  {
+   "t": 310.241,
+   "name": "改口：潛力低估，價錢不鬆口"
+  },
+  {
+   "t": 361.855,
+   "name": "為什麼這次 11 週就改口"
+  },
+  {
+   "t": 409.521,
+   "name": "這個比法的缺點"
+  },
+  {
+   "t": 460.427,
+   "name": "什麼時候該賣"
+  },
+  {
+   "t": 521.152,
+   "name": "對照台股"
+  },
+  {
+   "t": 568.991,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep28-dewhistle.wav",
+  "tempo": 1.04,
+  "tempo_measured": 1.03999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 137,
+  "removed_s": 23.2,
+  "duration_in_s": 674.02,
+  "duration_out_s": 625.19,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
