@@ -1367,16 +1367,20 @@
    "kind": "video",
    "parent": "ep28",
    "title": "AI 來了，股市這次不一樣嗎？",
-   "stage": "排隊",
+   "stage": "已渲染",
    "line": "錢",
    "opening": {
     "planned": "B"
    },
-   "updatedAt": "2026-12-07T14:06:01+08:00",
-   "updatedBy": "state_bootstrap.py",
+   "updatedAt": "2026-12-14T09:58:53+08:00",
+   "updatedBy": "render.js",
    "publishAt": "2026-12-20T12:00+08:00",
    "files": {
     "dir": "episodes/ep28-same-ledger/video"
+   },
+   "render": {
+    "opening": "B",
+    "mp4": "/root/ep28/ep28-video.mp4"
    }
   },
   "ep82-video": {
