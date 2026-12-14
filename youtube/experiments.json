@@ -330,6 +330,82 @@
    "change_date": "2026-12-07",
    "status": "running",
    "next_review": "2026-12-21"
+  },
+  {
+   "id": "end-screen",
+   "kind": "end_screen",
+   "name": "影片版片尾畫面（訂閱＋EP41）",
+   "tests": "影片版加片尾畫面（訂閱按鈕＋EP41 影片版 FLUchKA5E7Y）能不能多帶訂閱；有／無片尾交錯，並和開場 A/B 平衡（A、B 各 2 有 2 無）",
+   "baseline": "同期沒片尾的影片版；12/5–11 頻道每千次自然觀看約 2–3 個訂閱",
+   "metrics": [
+    "每千次自然觀看帶來的訂閱（主指標，上架後 7 天）",
+    "EP41 影片版從「片尾畫面」來的自然觀看",
+    "片尾元素點擊率（只在 Studio）"
+   ],
+   "link_to": "FLUchKA5E7Y",
+   "videos": [
+    {
+     "date": "2026-12-14",
+     "ep": 23,
+     "video": "PN3nU7E1Zwc",
+     "opening": "A",
+     "end_screen": true
+    },
+    {
+     "date": "2026-12-15",
+     "ep": 24,
+     "video": "ZwPADOYD7xc",
+     "opening": "A",
+     "end_screen": false
+    },
+    {
+     "date": "2026-12-16",
+     "ep": 77,
+     "video": "b2VewPb90mA",
+     "opening": "B",
+     "end_screen": true
+    },
+    {
+     "date": "2026-12-17",
+     "ep": 14,
+     "video": "TInZLERkqU8",
+     "opening": "A",
+     "end_screen": false
+    },
+    {
+     "date": "2026-12-18",
+     "ep": 34,
+     "video": "S7JDe915kes",
+     "opening": "B",
+     "end_screen": false
+    },
+    {
+     "date": "2026-12-19",
+     "ep": 18,
+     "video": "lkFpTvzz0mY",
+     "opening": "B",
+     "end_screen": true
+    },
+    {
+     "date": "2026-12-20",
+     "ep": 28,
+     "video": null,
+     "opening": "B",
+     "end_screen": false
+    },
+    {
+     "date": "2026-12-21",
+     "ep": 82,
+     "video": null,
+     "opening": "A",
+     "end_screen": true
+    }
+   ],
+   "_videos": "video 是影片版 videoId，還沒上傳的先填 null；Clarence 在 Studio 上架前設好片尾（end_screen=true 的那幾支）",
+   "change_date": "2026-12-14",
+   "status": "running",
+   "next_review": "2026-12-28",
+   "note": "Clarence 12/14 決定從 EP23 影片版開始。每支看上架後 7 天，最後一支 EP82 12/21 上架、12/28 判讀。"
   }
  ]
 }
