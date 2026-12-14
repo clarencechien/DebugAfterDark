@@ -1,0 +1,39 @@
+{
+ "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the podcast-timed srt (video/ep28-same-ledger.srt), long cues split at pauses. Cue text = script.json s00. Audio is remuxed from the dewhistled mp3 after rendering. Not paced. On-screen numbers in digits.",
+ "label": "EP28",
+ "audio": {"start": 3.6, "end": 51.4},
+ "endcard_s": 2.0,
+ "cue_end": 47.8,
+ "cards": [
+  {"at": 0.0, "type": "number", "top": "台股・10 月初到 11/6", "box": "跌了兩成多", "label": "將近 5 萬點 → 跌破 4 萬點", "source": "資料：鉅亨網（2026-11-12）"},
+  {"at": 19.52, "type": "number", "top": "1987 年 10 月，Templeton", "box": "這次不一樣", "label": "投資裡最危險的四個字", "source": "資料：《紐約時報》，轉引自 Marks 備忘錄"},
+  {"at": 29.0, "type": "number", "top": "文章刊出八天後", "box": "美股一天 −22%", "label": "1987 年 10 月"},
+  {"at": 33.0, "type": "number", "top": "Howard Marks", "box": "改口兩次", "label": "比特幣一次、AI 一次"},
+  {"at": 40.12, "type": "number", "top": "把兩次改口攤開來對", "box": "帳一次沒改", "label": "改的都是對東西的看法", "source": "引用：〈不一樣的是東西，一樣的是帳〉"}
+ ],
+ "cues": [
+  [0.0, "AI 來了\n股市這次不一樣嗎？"],
+  [4.0, "台股從十月初將近五萬點\n到十一月六號跌破四萬點"],
+  [9.44, "跌了兩成多"],
+  [11.16, "你身邊一定有人說\nAI 這次真的不一樣啦"],
+  [15.28, "先說好，這集是說書\n不是投資建議喔"],
+  [19.52, "一九八七年十月"],
+  [21.08, "紐約時報一篇文章引了"],
+  [23.6, "投資大師\nTempleton 的話"],
+  [25.12, "投資裡最危險的四個字\n就是這次不一樣"],
+  [29.0, "文章刊出八天後\n美股一天跌掉百分之二十二"],
+  [33.0, "一直叫大家\n別輕信這四個字的"],
+  [35.15, "Howard Marks"],
+  [36.32, "自己在比特幣跟 AI 上\n也各改過一次口"],
+  [40.12, "這份報告\n把兩次改口攤開來對"],
+  [42.82, "他改的\n都是對東西的看法"],
+  [45.24, "算帳的方法\n一次也沒動過"]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP28・10 分鐘",
+  "lines": ["三張當票：網路股、比特幣、AI", "說書，不是投資建議"],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {"1.5": "01-drop", "21.0": "02-templeton", "30.0": "03-1987", "34.0": "04-marks", "44.0": "05-ledger"}
+}
