@@ -1,0 +1,113 @@
+播放軌跡
+A
+ 直出 report 上傳 S3
+LLM 讀 Grafana、寫 md、build、上傳，一條到底
+01
+read_alert(ALERT-4471)
+02
+grafana_query(overview)
+03
+think: 看起來是延遲問題
+04
+grafana_query(latency panel)
+05
+估讀 peak = 340ms · 實際 287ms
+06
+think: 事故通常跟部署有關
+07
+補完：14:21 部署 · 該次部署不存在
+08
+write report.md（數字寫死）
+09
+evidence build → 語法 error
+10
+改 md 直到 build 過
+11
+evidence build → ok
+12
+upload s3://reports/
+跟修復迴圈完全同一種壞法。差別是這裡沒有 pytest 會抗議。注意第 11 步——那一步正好把你原本可能有的防線繞過去了。
+B
+ 有界探索 + 凍結 + 契約
+迴圈往前移到探索，寫作階段禁止產生數字
+S1
+trigger(run_id=2026-08-11-a)
+q1
+error rate by service
+q2
+p99 latency, 2h window
+↻
+收斂到 order-service
+q3
+conn pool saturation
+✓
+manifest [schema] {sql, range, 為什麼看}
+S3
+execute → snapshot.parquet（凍結）
+S4
+llm_write_skeleton() · 禁數字
+S5
+evidence build · 數字由 SQL 填入
+S6
+→ s3://reports/draft/
+S7
+人 review → promote
+模型引用了不存在的查詢，build 直接失敗。它沒有辦法「改一改讓 build 過」，因為它不被允許碰數值來源。
+不准打數字
+不是請求模型別編造，是型別檢查。敘事層只準引用查詢，數字由 SQL 在 build 時從凍結的 snapshot 填入。引用了不存在的 query，build 失敗；query 本身寫錯，你能在 SQL 層 review。幻覺數值在結構上不可能發生。
+模型輸出 · 禁數字
+P99 從 
+ 升到 
+，偏離起於 
+。
+Build 後 · 數字來自 snapshot
+P99 從 
+12ms
+ 升到 
+287ms
+，偏離起於 
+14:19
+。
+順便買到可重現性。三個月後 retention 過期、recording rule 補算過，同一份報告重 build 仍是同樣的數字——它綁在 parquet 上，不是綁在當下的 Grafana。
+Case 02 · B 的骨架
+def
+ build_rca(trigger, run_id):
+    ctx = collect_trigger_context(trigger)         
+# code
+# ── 有界探索：上限 8 次查詢，產出是清單不是結論 ──
+    manifest = llm_explore(ctx, max_queries=
+8
+)   
+# model → schema
+    validate_manifest(manifest)                    
+# SQL 白名單 / 時間範圍檢查
+    snap = execute_and_freeze(manifest, run_id)    
+# → parquet，之後只讀它
+    md = llm_write_skeleton(manifest, snap.schema) 
+# model，禁數字
+if
+ contains_literal_numbers(md):               
+# AP-07 防守
+return
+ needs_human(run_id, 
+"敘事層出現寫死數值"
+)
+if not
+ has_ruled_out_section(md):              
+# AP-09 防守
+return
+ needs_human(run_id, 
+"缺少已排除假設"
+)
+    site = evidence_build(md, snap)                
+# 失敗不重寫數值，只回報引用錯誤
+    upload(site, prefix=
+f"draft/{run_id}/"
+)      
+# 人 review 後才 promote
+UPPER BOUND
+max queries = 8。產出是清單，不是結論。
+EXIT CONDITION
+預算用完，或 manifest 通過白名單。
+FAILURE PATH
+寫死數字、缺排除假設、引用錯誤 → needs_human。
