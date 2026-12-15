@@ -1,0 +1,297 @@
+{
+ "report_label": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "你花錢請經理人選股，他買了 0050",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "結果他轉頭，買了零零五零",
+     "top": "你花錢請經理人挑股票",
+     "value": "他買了 0050",
+     "label": "今年 1 月初，00981A 的持股",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "一張只剩一百六十塊",
+     "top": "這週的新聞",
+     "value": "一張配 160 元",
+     "label": "夠不夠吃一個麥當勞套餐？",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "主動式 ETF，到底有沒有贏零零五零",
+     "top": "今晚的帳",
+     "value": "有沒有贏 0050？",
+     "label": "只解釋數字怎麼讀，不是投資建議",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_recap",
+   "chapter": "上一集錢的題目：被動式之後，換主動式",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "九成九都進了零零五零",
+     "top": "上一集：被動式",
+     "value": "99% 進 0050",
+     "label": "今年追台灣 50 的新錢",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "主動式 ETF，就是請一位基金經理人幫你挑股票",
+     "top": "主動式 ETF",
+     "value": "經理人挑股票",
+     "label": "盤中買賣、每天公布持股",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "買它的人超過一百萬",
+     "top": "00981A",
+     "value": "受益人 100 萬+",
+     "label": "最常聽到的理由：會選股，贏大盤",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_why",
+   "chapter": "為什麼買 0050：1 成的上限和「繞道」",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "最多只能放基金的一成",
+     "top": "那時候的規定",
+     "value": "單一股票最多 1 成",
+     "label": "1 月初 00981A 的台積電已經滿了",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "零零五零裡面，有六成是台積電",
+     "top": "繞道",
+     "value": "買 0050 = 多買台積電",
+     "label": "0050 裡 6 成是台積電",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "加起來大概占基金的百分之二",
+     "top": "0050 + 0052",
+     "value": "約 2%",
+     "label": "也有人叫它套娃",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s03_math",
+   "chapter": "繞道繞到多少？只多 1 個多百分點",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "那繞道，到底繞到多少",
+     "image": "visuals/chart-nested.png",
+     "caption": "只多 1 個多百分點，離大盤還很遠",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "大概是直接買零零五零的十倍以上",
+     "top": "這筆錢的費率",
+     "value": "10 倍以上",
+     "label": "部位很小，金額可以忽略",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_choice",
+   "chapter": "法規放寬了，他還是只放 1 成",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "今年四月，金管會放寬了",
+     "image": "visuals/chart-tsmc.png",
+     "caption": "上限拿掉 5 個月，它還是只放 1 成",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "一成是經理人自己選的比重",
+     "top": "作者的推論",
+     "value": "自己選的 1 成",
+     "label": "不是被法規卡住；投信沒這樣講",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s05_two_rulers",
+   "chapter": "同一檔，從掛牌算贏，從今年初算輸",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "等一下，我剛剛說輸，其實要看從哪天算",
+     "image": "visuals/chart-two.png",
+     "caption": "同一份資料，只差在起點",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "上半年明明有七檔贏",
+     "image": "visuals/chart-flip.png",
+     "caption": "上半年第一名 00990A：+103.5%，下半年 −38.7%",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s06_dividend",
+   "chapter": "一張配 160 元：配息不是多賺的錢",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "證交所的公告寫",
+     "image": "visuals/chart-div.png",
+     "caption": "只剩上一季的 1/4 左右",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "這一次，全部是股票本身發的股利",
+     "top": "這一季的配息",
+     "value": "全部是股利",
+     "label": "賣股票賺的錢一塊都沒配",
+     "source": "媒體轉述"
+    },
+    {
+     "type": "number",
+     "anchor": "你可以想成從左邊口袋拿出來",
+     "top": "配息不是多賺的錢",
+     "value": "左口袋→右口袋",
+     "label": "配息那天淨值扣掉一樣多",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_luck",
+   "chapter": "1 年半，分得出本事還是運氣嗎？",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "這份報告用統計估了一下",
+     "image": "visuals/chart-power.png",
+     "caption": "10 位真的厲害的經理人，9 位看起來跟運氣好一樣",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "第二，時間拉長來看",
+     "image": "visuals/chart-spiva.png",
+     "caption": "20 年：92.9% 輸給 S&P 500",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s08_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，經理人買零零五零",
+     "top": "breakpoint 1",
+     "value": "繞道很少",
+     "label": "放寬後還是 1 成，是他的選擇",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，同一檔零零九八一A",
+     "top": "breakpoint 2",
+     "value": "先問從哪天算",
+     "label": "還有跟誰比",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，配息不是多賺的錢",
+     "top": "breakpoint 3",
+     "value": "配息≠多賺",
+     "label": "1 年半還分不出本事和運氣",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "原文連結在節目資訊欄",
+     "top": "再提醒",
+     "value": "不是投資建議",
+     "label": "只解釋數字怎麼讀",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "display": {
+  "零零九八一A": "00981A",
+  "零零五零": "0050",
+  "零零五二": "0052",
+  "一百六十塊": "160塊",
+  "一百萬": "100萬",
+  "台灣五十": "台灣50",
+  "九成九": "99%",
+  "九成三": "93%",
+  "一成多一點": "1成多一點",
+  "一成左右": "1成左右",
+  "只放一成": "只放1成",
+  "基金的一成": "基金的1成",
+  "超過一成": "超過1成",
+  "跌了一成": "跌了1成",
+  "一成是": "1成是",
+  "一成上下": "1成上下",
+  "大概只有一成": "大概只有1成",
+  "六成": "6成",
+  "四成多": "4成多",
+  "四成五": "45%",
+  "快五成": "快5成",
+  "百分之十一多一點": "11%多一點",
+  "百分之十左右": "10%左右",
+  "百分之二": "2%",
+  "一個多百分點": "1個多百分點",
+  "五個百分點": "5個百分點",
+  "十倍以上": "10倍以上",
+  "六到十倍": "6到10倍",
+  "一年半": "1年半",
+  "五個月": "5個月",
+  "四月": "4月",
+  "九月底": "9月底",
+  "一月初": "1月初",
+  "五月": "5月",
+  "十二月四號": "12月4號",
+  "三月跟六月": "3月跟6月",
+  "一倍半": "1倍半",
+  "一倍二": "1.2倍",
+  "九檔": "9檔",
+  "七檔": "7檔",
+  "零點一六元": "0.16元",
+  "零點六三": "0.63",
+  "四分之一": "1/4",
+  "三球進三球": "3球進3球",
+  "二十年": "20年",
+  "帳上的基金是零": "帳上的基金是0"
+ }
+}

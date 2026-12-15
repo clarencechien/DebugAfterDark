@@ -1,0 +1,431 @@
+{
+ "episode": "ep82-start-date",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 44.56,
+   "gap_silence": null,
+   "error_s": 0.01
+  },
+  {
+   "id": "ident",
+   "start": 45.16,
+   "end": 54.28,
+   "method": "cross-correlation, peak ratio 9.9",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 54.88,
+   "fit": 54.88,
+   "end": 97.84,
+   "gap_silence": [
+    53.93,
+    54.97
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_why",
+   "start": 98.44,
+   "fit": 98.44,
+   "end": 147.8,
+   "gap_silence": [
+    97.8,
+    98.44
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_math",
+   "start": 148.4,
+   "fit": 148.42,
+   "end": 195.03,
+   "gap_silence": [
+    147.66,
+    148.4
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_choice",
+   "start": 195.63,
+   "fit": 195.65,
+   "end": 241.53,
+   "gap_silence": null,
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_two_rulers",
+   "start": 242.13,
+   "fit": 242.18,
+   "end": 288.44,
+   "gap_silence": [
+    241.44,
+    242.13
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_dividend",
+   "start": 289.04,
+   "fit": 289.06,
+   "end": 341.26,
+   "gap_silence": null,
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_luck",
+   "start": 341.86,
+   "fit": 341.9,
+   "end": 387.79,
+   "gap_silence": [
+    340.65,
+    341.86
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_outro",
+   "start": 388.39,
+   "fit": 388.43,
+   "end": 430.89,
+   "gap_silence": [
+    387.85,
+    388.39
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.01,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你花錢／請一位經理人幫你挑股票",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 426.83,
+     "speech_onset_video_t": 426.88,
+     "error_s": 0.05
+    },
+    {
+     "point": "數字句",
+     "cue": "00981A／持股裡面就出現了0050",
+     "video_t": 13.46,
+     "speech_onset_video_t": 13.35,
+     "error_s": 0.11
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "上一集聊錢的時候／我們講到",
+     "video_t": 51.28,
+     "speech_onset_video_t": 51.37,
+     "error_s": 0.09
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "看到贏大盤／先問從哪天算、跟誰比",
+     "video_t": 406.83,
+     "speech_onset_video_t": 406.79,
+     "error_s": 0.04
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 127,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 9,
+   "shortest_s": 41.6,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 17,
+   "problems": []
+  },
+  "figures": {
+   "count": 7,
+   "rows": [
+    {
+     "seg": "s03_math",
+     "figure": "visuals/chart-nested.png",
+     "t": 146.3,
+     "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_choice",
+     "figure": "visuals/chart-tsmc.png",
+     "t": 193.95,
+     "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_two_rulers",
+     "figure": "visuals/chart-two.png",
+     "t": 240.03,
+     "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_two_rulers",
+     "figure": "visuals/chart-flip.png",
+     "t": 271.29,
+     "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_dividend",
+     "figure": "visuals/chart-div.png",
+     "t": 289.86,
+     "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_luck",
+     "figure": "visuals/chart-power.png",
+     "t": 344.86,
+     "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_luck",
+     "figure": "visuals/chart-spiva.png",
+     "t": 374.62,
+     "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "他買了 0050",
+   "t": 4.32,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "一張配 160 元",
+   "t": 21.44,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "有沒有贏 0050？",
+   "t": 30.68,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "99% 進 0050",
+   "t": 57.24,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "經理人挑股票",
+   "t": 68.4,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "受益人 100 萬+",
+   "t": 81.68,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_why",
+   "value": "單一股票最多 1 成",
+   "t": 100.12,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_why",
+   "value": "買 0050 = 多買台積電",
+   "t": 111.8,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_why",
+   "value": "約 2%",
+   "t": 132.12,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_math",
+   "figure": "visuals/chart-nested.png",
+   "t": 146.3,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_math",
+   "value": "10 倍以上",
+   "t": 184.52,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_choice",
+   "figure": "visuals/chart-tsmc.png",
+   "t": 193.95,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_choice",
+   "value": "自己選的 1 成",
+   "t": 221.31,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_two_rulers",
+   "figure": "visuals/chart-two.png",
+   "t": 240.03,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_two_rulers",
+   "figure": "visuals/chart-flip.png",
+   "t": 271.29,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_dividend",
+   "figure": "visuals/chart-div.png",
+   "t": 289.86,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_dividend",
+   "value": "全部是股利",
+   "t": 307.32,
+   "source": "媒體轉述",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_dividend",
+   "value": "左口袋→右口袋",
+   "t": 323.08,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_luck",
+   "figure": "visuals/chart-power.png",
+   "t": 344.86,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_luck",
+   "figure": "visuals/chart-spiva.png",
+   "t": 374.62,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_outro",
+   "value": "繞道很少",
+   "t": 388.07,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "先問從哪天算",
+   "t": 400.27,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "配息≠多賺",
+   "t": 411.19,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "不是投資建議",
+   "t": 421.11,
+   "source": "〈主動式 ETF 贏 0050 嗎？換個起算日，答案就反過來〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "你花錢請經理人選股，他買了 0050"
+  },
+  {
+   "t": 41.56,
+   "name": "上一集錢的題目：被動式之後，換主動式"
+  },
+  {
+   "t": 94.84,
+   "name": "為什麼買 0050：1 成的上限和「繞道」"
+  },
+  {
+   "t": 144.8,
+   "name": "繞道繞到多少？只多 1 個多百分點"
+  },
+  {
+   "t": 192.03,
+   "name": "法規放寬了，他還是只放 1 成"
+  },
+  {
+   "t": 238.53,
+   "name": "同一檔，從掛牌算贏，從今年初算輸"
+  },
+  {
+   "t": 285.44,
+   "name": "一張配 160 元：配息不是多賺的錢"
+  },
+  {
+   "t": 338.26,
+   "name": "1 年半，分得出本事還是運氣嗎？"
+  },
+  {
+   "t": 384.79,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}
