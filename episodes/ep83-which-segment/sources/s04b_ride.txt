@@ -1,0 +1,13 @@
+頁 04 · 第 ③ 段 機房配電與電池 · 一手文件對得上
+ 機房門口缺的是「不跳開」：3.9 GW 同時切走之後，電池成了第一批被認證的東西
+ 這一段缺的也不是電，是一種能力：電網抖一下的時候，機房不要自己跳走。
+ 電網這一段慢，還有一個原因是機房本身變成了電網的風險。2026 年 7 月 22 日，一次例行的輸電擾動之後，將近 3.9 GW 的資料中心同時從市電切到自備發電。PJM 說這是它歷史上最大的一次，Dominion 輸電區和整個美東互聯電網的電壓、頻率都受到影響，調度中心有守住。
+ PJM 轄區現有的大型運算負載約 10 GW，所以這一次跳開的量將近四成（自己算的）。PJM 預估 2030 年前最多還會再加 30 GW。它在 11 月 16 日向 FERC 提案，要求 50 MW 以上的大型運算負載在電壓和頻率短暫異常時不能自己跳開，擬 2027 年 1 月 16 日生效（ PJM Inside Lines 2026-11-16 ）。
+ 機房裡負責這件事的設備，是不斷電系統和電池。做不斷電系統的是 Vertiv、施耐德、伊頓、ABB，台達也做。做大型電池儲能的是另一批公司。NVIDIA 在 2026 年 9 月 21 日推出的 DSX Ready 認證，電池儲能類第一批是 Tesla、日立能源和 LG 能源三家。頁面對這一類的要求寫的是 "resilient, grid-aware operations"（能撐住、懂電網的運轉）。把這件事和 7 月 22 日放在一起看，NVIDIA 先認證電池的理由很直接。這是推論，NVIDIA 的頁面沒有提 PJM。
+ 這一季金額最大的一筆併購也落在這一段。Flex 是電子代工大廠，9 月 3 日宣布以約 44 億美元買下 EPC Power，10 月 14 日完成。EPC Power 做電網側的電力轉換設備，Flex 的新聞稿強調它的 grid-forming 技術，意思是設備能自己建立電壓和頻率，幫電網穩住。新聞稿預估 EPC Power 2026 年營收約 8 億美元（ Flex 新聞稿 ）。付款方式有現金和現金加股票兩種寫法， 未核實 。
+ 固態變壓器的廠商也在搶這一段。Tesla 說 Powercore 內建的固態斷路器清除故障的速度是傳統設備的一千倍，Heron Power 說它的機器可以替機櫃撐 30 秒。兩個都是公司宣稱（Electrek、TechCrunch，連結見頁 03）。如果固態變壓器真的能直接接電池，第 ② 段和第 ③ 段的界線會變模糊，做不斷電系統的公司會多出一批新對手。這是推論。
+ 機房門口缺的是穩定度。這一段的進度由電網的規則決定：PJM 的規範擬 2027 年 1 月 16 日生效，管的是 50 MW 以上的機房。
+
+Flex 新聞稿 2026-09-03（12/17 重開核對）：Flex today announced that it has entered into a definitive agreement to acquire EPC Power at a value of $4.4 billion ... differentiated grid-forming technology, for data center and utility applications. EPC Power is expected to generate approximately $800 million of revenue in calendar 2026.
+
+PJM Inside Lines 2026-11-16（12/17 重開核對）：On July 22, nearly 3.9 GW of data centers unexpectedly transferred from utility power to their own onsite power generators, in response to a routine transmission disturbance. It was the largest such load transfer in PJM's history. ... new voltage and frequency ride-through requirements ... effective Jan. 16, 2027. Large Computational Load: exceeding 50 MW.

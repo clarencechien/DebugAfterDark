@@ -1,0 +1,55 @@
+頁 08 · 認證 · 一手頁面對得上
+ NVIDIA 的認證是相容性標章，不是採購門檻：認單一產品，只開了三類
+ 每一段都有競爭者，買方怎麼挑？2026 年 9 月 NVIDIA 推出 DSX Ready，替它的機房參考設計認證別家廠商的產品。很多新聞把「拿到認證」寫成入場券。我們重開了 NVIDIA 的說明頁和部落格，它自己寫的範圍小得多。
+ 它認的是什麼
+ 說明頁的常見問題有一句：
+ "DSX Ready applies to a specific qualified product or solution—not to the partner organization or their entire portfolio." 
+ （DSX Ready 適用於特定一項通過驗證的產品或方案，不適用於合作夥伴這家公司，也不適用於它的整個產品線。）
+ 認單一產品，不認公司，也不認整座機房。 同一家公司的另一項產品要另外送。
+ 不能取代現場工程。 NVIDIA 部落格寫，通過認證 "does not replace site-level engineering or imply site-level stability"（不能取代場址層級的工程，也不代表場址穩定）。
+ 只開了三類。 常見問題寫 "Currently available qualifications are for BESS, CDU, and Coolant only."（目前只有電池儲能、冷卻液分配單元、冷卻液。）電池那一類的邊界畫在交流端子，變壓器、開關設備、發電機都不算在內（ Data Center Frontier 2026-10-08 ）。
+ 審法不一樣嚴。 電池要交測試資料給 NVIDIA 審。冷卻液分配單元是廠商用 NVIDIA 給的套件自己測。
+ 認證只開了三類 14 家，七段供電鏈裡有五段還沒有這張標章
+ NVIDIA DSX Ready 說明頁的三類廠商 
+ 電池儲能 
+ Hitachi Energy 
+ LGES Vertech 
+ Tesla 
+ 冷卻液分配單元 
+ LG Electronics 
+ LiquidStack 
+ Vertiv 
+ 冷卻液（PG25） 
+ Arteco 
+ Castrol 
+ Dow 
+ Dynalene 
+ Ecolab 
+ PFX Group 
+ Shell 
+ Valvoline 
+ 這一頁沒有的類別： 
+ 變壓器、固態變壓器、不斷電系統、 
+ 800 伏特配電、機櫃電源、晶片端供電 
+ 台達電：三類都不在這一頁上 
+ （查詢日 2026-11-26） 
+ 圖解。說明頁只列廠商名，沒有列產品型號。2026-11-25 那次我們讀到冷卻液 4 家，這次讀到 8 家，分不出是頁面更新還是上次沒讀全。「五段沒有」是拿我們自己分的七段去對，自己算的。來源： NVIDIA DSX Ready （查詢日 2026-11-26）。 
+ 圖的數字 類別 家數 廠商 怎麼審 
+ 電池儲能（BESS） 3 Hitachi Energy、LGES Vertech、Tesla 廠商跑指定測試，交資料給 NVIDIA 審核 
+ 冷卻液分配單元（CDU） 3 LG Electronics、LiquidStack、Vertiv 廠商用 NVIDIA 的自我驗證套件測 
+ 冷卻液（PG25） 8 Arteco、Castrol、Dow、Dynalene、Ecolab、PFX Group、Shell、Valvoline Global 對照冷卻液規格文件 
+ 合計 14 沒有台達 — 
+ 拿這三類去對我們分的七段，有標章可拿的只有第 ③ 段的儲能和第 ⑦ 段的散熱。變壓器、800 伏特配電、機櫃電源、晶片端供電都還沒有類別。台達最主要的產品是電源，目前沒有類別可以送。所以「台達不在名單上」這句話是事實，但它能說明的事很少。
+ 是不是採購門檻
+ 說明頁和部落格都沒有寫客戶必須買認證過的產品。Data Center Frontier 的報導寫得更直接：
+ "Nor is there evidence that DSX Ready has become a mandatory procurement requirement across the AI data center industry." 
+ （也沒有證據顯示 DSX Ready 已經成為 AI 資料中心業界的強制採購條件。）說明頁自己的用詞是 trusted signal，一個可以信任的訊號。它的實際作用比較像：照 NVIDIA 參考設計蓋機房的買家，挑設備時可以少做一輪驗證。這是推論。
+ 過去業者是不是只買名單上的
+ 查到的證據都指向不是，但沒有採購資料可以直接證明。
+ 過去的名單不是認證。 2025 年 10 月那 29 家是合作夥伴名單。台達 2026 年 10 月出席的是 NVIDIA 的 MGX 生態系活動，MGX 是機櫃的參考架構。這些都沒有逐項產品的測試。Data Center Frontier 的說法是，DSX Ready 在參考設計之上加了產品層級的驗證。
+ 零組件層級傳過有內部名單。 媒體和專欄提過 AVL 和 RVL，雙鴻董事長也說過水冷板和分歧管進了 NVIDIA 的推薦名單（只讀到摘要， 未核實 ）。NVIDIA 沒有公開過這些名單。
+ 最大的買家自己訂規格。 台達的液冷是雲端業者找上門一起開發的（頁 07）。Meta 和微軟自己推 400 伏特的機櫃方案。台達法說整理說 800 伏特是 NVIDIA 在推，不是營運商在推（頁 05）。大型雲端業者有自己的驗證流程，不靠 NVIDIA 的標章。最後這一句是推論。
+ 類別還會變多。常見問題寫會陸續增加基礎設施和軟體的類別。Tesla 說它正在讓固態變壓器進這個認證（頁 03）。Vertiv 的 2.3 MW 冷卻液分配單元在上線當天入列，新聞稿說是第一款，這是 Vertiv 自己的措辭，NVIDIA 當天同時列了三家（ Vertiv 2026-09-21 ，原頁先前逾時沒開成）。
+ NVIDIA 的認證是貼在單一產品上的相容性標章，目前只有三類。它幫照 NVIDIA 設計蓋機房的買家省一輪驗證，查不到它是採購門檻的證據。供電鏈七段裡有五段還沒有類別可認。
+
+NVIDIA DSX Ready 說明頁（12/17 重開核對，頁上沒有 Delta）：DSX Ready applies to a specific qualified product or solution—not to the partner organization or their entire portfolio. Currently available qualifications are for BESS, CDU, and Coolant only. Data Center Frontier 2026-10-08（對過）：Nor is there evidence that DSX Ready has become a mandatory procurement requirement across the AI data center industry.
