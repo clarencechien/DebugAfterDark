@@ -1,0 +1,173 @@
+{
+ "note": "PACE B (Clarence 12/17: Shorts use pace B from EP32): rendered from the tighten.py shadow folder (tools/webvideo/tighten.py episodes/<ep> <out> --src <dewhistled wav> --tempo 1.04), i.e. python3 tools/make_short.py <out>/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s); cues copied from the paced srt; audio is already dewhistled. On-screen numbers in digits.",
+ "label": "EP32",
+ "audio": {
+  "start": 3.462,
+  "end": 45.658
+ },
+ "endcard_s": 2.0,
+ "cue_end": 42.39,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "號稱上架 48 小時",
+   "box": "賣了 4.7 億韓元",
+   "label": "開發者不會寫程式，靠 AI 做了 13 個月",
+   "source": "X 貼文（單一來源，開發者沒公布）"
+  },
+  {
+   "at": 11.34,
+   "type": "number",
+   "top": "正式版還沒上市",
+   "box": "手機版先到了",
+   "label": "官方從來沒出過手機版",
+   "source": "Steam 討論區"
+  },
+  {
+   "at": 21.75,
+   "type": "number",
+   "top": "試玩版放出去",
+   "box": "2 個月被搬走",
+   "label": "而且比他先開始收錢"
+  },
+  {
+   "at": 27.33,
+   "group": "c",
+   "type": "contrast",
+   "a_label": "AI 讓他",
+   "a_lines": [
+    "花 13 個月",
+    "做出一款遊戲"
+   ],
+   "b_label": "也讓別人",
+   "b_lines": [
+    "2 個月",
+    "就整碗端走"
+   ],
+   "show_b": false
+  },
+  {
+   "at": 31.3,
+   "group": "c",
+   "type": "contrast",
+   "a_label": "AI 讓他",
+   "a_lines": [
+    "花 13 個月",
+    "做出一款遊戲"
+   ],
+   "b_label": "也讓別人",
+   "b_lines": [
+    "2 個月",
+    "就整碗端走"
+   ],
+   "show_b": true
+  },
+  {
+   "at": 34.16,
+   "group": "q",
+   "type": "choice",
+   "title": "最後擋住山寨的是？",
+   "options": [
+    "靠玩法？",
+    "靠法律？"
+   ],
+   "shown": 0
+  },
+  {
+   "at": 37.72,
+   "group": "q",
+   "type": "choice",
+   "title": "最後擋住山寨的是？",
+   "options": [
+    "靠玩法？",
+    "靠法律？"
+   ],
+   "shown": 1
+  },
+  {
+   "at": 39.0,
+   "group": "q",
+   "type": "choice",
+   "title": "最後擋住山寨的是？",
+   "options": [
+    "靠玩法？",
+    "靠法律？"
+   ],
+   "shown": 2
+  },
+  {
+   "at": 40.22,
+   "type": "number",
+   "top": "這份案卷說",
+   "box": "都不是",
+   "label": "那是什麼？完整版告訴你",
+   "source": "引用：〈玩法好改，也就好抄：Slotbound 案卷〉"
+  }
+ ],
+ "cues": [
+  [
+   0.0,
+   "一款號稱上架48小時\n就賣了4.7億韓元的遊戲"
+  ],
+  [
+   6.519,
+   "開發者完全不會寫程式\n靠 AI 做了13個月"
+  ],
+  [
+   11.342,
+   "可是正式版還沒上市\n討論區就有玩家跑來問"
+  ],
+  [
+   15.589,
+   "手機上那個小程式\n是你們授權的嗎？"
+  ],
+  [
+   18.477,
+   "官方從來沒有出過手機版"
+  ],
+  [
+   21.75,
+   "他的試玩版才放出去2個月\n就被人搬上手機"
+  ],
+  [
+   25.866,
+   "而且比他先開始收錢"
+  ],
+  [
+   27.327,
+   "AI 讓他花13個月做出一款遊戲"
+  ],
+  [
+   31.299,
+   "也讓別人2個月就整碗端走"
+  ],
+  [
+   34.158,
+   "那最後擋住山寨的\n到底是什麼？"
+  ],
+  [
+   37.719,
+   "靠玩法\n還是靠法律？"
+  ],
+  [
+   40.215,
+   "這份案卷說\n都不是"
+  ]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP32・9 分鐘",
+  "lines": [
+   "韓國 16 個月的官司，對方照常營運",
+   "擋住山寨的 3 件事"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "1.5": "01-open",
+  "12.5": "02-phone",
+  "32.0": "03-contrast",
+  "41.0": "04-answer"
+ }
+}

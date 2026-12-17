@@ -73,6 +73,7 @@ Clarence 12/7 選 **B**。**只有影片版這樣做，podcast／RSS 的音檔�
 - 舊集（12/1 前做的）沒有削口哨，影片版先 `tools/dewhistle.py` 再 `--src` 餵進來。
 - **8 分鐘**：短於 8 分鐘不能放中段廣告。原本不到約 9 分 22 秒的集數，縮完會低於 8 分鐘（現有 72 集約 28 集）。
   Clarence 12/7 知道這點仍選 B；頻道還沒開營利，之後要放中段廣告時再看要不要對這些集只縮停頓、不加速。
+- **Short 也用節奏 B**（Clarence 12/17，EP32 起；之前上傳的不動）：先跑 tighten.py，把 `short.json` 放進影子資料夾 `<out>/<ep>/`，跑 `make_short.py <out>/<ep> <dir>`。`audio.start` 用縮過的 `trim_start_s`，`cues` 抄縮過的 srt，卡片時間照字幕換算。音軌已經是削過口哨的，不用再換。
 - 「挑比較穩的 take」還沒做：舊集的 take 沒留下來。新集有 take 時可以再加。
 
 ## 這條路是什麼
