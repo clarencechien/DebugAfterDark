@@ -1,0 +1,453 @@
+{
+ "report_label": "〈一千萬夠不夠，先問地板有多硬〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "退休要存 800 萬還是 3000 萬？",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "有人說八百萬",
+     "top": "退休要存多少？",
+     "value": "800 萬？3000 萬？",
+     "label": "差在同一個變數",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "一千萬夠不夠，要先問地板有多硬",
+     "top": "結論",
+     "value": "先問地板多硬",
+     "label": "地板＝不動存款也會進帳的錢",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "讓他們最後帳上還有將近三千萬",
+     "top": "有一種領法",
+     "value": "留下近 3000 萬",
+     "label": "那是他們沒有過到的日子",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_recap",
+   "chapter": "上一集：地板和缺口",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "年金就是地板",
+     "top": "上一集",
+     "value": "年金＝地板",
+     "label": "生活費 − 年金＝缺口",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "剛好一千萬",
+     "image": "visuals/chart-couple.png",
+     "caption": "每個月要從存款補 1.8 萬",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_gap",
+   "chapter": "缺口提領率 2.16%",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "這個比例就叫做缺口提領率",
+     "image": "visuals/chart-rate.png",
+     "caption": "缺口提領率＝每年從存款拿走幾 %",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "同樣是一千萬",
+     "top": "同樣 1000 萬",
+     "value": "兩道不同的題",
+     "label": "每月補 1.8 萬 vs 補 5 萬",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s03_floor",
+   "chapter": "地板打七折、歸零會怎樣",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "這份報告測了三種狀況",
+     "image": "visuals/chart-floor.png",
+     "caption": "打 7 折，全放定存有 4 成撐不到最後",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "所以全放定存看起來最保守",
+     "top": "全放定存",
+     "value": "押在年金不打折",
+     "label": "看起來最保守",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "所以該盯著看的，是打七折那一列喔",
+     "top": "2025 年底修法後",
+     "value": "盯打 7 折那列",
+     "label": "中央政府負最後支付責任",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_widow",
+   "chapter": "全放定存卡在哪：另一半先走",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "勞保規定",
+     "image": "visuals/chart-widow.png",
+     "caption": "太太一個人，缺口從 1.8 萬變 3.1 萬",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "所以實戰篇的第一步查地板",
+     "top": "查地板",
+     "value": "算 3 個版本",
+     "label": "兩人都在、剩一個人、打 7 折",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "勞退專戶算不算地板",
+     "top": "勞退專戶",
+     "value": "不算地板",
+     "label": "月領也是攤完就停，算在資產",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s05_methods",
+   "chapter": "四種領法",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "同一筆錢，其實有四種領法",
+     "image": "visuals/chart-methods.png",
+     "caption": "4 種領法",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "結果在每個情境，都沒有降低破產率",
+     "top": "留 3 年現金桶",
+     "value": "沒降低破產率",
+     "label": "每個情境都測過",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s06_unspent",
+   "chapter": "沒花掉的錢：固定照領留下近 3000 萬",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "固定照領，破產率只有百分之零點四",
+     "top": "固定照領",
+     "value": "破產率 0.4%",
+     "label": "年金足額時",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "最後走的時候，帳上居然留了將近三千萬",
+     "image": "visuals/chart-unspent.png",
+     "caption": "2,963 萬，是他們沒過到的日子",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_tolerance",
+   "chapter": "1000 萬買到什麼",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "要是年金被砍了三成",
+     "image": "visuals/chart-tolerance.png",
+     "caption": "多存 300 萬，買到年金改革的容錯",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "但三百萬的家庭，平均每個月只過得到五萬二",
+     "top": "300 萬＋每年重算",
+     "value": "每月 5.2 萬",
+     "label": "破產率低 ≠ 日子好過",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s08_target",
+   "chapter": "算自己的數字：缺口除以 3.5%",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第二步，把一年的缺口除以提領率",
+     "top": "目標資產",
+     "value": "年缺口÷3.5%",
+     "label": "3.5% 是規劃線",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "每月缺口兩萬塊的話",
+     "image": "visuals/chart-target.png",
+     "caption": "缺口 2 萬，大約 700 萬",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "兩個專戶加起來就有一千萬上下",
+     "top": "月薪 6 萬雙薪、自提 6%、35 年",
+     "value": "勞退約 1000 萬",
+     "label": "目標資產有一大半",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s09_where",
+   "chapter": "放哪裡：八成股兩成債",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "模擬用的是八成全球股票",
+     "top": "放哪裡",
+     "value": "8 成股 2 成債",
+     "label": "每年調回一次",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "每年百分之零點七的成本",
+     "top": "每年成本 0.7%",
+     "value": "4% 變 4.5%",
+     "label": "效果像提領率拉高",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "比例低一點的計畫照著做完",
+     "top": "大跌會全賣？",
+     "value": "比例放低一點",
+     "label": "做完的計畫勝過漂亮的計畫",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s10_recalc",
+   "chapter": "每年重算",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "然後記得設上限跟下限",
+     "image": "visuals/chart-recalc.png",
+     "caption": "上限把好年頭的錢留著墊壞年頭",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s11_january",
+   "chapter": "每年一月怎麼做：上下限",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "先講下限",
+     "top": "下限",
+     "value": "砍不掉的 − 地板",
+     "label": "房租、水電、基本伙食",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "只要在一月花一個小時，做六件事",
+     "image": "visuals/chart-january.png",
+     "caption": "每年 1 月，1 小時",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s12_stress",
+   "chapter": "三個壓力測試",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "七折後的缺口提領率還在百分之三點七以下",
+     "top": "測試一：年金打 7 折",
+     "value": "3.7% 以下過關",
+     "label": "這對夫妻剛好壓線",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "第三是長照",
+     "image": "visuals/chart-ltc.png",
+     "caption": "多 300 萬長照準備金：5.1% → 1.6%",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s13_hands",
+   "chapter": "最大的風險：自己的手",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "就是我們自己的手啦",
+     "top": "副作用",
+     "value": "自己的手",
+     "label": "跌 3 成就全賣的人",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "失敗率是照著做的人的一點五到兩倍",
+     "top": "賣光再買回",
+     "value": "失敗率 1.5–2 倍",
+     "label": "規則寫在紙上，交代另一半",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "聊聊會不會活到九十五歲就好",
+     "top": "爸媽只信定存？",
+     "value": "先問會不會活到 95",
+     "label": "夫妻有 1/4 的機率至少一人活到 95",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s14_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，一千萬夠不夠，先問地板有多硬",
+     "top": "breakpoint 1",
+     "value": "先問地板多硬",
+     "label": "3.5% 是規劃線",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，全放定存",
+     "top": "breakpoint 2",
+     "value": "多存買到容錯",
+     "label": "獨自活到 95 是主要情境",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，每年一月重算一次",
+     "top": "breakpoint 3",
+     "value": "每年 1 月重算",
+     "label": "上下限；長照和自己的手",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "display": {
+  "百分之四拉到四點五": "4%拉到4.5%",
+  "百分之二點一六": "2.16%",
+  "百分之四點六五": "4.65%",
+  "十個裡面有九個": "10個裡面有9個",
+  "百分之三點五": "3.5%",
+  "百分之三點七": "3.7%",
+  "百分之一點六": "1.6%",
+  "百分之五點一": "5.1%",
+  "百分之零點四": "0.4%",
+  "百分之零點七": "0.7%",
+  "百分之二點七": "2.7%",
+  "百分之二點五": "2.5%",
+  "二〇二五年底": "2025年底",
+  "一點五到兩倍": "1.5到2倍",
+  "三個壓力測試": "3個壓力測試",
+  "一萬四千二": "1.42萬",
+  "二十一萬多": "21萬多",
+  "百分之十五": "15%",
+  "三年生活費": "3年生活費",
+  "被砍了三成": "被砍了3成",
+  "一點二五倍": "1.25倍",
+  "活到九十五": "活到95",
+  "一百二十萬": "120萬",
+  "六十五歲": "65歲",
+  "一千多萬": "1000多萬",
+  "四萬兩千": "4.2萬",
+  "百分之四": "4%",
+  "百分之三": "3%",
+  "百分之一": "1%",
+  "百分之五": "5%",
+  "百分之六": "6%",
+  "七百多萬": "700多萬",
+  "三十五年": "35年",
+  "一個小時": "1個小時",
+  "每年一月": "每年1月",
+  "九十五歲": "95歲",
+  "四分之一": "1/4",
+  "最後五年": "最後5年",
+  "乘以十二": "乘以12",
+  "三種狀況": "3種狀況",
+  "三個版本": "3個版本",
+  "八百萬": "800萬",
+  "三千萬": "3000萬",
+  "一萬遍": "1萬遍",
+  "一千萬": "1000萬",
+  "一萬八": "1.8萬",
+  "四萬五": "4.5萬",
+  "三萬一": "3.1萬",
+  "七百萬": "700萬",
+  "三百萬": "300萬",
+  "五萬二": "5.2萬",
+  "補五萬": "補5萬",
+  "兩萬塊": "2萬塊",
+  "十六個": "16個",
+  "八二配": "8比2配",
+  "三四成": "3、4成",
+  "一百歲": "100歲",
+  "七萬五": "7.5萬",
+  "七萬四": "7.4萬",
+  "六件事": "6件事",
+  "八比二": "8比2",
+  "在一月": "在1月",
+  "六十萬": "60萬",
+  "打七折": "打7折",
+  "四成": "4成",
+  "一成": "1成",
+  "八萬": "8萬",
+  "八成": "8成",
+  "兩成": "2成",
+  "四種": "4種",
+  "兩步": "2步",
+  "六萬": "6萬",
+  "七折": "7折",
+  "三成": "3成"
+ }
+}

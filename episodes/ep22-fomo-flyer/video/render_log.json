@@ -1,0 +1,569 @@
+{
+ "episode": "ep22-fomo-flyer",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 48.82,
+   "gap_silence": [
+    3.12,
+    3.63
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 49.42,
+   "end": 58.54,
+   "method": "cross-correlation, peak ratio 11.0",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_opus",
+   "start": 59.14,
+   "fit": 59.14,
+   "end": 106.92,
+   "gap_silence": [
+    58.18,
+    59.38
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_form",
+   "start": 107.52,
+   "fit": 107.52,
+   "end": 157.47,
+   "gap_silence": [
+    106.78,
+    107.68
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_dates",
+   "start": 158.07,
+   "fit": 158.07,
+   "end": 208.35,
+   "gap_silence": [
+    157.14,
+    158.15
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_words",
+   "start": 208.95,
+   "fit": 208.95,
+   "end": 251.96,
+   "gap_silence": [
+    207.96,
+    209.29
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_hassabis",
+   "start": 252.56,
+   "fit": 252.57,
+   "end": 306.41,
+   "gap_silence": [
+    251.58,
+    252.56
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_exit",
+   "start": 307.01,
+   "fit": 307.01,
+   "end": 354.22,
+   "gap_silence": [
+    306.18,
+    307.33
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_builtin",
+   "start": 354.82,
+   "fit": 354.82,
+   "end": 410.38,
+   "gap_silence": [
+    353.87,
+    354.9
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_caveat",
+   "start": 410.98,
+   "fit": 410.98,
+   "end": 451.17,
+   "gap_silence": [
+    410.04,
+    411.14
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_words",
+   "start": 451.77,
+   "fit": 451.78,
+   "end": 502.29,
+   "gap_silence": [
+    450.86,
+    451.77
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_three",
+   "start": 502.89,
+   "fit": 502.89,
+   "end": 555.25,
+   "gap_silence": [
+    501.98,
+    503.08
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_outro",
+   "start": 555.85,
+   "fit": 555.87,
+   "end": 603.64,
+   "gap_silence": [
+    554.94,
+    555.85
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你最近滑手機／應該常看到這種貼文吧？",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.22,
+     "error_s": 0.22
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 599.55,
+     "speech_onset_video_t": 599.38,
+     "error_s": 0.17
+    },
+    {
+     "point": "數字句",
+     "cue": "這份報告的作者／半年收了23則貼文",
+     "video_t": 17.2,
+     "speech_onset_video_t": 17.24,
+     "error_s": 0.04
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "我們先來看一張傳單",
+     "video_t": 55.54,
+     "speech_onset_video_t": 55.78,
+     "error_s": 0.24
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "先對日期、找原話、查指令",
+     "video_t": 581.03,
+     "speech_onset_video_t": 580.07,
+     "error_s": 0.96
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 170,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 12,
+   "shortest_s": 40.8,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 23,
+   "problems": []
+  },
+  "figures": {
+   "count": 10,
+   "rows": [
+    {
+     "seg": "s01_opus",
+     "figure": "visuals/chart-opus.png",
+     "t": 81.9,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_form",
+     "figure": "visuals/chart-form.png",
+     "t": 110.04,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_form",
+     "figure": "visuals/chart-types.png",
+     "t": 142.48,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_dates",
+     "figure": "visuals/chart-dates.png",
+     "t": 156.47,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_words",
+     "figure": "visuals/chart-loop.png",
+     "t": 214.69,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_hassabis",
+     "figure": "visuals/chart-hassabis.png",
+     "t": 273.32,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_exit",
+     "figure": "visuals/chart-exit.png",
+     "t": 319.45,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_builtin",
+     "figure": "visuals/chart-order.png",
+     "t": 374.5,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_caveat",
+     "figure": "visuals/chart-lag.png",
+     "t": 413.3,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_three",
+     "figure": "visuals/chart-three.png",
+     "t": 502.75,
+     "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "大神免費課",
+   "t": 4.44,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "23 則",
+   "t": 18.88,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "補習班招生",
+   "t": 26.24,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "早就內建了",
+   "t": 42.56,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_opus",
+   "value": "20 萬次觀看",
+   "t": 59.98,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_opus",
+   "value": "是真的",
+   "t": 71.9,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_opus",
+   "figure": "visuals/chart-opus.png",
+   "t": 81.9,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_form",
+   "figure": "visuals/chart-form.png",
+   "t": 110.04,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_form",
+   "figure": "visuals/chart-types.png",
+   "t": 142.48,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_dates",
+   "figure": "visuals/chart-dates.png",
+   "t": 156.47,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_dates",
+   "value": "只掛那一篇",
+   "t": 191.13,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_words",
+   "figure": "visuals/chart-loop.png",
+   "t": 214.69,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_words",
+   "value": "一次都沒出現",
+   "t": 239.25,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_hassabis",
+   "value": "Hassabis 名下",
+   "t": 255.08,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_hassabis",
+   "figure": "visuals/chart-hassabis.png",
+   "t": 273.32,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_hassabis",
+   "value": "team 只出現 3 次",
+   "t": 292.08,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_exit",
+   "value": "連到 X 長文",
+   "t": 308.69,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_exit",
+   "figure": "visuals/chart-exit.png",
+   "t": 319.45,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_exit",
+   "value": "名單和業配",
+   "t": 338.29,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_builtin",
+   "figure": "visuals/chart-order.png",
+   "t": 374.5,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_builtin",
+   "value": "一行指令",
+   "t": 404.02,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_caveat",
+   "figure": "visuals/chart-lag.png",
+   "t": 413.3,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_caveat",
+   "value": "驗收標準自己寫",
+   "t": 428.56,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_caveat",
+   "value": "年底停止服務",
+   "t": 439.1,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_words",
+   "value": "第三種：名詞",
+   "t": 457.61,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_words",
+   "value": "bug 不會自己修好",
+   "t": 471.72,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_words",
+   "value": "少做一點、晚點做",
+   "t": 491.53,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_three",
+   "figure": "visuals/chart-three.png",
+   "t": 502.75,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_three",
+   "value": "完全不會",
+   "t": 542.31,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "同一張表單",
+   "t": 554.69,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "內建在前",
+   "t": 568.65,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "對日期、找原話",
+   "t": 579.13,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "只有傳單本身",
+   "t": 589.93,
+   "source": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "「大神免費課，先收藏」"
+  },
+  {
+   "t": 45.82,
+   "name": "一張傳單：真的影片，換了包裝"
+  },
+  {
+   "t": 103.92,
+   "name": "23 則疊起來：同一張填空表"
+  },
+  {
+   "t": 154.47,
+   "name": "手法一：舊片新標，對日期就抓到"
+  },
+  {
+   "t": 205.35,
+   "name": "手法二：引言跟著熱門關鍵字跑"
+  },
+  {
+   "t": 248.96,
+   "name": "掛在 Hassabis 名下的那一則"
+  },
+  {
+   "t": 303.41,
+   "name": "出口：長文、名單和業配"
+  },
+  {
+   "t": 351.22,
+   "name": "內建在前，名詞在後"
+  },
+  {
+   "t": 407.38,
+   "name": "這張表的限制"
+  },
+  {
+   "t": 448.17,
+   "name": "每季換一個新名詞"
+  },
+  {
+   "t": 499.29,
+   "name": "拿到傳單的3個1分鐘動作"
+  },
+  {
+   "t": 552.25,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}

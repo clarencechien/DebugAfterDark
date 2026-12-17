@@ -1,0 +1,364 @@
+{
+ "report_label": "〈催你學的，已經內建了 — 驗收筆記 番外〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "「大神免費課，先收藏」",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "某個大神把畢生所學",
+     "top": "你滑手機常看到",
+     "value": "大神免費課",
+     "label": "先按收藏，別讓它消失",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "半年收了二十三則貼文",
+     "top": "這份報告的作者",
+     "value": "23 則",
+     "label": "拆開來是同一張傳單",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "就像補習班的招生廣告",
+     "top": "那張傳單",
+     "value": "補習班招生",
+     "label": "名師、原價、限時、報名專線",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "其實早就已經內建了",
+     "top": "重點是",
+     "value": "早就內建了",
+     "label": "傳單催你學的東西",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_opus",
+   "chapter": "一張傳單：真的影片，換了包裝",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "一天多就衝了二十萬次觀看",
+     "top": "11 月的一張傳單",
+     "value": "20 萬次觀看",
+     "label": "說是 Opus 5.5 最好的課",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "真的啦，內容也講得滿紮實的",
+     "top": "影片本身",
+     "value": "是真的",
+     "label": "Anthropic 工程師 7 月初的工作坊",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "大會辦完的時候，根本還沒有這個模型啊",
+     "image": "visuals/chart-opus.png",
+     "caption": "工作坊辦完，模型才發佈",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_form",
+   "chapter": "23 則疊起來：同一張填空表",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "發現句型根本可以直接疊起來",
+     "image": "visuals/chart-form.png",
+     "caption": "名師換一下，科目換一下，原價和限時不用動",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "作者把手法分成三種類型",
+     "image": "visuals/chart-types.png",
+     "caption": "舊片新標、引言移植、真內容換包裝",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s03_dates",
+   "chapter": "手法一：舊片新標，對日期就抓到",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "就是去對日期",
+     "image": "visuals/chart-dates.png",
+     "caption": "「上週」的課是 2025 年 2 月的舊影片",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "那個註記只會掛在那一篇底下",
+     "top": "社群註記",
+     "value": "只掛那一篇",
+     "label": "換個帳號照抄，又是幾十萬觀看",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_words",
+   "chapter": "手法二：引言跟著熱門關鍵字跑",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "會發現句子都在跟著熱門關鍵字跑",
+     "image": "visuals/chart-loop.png",
+     "caption": "6 月 loop，8 月加上 graph",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "loop 這個詞一次都沒出現",
+     "top": "專訪原片 51 分鐘",
+     "value": "一次都沒出現",
+     "label": "引號裡的話是發文的人填的",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s05_hassabis",
+   "chapter": "掛在 Hassabis 名下的那一則",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "居然直接掛在 Hassabis 名下",
+     "top": "最誇張的一則",
+     "value": "Hassabis 名下",
+     "label": "懂 AI 的一個人抵過整個新創團隊",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "你以為這是第一手消息嗎",
+     "image": "visuals/chart-hassabis.png",
+     "caption": "5 月就被註記，換帳號又是 200 多萬瀏覽",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "裡面的 team 只有出現三次",
+     "top": "演講字幕",
+     "value": "team 只出現 3 次",
+     "label": "講的是他小時候的西洋棋隊",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s06_exit",
+   "chapter": "出口：長文、名單和業配",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "都是連到 X 長文",
+     "top": "傳單最下面那一行",
+     "value": "連到 X 長文",
+     "label": "主題常跟影片無關",
+     "source": "report"
+    },
+    {
+     "type": "figure",
+     "anchor": "這份報告的作者點開七篇長文來看",
+     "image": "visuals/chart-exit.png",
+     "caption": "長文才是主商品",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "文末多半導去 Telegram 群或是電子報",
+     "top": "長文最後",
+     "value": "名單和業配",
+     "label": "沒看到賣課；收入來源是作者推測",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_builtin",
+   "chapter": "內建在前，名詞在後",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "原來順序通常是倒過來的",
+     "image": "visuals/chart-order.png",
+     "caption": "社群土法 → 廠商內建 → 有人命名 → 傳單",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "其實工具早就只要打一行指令了啦",
+     "top": "傳單教你手工慢慢串",
+     "value": "一行指令",
+     "label": "例：Claude Code 的 /goal",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s08_caveat",
+   "chapter": "這張表的限制",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "其實 OpenAI 跟 Google 方向也差不多",
+     "image": "visuals/chart-lag.png",
+     "caption": "OpenAI、Google 也一樣；harness 是名詞先紅",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "驗收標準，還是得要你自己動手寫啊",
+     "top": "內建的是機制",
+     "value": "驗收標準自己寫",
+     "label": "/goal 的完成條件要你寫",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "今年年底要停止服務",
+     "top": "內建不等於長久",
+     "value": "年底停止服務",
+     "label": "Google 的 agent 工具 Jules",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s09_words",
+   "chapter": "每季換一個新名詞",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "數你學了哪個新名詞",
+     "top": "社群現在數的",
+     "value": "第三種：名詞",
+     "label": "prompt、context、harness，每季換一個",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "手上的 bug 也不會自己修好嘛",
+     "top": "學了新名詞",
+     "value": "bug 不會自己修好",
+     "label": "名詞是投入，不是產出",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "一手材料明明叫你少做一點、晚點再做",
+     "top": "一手材料說",
+     "value": "少做一點、晚點做",
+     "label": "包裝說你又落後了",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s10_three",
+   "chapter": "拿到傳單的三個一分鐘動作",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "這份報告的作者，平常會做三個動作",
+     "image": "visuals/chart-three.png",
+     "caption": "每個動作 1 分鐘",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "因為答案是完全不會",
+     "top": "晚 3 個月看會損失什麼？",
+     "value": "完全不會",
+     "label": "以作者查核的 23 則來說",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s11_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，這些大神免費課",
+     "top": "breakpoint 1",
+     "value": "同一張表單",
+     "label": "長文和名單才是主商品",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，內建在前，名詞在後",
+     "top": "breakpoint 2",
+     "value": "內建在前",
+     "label": "讀官方那一頁說明就夠",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，拿到傳單",
+     "top": "breakpoint 3",
+     "value": "對日期、找原話",
+     "label": "查指令",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "真正會過期的，就只有那張傳單本身啦",
+     "top": "真正會過期的",
+     "value": "只有傳單本身",
+     "label": "",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "display": {
+  "二十三則": "23則",
+  "二十萬次": "20萬次",
+  "七月初": "7月初",
+  "九月二十二號": "9月22號",
+  "十一月": "11月",
+  "十月": "10月",
+  "九個小時": "9個小時",
+  "三種類型": "3種類型",
+  "兩小時": "2小時",
+  "二〇二五年二月": "2025年2月",
+  "二〇二三年": "2023年",
+  "六月": "6月",
+  "八月": "8月",
+  "五十一分鐘": "51分鐘",
+  "五年內": "5年內",
+  "十分之一": "1/10",
+  "兩百多萬次": "200多萬次",
+  "兩百萬次": "200萬次",
+  "五月": "5月",
+  "出現三次": "出現3次",
+  "七篇": "7篇",
+  "第九集": "第9集",
+  "三個一分鐘動作": "3個1分鐘動作",
+  "三個動作": "3個動作",
+  "一分鐘": "1分鐘",
+  "三個月": "3個月"
+ }
+}
