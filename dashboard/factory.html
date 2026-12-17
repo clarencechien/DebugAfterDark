@@ -212,6 +212,14 @@ function _render(d){
   var repo = d.repo, rs = d.research, tr = d.traffic, now = Date.now(), html = "";
   var eps = (repo && repo.episodes) || [], next = (repo && repo.next) || [], shorts = d.shorts || [];
   var pubT = function(e){ return e.published ? new Date(e.published).getTime() : null; };
+  // Short 的日期以狀態正本為準（12/17：上架清單 md 的「排定時間」是做的當下寫的，換集、放備用後不會跟著改）。
+  // 有 epNN-short.publishAt 用它；還沒上傳的 Short 跟著影片版那天的 20:00（epNN-video.publishAt）；已經上過的舊 Short 不動
+  var stItems = (d.view && d.view.items) || {};
+  shorts.forEach(function(s){
+    var n = Number(String(s.ep||"").replace(/\D/g,"")), k = "ep"+(n < 10 ? "0" : "")+n, is = stItems[k+"-short"], iv = stItems[k+"-video"];
+    if(is && is.publishAt) s.published = new Date(is.publishAt).toISOString();
+    else if(iv && iv.publishAt && pubT(s) > now) s.published = String(iv.publishAt).slice(0, 10)+"T20:00:00+08:00";
+  });
 
   // ── 研究：每題走到哪一步 ──
   var qinfo = {};
@@ -663,11 +671,15 @@ function _render(d){
     var v = vrows.filter(function(r){ return r.date === k; })[0], vid = "";
     if(v){ var vc = v.stage === "已上傳" || v.stage === "已上線" ? "ok" : v.stage === "已錄好" ? "warn" : i >= 0 && i <= 2 ? "bad" : "todo"; if(vc === "bad" && i >= 0) risk.push(mdOf(k)+" 影片版 "+v.ep+" 還沒錄好"); vid = cell(vc, v.ep, vTitle(v)+"（開場 "+v.opening+"）"); }
     var sh = shorts.filter(function(x){ return x.published && dayKey(new Date(x.published)) === k; })[0], sv = "";
-    if(sh) sv = cell("ok", sh.ep, (v && v.ep === sh.ep ? vTitle(v) : String(sh.title || "").slice(0, 40)));
+    if(sh){ var shSt = (stItems["ep"+(Number(String(sh.ep).replace(/\D/g,"")) < 10 ? "0" : "")+Number(String(sh.ep).replace(/\D/g,""))+"-short"] || {}).stage;
+      var shUp = ["已上傳", "已排程", "已上線", "已設相關影片"].indexOf(shSt) >= 0;   // 只有上架清單、還沒上傳的不算綠
+      sv = cell(shUp ? "ok" : "warn", sh.ep, (v && v.ep === sh.ep ? vTitle(v) : String(sh.title || "").slice(0, 40))+(shUp ? "" : "（做好未上傳）")); }
     else if(v && shortAt[v.n] && pubT(shortAt[v.n]) < vAt(v) - DAY) sv = cell("ok", v.ep, "舊 Short（早先上過），改相關影片");
     else if(v) sv = cell(v.short ? "warn" : i >= 0 && i <= 2 ? "bad" : "todo", v.ep, vTitle(v)+(v.short ? "（做好未排）" : "（還沒做）"));
     // Short 的相關影片要在工作室手動改（youtube/todo.json kind=short-related），到那天就標在 Short 格
-    ((repo && repo.todo) || []).filter(function(t){ return t.kind === "short-related" && t.status === "open" && t.due === k; }).forEach(function(t){
+    // 到期日跟著狀態正本裡影片版的日期走（todo.json 的 due 是寫的當下排的，換日子不會跟著改；12/17 EP37 1/2 → 1/1）
+    var relDue = function(t){ var m = /EP(\d+)/.exec(t.text || ""), iv = m && stItems["ep"+(Number(m[1]) < 10 ? "0" : "")+Number(m[1])+"-video"]; return iv && iv.publishAt ? String(iv.publishAt).slice(0, 10) : t.due; };
+    ((repo && repo.todo) || []).filter(function(t){ return t.kind === "short-related" && t.status === "open" && relDue(t) === k; }).forEach(function(t){
       sv += cell(k <= todayK ? "bad" : "warn", (/EP\d+/.exec(t.text) || [""])[0], "工作室設相關影片"); });
     var none = '<div class="wi none">—</div>';
     return {pod: pod || none, vid: vid || none, sv: sv || none};
