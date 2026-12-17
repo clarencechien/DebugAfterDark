@@ -1,0 +1,667 @@
+{
+ "episode": "ep25-floor-and-dose",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 42.272,
+   "gap_silence": [
+    2.836,
+    3.3
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 42.817,
+   "end": 51.108,
+   "method": "cross-correlation, peak ratio 11.5",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 51.654,
+   "fit": 51.654,
+   "end": 93.286,
+   "gap_silence": [
+    50.781,
+    51.836
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_gap",
+   "start": 93.494,
+   "fit": 93.522,
+   "end": 132.289,
+   "gap_silence": [
+    93.079,
+    93.494
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_floor",
+   "start": 132.289,
+   "fit": 132.289,
+   "end": 181.398,
+   "gap_silence": [
+    132.091,
+    132.509
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_widow",
+   "start": 181.606,
+   "fit": 181.615,
+   "end": 232.84,
+   "gap_silence": [
+    181.201,
+    181.606
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_methods",
+   "start": 233.032,
+   "fit": 233.032,
+   "end": 279.567,
+   "gap_silence": [
+    232.635,
+    233.232
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_unspent",
+   "start": 279.655,
+   "fit": 279.655,
+   "end": 323.476,
+   "gap_silence": [
+    279.362,
+    279.765
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_tolerance",
+   "start": 323.678,
+   "fit": 323.678,
+   "end": 365.108,
+   "gap_silence": [
+    323.277,
+    323.678
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_target",
+   "start": 365.282,
+   "fit": 365.498,
+   "end": 405.639,
+   "gap_silence": [
+    365.09,
+    365.488
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_where",
+   "start": 405.847,
+   "fit": 405.856,
+   "end": 455.915,
+   "gap_silence": [
+    405.441,
+    405.847
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_recalc",
+   "start": 455.915,
+   "fit": 455.915,
+   "end": 499.776,
+   "gap_silence": [
+    455.712,
+    456.117
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_january",
+   "start": 499.899,
+   "fit": 499.899,
+   "end": 542.133,
+   "gap_silence": [
+    499.58,
+    500.109
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_stress",
+   "start": 542.341,
+   "fit": 542.341,
+   "end": 590.811,
+   "gap_silence": [
+    541.925,
+    542.341
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_hands",
+   "start": 590.836,
+   "fit": 590.836,
+   "end": 627.925,
+   "gap_silence": [
+    590.612,
+    591.009
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s14_outro",
+   "start": 628.131,
+   "fit": 628.14,
+   "end": 675.29,
+   "gap_silence": [
+    627.726,
+    628.131
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "退休到底要存多少錢才夠？",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.03,
+     "error_s": 0.03
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 766.73,
+     "speech_onset_video_t": 766.74,
+     "error_s": 0.01
+    },
+    {
+     "point": "數字句",
+     "cue": "這份報告借一對65歲的夫妻／用真實的歷史資料",
+     "video_t": 15.4,
+     "speech_onset_video_t": 15.46,
+     "error_s": 0.06
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "上一集我們從租屋跟買房講起",
+     "video_t": 54.86,
+     "speech_onset_video_t": 55.07,
+     "error_s": 0.21
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "另一半獨自活到95歲／要當成主要情境",
+     "video_t": 740.63,
+     "speech_onset_video_t": 740.67,
+     "error_s": 0.04
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 222,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 15,
+   "shortest_s": 42.3,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": false,
+   "count": 25,
+   "problems": [
+    {
+     "seg": "s13_hands",
+     "value": "先問會不會活到 95",
+     "t": 709.83,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "numbers_not_in_script": [
+      "4 "
+     ]
+    }
+   ]
+  },
+  "figures": {
+   "count": 11,
+   "rows": [
+    {
+     "seg": "s01_recap",
+     "figure": "visuals/chart-couple.png",
+     "t": 88.93,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_gap",
+     "figure": "visuals/chart-rate.png",
+     "t": 110.11,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_floor",
+     "figure": "visuals/chart-floor.png",
+     "t": 158.02,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_widow",
+     "figure": "visuals/chart-widow.png",
+     "t": 210.63,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_methods",
+     "figure": "visuals/chart-methods.png",
+     "t": 265.61,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_unspent",
+     "figure": "visuals/chart-unspent.png",
+     "t": 334.82,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_tolerance",
+     "figure": "visuals/chart-tolerance.png",
+     "t": 382.97,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_target",
+     "figure": "visuals/chart-target.png",
+     "t": 438.35,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_recalc",
+     "figure": "visuals/chart-recalc.png",
+     "t": 541.0,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_january",
+     "figure": "visuals/chart-january.png",
+     "t": 585.38,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_stress",
+     "figure": "visuals/chart-ltc.png",
+     "t": 647.55,
+     "source": "〈一千萬夠不夠，先問地板有多硬〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "800 萬？3000 萬？",
+   "t": 2.327,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "先問地板多硬",
+   "t": 21.089,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "留下近 3000 萬",
+   "t": 32.47,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "年金＝地板",
+   "t": 53.454,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "figure": "visuals/chart-couple.png",
+   "t": 78.946,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_gap",
+   "figure": "visuals/chart-rate.png",
+   "t": 97.399,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_gap",
+   "value": "兩道不同的題",
+   "t": 122.757,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_floor",
+   "figure": "visuals/chart-floor.png",
+   "t": 139.071,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_floor",
+   "value": "押在年金不打折",
+   "t": 158.807,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_floor",
+   "value": "盯打 7 折那列",
+   "t": 175.809,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_widow",
+   "figure": "visuals/chart-widow.png",
+   "t": 185.556,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_widow",
+   "value": "算 3 個版本",
+   "t": 207.803,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_widow",
+   "value": "不算地板",
+   "t": 222.837,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_methods",
+   "figure": "visuals/chart-methods.png",
+   "t": 233.614,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_methods",
+   "value": "沒降低破產率",
+   "t": 273.392,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_unspent",
+   "value": "破產率 0.4%",
+   "t": 286.402,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_unspent",
+   "figure": "visuals/chart-unspent.png",
+   "t": 293.723,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_tolerance",
+   "figure": "visuals/chart-tolerance.png",
+   "t": 336.022,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_tolerance",
+   "value": "每月 5.2 萬",
+   "t": 355.388,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_target",
+   "value": "年缺口÷3.5%",
+   "t": 372.332,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_target",
+   "figure": "visuals/chart-target.png",
+   "t": 383.058,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_target",
+   "value": "勞退約 1000 萬",
+   "t": 397.426,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_where",
+   "value": "8 成股 2 成債",
+   "t": 404.827,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_where",
+   "value": "4% 變 4.5%",
+   "t": 425.066,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_where",
+   "value": "比例放低一點",
+   "t": 447.839,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_recalc",
+   "figure": "visuals/chart-recalc.png",
+   "t": 472.859,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s11_january",
+   "value": "砍不掉的 − 地板",
+   "t": 499.063,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_january",
+   "figure": "visuals/chart-january.png",
+   "t": 512.281,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_stress",
+   "value": "3.7% 以下過關",
+   "t": 543.634,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_stress",
+   "figure": "visuals/chart-ltc.png",
+   "t": 566.923,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s13_hands",
+   "value": "自己的手",
+   "t": 591.655,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_hands",
+   "value": "失敗率 1.5–2 倍",
+   "t": 605.194,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_hands",
+   "value": "先問會不會活到 95",
+   "t": 622.14,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": [
+    "4 "
+   ]
+  },
+  {
+   "seg": "s14_outro",
+   "value": "先問地板多硬",
+   "t": 627.476,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_outro",
+   "value": "多存買到容錯",
+   "t": 639.757,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_outro",
+   "value": "每年 1 月重算",
+   "t": 651.907,
+   "source": "〈一千萬夠不夠，先問地板有多硬〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "退休要存 800 萬還是 3000 萬？"
+  },
+  {
+   "t": 39.544,
+   "name": "上一集：地板和缺口"
+  },
+  {
+   "t": 90.221,
+   "name": "缺口提領率 2.16%"
+  },
+  {
+   "t": 129.016,
+   "name": "地板打7折、歸零會怎樣"
+  },
+  {
+   "t": 178.333,
+   "name": "全放定存卡在哪：另一半先走"
+  },
+  {
+   "t": 229.759,
+   "name": "4種領法"
+  },
+  {
+   "t": 276.382,
+   "name": "沒花掉的錢：固定照領留下近 3000 萬"
+  },
+  {
+   "t": 320.405,
+   "name": "1000 萬買到什麼"
+  },
+  {
+   "t": 362.009,
+   "name": "算自己的數字：缺口除以 3.5%"
+  },
+  {
+   "t": 402.574,
+   "name": "放哪裡：8成股2成債"
+  },
+  {
+   "t": 452.642,
+   "name": "每年重算"
+  },
+  {
+   "t": 496.626,
+   "name": "每年1月怎麼做：上下限"
+  },
+  {
+   "t": 539.068,
+   "name": "3個壓力測試"
+  },
+  {
+   "t": 587.563,
+   "name": "最大的風險：自己的手"
+  },
+  {
+   "t": 624.858,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep25-dewhistle.wav",
+  "tempo": 1.1,
+  "tempo_measured": 1.09999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 162,
+  "removed_s": 27.71,
+  "duration_in_s": 774.82,
+  "duration_out_s": 678.5,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}

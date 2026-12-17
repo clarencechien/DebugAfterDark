@@ -215,6 +215,7 @@ def strip_end(s):
 
 
 KEEP_TOGETHER = ("九一 APP",)  # names a line break must not cut (EP23: 「九／一 APP」)
+DISPLAY_KEEP = []  # visuals.json "display" keys: a spoken number cut by a line break would not get its on-screen form
 
 
 def split_line(s):
@@ -227,7 +228,7 @@ def split_line(s):
         depth += (prev in "《「（") - (prev in "》」）")
         if depth > 0: continue
         if prev.isascii() and prev.isalnum() and ch.isascii() and ch.isalnum(): continue
-        if any(j < i < j + len(w) for w in KEEP_TOGETHER for j in range(len(s)) if s.startswith(w, j)): continue
+        if any(j < i < j + len(w) for w in KEEP_TOGETHER + tuple(DISPLAY_KEEP) for j in range(len(s)) if s.startswith(w, j)): continue
         a, b = s[:i].strip(), s[i:].strip()
         if text_width(a) > LINE_CHARS or text_width(b) > LINE_CHARS: continue
         score = abs(text_width(a) - text_width(b)) - (3 if prev in "、的是了在和跟" else 0)
@@ -549,6 +550,7 @@ def render(ep_dir, out_dir, args):
     # so TTS reads them right; viewers know them as digits (Clarence 12/11). Applied to subtitles and chapter names;
     # the subtitle_text and number_cards checks compare against the script with the same map applied.
     disp = vis.get("display", {})
+    DISPLAY_KEEP[:] = list(disp)
     def shown(s):
         for k_, v_ in disp.items(): s = s.replace(k_, v_)
         return s
