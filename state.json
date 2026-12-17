@@ -1414,16 +1414,20 @@
    "kind": "video",
    "parent": "ep22",
    "title": "「大神 2 小時免費課」收了 23 則拆開：同一張補習班傳單",
-   "stage": "排隊",
+   "stage": "已渲染",
    "line": "其他",
    "opening": {
     "planned": "B"
    },
-   "updatedAt": "2026-12-07T14:06:01+08:00",
-   "updatedBy": "state_bootstrap.py",
+   "updatedAt": "2026-12-17T09:19:45+08:00",
+   "updatedBy": "render.js",
    "publishAt": "2026-12-22T12:00+08:00",
    "files": {
     "dir": "episodes/ep22-fomo-flyer/video"
+   },
+   "render": {
+    "opening": "B",
+    "mp4": "/root/ep22/ep22-video.mp4"
    }
   },
   "ep25-video": {
