@@ -1,0 +1,549 @@
+{
+ "episode": "ep32-slotbound-clones",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 48.74,
+   "gap_silence": [
+    3.12,
+    3.92
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 49.34,
+   "end": 58.46,
+   "method": "cross-correlation, peak ratio 12.0",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_scene",
+   "start": 59.06,
+   "fit": 59.06,
+   "end": 104.7,
+   "gap_silence": [
+    58.11,
+    59.09
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_genre",
+   "start": 105.3,
+   "fit": 105.3,
+   "end": 151.18,
+   "gap_silence": [
+    104.23,
+    105.32
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_easy",
+   "start": 151.78,
+   "fit": 151.78,
+   "end": 200.15,
+   "gap_silence": [
+    150.91,
+    151.94
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_maker",
+   "start": 200.75,
+   "fit": 200.76,
+   "end": 246.77,
+   "gap_silence": [
+    199.74,
+    200.75
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_ai",
+   "start": 247.37,
+   "fit": 247.39,
+   "end": 296.15,
+   "gap_silence": [
+    246.32,
+    247.37
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_model",
+   "start": 296.75,
+   "fit": 296.77,
+   "end": 337.52,
+   "gap_silence": [
+    296.12,
+    296.75
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_clones",
+   "start": 338.12,
+   "fit": 338.12,
+   "end": 390.93,
+   "gap_silence": [
+    337.26,
+    338.24
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_decompile",
+   "start": 391.53,
+   "fit": 391.53,
+   "end": 447.53,
+   "gap_silence": [
+    390.62,
+    391.67
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_law",
+   "start": 448.13,
+   "fit": 448.13,
+   "end": 493.36,
+   "gap_silence": [
+    447.23,
+    448.43
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_answer",
+   "start": 493.96,
+   "fit": 493.96,
+   "end": 541.58,
+   "gap_silence": [
+    492.93,
+    494.05
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_limits",
+   "start": 542.18,
+   "fit": 542.18,
+   "end": 590.98,
+   "gap_silence": [
+    541.21,
+    542.45
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_outro",
+   "start": 591.58,
+   "fit": 591.58,
+   "end": 633.54,
+   "gap_silence": [
+    590.7,
+    591.69
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "一款號稱上架48小時／就賣了4.7億韓元的遊戲",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.32,
+     "error_s": 0.32
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 629.3,
+     "speech_onset_video_t": 629.29,
+     "error_s": 0.01
+    },
+    {
+     "point": "數字句",
+     "cue": "他的試玩版才放出去2個月／就被人搬上手機",
+     "video_t": 23.04,
+     "speech_onset_video_t": 22.97,
+     "error_s": 0.07
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "這款遊戲叫 Slotbound／是韓國一人工作室的第一款作品",
+     "video_t": 55.46,
+     "speech_onset_video_t": 55.5,
+     "error_s": 0.04
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "對方照常營運",
+     "video_t": 610.78,
+     "speech_onset_video_t": 610.78,
+     "error_s": 0.0
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 177,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 13,
+   "shortest_s": 41.4,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 30,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s02_genre",
+     "figure": "visuals/chart-lineage.png",
+     "t": 123.14,
+     "source": "報告 01（Wikipedia 等）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_ai",
+     "figure": "visuals/chart-timeline.png",
+     "t": 245.27,
+     "source": "報告 02（Steam、게임조선）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_law",
+     "figure": "visuals/chart-lawsuit.png",
+     "t": 459.07,
+     "source": "報告 05（律村、인벤、엑스포츠뉴스）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_answer",
+     "figure": "visuals/chart-answer.png",
+     "t": 498.28,
+     "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "4.7 億韓元",
+   "t": 3.15,
+   "source": "X 貼文（單一來源）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "AI 做了 13 個月",
+   "t": 9.53,
+   "source": "Gamemeca 專訪",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "手機版先到了",
+   "t": 16.34,
+   "source": "Steam 討論區",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "玩法？法律？",
+   "t": 43.08,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_scene",
+   "value": "抖音出現山寨",
+   "t": 68.18,
+   "source": "Steam 討論區",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_scene",
+   "value": "微信小程式",
+   "t": 82.74,
+   "source": "Steam 討論區",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_scene",
+   "value": "只能當參考",
+   "t": 99.88,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_genre",
+   "figure": "visuals/chart-lineage.png",
+   "t": 123.14,
+   "source": "報告 01（Wikipedia 等）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_easy",
+   "value": "幾百種變化",
+   "t": 160.9,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_easy",
+   "value": "底牌全交出去",
+   "t": 183.46,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_maker",
+   "value": "不會寫程式",
+   "t": 201.55,
+   "source": "Gamemeca 專訪",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_maker",
+   "value": "WASD 移動方塊",
+   "t": 212.87,
+   "source": "Gamemeca 專訪",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_maker",
+   "value": "3×3 拉霸連線",
+   "t": 234.43,
+   "source": "Steam 頁面",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_ai",
+   "figure": "visuals/chart-timeline.png",
+   "t": 245.27,
+   "source": "報告 02（Steam、게임조선）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_ai",
+   "value": "3 個版本",
+   "t": 263.93,
+   "source": "iXBT、Gamemeca、Steam",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_ai",
+   "value": "純 AI 產出",
+   "t": 291.25,
+   "source": "韓國文化體育觀光部",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_model",
+   "value": "9.99 美元",
+   "t": 301.47,
+   "source": "Steam",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_model",
+   "value": "現成的規格書",
+   "t": 314.83,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_model",
+   "value": "山寨先收錢",
+   "t": 331.35,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_clones",
+   "value": "幾乎一模一樣",
+   "t": 340.16,
+   "source": "Gamemeca 專訪",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_clones",
+   "value": "連樹和太陽都搬",
+   "t": 359.72,
+   "source": "게임조선",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_clones",
+   "value": "全在美術和介面",
+   "t": 377.12,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_decompile",
+   "value": "AI 反編譯？",
+   "t": 391.41,
+   "source": "Gamemeca 專訪",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_decompile",
+   "value": "可能只要幾天",
+   "t": 417.41,
+   "source": "韓國媒體",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_law",
+   "figure": "visuals/chart-lawsuit.png",
+   "t": 459.07,
+   "source": "報告 05（律村、인벤、엑스포츠뉴스）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_law",
+   "value": "條件最好的情況",
+   "t": 476.7,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_answer",
+   "figure": "visuals/chart-answer.png",
+   "t": 498.28,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_answer",
+   "value": "一群人認得他",
+   "t": 527.32,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_answer",
+   "value": "出處有價值",
+   "t": 535.08,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_limits",
+   "value": "沒反映在售價",
+   "t": 549.92,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_limits",
+   "value": "沒有資料",
+   "t": 579.32,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "做得快也抄得快",
+   "t": 591.02,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "法律很難擋",
+   "t": 602.1,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "一群認得你的人",
+   "t": 612.7,
+   "source": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "上架 48 小時賣 4.7 億韓元，手機版先被抄"
+  },
+  {
+   "t": 45.74,
+   "name": "Slotbound：韓國一人工作室"
+  },
+  {
+   "t": 101.7,
+   "name": "roguelike：好改也好抄"
+  },
+  {
+   "t": 148.18,
+   "name": "為什麼特別適合小團隊"
+  },
+  {
+   "t": 197.15,
+   "name": "不會寫程式的開發者"
+  },
+  {
+   "t": 243.77,
+   "name": "有多紅：試玩版第2名、願望清單破 10 萬"
+  },
+  {
+   "t": 293.15,
+   "name": "正版買斷 vs 山寨收錢"
+  },
+  {
+   "t": 334.52,
+   "name": "2款山寨：抖音和微信"
+  },
+  {
+   "t": 387.93,
+   "name": "AI 反編譯？"
+  },
+  {
+   "t": 444.53,
+   "name": "法律擋得住嗎：韓國 16 個月的官司"
+  },
+  {
+   "t": 490.36,
+   "name": "擋住山寨的3件事"
+  },
+  {
+   "t": 538.58,
+   "name": "大家會因為喜歡作者多付錢嗎"
+  },
+  {
+   "t": 587.98,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}

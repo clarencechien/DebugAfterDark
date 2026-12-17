@@ -1,0 +1,387 @@
+{
+ "report_label": "〈玩法好改，也就好抄：Slotbound 案卷〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "上架 48 小時賣 4.7 億韓元，手機版先被抄",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "就賣了四億七千萬韓元",
+     "top": "號稱上架 48 小時",
+     "value": "4.7 億韓元",
+     "label": "出自一則 X 貼文",
+     "source": "X 貼文（單一來源）"
+    },
+    {
+     "type": "number",
+     "anchor": "靠 AI 做了十三個月",
+     "top": "開發者完全不會寫程式",
+     "value": "AI 做了 13 個月",
+     "label": "韓國一人工作室",
+     "source": "Gamemeca 專訪"
+    },
+    {
+     "type": "number",
+     "anchor": "手機上那個小程式，是你們授權的嗎？",
+     "top": "正式版還沒上市",
+     "value": "手機版先到了",
+     "label": "官方從沒出過手機版",
+     "source": "Steam 討論區"
+    },
+    {
+     "type": "number",
+     "anchor": "這份案卷說，都不是",
+     "top": "擋住山寨的是什麼？",
+     "value": "玩法？法律？",
+     "label": "案卷說：都不是",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s01_scene",
+   "chapter": "Slotbound：韓國一人工作室",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "九月八號，一位中國玩家到 Steam 的討論區通報",
+     "top": "9 月 8 號",
+     "value": "抖音出現山寨",
+     "label": "已經放了廣告和內購",
+     "source": "Steam 討論區"
+    },
+    {
+     "type": "number",
+     "anchor": "十月又來一次，這回是微信小程式",
+     "top": "10 月又一次",
+     "value": "微信小程式",
+     "label": "開發者：從沒授權手機版",
+     "source": "Steam 討論區"
+    },
+    {
+     "type": "number",
+     "anchor": "只能當參考",
+     "top": "4.7 億韓元",
+     "value": "只能當參考",
+     "label": "開發者自己沒公布過",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s02_genre",
+   "chapter": "roguelike：好改也好抄",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "後來這條線還長出了拉霸機玩法",
+     "image": "visuals/chart-lineage.png",
+     "caption": "骨架不變，一路接上新玩法",
+     "source": "報告 01（Wikipedia 等）"
+    }
+   ]
+  },
+  {
+   "id": "s03_easy",
+   "chapter": "為什麼特別適合小團隊",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "你只要做二十種道具互相搭配",
+     "top": "20 種道具互相搭配",
+     "value": "幾百種變化",
+     "label": "不用一關一關刻地圖",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "等於把全部的底牌都送給別人了嘛",
+     "top": "放出能玩的 Demo",
+     "value": "底牌全交出去",
+     "label": "規則和數值都在遊戲裡",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s04_maker",
+   "chapter": "不會寫程式的開發者",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "他在英國念資工沒念完",
+     "top": "開發者",
+     "value": "不會寫程式",
+     "label": "資工沒念完，也不會畫圖",
+     "source": "Gamemeca 專訪"
+    },
+    {
+     "type": "number",
+     "anchor": "做一個能用 WASD 移動方塊的遊戲",
+     "top": "第一次下的 prompt",
+     "value": "WASD 移動方塊",
+     "label": "AI 真的寫出來了",
+     "source": "Gamemeca 專訪"
+    },
+    {
+     "type": "number",
+     "anchor": "轉三乘三的拉霸",
+     "top": "核心循環",
+     "value": "3×3 拉霸連線",
+     "label": "召喚小兵自動打敵人",
+     "source": "Steam 頁面"
+    }
+   ]
+  },
+  {
+   "id": "s05_ai",
+   "chapter": "有多紅：試玩版第二名、願望清單破 10 萬",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "後來它有多紅？",
+     "image": "visuals/chart-timeline.png",
+     "caption": "Demo 上架 2 個月，山寨就出現了",
+     "source": "報告 02（Steam、게임조선）"
+    },
+    {
+     "type": "number",
+     "anchor": "答案有三個版本",
+     "top": "AI 做了多少？",
+     "value": "3 個版本",
+     "label": "100% → 很多 → 只列特效和 UI",
+     "source": "iXBT、Gamemeca、Steam"
+    },
+    {
+     "type": "number",
+     "anchor": "不受著作權保護",
+     "top": "韓國去年的指引",
+     "value": "純 AI 產出",
+     "label": "不受著作權保護",
+     "source": "韓國文化體育觀光部"
+    }
+   ]
+  },
+  {
+   "id": "s06_model",
+   "chapter": "正版買斷 vs 山寨收錢",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "定價九點九九美元",
+     "top": "正版：買斷制",
+     "value": "9.99 美元",
+     "label": "另有免費試玩版",
+     "source": "Steam"
+    },
+    {
+     "type": "number",
+     "anchor": "那叫現成的規格書",
+     "top": "免費試玩版",
+     "value": "現成的規格書",
+     "label": "本來是行銷工具",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "課金制的山寨就已經在收錢了",
+     "top": "正版還沒開賣",
+     "value": "山寨先收錢",
+     "label": "免費下載＋廣告和內購",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s07_clones",
+   "chapter": "兩款山寨：抖音和微信",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "介面跟兵種設計幾乎一模一樣",
+     "top": "抖音那一款",
+     "value": "幾乎一模一樣",
+     "label": "粉絲檢舉後下架",
+     "source": "Gamemeca 專訪"
+    },
+    {
+     "type": "number",
+     "anchor": "連草原上的樹跟太陽都照著搬",
+     "top": "微信那一款",
+     "value": "連樹和太陽都搬",
+     "label": "3×3 拉霸配右邊拉桿",
+     "source": "게임조선"
+    },
+    {
+     "type": "number",
+     "anchor": "大家抓出來的證據，全都在美術跟介面",
+     "top": "被指認的相似處",
+     "value": "全在美術和介面",
+     "label": "玩法相同沒被當成理由",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s08_decompile",
+   "chapter": "AI 反編譯？",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "其實他認為對方是用 AI 反編譯做出來的",
+     "top": "開發者的推論",
+     "value": "AI 反編譯？",
+     "label": "目前沒有直接證據",
+     "source": "Gamemeca 專訪"
+    },
+    {
+     "type": "number",
+     "anchor": "從試玩版做出山寨可能只要幾天",
+     "top": "韓媒報導",
+     "value": "可能只要幾天",
+     "label": "從 Demo 做出山寨",
+     "source": "韓國媒體"
+    }
+   ]
+  },
+  {
+   "id": "s09_law",
+   "chapter": "法律擋得住嗎：韓國 16 個月的官司",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "結果法院怎麼判？",
+     "image": "visuals/chart-lawsuit.png",
+     "caption": "著作權全部駁回，對方照常營運",
+     "source": "報告 05（律村、인벤、엑스포츠뉴스）"
+    },
+    {
+     "type": "number",
+     "anchor": "這已經是條件最好的情況了",
+     "top": "大公司、本國法院、告同業",
+     "value": "條件最好的情況",
+     "label": "一人團隊一樣都沒有",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s10_answer",
+   "chapter": "擋住山寨的三件事",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "首先，有人替他盯著",
+     "image": "visuals/chart-answer.png",
+     "caption": "都不是玩法，也不是法律",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "就是有一群人認得他嘛",
+     "top": "3 件事說穿了",
+     "value": "一群人認得他",
+     "label": "不是玩法，也不是法律",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "出處如果沒有價值，就不必借用",
+     "top": "山寨也自稱官方",
+     "value": "出處有價值",
+     "label": "不然不必借用",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s11_limits",
+   "chapter": "大家會因為喜歡作者多付錢嗎",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "連結並沒有反映在售價上",
+     "top": "會因為喜歡作者多付錢嗎？",
+     "value": "沒反映在售價",
+     "label": "反映在被抄時有人幫忙守",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "目前完全沒有資料",
+     "top": "山寨造成多少損失",
+     "value": "沒有資料",
+     "label": "全篇只有開發者一方的說法",
+     "source": "report"
+    }
+   ]
+  },
+  {
+   "id": "s12_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，AI 讓玩法做得快",
+     "top": "breakpoint 1",
+     "value": "做得快也抄得快",
+     "label": "能玩的 Demo＝產品規格",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，抄玩法，法律很難擋",
+     "top": "breakpoint 2",
+     "value": "法律很難擋",
+     "label": "打了 16 個月，對方照常營運",
+     "source": "report"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，最後擋住山寨的",
+     "top": "breakpoint 3",
+     "value": "一群認得你的人",
+     "label": "有人看著、有人等、你一直改",
+     "source": "report"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "display": {
+  "五億五千七百萬韓元": "5.57億韓元",
+  "四億七千萬韓元": "4.7億韓元",
+  "十一月十二號": "11月12號",
+  "九點九九美元": "9.99美元",
+  "四十八小時": "48小時",
+  "一天就賣了": "1天就賣了",
+  "五億多韓元": "5億多韓元",
+  "十三個月": "13個月",
+  "今年七月": "今年7月",
+  "九月八號": "9月8號",
+  "百分之百": "100%",
+  "十六個月": "16個月",
+  "三個版本": "3個版本",
+  "兩款山寨": "2款山寨",
+  "三個符號": "3個符號",
+  "三樣東西": "3樣東西",
+  "兩個月": "2個月",
+  "十一月": "11月",
+  "二十種": "20種",
+  "三乘三": "3×3",
+  "第二名": "第2名",
+  "破十萬": "破10萬",
+  "十萬套": "10萬套",
+  "十萬人": "10萬人",
+  "三件事": "3件事",
+  "三個槍": "3個槍",
+  "十月": "10月",
+  "七月": "7月",
+  "九月": "9月"
+ }
+}
