@@ -584,8 +584,10 @@ function _render(d){
   };
   var vrows = ((vl && vl.order) || []).map(function(r){
     var it = view && view.items["ep"+(r.n < 10 ? "0" : "")+r.n+"-video"];   // 狀態正本有就以它為準（重傳後的 id、實際開場）
-    if(it){ if(it.youtube && it.youtube.id) r.videoId = it.youtube.id; if(it.opening && it.opening.actual) r.opening = it.opening.actual; else if(it.render && it.render.opening) r.opening = it.render.opening; }
-    r.stage = vstage(r); return r; });
+    if(it){ if(it.youtube && it.youtube.id) r.videoId = it.youtube.id; if(it.opening && it.opening.actual) r.opening = it.opening.actual; else if(it.render && it.render.opening) r.opening = it.render.opening;
+      // 日期也以狀態正本為準：experiments.json 的輪替只是原始排法，換集、放備用都只改 state（12/17 EP25 換到 12/22、EP22 放 1/5）
+      if(it.publishAt) r.date = String(it.publishAt).slice(0, 10); }
+    r.stage = vstage(r); return r; }).sort(function(a,b){ return (a.date||"9") < (b.date||"9") ? -1 : (a.date||"9") > (b.date||"9") ? 1 : 0; });
   var VCH = {"待製作": "", "製作中": "warn", "已錄好": "good", "已上傳": "good", "已上線": "good"};
   var shortAt = {}; shorts.forEach(function(s){ var n = Number(String(s.ep||"").replace(/\D/g,"")); if(n) shortAt[n] = s; });
   var vRow = function(r){
