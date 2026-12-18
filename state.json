@@ -5068,11 +5068,11 @@
    "kind": "report",
    "stage": "等你看",
    "priority": 43,
-   "updatedAt": "2026-12-18T16:51:22+08:00",
+   "updatedAt": "2026-12-18T16:54:54+08:00",
    "updatedBy": "api_draft.py",
    "version": "v1.1",
    "files": {
-    "report": "/tmp/q200fin/Q200-report-v1.1.html"
+    "report": "research/runs/2026-W51/api/Q200-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
@@ -5091,6 +5091,12 @@
     {
      "field": "files.report",
      "old": "research/runs/2026-W51/api/Q200-report.html",
+     "at": "2026-12-18",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "/tmp/q200fin/Q200-report-v1.1.html",
      "at": "2026-12-18",
      "why": "report-finish 完成，規格 10/10，製作痕跡 0"
     }
