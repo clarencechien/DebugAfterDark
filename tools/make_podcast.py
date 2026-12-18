@@ -358,6 +358,13 @@ def silence(path, seconds):
 BANDS = [100 * 2 ** (k / 3) for k in range(0, 21)]   # 1/3-octave band edges, 100 Hz to ~10 kHz
 
 
+def segment_f0(path):
+    """Median F0 in Hz over voiced 10 ms frames (tools/measures.py tracker); 0 if none."""
+    import measures
+    f = measures.f0_frames(measures.read(path)); f = f[f > 0]
+    return float(measures.np.median(f)) if len(f) else 0.0
+
+
 def band_spectrum(path):
     """Long-term average spectrum in 1/3-octave bands (dB, mean-removed), voiced/active frames only."""
     import numpy as np
@@ -405,6 +412,28 @@ def cmd_master(a):
             levels.append({"id": s["id"], "lufs_before": round(before, 1), "gain_db": round(a.seg_lufs - before, 1), "lufs_after": round(measure_lufs(out), 1)})
             src = out
         seq.append(src)
+    if a.pitch_align and a.seg_lufs == a.seg_lufs:
+        # Pitch alignment (Clarence 12/18, EP83 blind A/B): segments come from separate TTS requests and their average
+        # pitch differs by up to ~8 Hz, heard as a jump at the seam. Move each segment's median F0 toward the episode
+        # median by resampling (asetrate + atempo keeps the length). Rubberband with formant preservation left an
+        # audible resonance (共鳴聲) at +4.5 Hz; resampling did not. Runs before --match-eq, which evens out the small
+        # brightness change that resampling brings. Only the normalised copies in norm_dir are touched.
+        import numpy as np
+        seg_files = [x for x in seq if x.parent == norm_dir]
+        meds = [segment_f0(x) for x in seg_files]; target = float(np.median([f for f in meds if f > 0])); pa_log = []
+        for x, f0 in zip(seg_files, meds):
+            shift = float(np.clip(target - f0, -a.pitch_max_hz, a.pitch_max_hz)) if f0 > 0 else 0.0
+            if abs(shift) >= 0.3:
+                ratio = (f0 + shift) / f0; tmp = x.with_suffix(".pa.wav")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(x), "-af",
+                                f"asetrate={SR * ratio:.2f},aresample={SR},atempo={1 / ratio:.6f}",
+                                "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", str(tmp)], check=True)
+                tmp.replace(x)
+            pa_log.append({"id": x.stem, "f0_before_hz": round(f0, 1), "shift_hz": round(shift, 1) if abs(shift) >= 0.3 else 0.0,
+                           "f0_after_hz": round(segment_f0(x), 1)})
+        (norm_dir / "pitch_align.json").write_text(json.dumps({"target_hz": round(target, 1), "max_hz": a.pitch_max_hz,
+                                                               "segments": pa_log}, ensure_ascii=False, indent=1))
+        print(f"pitch align to {target:.1f} Hz:", " ".join(f"{e['f0_before_hz']}->{e['f0_after_hz']}" for e in pa_log))
     if a.match_eq and a.seg_lufs == a.seg_lufs:
         # Tonal matching: pull every segment's long-term spectrum toward the episode median, then re-level.
         import numpy as np
@@ -524,5 +553,7 @@ if __name__ == "__main__":
     p.add_argument("--seg-lufs", type=float, default=-20.0, help="bring every segment to this loudness before joining; pass nan to skip")
     p.add_argument("--match-eq", action="store_true", help="tonal matching: EQ each segment toward the episode's median spectrum")
     p.add_argument("--match-strength", type=float, default=0.8); p.add_argument("--match-max-db", type=float, default=6.0)
+    p.add_argument("--pitch-align", action="store_true", help="move each segment's median pitch toward the episode median by resampling (needs --seg-lufs); docs/recipe.md step 6")
+    p.add_argument("--pitch-max-hz", type=float, default=6.0, help="largest pitch move per segment for --pitch-align, in Hz")
     a = ap.parse_args()
     {"design": cmd_design, "voices": cmd_voices, "audition": cmd_audition, "judge": cmd_judge, "episode": cmd_episode, "master": cmd_master}[a.cmd](a)

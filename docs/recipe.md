@@ -275,12 +275,15 @@ beam 只影響解碼），但 9 段裡有 3 段選中的不同，單次錯誤率
 ## 6. 後製
 
 ```bash
-python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep>/script.json --match-eq \
+python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep>/script.json --pitch-align --match-eq \
   --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle --tame \
   --out episodes/<ep>/<ep>.mp3
 ```
 
 1. 每段調到 -20 LUFS（各段音量會差 4 到 6 dB）。
+   - `--pitch-align` 音高對齊（Clarence 12/18 起）：每段的平均音高往整集中位數推，最多 6 Hz，用重新取樣做（長度不變）。
+     各段是分開生成的，平均音高會差到 8 Hz，換段時聽得出忽高忽低。EP83 盲聽兩輪：rubberband 保留共振峰的版本有「共鳴聲」，
+     重新取樣的版本沒有、換段明顯比較順。紀錄在 `pitch_align.json`。固定開場不動。
 2. `--match-eq` 音色匹配：每段頻譜往整集中位數拉 80%，每頻帶最多 ±6 dB，再調回 -20 LUFS。
 3. 順序：片頭音效 → 第一段（cold open）→ **固定開場**（`show/ident/ident.flac`，每集同一個音檔，不做音色匹配）→ 其餘各段 → 片尾音效，
    段與段之間 0.6 秒（ttspoc 版的這個停頓從來沒插進去，這裡已修）；EP66 起 `--gap-range 0.4,1.2`，每次換段停 0.4 到 1.2 秒，照集數固定亂數。
@@ -332,7 +335,7 @@ python3 tools/select_takes.py --script episodes/<ep>/script.json --segments out/
 
 ## 8. 交付
 
-把 `select_log.json`、`out/master/norm_D1_<ep>/levels.json`、`match_eq.json`、`gaps.json`（換段停頓，`chapters.py` 會讀）複製到 `episodes/<ep>/qa/`，`out/segments/D1_<ep>/log.json` 複製成 `episodes/<ep>/qa/tts_log.json`，然後：
+把 `select_log.json`、`out/master/norm_D1_<ep>/levels.json`、`pitch_align.json`、`match_eq.json`、`gaps.json`（換段停頓，`chapters.py` 會讀）複製到 `episodes/<ep>/qa/`，`out/segments/D1_<ep>/log.json` 複製成 `episodes/<ep>/qa/tts_log.json`，然後：
 
 ```bash
 python3 tools/package_episode.py episodes/<ep>
