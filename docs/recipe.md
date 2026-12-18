@@ -351,6 +351,8 @@ python3 tools/match_voice.py track episodes/<ep>   # 聲紋跟參考錄音比，
 
 1. `python3 tools/make_short.py episodes/<ep> --align` 拿 cold open 的逐字時間，寫 `episodes/<ep>/short.json`（範例 EP24–27）。字幕照 `script.json`；母帶念的跟稿子不一樣時照母帶寫，並請使用者確認（EP24「租一間」）。
 2. `--previews` 出預覽，給使用者看預覽總表；確認後出 mp4，再用 `--cover` 出封面。
+   出 mp4 後跑畫面檢查：`python3 tools/visual_check.py shorts/<ep>/<ep>-short.mp4 --text episodes/<ep>/short.json --episode <ep>`
+   （國字數字、製作痕跡、文字重疊、豆腐字、簡體字；做法和門檻見 [`docs/video-web.md`](video-web.md) 第 5b 步）。flag 寫進給使用者的訊息。
 3. 在專案檔案 `shorts/<ep>/` 放 mp4、srt、封面、`<ep>-short.md` 上架清單：三個標題選項、說明欄（第一行放長片網址）、「變造或合成內容」勾是、「相關影片」選長片、排程時間。
 4. 使用者同意上架清單後，用 API 上傳並排程，**每天一支、台北時間 20:00**（API 稽核 11/20 結案，`private` + `publishAt` 實測可排程）：
    ```bash

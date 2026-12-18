@@ -34,6 +34,7 @@ PRICES = {
     "gemini-3.8-flash-tts": (0.75, 9.00),       # 輸出是音訊 token（約 25 token/秒）
     "gemini-3.8-flash-lite-tts": (0.75, 6.00),
     "gemini-3-pro-image": (2.00, 120.00),       # 一張 1K/2K 圖約 1,120 token ≈ US$0.134
+    "gemini-decision-2": (0.10, 0.00),          # 只回機率，輸出免費（12/18 查）
 }
 DEFAULT = (1.50, 7.50)
 # Gemini 每月花費上限（AI Studio 裡設的 spend limit）。儀表板拿來算剩多少；不知道就留 None。

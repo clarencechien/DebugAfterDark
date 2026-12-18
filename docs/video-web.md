@@ -47,6 +47,15 @@
 5. **錄製**：先做影片版的音檔（見下面「影片版的節奏」）：`tools/webvideo/tighten.py episodes/<ep> /tmp/vb`，
    再 `build_timeline.py /tmp/vb/<ep> -o tl.json`（讀縮過的資料夾，不是 `episodes/<ep>`），`render.js tl.json <ep>-A.mp4 --theme opening --variant pulse`（B 版 `--theme opening-b`）。
    先用 `--still <秒>` 看幾張：開場的 trace、每張圖出現的那一刻、最後的 breakpoint。
+5b. **畫面檢查**（12/18 加）：`python3 tools/visual_check.py <ep>-A.mp4 --text episodes/<ep>/video/visuals.json --episode <ep> --out episodes/<ep>/qa/visual.json`。
+   - 字幕檔（mp4 旁邊同名的 `.srt`）和 `visuals.json` 用文字比對找國字數字（第 1 步的規則），列出檔名、行號、那個詞。
+   - 影片拿掉聲音、每 60 秒一段丟給 Gemini Decision 2，問四件事：製作痕跡（審稿人、模型名、`v0.1` 這類版本號、TODO、檔名）、
+     文字重疊或超出畫面、豆腐字／亂碼、簡體字；另外問畫面上有沒有「買進」「快買」這類字。超過門檻的段落列出秒數，
+     到那幾秒抽一張圖看（`ffmpeg -ss <秒> -i <mp4> -frames:v 1 x.jpg`），是誤報就在給 Clarence 的訊息裡寫一句。
+   - 有任何 flag 時結束碼是 1。一支 6 分鐘的影片版約 US$0.012。
+   - 12/18 校過：故意弄壞的 13 支（加國字卡、製作痕跡、豆腐字、簡體字、重疊、叫人買）每一種都抓到，「叫人買」只在 Short 抓到；
+     真的 22 支 Short 抓到 EP45 引用標題裡的 `v0.1`，誤報 1 支（EP35 簡體字 0.71）。**國字數字不問模型**：它只抓到 17 支裡的 10 支，
+     旁白念的國字也會被它算進去。聲音（齒音、口哨、破音、念錯）它完全聽不出來，照舊用 `artifact_check.py`、`tame.py`、`stt_check.py`。
 6. **給 Clarence 看**：mp4、預覽總表、縮圖，加上要他決定的事（root cause 對不對、新擬的標題縮圖、旁白跟報告不一致的地方）。
    他說好之後再 commit（`visuals.json`、`charts.json`、`visuals/chart-*.png`、srt、chapters、縮圖、`render_log.json`），上傳照 `publish.md`。
 
