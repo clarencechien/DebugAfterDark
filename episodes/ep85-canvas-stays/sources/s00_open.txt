@@ -1,0 +1,57 @@
+01 · 現場
+收攤的畫布，使用者被送去哪
+把 2026 年收掉的畫布排成一張表，重點看最後一欄。
+產品
+時間
+官方給的理由
+使用者被送去哪
+級
+OpenAI Agent Builder
+託管畫布
+2025-10-06 推出
+2026-06-03 宣佈淘汰
+2026-11-30 關閉
+遷移指南沒有說明
+匯出成 Agents SDK 程式碼（TypeScript 或 Python），或把匯出內容貼進 ChatGPT Workspace Agent，用自然語言重建。指南註明這個流程不轉換 workflow graph
+L1
+Google Opal
+Labs 實驗 · 託管畫布
+2026-11-17 關閉
+可重用的工作流整併到 Gemini 的 Skills
+Skills，也就是可重用的自訂指令。Opal 專案不會自動轉換
+L3
+Flowise
+開源畫布 · 2025-08 被 Workday 收購
+2026-07-29 凍結
+2026-08-31 終止支援
+開發者改用 coding agent 處理複雜任務
+程式碼留在 GitHub，Apache 2.0，自己 fork
+L1
+Coze 企業版
+託管畫布 · 字節
+2026-11-30 停止新售
+最晚 2027-12-31 下線
+產品整合安排
+後續方案與資源匯出都「另行公告」。團隊 8 月已併入豆包
+L1
+L3
+騰訊元器
+託管 agent 平台
+2026-11-09 停服
+業務調整
+騰訊雲 ADP
+L3
+Langflow 託管版
+DataStax Astra 內
+2026-04-09 移除
+未查到
+Langflow 開源版，自己架
+L4
+Flowise 的公告是這張表裡講得最白的一份。團隊自己寫：「The typical rigid workflow low code approach quickly hits the limit」L1。OpenAI 的遷移指南沒給理由，但有一行限制值得抄下來：核心是強確定性的 workflow，可能無法忠實搬成 workspace agentL1。
+有兩個案例我沒有算進來。Relay.app 在 7 月宣佈收攤，原因是創辦人和部分員工被 Google 聘走，產品沒有被買L4。豆包、千問與元寶在 7 月下架的是使用者自建 agent 的廣場，起因是 7 月 15 日施行的擬人化互動服務管理辦法L3。這兩件一件是人事、一件是監管，都跟畫布這個形式無關。
+另一半原因是錢
+IDC 的數字：2025 年中國公有雲的 agent 開發平台市場整體約 2.5 億人民幣，Coze 以 19.3% 排第一L3。兩個數字相乘大約 4,800 萬，這是推算，Coze 沒有揭露過營收。同一年私有部署的市場是 17.5 億L4。市占第一的產品落在一個小池子裡，這件事跟模型能力無關。
+因果要分開標。「被模型自己會規劃淘汰」在 Flowise 是官方自己寫的。在 Coze 只有一則自稱前員工的貼文，官方說的是產品整合。OpenAI 沒給理由。
+去處倒是一致。六個案例裡，沒有一個把使用者送去另一塊畫布。去處只有兩種。一種是文字，包括 prompt、skill 與用自然語言描述的 agent。另一種是程式碼。
+
+EP85 thread 12/18 查核：OpenAI deprecations 頁與 Migrate from Agent Builder 指南：2026-06-03 宣佈淘汰、2026-11-30 關閉，去處是 Agents SDK（程式碼）或 ChatGPT Workspace Agents（自然語言）；Agent Builder 2025-10-06 DevDay 推出。Flowise sunset 頁（經搜尋摘要）：2026-07-27 宣佈並凍結程式碼、8/10 封存 repo、8/31 核心團隊退出，Apache 2.0 可 fork；Workday 2025-08-14 收購。Bloomberg 2026-05-12：SAP 投資 n8n，估值 52 億美元（前一輪 25 億），嵌進 Joule Studio。Coze 企業版：10/29 公告、11/30 停止新售、最晚 2027-12-31 下線，個人版不在範圍（36氪、人人都是產品經理轉述）。Zapier 官方 blog：領先採用者的 workflow 步驟裡 AI 只佔 18%（375 家）。Coze 模型下線頁（doubao-seed-2-0-lite 先被建議、後被下線）容器打不開，沿用報告作者讀官方頁的說法。
