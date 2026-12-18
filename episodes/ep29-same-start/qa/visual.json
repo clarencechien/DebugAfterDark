@@ -1,0 +1,130 @@
+{
+ "file": "/root/ep29/ep29-same-start-A.mp4",
+ "duration": 609.1,
+ "model": "gemini-decision-2",
+ "input_tokens": 218494,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "production_trace": 0.08,
+    "text_overlap": 0.032,
+    "tofu": 0.04,
+    "simplified": 0.108,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "tofu": 0.009,
+    "text_overlap": 0.016,
+    "simplified": 0.014,
+    "production_trace": 0.006,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "text_overlap": 0.017,
+    "advice": 0.004,
+    "simplified": 0.021,
+    "production_trace": 0.007,
+    "tofu": 0.008
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "text_overlap": 0.021,
+    "advice": 0.004,
+    "production_trace": 0.006,
+    "tofu": 0.009,
+    "simplified": 0.022
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "simplified": 0.023,
+    "tofu": 0.008,
+    "production_trace": 0.007,
+    "advice": 0.004,
+    "text_overlap": 0.011
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "advice": 0.009,
+    "simplified": 0.026,
+    "tofu": 0.007,
+    "production_trace": 0.005,
+    "text_overlap": 0.017
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "advice": 0.011,
+    "tofu": 0.008,
+    "production_trace": 0.005,
+    "simplified": 0.052,
+    "text_overlap": 0.013
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "tofu": 0.008,
+    "text_overlap": 0.015,
+    "simplified": 0.018,
+    "advice": 0.003,
+    "production_trace": 0.006
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 540.0,
+   "p": {
+    "production_trace": 0.006,
+    "text_overlap": 0.019,
+    "advice": 0.003,
+    "tofu": 0.008,
+    "simplified": 0.014
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 600.0,
+   "p": {
+    "advice": 0.005,
+    "production_trace": 0.006,
+    "text_overlap": 0.014,
+    "tofu": 0.008,
+    "simplified": 0.223
+   }
+  },
+  {
+   "start": 600.0,
+   "end": 609.1,
+   "p": {
+    "tofu": 0.009,
+    "production_trace": 0.009,
+    "simplified": 0.047,
+    "text_overlap": 0.015,
+    "advice": 0.005
+   }
+  }
+ ],
+ "flags": []
+}

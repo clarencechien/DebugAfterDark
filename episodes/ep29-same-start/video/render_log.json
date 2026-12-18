@@ -1,0 +1,634 @@
+{
+ "episode": "ep29-same-start",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 49.66,
+   "gap_silence": [
+    3.12,
+    3.8
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 50.26,
+   "end": 59.38,
+   "method": "cross-correlation, peak ratio 11.3",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_what",
+   "start": 59.98,
+   "fit": 59.98,
+   "end": 100.05,
+   "gap_silence": [
+    59.02,
+    60.01
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_formula",
+   "start": 100.65,
+   "fit": 100.65,
+   "end": 144.14,
+   "gap_silence": [
+    99.66,
+    100.76
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_real",
+   "start": 144.74,
+   "fit": 144.74,
+   "end": 192.44,
+   "gap_silence": [
+    143.99,
+    144.78
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_ruler",
+   "start": 193.04,
+   "fit": 193.04,
+   "end": 234.04,
+   "gap_silence": [
+    191.86,
+    193.04
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_shapes",
+   "start": 234.64,
+   "fit": 234.64,
+   "end": 284.51,
+   "gap_silence": [
+    233.88,
+    234.88
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_shapes2",
+   "start": 285.11,
+   "fit": 285.12,
+   "end": 336.35,
+   "gap_silence": [
+    284.16,
+    285.11
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_sum",
+   "start": 336.95,
+   "fit": 336.95,
+   "end": 379.19,
+   "gap_silence": [
+    335.95,
+    336.97
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_etf",
+   "start": 379.79,
+   "fit": 379.8,
+   "end": 427.73,
+   "gap_silence": [
+    378.81,
+    379.79
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_caveat",
+   "start": 428.33,
+   "fit": 428.33,
+   "end": 476.28,
+   "gap_silence": [
+    427.37,
+    428.48
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_2026",
+   "start": 476.88,
+   "fit": 476.88,
+   "end": 523.08,
+   "gap_silence": [
+    475.93,
+    477.13
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_civil",
+   "start": 523.68,
+   "fit": 523.68,
+   "end": 572.57,
+   "gap_silence": [
+    522.81,
+    523.8
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_limits",
+   "start": 573.17,
+   "fit": 573.17,
+   "end": 617.55,
+   "gap_silence": [
+    572.2,
+    573.33
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_outro",
+   "start": 618.15,
+   "fit": 618.15,
+   "end": 664.64,
+   "gap_silence": [
+    617.18,
+    618.19
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "同梯不同命？",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.2,
+     "error_s": 0.2
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 660.31,
+     "speech_onset_video_t": 660.31,
+     "error_s": 0.0
+    },
+    {
+     "point": "數字句",
+     "cue": "只差6萬",
+     "video_t": 12.48,
+     "speech_onset_video_t": 12.53,
+     "error_s": 0.05
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "看下去之前／有一件事要先講清楚",
+     "video_t": 56.38,
+     "speech_onset_video_t": 56.68,
+     "error_s": 0.3
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／把2成薪水換成0050",
+     "video_t": 640.31,
+     "speech_onset_video_t": 640.16,
+     "error_s": 0.15
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 183,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 14,
+   "shortest_s": 41.6,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 36,
+   "problems": []
+  },
+  "figures": {
+   "count": 6,
+   "rows": [
+    {
+     "seg": "s00_open",
+     "figure": "visuals/chart-start.png",
+     "t": 13.88,
+     "source": "證交所",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_real",
+     "figure": "visuals/chart-real.png",
+     "t": 159.34,
+     "source": "報告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_ruler",
+     "figure": "visuals/chart-ruler.png",
+     "t": 201.76,
+     "source": "報告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_shapes",
+     "figure": "visuals/chart-shapes.png",
+     "t": 255.88,
+     "source": "證交所",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_sum",
+     "figure": "visuals/chart-sum.png",
+     "t": 334.85,
+     "source": "證交所",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_civil",
+     "figure": "visuals/chart-civil.png",
+     "t": 524.4,
+     "source": "報告",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "廣達 111 萬",
+   "t": 2.2,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "figure": "visuals/chart-start.png",
+   "t": 13.88,
+   "source": "證交所",
+   "scale": 1.075
+  },
+  {
+   "seg": "s00_open",
+   "value": "16 萬 → 113 萬",
+   "t": 26.4,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_what",
+   "value": "非主管中位數",
+   "t": 62.14,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_what",
+   "value": "量的是位子",
+   "t": 72.06,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_what",
+   "value": "只有公教",
+   "t": 86.34,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_formula",
+   "value": "355 萬 vs 82 萬",
+   "t": 107.63,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_formula",
+   "value": "2 件事",
+   "t": 114.01,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_formula",
+   "value": "中位貼近產線",
+   "t": 126.05,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_real",
+   "value": "+11.75%",
+   "t": 150.66,
+   "source": "主計總處",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_real",
+   "figure": "visuals/chart-real.png",
+   "t": 159.34,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_real",
+   "value": "實質 +1%",
+   "t": 176.3,
+   "source": "主計總處",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_ruler",
+   "value": "4 倍 → 5.1 倍",
+   "t": 193.0,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_ruler",
+   "figure": "visuals/chart-ruler.png",
+   "t": 201.76,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_ruler",
+   "value": "不到 60 萬",
+   "t": 223.72,
+   "source": "主計總處",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_shapes",
+   "value": "踩台階",
+   "t": 241.56,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_shapes",
+   "value": "高原循環",
+   "t": 249.08,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_shapes",
+   "figure": "visuals/chart-shapes.png",
+   "t": 255.88,
+   "source": "證交所",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_shapes2",
+   "value": "前 3 年 +11 萬",
+   "t": 290.37,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_shapes2",
+   "value": "中華電、統一",
+   "t": 301.11,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_shapes2",
+   "value": "46–91 萬",
+   "t": 321.85,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_sum",
+   "figure": "visuals/chart-sum.png",
+   "t": 334.85,
+   "source": "證交所",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_sum",
+   "value": "多發 549 萬",
+   "t": 356.07,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_sum",
+   "value": "獲利分享的公式",
+   "t": 371.11,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_etf",
+   "value": "每年 2 成薪水",
+   "t": 379.47,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_etf",
+   "value": "帳面獲利 67 萬",
+   "t": 400.28,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_etf",
+   "value": "年薪 1.65 倍",
+   "t": 416.71,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_caveat",
+   "value": "排名沒變",
+   "t": 426.23,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_caveat",
+   "value": "每年約 22%",
+   "t": 443.65,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_caveat",
+   "value": "約 163 萬",
+   "t": 455.01,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_2026",
+   "value": "每月 +2000",
+   "t": 483.87,
+   "source": "人事行政總處",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_2026",
+   "value": "+11.35%",
+   "t": 493.48,
+   "source": "主計總處",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_2026",
+   "value": "390–420 萬",
+   "t": 511.68,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_civil",
+   "figure": "visuals/chart-civil.png",
+   "t": 524.4,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s11_civil",
+   "value": "實質只多 4%",
+   "t": 555.12,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_civil",
+   "value": "普考少 3 成 8",
+   "t": 567.57,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_limits",
+   "value": "回答不了",
+   "t": 576.37,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_limits",
+   "value": "申報人數大起大落",
+   "t": 599.53,
+   "source": "證交所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_limits",
+   "value": "位子的現金包",
+   "t": 609.17,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_outro",
+   "value": "公司怎麼分獲利",
+   "t": 618.51,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_outro",
+   "value": "原地或後退",
+   "t": 628.39,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_outro",
+   "value": "差距變小",
+   "t": 640.31,
+   "source": "報告",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "廣達和統一：同一格出發，5 年差 68 萬"
+  },
+  {
+   "t": 46.66,
+   "name": "這份報告量的是位子"
+  },
+  {
+   "t": 97.05,
+   "name": "拉開差距的是分獲利的公式"
+  },
+  {
+   "t": 141.14,
+   "name": "扣掉物價：原地或後退"
+  },
+  {
+   "t": 189.44,
+   "name": "整把尺拉長：4 倍變 5.1 倍"
+  },
+  {
+   "t": 231.04,
+   "name": "5 年的形狀：踩台階、雲霄飛車"
+  },
+  {
+   "t": 281.51,
+   "name": "後半場才開跑：廣達"
+  },
+  {
+   "t": 333.35,
+   "name": "5 年總共發出多少現金"
+  },
+  {
+   "t": 376.19,
+   "name": "每年拿 2 成薪水買 0050"
+  },
+  {
+   "t": 424.73,
+   "name": "排名有變嗎？"
+  },
+  {
+   "t": 473.28,
+   "name": "2026 年推得到的 3 塊"
+  },
+  {
+   "t": 520.08,
+   "name": "番外：真正的同梯是公教"
+  },
+  {
+   "t": 569.57,
+   "name": "該離職嗎？報告回答不了"
+  },
+  {
+   "t": 614.55,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}
