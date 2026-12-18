@@ -1,0 +1,60 @@
+03 · 收斂
+兩頭往中間收
+如果 02 是對的，應該看得到兩個方向的移動：從「全用畫的」出發的產品把推理交出去，從「全用 prompt」出發的產品把確定性加回來。2026 年兩邊都有。
+產品
+出發點
+2026 年做了什麼
+級
+Dify
+全用畫的
+8 月 27 日 New Agent 進 beta：模型驅動的 ReAct 迴圈，加上隔離的 Linux sandbox，以及 Skills 與 MCP 工具。Agent 變成可以被多條 workflow 重用的資源
+L4
+騰訊雲 ADP 4.0
+全用畫的
+6 月 5 日發佈，新增支援 agentic loop 的 Claw 模式，Agent 與 Workflow 可以雙向互調。副總裁的說法是模糊開放的事交給 agent，確定的流程交給 workflow，省 token
+L3
+Gumloop
+全用畫的
+改以 agent 當主要介面，workflow 變成 agent 可以呼叫的東西
+L3
+Coze 3.0
+全用畫的
+5 月底發佈，支援多人多 agent 協作，可接 Claude Code、Codex CLI。三個月後團隊併入豆包
+L3
+Salesforce Agentforce
+全用 prompt
+新版 builder 2 月 GA，加入 Agent Script，把確定性執行和 LLM 推理分開。文件寫的原則：能表達成程式的決策，就寫成邏輯
+L1
+Google Gemini Enterprise
+全用 prompt
+4 月的 Agent Designer 可用自然語言或視覺流程建 agent，把生成式步驟和確定性的業務規則組在一起
+L3
+兩邊收到同一個形狀：確定性的外框，裡面放 agent 節點，關鍵動作前停下來等人。Dify 官方轉載的一篇社群文章把分工講成一句話，agent 負責判斷與選擇，workflow 負責順序與邊界L2。微軟的 Copilot Studio 文件也是同一個結構：flow 可以呼叫 agent，也可以放人工審核步驟L1。
+有人量過比例
+Zapier 從 1,500 家企業客戶裡取 AI workflow 採用最深的前四分之一，共 375 家，統計這些 workflow 的步驟組成L2。
+18%
+採用最深的那一群，AI workflow 裡 AI 步驟的佔比。
+步驟類別
+佔比
+AI 步驟
+18%
+分支與閘門
+17%
+訊息
+15%
+邏輯與格式
+14%
+其他應用動作
+13%
+紀錄與資料儲存
+12%
+工單與待辦
+7%
+排程與流程控制
+4%
+這個數字有兩個限制。它是賣 workflow 的廠商自己的資料，而且只看前 25%。同一份報告說只把 AI 留給推理步驟可以省 71% 成本，那是用 24 條 workflow 建模估出來的，報告自己註明不是客戶實測。18% 我當事實用，71% 只當方向。
+有人一年前就講過
+2025 年 10 月，OpenAI 在 DevDay 推出 Agent Builder 的隔天，LangChain 的 Harrison Chase 寫了一篇解釋為什麼 LangChain 不做視覺 workflow builder。他的論點是這類產品被兩頭擠：複雜度低的交給 no-code agent，複雜度高的要寫成程式碼，中間那段越來越窄L2。LangChain 後來做的是用自然語言描述來建 agent 的工具，2026 年 1 月 GA，3 月改名 LangSmith FleetL1。
+八個月後 OpenAI 宣佈淘汰 Agent Builder。遷移指南只給兩條路，Agents SDK 或 Workspace Agents。一條是程式碼，一條是自然語言。
+
+EP85 thread 12/18 查核：OpenAI deprecations 頁與 Migrate from Agent Builder 指南：2026-06-03 宣佈淘汰、2026-11-30 關閉，去處是 Agents SDK（程式碼）或 ChatGPT Workspace Agents（自然語言）；Agent Builder 2025-10-06 DevDay 推出。Flowise sunset 頁（經搜尋摘要）：2026-07-27 宣佈並凍結程式碼、8/10 封存 repo、8/31 核心團隊退出，Apache 2.0 可 fork；Workday 2025-08-14 收購。Bloomberg 2026-05-12：SAP 投資 n8n，估值 52 億美元（前一輪 25 億），嵌進 Joule Studio。Coze 企業版：10/29 公告、11/30 停止新售、最晚 2027-12-31 下線，個人版不在範圍（36氪、人人都是產品經理轉述）。Zapier 官方 blog：領先採用者的 workflow 步驟裡 AI 只佔 18%（375 家）。Coze 模型下線頁（doubao-seed-2-0-lite 先被建議、後被下線）容器打不開，沿用報告作者讀官方頁的說法。
