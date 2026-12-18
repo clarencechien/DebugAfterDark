@@ -1,0 +1,112 @@
+{
+ "note": "PACE B (Clarence 12/17: Shorts use pace B from EP32): rendered from the tighten.py shadow folder (tools/webvideo/tighten.py episodes/<ep> <out> --src <dewhistled wav> --tempo 1.04), i.e. python3 tools/make_short.py <out>/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s); cues copied from the paced srt; audio is already dewhistled. On-screen numbers in digits.",
+ "label": "EP29",
+ "audio": {
+  "start": 3.462,
+  "end": 37.1
+ },
+ "endcard_s": 2.0,
+ "cue_end": 33.638,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "2020 年・非主管年薪中位數",
+   "box": "同一格出發",
+   "label": "廣達 111 萬，統一 105 萬",
+   "source": "證交所"
+  },
+  {
+   "at": 12.084,
+   "type": "number",
+   "top": "5 年後（2025）",
+   "box": "差 68 萬",
+   "label": "廣達 172 萬，統一 104 萬",
+   "source": "證交所"
+  },
+  {
+   "at": 22.502,
+   "type": "number",
+   "top": "台積電 vs 鴻海",
+   "box": "16 → 113 萬",
+   "label": "當年差距 → 5 年後差距",
+   "source": "證交所"
+  },
+  {
+   "at": 29.641,
+   "group": "q",
+   "type": "choice",
+   "title": "同一個起點，差在哪？",
+   "options": [
+    "行業？",
+    "誰比較認真？"
+   ],
+   "shown": 2
+  }
+ ],
+ "cues": [
+  [
+   0.0,
+   "同梯不同命？"
+  ],
+  [
+   1.784,
+   "2020年"
+  ],
+  [
+   3.014,
+   "廣達非主管員工的年薪\n中位數是111萬"
+  ],
+  [
+   7.437,
+   "統一是105萬\n2家站在同一格"
+  ],
+  [
+   11.036,
+   "只差6萬"
+  ],
+  [
+   12.084,
+   "你猜5年後會變怎樣？"
+  ],
+  [
+   14.438,
+   "廣達衝到172萬\n統一104萬"
+  ],
+  [
+   18.204,
+   "幾乎停在原地\n兩邊一口氣差了68萬"
+  ],
+  [
+   22.502,
+   "往上一格也一樣\n台積電跟鴻海"
+  ],
+  [
+   25.164,
+   "當年只差16萬\n5年後差了113萬"
+  ],
+  [
+   29.641,
+   "同一個起點\n5年後到底差多少"
+  ],
+  [
+   32.555,
+   "又是差在哪裡？"
+  ]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP29・10 分鐘",
+  "lines": [
+   "扣掉物價，多數位子原地或後退",
+   "每年 2 成薪水買 0050 會怎樣"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "1.5": "01-open",
+  "15.0": "02-gap",
+  "26.0": "03-tsmc",
+  "32.0": "04-question"
+ }
+}
