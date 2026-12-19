@@ -33,7 +33,7 @@ def related_of(short_id, timeout=20):
     out = set()
     for m in re.finditer(r'"reelCarouselButtonViewModel"', html):
         w = re.search(r'"url":"/watch\?v=([\w-]{11})', html[m.end():m.end() + 3000])
-        if w:
+        if w and w.group(1) != short_id:   # 沒設相關影片時只有「AI」標籤按鈕，往後 3000 字會撈到 Short 自己（EP23，12/19）
             out.add(w.group(1))
     return out
 
