@@ -1825,14 +1825,14 @@
   "Q50": {
    "kind": "report",
    "title": "人人都在自架 agent（OpenClaw、Hermes、一堆仿品），真的有必要嗎？自己架的，比得過直接用現成的嗎？讓 AI 分飾 CEO、CFO、CIO 開會，是在切工作省上下文，還是在 cosplay？給 agent 加 3D／2D 虛",
-   "stage": "已上線",
+   "stage": "等你看",
    "series": "AI／工作",
-   "updatedAt": "2026-12-17T15:58:23+08:00",
-   "updatedBy": "auto-research thread",
+   "updatedAt": "2026-12-19T18:06:06+08:00",
+   "updatedBy": "api_draft.py",
    "priority": 37,
-   "version": "v2",
+   "version": "v3",
    "files": {
-    "report": "research/runs/2026-W51/api/Q50-report-v2.html"
+    "report": "research/runs/2026-W51/api/Q50-report-v3.html"
    },
    "replaced": [
     {
@@ -1846,9 +1846,28 @@
      "old": "research/runs/2026-W51/api/Q50-report.html",
      "at": "2026-12-17",
      "why": "report-finish 完成，規格 9/10，製作痕跡 2"
+    },
+    {
+     "field": "version",
+     "old": "v2",
+     "at": "2026-12-19",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 2"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W51/api/Q50-report-v2.html",
+     "at": "2026-12-19",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 2"
     }
    ],
-   "url": "https://imitator.ai-apps.work/r/self-hosted-agent-side-job"
+   "url": "https://imitator.ai-apps.work/r/self-hosted-agent-side-job",
+   "waitingOn": {
+    "who": "clarence",
+    "what": "看 Q50 報告 v3",
+    "where": "自動研究 thread",
+    "say": "Q50 可以上（或說要改哪裡）",
+    "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
+   }
   },
   "Q45": {
    "kind": "report",
