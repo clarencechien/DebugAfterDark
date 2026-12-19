@@ -1,0 +1,50 @@
+頁 10 · Grok Bot 的群聊 · 官方文件對過
+群聊功能還在，官方已經不主推；文件明寫每一則 Bot 訊息都算用量
+時間
+官方怎麼講
+08-11 發表
+「Grok Bot gives you a small team that can work in parallel」「You can also place Bots in a group chat where they can coordinate on their own」。另有一個管專業 Bot 的「chief of staff」Bot
+11-11 正式版
+三個重點是「Multiplayer teammates」（共用 Bot，進 Slack、Teams、視訊會議）、「Proactive teammates」、「More capable teammates」。沒提群聊
+11-16 案例
+會計案例：「Five Grok Bots … each own an accounting job end to end」。一個 Bot 一份工作，不是開會
+現在的文件
+一個群組放 2 到 6 個 Bot。你發言時由 Bot 自己決定誰回；Bot 可以在群組裡分工，也可以私下互傳。沒有開關能禁止 Bot 互傳，只能用講的。核准請求、登入、信件草稿不會出現在群組裡
+來源：Introducing Grok Bot、正式版公告、grok.com/news、Message and collaborate。新聞列表 8 月以後沒有再以群聊為主題的文章。X 上的「Grok Bot communities」是讓人加入的分組群聊，不是 Bot 群聊（轉述）。
+會不會燒 token：會，官方自己寫的
+文件寫每一則 Bot 回覆都算用量，
+"including replies in a group and messages between Bots"
+"Fewer Bots in a group therefore means fewer replies"
+（包含群組裡的回覆和 Bot 之間的訊息。群組裡 Bot 少，回覆就少。）官方的建議是每個階段只設一個負責的 Bot，因為「Parallel handoffs create duplicate work and noisy updates」（平行交接會造成重複工作和很吵的更新）。
+不只是燒 token
+xAI 文件寫的「重複工作、更新很吵」，跟頁 09 那四種集體失敗是同一種現象。Anthropic 12 月 15 日的報告寫自家的做法是「People usually talk to one agent that coordinates a team.」（人通常只跟一個負責協調的 agent 講話），agent 之間的訊息放在另外的頻道。本站〈迴圈工程〉講過原因：模型在執行時自己決定順序，第 9 步錯了，後面每一步都建在錯的前提上；流程寫死，才能把錯誤關在單一節點。
+證據的強度要分開。「群聊比較燒 token」有官方文件撐。「群聊比較容易出錯」是兩家公司各自的觀察，沒有人直接比過 Grok Bot 群聊和單一 Bot 的品質（查不到）。
+一群 AI 在群組裡互相回話，每一句都算錢；官方自己也建議群組裡少放幾個 Bot。
+
+頁 11 · 分角色 · 頭銜沒用，規格有用
+「你是財務長」沒有用；有用的角色帶著自己的資料、權限和規格
+讓 AI 分飾 CEO、CFO、CIO 開會，賣的是「分了角色，決策比較周全」。研究把角色分成兩種，結果相反。
+只有頭銜的：沒有用。Zheng 等人準備了 162 個角色，用 4 個模型家族答 2,410 題事實題。摘要的原話是加人設「does not improve model performance across a range of questions」，每個角色的效果接近隨機。
+帶著規格的：有用。ChatDev 讓 AI 分飾執行長、技術長、程式設計師、測試員合寫小軟體。把所有角色設定拿掉，品質分數從 0.3953 掉到 0.2212。
+拿掉帶規格的角色：品質少四成四，跑得起來的少三成四
+有角色拿掉角色
+ChatDev 拿掉所有角色設定前後的品質分數和可執行率0.000.250.500.751.000.40品質分數有角色0.22品質分數拿掉角色0.88可執行率有角色0.58可執行率拿掉角色
+ChatDev 的消融實驗（把一個設計拿掉，看結果差多少）。兩個指標都是 0 到 1。降幅 44% 和 34% 是自己算的。模型是 GPT-3.5。來源：ChatDev 論文表 4。
+圖的數字指標
+有角色
+拿掉所有角色
+變化（自己算的）
+品質分數
+0.3953
+0.2212
+−44%
+可執行率
+0.88
+0.58
+−34%
+它拿掉的是規格。論文的例子是給程式設計師的角色寫上「偏好圖形介面設計」，產出就有圖形介面；拿掉之後只做命令列程式。柏克萊的 MAST 研究標註了 1,642 條多 agent 的執行紀錄，只把 ChatDev 的角色規格寫清楚（例如誰有最後決定權），成功率多 9.4%；加一道檢查成品有沒有達成目標的驗證，多 15.6%。兩個都是改規格，沒有多加角色。
+所以有用的「角色」是三樣東西：
+各自的上下文。看得到別人沒看到的資料，或刻意不看某些資料。
+各自的權限。能動的工具、能花的預算跟別人不同。
+各自的規格。產出長什麼樣、誰說了算，寫得清楚。
+典型的「AI 董事會」是同一份資料、同一個模型、沒有各自的工具，三個頭銜輪流發言，三樣都沒有。主打「零員工公司」的開源框架 Paperclip（12.2 萬顆星）則寫每個角色有上司、頭銜、職務說明，另外還有回報線、權限和預算上限，後面這幾樣是有用的那一種。
