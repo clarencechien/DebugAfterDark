@@ -3,6 +3,8 @@
 2026-11-26 用實際用量算的。圖解：<https://claude.ai/artifact/JcZ21ADGUqAknXx5eSFTba>（private）。
 之前的推算在 [`recipe.md`「時間與費用」](recipe.md#時間與費用一集約-7-到-9-分鐘)，那張表沒算重生成。
 
+**12/19 起 TTS 預設走 Batch**（Clarence 決定，EP87 起；`make_podcast.py episode` 不用再加 `--batch`，`--no-batch` 才走一般呼叫）。EP73–86 都沒開。
+
 ## 目前的發現
 
 數字是 Gemini 的估算（`tools/usage_log.py`：回應的 token 數 × 價目表，寫在 `/mnt/project-files/factory/usage.jsonl`），

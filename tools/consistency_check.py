@@ -8,7 +8,8 @@ pace; on EP00 a 700 Hz seam and a 27% pace jump were audible while every check b
 pace more than 10% from the episode median.
 Per segment: median pitch, spectral centroid, loudness, speaker similarity to the previous/next segment and to the
 episode average (Resemblyzer). A segment is flagged when any of these is off:
-  neighbour similarity < 0.93, pitch more than 6 Hz from the episode median,
+  neighbour similarity < 0.93, similarity to the episode average < 0.96 (EP85: Clarence heard s01/s09 at 0.960/0.949
+  as "a different voice, caught a cold"; shipped EP76-85 are all >= 0.97), pitch more than 6 Hz from the episode median,
   centroid more than 350 Hz from the episode median, loudness more than 1 dB from the median.
 Fix a flagged segment with:  make_podcast.py episode --only <id> --add-takes 3 ...  then select_takes.py --reuse --consistency.
 """
@@ -20,7 +21,7 @@ from compare_voices import load, f0_track, centroid
 from make_podcast import measure_lufs, wav_duration, spoken_chars
 import measures
 
-LIMITS = {"neighbour_sim": 0.93, "pitch_hz": 6.0, "centroid_hz": 350.0, "lufs_db": 1.0, "seam_hz": 400.0, "pace": 0.10}
+LIMITS = {"neighbour_sim": 0.93, "episode_sim": 0.96, "pitch_hz": 6.0, "centroid_hz": 350.0, "lufs_db": 1.0, "seam_hz": 400.0, "pace": 0.10}
 
 def main(a):
     from resemblyzer import VoiceEncoder, preprocess_wav
@@ -40,6 +41,7 @@ def main(a):
         prev = float(E[k] @ E[k - 1]) if k else None; nxt = float(E[k] @ E[k + 1]) if k < len(ids) - 1 else None
         issues = []
         if prev is not None and prev < LIMITS["neighbour_sim"]: issues.append(f"跟上一段不像 {prev:.3f}")
+        if float(E[k] @ mean) < LIMITS["episode_sim"]: issues.append(f"跟整集不像 {float(E[k] @ mean):.3f}")
         if abs(F[k] - mf) > LIMITS["pitch_hz"]: issues.append(f"音高偏 {F[k] - mf:+.1f} Hz")
         if abs(C[k] - mc) > LIMITS["centroid_hz"]: issues.append(f"音色偏{'亮' if C[k] > mc else '暗'} {C[k] - mc:+.0f} Hz")
         if abs(L[k] - ml) > LIMITS["lufs_db"]: issues.append(f"響度偏 {L[k] - ml:+.1f} dB")
