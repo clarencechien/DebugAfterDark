@@ -1,0 +1,519 @@
+{
+ "episode": "ep40-house-rules",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 42.569,
+   "gap_silence": [
+    3.12,
+    3.61
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 43.169,
+   "end": 52.289,
+   "method": "cross-correlation, peak ratio 11.9",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 52.889,
+   "fit": 52.889,
+   "end": 88.37,
+   "gap_silence": [
+    51.93,
+    52.9
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_player",
+   "start": 88.97,
+   "fit": 88.97,
+   "end": 134.429,
+   "gap_silence": [
+    88.21,
+    89.22
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_exam",
+   "start": 135.029,
+   "fit": 135.029,
+   "end": 177.849,
+   "gap_silence": [
+    134.18,
+    135.26
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_hell",
+   "start": 178.449,
+   "fit": 178.449,
+   "end": 241.12,
+   "gap_silence": [
+    177.54,
+    178.55
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_fair",
+   "start": 241.72,
+   "fit": 241.729,
+   "end": 301.74,
+   "gap_silence": [
+    240.69,
+    241.72
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_unwritten",
+   "start": 302.34,
+   "fit": 302.36,
+   "end": 364.79,
+   "gap_silence": [
+    301.49,
+    302.34
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_change",
+   "start": 365.39,
+   "fit": 365.39,
+   "end": 408.52,
+   "gap_silence": [
+    364.52,
+    365.48
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_house",
+   "start": 409.12,
+   "fit": 409.12,
+   "end": 476.6,
+   "gap_silence": [
+    408.17,
+    409.27
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_answer",
+   "start": 477.2,
+   "fit": 477.23,
+   "end": 534.37,
+   "gap_silence": [
+    476.28,
+    477.2
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_outro",
+   "start": 534.97,
+   "fit": 534.98,
+   "end": 572.491,
+   "gap_silence": [
+    534.31,
+    534.97
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你有聽過智性戀這個詞嗎？",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.02,
+     "error_s": 0.02
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 568.41,
+     "speech_onset_video_t": 568.44,
+     "error_s": 0.03
+    },
+    {
+     "point": "數字句",
+     "cue": "他參加過5個生存節目／每一次都拿冠軍",
+     "video_t": 13.76,
+     "speech_onset_video_t": 14.64,
+     "error_s": 0.88
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "上一集我們聊《黑白大廚》",
+     "video_t": 49.29,
+     "speech_onset_video_t": 49.31,
+     "error_s": 0.02
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "還要問哪些事根本沒寫／就算跳去寫規則",
+     "video_t": 555.21,
+     "speech_onset_video_t": 555.23,
+     "error_s": 0.02
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 167,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 11,
+   "shortest_s": 39.6,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 30,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s03_exam",
+     "figure": "visuals/chart-exam.png",
+     "t": 148.03,
+     "source": "報告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_fair",
+     "figure": "visuals/chart-produce.png",
+     "t": 253.54,
+     "source": "報告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_change",
+     "figure": "visuals/chart-rules.png",
+     "t": 375.15,
+     "source": "報告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_house",
+     "figure": "visuals/chart-layers.png",
+     "t": 451.12,
+     "source": "報告",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "God東民",
+   "t": 7.48,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "5 個節目 5 冠",
+   "t": 16.28,
+   "source": "TV리포트",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "規則誰寫的？",
+   "t": 23.44,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "規則書沒寫的",
+   "t": 31.92,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "第 3 季已播完",
+   "t": 64.61,
+   "source": "Netflix",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "3 件事",
+   "t": 75.93,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_player",
+   "value": "讀懂別人的規則",
+   "t": 105.09,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_player",
+   "value": "史上最強",
+   "t": 117.25,
+   "source": "텐아시아",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_player",
+   "value": "請來了惡魔",
+   "t": 123.81,
+   "source": "재경일보",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_exam",
+   "value": "30 幾取 1",
+   "t": 140.74,
+   "source": "YTN",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_exam",
+   "figure": "visuals/chart-exam.png",
+   "t": 148.03,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_exam",
+   "value": "舊規則最後一屆",
+   "t": 161.19,
+   "source": "세계일보",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_hell",
+   "value": "地獄朝鮮",
+   "t": 181.94,
+   "source": "주간경향",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_hell",
+   "value": "接近 6 成",
+   "t": 196.29,
+   "source": "세계일보",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_hell",
+   "value": "代替的滿足",
+   "t": 224.11,
+   "source": "마이데일리",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_hell",
+   "value": "怕被擠出線外",
+   "t": 235.23,
+   "source": "韓國文化內容振興院",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_fair",
+   "figure": "visuals/chart-produce.png",
+   "t": 253.54,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_fair",
+   "value": "100 韓元",
+   "t": 273.84,
+   "source": "뉴데일리",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_fair",
+   "value": "對「局歪不歪」敏感",
+   "t": 287.92,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_unwritten",
+   "value": "退出候選",
+   "t": 319.34,
+   "source": "OSEN",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_unwritten",
+   "value": "被提告",
+   "t": 331.46,
+   "source": "텐아시아",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_unwritten",
+   "value": "優勢變負債",
+   "t": 360.23,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_change",
+   "figure": "visuals/chart-rules.png",
+   "t": 375.15,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_change",
+   "value": "誰有權改",
+   "t": 400.67,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_house",
+   "value": "張東民設計遊戲",
+   "t": 416.78,
+   "source": "twig24",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_house",
+   "value": "照桌布做",
+   "t": 443.68,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_house",
+   "figure": "visuals/chart-layers.png",
+   "t": 451.12,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_answer",
+   "value": "別人的",
+   "t": 477.6,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_answer",
+   "value": "讀不到預設",
+   "t": 490.33,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_answer",
+   "value": "多問 3 句",
+   "t": 496.6,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_answer",
+   "value": "讀完再問 3 句",
+   "t": 516.4,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "公開≠照著走",
+   "t": 534.45,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "誰能改、舊帳怎麼算",
+   "t": 543.33,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "哪些根本沒寫",
+   "t": 552.21,
+   "source": "報告",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "God東民：5 個生存節目、5 次冠軍"
+  },
+  {
+   "t": 39.57,
+   "name": "這集不爆雷，今晚只講 3 件事"
+  },
+  {
+   "t": 85.37,
+   "name": "他的本事：讀懂別人寫的規則"
+  },
+  {
+   "t": 131.43,
+   "name": "韓國把人生辦成考試：修能重考生 23 年最多"
+  },
+  {
+   "t": 174.85,
+   "name": "地獄朝鮮：下了班為什麼還看生存節目"
+  },
+  {
+   "t": 238.12,
+   "name": "規則公開，不保證有人照著走：Produce 101"
+  },
+  {
+   "t": 298.74,
+   "name": "栽在沒寫下來的那一條"
+  },
+  {
+   "t": 361.79,
+   "name": "規則會改：台灣勞保 65 歲早就寫好了"
+  },
+  {
+   "t": 405.52,
+   "name": "他要去寫規則了：21 點牌桌的 3 層"
+  },
+  {
+   "t": 473.6,
+   "name": "讀完還不夠：多問 3 句"
+  },
+  {
+   "t": 531.37,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}

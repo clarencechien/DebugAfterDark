@@ -1,0 +1,125 @@
+{
+ "note": "PACE B (Clarence 12/17: Shorts use pace B from EP32): rendered from the tighten.py shadow folder (tools/webvideo/tighten.py episodes/<ep> <out> --src <dewhistled wav> --tempo 1.04), i.e. python3 tools/make_short.py <out>/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s); cues copied from the paced srt; audio is already dewhistled. On-screen numbers in digits.",
+ "label": "EP40",
+ "audio": {
+  "start": 3.462,
+  "end": 38.95
+ },
+ "endcard_s": 2.0,
+ "cue_end": 35.488,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "你聽過嗎？",
+   "box": "智性戀",
+   "label": "看到別人很聰明，就覺得超性感"
+  },
+  {
+   "at": 6.872,
+   "type": "number",
+   "top": "韓國網友叫張東民",
+   "box": "God東民",
+   "label": "第 3 季開播前：5 個生存節目，5 次冠軍",
+   "source": "TV리포트"
+  },
+  {
+   "at": 17.285,
+   "type": "number",
+   "top": "他贏了那麼多次",
+   "box": "規則誰寫的？",
+   "label": "不是要誇他"
+  },
+  {
+   "at": 24.287,
+   "type": "number",
+   "top": "答案是",
+   "box": "一條都沒有",
+   "label": "每一套都是製作單位設計的"
+  },
+  {
+   "at": 26.48,
+   "type": "number",
+   "top": "第 3 季的決賽",
+   "box": "規則書沒寫的",
+   "label": "最會讀規則的人碰上了"
+  },
+  {
+   "at": 33.287,
+   "group": "q",
+   "type": "choice",
+   "title": "最會讀規則的人，坐在誰的牌桌上？",
+   "options": [
+    "自己的？",
+    "別人的？"
+   ],
+   "shown": 2
+  }
+ ],
+ "cues": [
+  [
+   0.0,
+   "你有聽過智性戀這個詞嗎？"
+  ],
+  [
+   2.692,
+   "就是看到別人很聰明\n會覺得對方超級性感"
+  ],
+  [
+   6.872,
+   "韓國網友叫張東民 God東民"
+  ],
+  [
+   10.218,
+   "因為在《魔鬼的計謀》\n第3季開播之前"
+  ],
+  [
+   12.91,
+   "他參加過5個生存節目\n每一次都拿冠軍"
+  ],
+  [
+   17.285,
+   "不過這集不是要誇他"
+  ],
+  [
+   19.229,
+   "我想問的是另一件事\n他贏了那麼多次"
+  ],
+  [
+   22.033,
+   "規則有哪一條是他寫的？"
+  ],
+  [
+   24.287,
+   "答案是一條都沒有"
+  ],
+  [
+   26.48,
+   "而且到了第3季的決賽\n這個最會讀規則的人"
+  ],
+  [
+   30.172,
+   "碰到了一條\n規則書上根本沒寫的東西"
+  ],
+  [
+   33.287,
+   "所以他到底坐在誰的牌桌上？"
+  ]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP40・9 分鐘",
+  "lines": [
+   "韓國為什麼這麼愛看生存節目",
+   "21 點牌桌的 3 層"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "1.5": "01-open",
+  "10.0": "02-god",
+  "25.0": "03-none",
+  "30.0": "04-unwritten",
+  "34.5": "05-question"
+ }
+}
