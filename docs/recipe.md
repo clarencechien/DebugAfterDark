@@ -346,7 +346,7 @@ python3 tools/match_voice.py track episodes/<ep>   # 聲紋跟參考錄音比，
 
 **每集的 PR 只動 `episodes/<ep>/`**。兩集常常同時做，兩個 PR 只要改到同一個共用檔（以前是 `docs/report-candidates.md` 的製作中表和 `voices/drift.json`），後合的那個一定衝突。所以進度、聲紋、QA 都寫在那一集自己的資料夾，彙整的表用腳本現算。`git diff --name-only origin/main` 出現 `episodes/<ep>/` 以外的檔案，就拆成另一個 PR。
 
-**工廠儀表板會自己更新**：PR 開、關、合併到 main 時，GitHub Action（`.github/workflows/factory-state.yml`）會重算 `dashboard-data` 分支的 `repo.json`，每 4 小時也會再算一次，不用手動跑。儀表板讀不到 GitHub 時才用專案檔案的備份 `factory/repo.json`，想更新備份就跑 `python3 tools/factory_status.py`（幾秒、不花 token）。
+**工廠儀表板會自己更新**：PR 開、關、合併到 main 時，GitHub Action（`.github/workflows/factory-state.yml`）會重算 `dashboard-data` 分支的 `repo.json`，每 4 小時也會再算一次，不用手動跑。儀表板讀不到 GitHub（Clarence 的 GitHub 連接器失敗）時才用專案檔案的備份 `factory/repo.json` 和 `factory/view.json`，頁面頂端會寫「⚠ 讀不到 GitHub，顯示專案資料夾 X/X HH:MM 的備份」。備份要更新就把 `dashboard-data` 分支的兩個檔案原樣複製過去：`git fetch origin dashboard-data && git show origin/dashboard-data:repo.json > /mnt/project-files/factory/repo.json && git show origin/dashboard-data:view.json > /mnt/project-files/factory/view.json`（幾秒、不花 token）。
 
 ## 10. Short（長片公開後）
 
