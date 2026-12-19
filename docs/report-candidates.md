@@ -108,13 +108,14 @@ python3 tools/progress.py --done   # 已做（依集數）
 | 12/22 | EP83 | AI | [ai-power-which-segment](https://imitator.ai-apps.work/r/ai-power-which-segment)（Q41 AI 機房最缺的是插頭；R04 已併入） | 🟢 自動研究 |
 | 12/23 | EP84 | AI | [agent-arch-5](https://imitator.ai-apps.work/r/agent-arch-5)（架構系列） | 🟢 工程師向 |
 | 12/24 | EP85 | AI | [agent-arch-6](https://imitator.ai-apps.work/r/agent-arch-6)（架構系列） | 🟢 工程師向 |
-| 12/25 | EP86 | AI | Q05 AI 幻覺有變少嗎 | 🟡 排第 19，約 12/18 跑（11-30 從 12/19 往後） |
+| 12/25 | EP86 | AI | [self-hosted-agent-side-job](https://imitator.ai-apps.work/r/self-hosted-agent-side-job)（Q50 自己架 AI 助理，你就多了一份兼差；Q161 的前篇） | 🟢 已上線；12-19 取代 Q05 |
 | 12/26 | EP87 | **錢** | 推薦 #15 保險課番外 | 預排 |
-| 12/27 | EP88 | AI | R01 致命三要素對帳 | 🟡 排第 20，約 12/19 跑（11-30 從 12/20 往後） |
-| 12/28 | EP89 | AI | R02 Robotaxi 對帳 | 🟡 排第 21，約 12/20 跑（11-30 從 12/25 往後） |
-| 12/29 | EP90 | AI | Q42 人退出迴圈之後，誰在把關？（延伸〈工具在手，怎麼用才算數？〉，接鏡子篇 EP53） | 🟡 排第 14，約 12/13 跑 |
-| 12/30 | EP91 | AI | Q44 AI 寫程式從聊天走到管一隊 agent | 🟡 排第 15，約 12/14 跑；可配後備 incumbents-are-coming |
+| 12/27 | EP88 | AI | [life-system-most-dont-need](https://imitator.ai-apps.work/r/life-system-most-dont-need)（Q161 要把人生放進系統嗎；接 Q50 前篇，跨年前寫新年計畫，開場用 Muse 在 PChome 結帳的實例） | 🟢 已上線；12-19 取代 R01 |
+| 12/28 | EP89 | AI | [musk-code-ends-typing-shrinks](https://imitator.ai-apps.work/r/musk-code-ends-typing-shrinks)（Q143 寫程式年底消失？年底對帳，接 EP79 轉職班） | 🟢 已上線；12-19 取代 R02 |
+| 12/29 | EP90 | AI | [ai-watch-pin-old-trick-anyone-can-try](https://imitator.ai-apps.work/r/ai-watch-pin-old-trick-anyone-can-try)（Q200 AI 偷看你打密碼；有幾段靠畫面，寫稿要改成用聽的講） | 🟢 已上線；12-19 取代 Q42 |
+| 12/30 | EP91 | AI | [robot-ramen-how-many-shops](https://imitator.ai-apps.work/r/robot-ramen-how-many-shops)（Q99 機器人煮拉麵） | 🟢 已上線；12-19 取代 Q44 |
 
+- **12-19 換五格（Clarence「先照你推的 更新12月的」）**：Q05、R01、R02 是暫停中的 GPT 初稿，Q42、Q44 還排在佇列很後面（優先 110、111），12/25、12/27–12/30 都趕不上。改排已上線、還沒做成 podcast 的 AI 報告：Q50（Q161 前篇，先上）、Q161、Q143、Q200、Q99；Q72 claude-sabotage-slower-not-worse 移到 1 月第一個 AI 日（講 Anthropic，要講利益揭露）。錢日不動。
 - **11-30 改一天一集時怎麼重排**：報告和順序都沒換，12/5 起一天放一篇，同一批報告從排到 12/16 拉長到 12/28。原本同一天的兩篇（例如 Q35＋Q36）改成連續兩天。錢日照舊每五天一次（12/6、12/11、12/16、12/21、12/26），每次一集；上下篇分在連續兩個錢日（Meta 上 12/6、下 12/11；ETF 1 12/16、2 12/21），開頭要用「上一集錢的題目」接回來。調過順序的只有錢：ETF 提前到 12/16、12/21（12/18 的 006208 分割表決夾在中間，兩集都能用），保險課番外 12/26、VT／40 歲 12/31（這兩篇已經做好報告，不怕晚）。
 - **11-30 晚上第二次調整**：自動研究把 Q05、R01、R02 往後排到 R13 前面（約 12/18、12/19、12/20 才跑），原本 12/19、12/20 的檔期趕不上，改排到 12/25、12/27、12/28，跑完到上架都留 5 天以上給 Clarence 審和做音檔。空出來的 12/19 放已經上線的 R06（從 12/27 提前），12/20 用後備 loop-engineering。錢日不動。12/29、12/30 排上自動研究的 Q42、Q44（Clarence 11/30）；12/31 是錢日 VT／40 歲。
 - **AI 後備**（🟢）：[incumbents-are-coming](https://imitator.ai-apps.work/r/incumbents-are-coming)（11-26 讓位；跟 Q44〈AI 寫程式從聊天走到管一隊 agent〉比較像，Q44 約 12/14 跑，上線後可配對）、[actor-to-durable-objects-v2](https://imitator.ai-apps.work/r/actor-to-durable-objects-v2)、[ai-economics](https://imitator.ai-apps.work/r/ai-economics)。
