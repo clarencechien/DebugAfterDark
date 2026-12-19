@@ -135,6 +135,7 @@ function link(text,url){return '<a href="'+safeUrl(url)+'" target="_blank" rel="
 function chip(text,kind){return '<span class="chip'+(kind?" "+kind:"")+'">'+esc(text)+'</span>';}
 var fmtDay = new Intl.DateTimeFormat("zh-TW",{timeZone:TZ,month:"numeric",day:"numeric",weekday:"short"});
 var fmtTime = new Intl.DateTimeFormat("zh-TW",{timeZone:TZ,hour:"2-digit",minute:"2-digit",hour12:false});
+var fmtStamp = new Intl.DateTimeFormat("zh-TW",{timeZone:TZ,month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false});
 var fmtSec = new Intl.DateTimeFormat("zh-TW",{timeZone:TZ,hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});
 var forceRender = false;   // 按「重新整理」：資料沒變也重畫，並說「沒變」
 var fmtKey = new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"});
@@ -169,11 +170,19 @@ function detailsKey(el){
   return (h ? h.textContent : "") + "|" + (sum ? sum.textContent.replace(/[0-9０-９]+/g,"#") : "");
 }
 var CACHE_KEY = "factory-dashboard-last";
+// 讀不到 GitHub 時退回專案資料夾的備份（factory/repo.json、view.json），要寫出備份是哪天的，不然舊資料看起來跟新的一樣
+function backupNote(d){
+  var r = d && d.repo, v = d && d.view;
+  if(!(r && r._via === "files") && !(v && v._via === "files")) return "";
+  var at = (r && r._via === "files" && r.generated) || (v && v.generated) || "";
+  var t = at ? new Date(at) : null;
+  return "⚠ 讀不到 GitHub，顯示專案資料夾 "+(t && !isNaN(t) ? fmtStamp.format(t) : "日期不明")+" 的備份";
+}
 function render(d, cached){
   var sig = JSON.stringify(d);
   if(!cached){ try { localStorage.setItem(CACHE_KEY, JSON.stringify({at: Date.now(), d: d})); } catch(e) {} }
   var same = sig === lastSig, force = forceRender; forceRender = false;
-  if(same && !force){ document.getElementById("loaded").textContent = fmtSec.format(new Date())+" 載入（資料沒變）"; return; }
+  if(same && !force){ var bn0 = backupNote(d); document.getElementById("loaded").textContent = fmtSec.format(new Date())+" 載入（資料沒變）"+(bn0 ? "　"+bn0 : ""); return; }
   lastSig = sig;
   function keys(){ var seen = {}; return Array.prototype.map.call(app.querySelectorAll("details"),function(el){ var k = detailsKey(el); seen[k] = (seen[k]||0)+1; return [k+"#"+seen[k], el]; }); }
   var state = {}, y = window.scrollY;
@@ -182,6 +191,8 @@ function render(d, cached){
   keys().forEach(function(x){ if(x[0] in state) x[1].open = state[x[0]]; });
   window.scrollTo(0, y);
   if(!cached) document.getElementById("loaded").textContent = fmtSec.format(new Date())+" 載入"+(same ? "（資料沒變）" : "");
+  var bn = backupNote(d), el = document.getElementById("loaded");
+  el.classList.toggle("stale", !!bn); if(bn) el.textContent += "　"+bn;
   if(cached) document.getElementById("loaded").textContent = "先顯示 "+fmtTime.format(new Date(cached))+" 的資料，更新中…";
 }
 // 打開時先畫上次存在這台裝置上的資料，讀完專案檔案再換成最新的（讀檔要一個一個來，要等十幾秒）
@@ -510,7 +521,7 @@ function _render(d){
        rowsOf(results.slice(0,8), resRow)+'<div class="opens"><a class="btn" href="'+REPORT_URL+'" target="_blank" rel="noopener">看完整成效報表</a></div>'}
   ]);
   var via = repo && repo._via === "github" ? '<span class="muted">GitHub 自動更新</span>' :
-    repo ? '<span class="muted stale" title="'+esc(repo._why||"")+'">⚠ 讀不到 GitHub，顯示專案資料夾的備份</span>' : "";
+    repo ? '<span class="muted stale" title="'+esc(repo._why||"")+'">'+esc(backupNote({repo: repo}))+'</span>' : "";
   // 流程圖：repo 的 docs/podcast-pipeline.svg，複製一份在專案檔案 factory/ 給這裡開
   pl += '<div class="opens"><a class="btn" href="#month" data-step="month">看排程</a>'+openBtn(path("factory/podcast-pipeline.svg"), "Podcast 製作流程圖", "看流程圖")+'</div>';
   html += '<section id="podcast">'+sectionHead("Podcast 線",repo,5,via)+pl+'</section>';
@@ -1017,10 +1028,13 @@ function loadView(){
   var ns = mcpNs === undefined ? window.claude.use("mcp").catch(function(){ return null; }) : Promise.resolve(mcpNs);
   return ns.then(function(m){
     mcpNs = m;
-    if(!m) return null;
+    var fallback = function(){ return readJson("factory/view.json").then(function(v){ v._via = "files"; return v; }, function(){ return null; }); };
+    if(!m) return fallback();
     return m.callTool(GH.server, "get_file_contents", {owner: GH.owner, repo: GH.repo, path: "view.json", ref: GH.ref}, {cache: false}).then(function(res){
-      return jsonFromToolResult(res, "items");
-    }, function(){ return null; });
+      var v = jsonFromToolResult(res, "items");
+      if(!v) return fallback();
+      v._via = "github"; return v;
+    }, function(e){ console.warn("github connector (view)", e); return fallback(); });
   });
 }
 // 還沒進 repo 的集數：集數 thread 在試聽前只把成品放在專案資料夾 episodes/epNN/（mp3＋epNN-review.md），
