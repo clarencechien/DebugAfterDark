@@ -1,0 +1,138 @@
+頁 00 · 答案先講
+現成的五家都上線了；自己架是多一份兼差，多開 agent 是拿 token 換時間
+先把詞講清楚。agent（代理人）是能自己讀資料、用工具、分好幾步把事情做完的 AI。這篇講的「AI 助理」是全天候的那一種：你沒開電腦它也在跑，早上整理信件、到了時間自己去查一件事，而且會先來找你。token 是模型計費的單位，讀進去和寫出來的字都算。
+現成的5 家Claude Duet、OpenAI dots、Meta Muse、xAI Grok Bot、Google Gemini agent。都跑在廠商的雲端虛擬機上，重要動作要你核准。各家官方頁 · 查詢日 2026-12-17
+自己架，自己顧723 對 4OpenClaw 和 Hermes Agent 的安全公告則數。兩個專案的預設值都是工具在你的主機上、用你的權限跑。GitHub 安全公告頁
+多不等於強0.38–0.91Anthropic 14 項內部測試的 team scaling factor。1 才是「每多一個 agent 都一樣有用」，沒有一項到 1。Anthropic 2026-12-15 · 公司自己的測試
+全天候的 AI 助理到 12 月已經五家都有現貨，一般人先用現成的就夠。自己架的分界是誰在維護，機器放家裡或放雲端都一樣；在台灣最實際的理由是通道（LINE、Telegram），而這個理由可能只撐到 LINE 自己推出 AI 助理。多開幾個 agent 是拿 token 換時間，不是換聰明。
+結論：五家現成的站得住，自己架和多開 agent 要看條件，台灣能不能用還有兩家不知道
+站得住的。
+五家大廠都有現成、會主動找你的 AI 助理。都跑在廠商的雲端虛擬機上，重要動作要你核准（頁 01）。
+自己架的預設值是工具在你的主機上、用你的權限跑。OpenClaw 安全公告 723 則，Hermes 4 則，其中 3 則高風險，最新一則在 12 月 16 日（頁 06）。
+多開 agent，每多一個幫得比前一個少。14 項測試的 team scaling factor 是 0.38 到 0.91，最難分工的是寫軟體（頁 09）。
+只加頭銜的角色不會變準。162 個角色、2,410 題的測試沒有提升（頁 11）。
+LINE 是台灣最多人用的通訊軟體，五家現成的都不支援。近八成民眾最常用它（頁 07）。
+要有這些條件才成立。
+「自己架比較省」，要你的時間不算錢、模型費沒失控。接 LINE 群組的話，還要推播量在每月 200 則免費額度內（頁 06、頁 08）。
+「自己架才值得」，要符合四種情況之一：通道現成的不給、模型要自己選或自己跑、資料不能交給助理廠商、或者就是想學。放在雲端主機也算自己架，維護責任一樣在你（頁 05）。
+「多個 agent 比較好」，要工作切得開、你在乎的是早點拿到結果，而且沒有共用的瓶頸。時間夠的話，小團隊最後會追上（頁 09）。
+「分角色有用」，要角色帶著各自的資料、權限和規格。讓幾個 Bot 在同一個群組自由發言，xAI 自己的文件建議少放、一個階段只留一個負責的（頁 10、頁 11）。
+「虛擬辦公室不花 token」，要畫面只讀 agent 本來就留下的紀錄（頁 12）。
+還不知道的。
+Claude Duet、OpenAI dots 用台灣帳號實際能不能用。官方沒排除也沒點名。Gemini agent 說「明年初」擴大，沒說哪些國家。
+LINE 自己的 AI 助理 2027 年推出後，第三方的自架 agent 還有沒有空間。
+自己架一個月實際要顧幾小時。只有賣代管的人算過。
+大團隊多花 2.5 倍、1.14 倍 token 這組倍數，題目不公開，沒有人獨立重做。
+群組裡多個 AI 一起回話，結果比一個 AI 好還是差。沒有人直接比過。
+台灣有沒有任何公司或機關，對員工自己架 agent 訂了規定。
+利益揭露
+本節目日常使用 Claude，Anthropic 的產品。這篇討論的 Claude Duet、排程任務、Claude Code、Managed Agents，和 OpenAI 的 dots、xAI 的 Grok Bot、Meta 的 Muse、Google 的 Gemini agent，以及開源的 OpenClaw、Hermes Agent 都是競爭關係。Anthropic 的文件和研究跟其他家用同一個標準處理，只當公司自己說的，數字不因出處加分。頁 09 的主要數字出自 Anthropic 的內部測試，那一頁另外標了限制。
+標記的意思：沒有另外標的，是開過官方或一手頁面。轉述 是只有媒體或二手整理。推論 是依來源推出來的，不是哪一份文件寫的。查不到 是找過但沒有可核對的來源。「自己算的」是用來源數字換算。
+
+頁 01 · 現成的有哪些 · 官方頁對過
+會主動找你的 AI 助理，12 月已經五家都有；台灣確定能用的是 Muse
+五家的共同點有三個：官方都用 proactive（主動）這個字；都跑在廠商那邊的雲端電腦或虛擬機，你的電腦可以關；寄信、付款這類動作前要你核准。差別在價格、地區和入口。
+產品
+什麼時候
+價格（美元／月）
+地區與台灣
+在哪跑、怎麼核准
+Claude Duet
+Anthropic
+10-21 研究預覽，限美國 Pro、Max，要排候補。12-10 取消候補
+含在 Pro 20、Max 100、Ultra 200、Team 每席 20，不另收費。Enterprise 可申請私人 beta
+150 多國，排除歐洲經濟區、英國、瑞士。頁面沒點名台灣；Anthropic 的支援地區清單有台灣，所以台灣可用是 推論
+Anthropic 的虛擬機和瀏覽器。寄信、付款前先問；買賣證券、帳戶之間轉帳，核准了也不做
+dots
+OpenAI
+09-29 發表，先給 Pro 和 Business Premium。12-14 開放到 Plus、Pro、所有 Business
+含在訂閱裡，第一個 dot 不另收費
+官方寫「全球」，12-14 起包含歐洲經濟區、英國、瑞士。台灣沒被點名，在內是 推論
+每個 dot 有自己的雲端電腦和瀏覽器。規則分允許、要核准、封鎖；改密碼留給使用者
+Muse
+Meta
+09-08 美國上線。澳洲 11-17、歐盟 12-07、台灣 12-10、印度 12-15
+美國：免費，另有 20、100 兩級（轉述）。台灣：免費版每週重置額度；「強力」網頁 530／App 650 元、「極致」網頁 2,700／App 3,300 元（新台幣，轉述）
+台灣 12-10 上線（中央社：Meta「即日起在台灣推出」，轉述；Meta 的台灣公告原文 查不到）。18 歲以上
+專屬的虛擬機。另有一個獨立的 Sentinel agent 審核所有對外動作
+Grok Bot
+xAI（現改稱 SpaceXSI）
+08-11 beta。11-11 正式版
+含在 X 訂閱：Premium 30、Super 100、Ultra 200。8 美元的 Plus 不在官方列的方案裡（沒有 Grok Bot 是 推論）
+產品頁沒寫地區。X 訂閱的公告寫「available to everyone globally」
+帳號裡的 Bot 共用一台持續存在的雲端電腦。你不在場時開始的工作，核准約 30 分鐘過期
+Gemini agent
+Google
+12-14，Gemini app 新增「Agent」分頁
+免費（「at no cost to eligible users」），頁面沒寫用量上限
+美國、加拿大、澳洲、南韓，18 歲以上的個人帳號。台灣不在首波，官方說明年初擴到更多國家
+Google Cloud 上硬體隔離的專屬虛擬機。寄訊息、完成購買前用語音或一鍵確認
+來源：Claude Duet 部落格（10-21 發表、12-10 更新）與產品頁、Anthropic 支援地區；OpenAI〈Introducing dots〉；Meta 新聞室、中央社 2026-12-10、經理人 2026-12-14；Grok Bot 正式版公告、FAQ、X Subscription；Gemini release notes 2026.12.14、Google 部落格。
+在台灣：一家確定，兩家沒排除，一家沒寫，一家還沒開
+確定能用Muse有台幣價格，首波合作 momo、PChome、蝦皮、91APP、華碩、長榮、Agoda、KKday、Klook、FunNow、inline。中央社、經理人 · 轉述
+頁面沒排除Duet、dots官方沒點名台灣，也沒把台灣排除。要用台灣帳號實際看才算數。推論
+沒寫地區Grok Bot產品頁沒有地區清單。xAI 產品頁
+還沒開Gemini agent首波四國沒有台灣。Google 部落格
+兩個容易搞混的地方。第一，Google 在 5 月 19 日發表過「24/7 personal AI agent」Gemini Spark，只給美國 AI Ultra 訂戶試用；12 月 14 日這個新 agent 的頁面沒提 Spark，媒體把它稱為重來一次（Engadget，轉述）。第二，Muse 在美國可以從 WhatsApp 用，12 月 10 日起擴到 Messenger 和 Facebook（含台灣）；台灣媒體整理寫 WhatsApp 入口目前只在美國（iThome、經理人，轉述）。
+上半年是自己架的出事和示警，下半年現成的五家陸續上線
+現成的那一邊自己架的那一邊
+2026 年自己架的助理和現成的助理，十三個事件的時間軸02-01ClawJacked 漏洞公告（OpenClaw，CVSS 8.8）03-25數發部資安署示警，給自己架的人五招05-19Google Gemini Spark，只給美國 AI Ultra 訂戶試用08-11xAI Grok Bot beta09-08Meta Muse 在美國上線09-29OpenAI dots 發表，先給 Pro 和 Business Premium10-21Claude Duet 研究預覽，限美國、要排候補11-11Grok Bot 正式版11-13Anthropic 發表五個零件的分法12-10Claude Duet 取消候補，開放 150 多國12-10Meta Muse 在台灣上線12-14dots 開放到 Plus；Google Gemini agent 上線（美加澳韓）12-16Hermes 第 4 則安全公告，高風險
+2026 年，日期是月-日。來源：Tenable CVE-2026-25253、中央社 2026-03-25、Gemini release notes、grok.com/news、Meta 新聞室、OpenAI〈Introducing dots〉、Claude Duet 部落格、Anthropic、中央社 2026-12-10、Hermes 安全公告。
+圖的數字日期
+哪一邊
+事件
+來源
+2026-02-01
+自己架的
+ClawJacked 漏洞公告（OpenClaw，CVSS 8.8）
+Tenable
+2026-03-25
+自己架的
+數發部資安署示警，給自己架的人五招
+中央社（轉述）
+2026-05-19
+現成的
+Google Gemini Spark，只給美國 AI Ultra 訂戶試用
+Gemini release notes
+2026-08-11
+現成的
+xAI Grok Bot beta
+grok.com/news
+2026-09-08
+現成的
+Meta Muse 在美國上線
+Meta 新聞室
+2026-09-29
+現成的
+OpenAI dots 發表，先給 Pro 和 Business Premium
+OpenAI
+2026-10-21
+現成的
+Claude Duet 研究預覽，限美國、要排候補
+Claude Duet 部落格
+2026-11-11
+現成的
+Grok Bot 正式版
+grok.com/news
+2026-11-13
+現成的
+Anthropic 發表五個零件的分法
+Anthropic（INSIDE 12-07 轉述，常被當成發表日）
+2026-12-10
+現成的
+Claude Duet 取消候補，開放 150 多國
+Claude Duet 部落格
+2026-12-10
+現成的
+Meta Muse 在台灣上線
+中央社（轉述）
+2026-12-14
+現成的
+dots 開放到 Plus；Google Gemini agent 上線（美加澳韓）
+OpenAI、Gemini release notes
+2026-12-16
+自己架的
+Hermes 第 4 則安全公告，高風險
+GitHub
+各家官方也寫了自己的弱點。Anthropic 說 Duet「might misread a thread or miscalibrate what's urgent」（可能讀錯一串對話、判斷錯什麼才緊急），訂票這類個人雜事「aren't quite as strong」。OpenAI 寫「Dots can still make mistakes, so always review consequential work.」（dots 還是會出錯，重要的工作一定要自己檢查。）用現成的，是把隔離和修補交給廠商，資料也跟著放在廠商那裡。
+一般人想要一個會主動找你的 AI 助理，12 月起不必自己架；先看自己用的那家有沒有開到台灣。

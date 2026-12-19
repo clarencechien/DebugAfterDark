@@ -1,0 +1,86 @@
+頁 09 · 多 agent 與 agent swarm · 公司內部測試
+多開 agent 不是變強，是多花一點 token 換很多時間；每多一個，幫得比前一個少
+「agent swarm」（一群 agent 同時做事）這個詞主要出自 Kimi 的技術報告：在「廣搜尋」的情境下，延遲最多降低 4.5 倍，項目層級的 F1 分數從 72.8% 到 79.0%（arXiv 2602.02276，摘要層級；最多 100 個分身 agent、1,500 次工具呼叫是媒體寫的上限，轉述）。它量到的主要是快，而且只在廣搜尋這種工作上。
+多加 agent 到底多有用，Anthropic 在 2026 年 12 月 15 日的〈Evidence from scaling agents at Anthropic〉給了一個量法，叫 team scaling factor。0 表示多加一個 agent 完全沒幫助，1 表示每多一個都跟前一個一樣有用（兩倍的 agent，兩倍快）。
+14 項測試沒有一項到 1；最難分工的是寫軟體
+Anthropic 14 項內部測試的 team scaling factor，依領域分列00.250.50.751數學證明0.90、0.87視聽0.91、0.85、0.76、0.65機器學習0.85、0.61最佳化0.64、0.47軟體建構0.69、0.59、0.51、0.380＝多加一個完全沒幫助1＝每多一個都一樣有用
+每個點是一項測試的 team scaling factor。公司內部測試，題目不公開。來源：Anthropic〈Evidence from scaling agents at Anthropic〉（2026-12-15），公司自己說的。
+圖的數字領域
+測試數
+team scaling factor
+數學證明
+2
+0.90、0.87
+視聽
+4
+0.91、0.85、0.76、0.65
+機器學習
+2
+0.85、0.61
+最佳化
+2
+0.64、0.47
+軟體建構
+4
+0.69、0.59、0.51、0.38
+全部
+14
+0.38 到 0.91
+"Many tasks have a team scaling factor between 0 and 1, which means each added agent still helps, but on average less than the one before."
+（很多工作的係數在 0 和 1 之間，意思是每多一個 agent 還是有幫助，但平均比前一個少。）原文說多出來的 agent 可能「duplicate work, try out conflicting ideas, or spend more time coordinating」：重複做、試互相衝突的點子、花更多時間協調。
+買到的是時間
+同一份報告固定總工時，比較 10、30、100 個 agent（分別跑 180、60、18 小時）。
+100 個 agent 對 10 個：快 4 到 10 倍，輸出 token 多 1.14 到 2.5 倍
+快幾倍輸出 token 多幾倍
+100 個 agent 相對於 10 個 agent，做到同一個分數的速度倍數和輸出 token 倍數0 倍3 倍6 倍9 倍12 倍快約 4 倍約 2.5 倍做到最終分數的 50%快約 10 倍約 1.14 倍做到最終分數的 95%
+100 個 agent 相對於 10 個 agent。總工時固定：10、30、100 個 agent 分別跑 180、60、18 小時。「最終分數」指大團隊最後拿到的分數。公司內部測試，沒有獨立重做。來源：Anthropic 2026-12-15，公司自己說的。
+圖的數字做到大團隊最終分數的
+100 個比 10 個快
+100 個比 10 個多用的輸出 token
+50%
+約 4 倍
+約 2.5 倍
+95%
+約 10 倍
+約 1.14 倍
+設定
+10／30／100 個 agent
+180／60／18 小時，總工時相同
+"Larger teams can trade a little computing power for a lot of time."
+"With enough time, however, smaller teams can eventually match the performance of larger ones."
+（大團隊可以用一點運算換很多時間。但時間夠的話，小團隊最後能追上大團隊的表現。）
+比加 agent 更有效的四件事
+做法
+數字
+出處
+換更好的模型
+同一項訓練加速測試：舊一代模型 1 個 agent 約 1.2 倍、4 個約 1.4 倍；新一代模型 1 個 agent 就約 1.9 倍
+Anthropic 12-15
+先解開共用的瓶頸
+只有一台顯微鏡時，agent 從 8 個加到 32 個，觀察數只多約 20%。兩台顯微鏡時，16 個 agent 多看三分之二
+Anthropic 12-15
+把工作收回一個 agent
+一個 agent 配技能「frequently outperformed」多個 agent 的設計，成本和延遲也較低；一位客戶的多 agent 架構比單一迴圈慢約 2 倍
+Anthropic 2026-10-22
+把規則寫清楚
+最有效的修補是「relatively prescriptive」的規則：寫清楚誰做什麼
+Anthropic 2026-12-09
+10 月那篇也列了還值得分出去的三種情況：單一迴圈被上下文撐爆、工作可以平行而且做完就丟、工具太多或指令互相衝突。
+agent 一多，會出現的四種集體失敗
+失敗
+Anthropic 在自己系統裡看到的
+搶共用資源
+agent 一天 24 小時裡有 23 小時撞到共用的 GitHub 速率上限
+規則越加越多
+每個 agent 團隊的規則三週內中位數增加約 1,200%，加規則的機率是刪規則的二十倍以上
+重複做
+約千分之一的 PR 因為重複被關掉
+跟著錯的走
+共用留言板上，超過 75% 的 agent 跟著錯的答案走
+來源：Anthropic〈多 agent 治理的政治經濟學〉（2026-12-09）。原文列五種集體失敗，四種在自家系統裡看到。管理成本另有兩個數字：2026 年 5 月，一位工程師要 10 個工作週以上才讀得完 agent 一週寫的東西；10 月約三分之一的輸出 token 花在 agent 互相檢查（12-15 報告）。有中文解讀把後者寫成「一半以上」，原文是「about a third」。
+跟舊的數字怎麼接
+較早的研究比的是「多個 agent 對單一 agent」：token 是三到四倍（Anthropic 2025 年的 15 倍除以 4 倍，和 ChatDev 的 22,949 對 7,183，自己算的）；切得開的題目多 80.8%，要一步接一步推的少 70.0%（Kim 等）。12 月這份比的是「大團隊對小團隊、總工時相同」。兩種比較不同，不能併成一個數字，舊的圖表放在附錄。
+本站談過這件事的兩篇可以對著看。〈你早就在用 harness 了〉引過 Anthropic 2026 年 3 月的同一個任務：單一 agent 9 美元、20 分鐘，三個角色的殼 200 美元、6 小時。那篇說多很貴，12 月這份說多很快，兩個都對，差在你買的是品質還是時間。〈2026H2 Agent 生存指南〉寫過新模型更愛把工作委派出去，工具自己會傾向多開 agent，帳單會跟著長。
+這一頁的限制
+team scaling factor、2.5 倍和 1.14 倍都是 Anthropic 的內部測試：題目不公開，用的是最新模型和大量算力，沒有獨立重做。當成「一家公司量到的方向」讀。
+多開 agent 買到的是時間：工作切得開、又趕時間才划算，不會因此變聰明。

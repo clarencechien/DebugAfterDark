@@ -1,0 +1,150 @@
+頁 14 · 查不到的地方，和目前的說法
+還查不到的十四格
+查不到的
+查了哪裡
+目前的說法
+Duet、dots 用台灣帳號能不能用
+Duet 部落格與產品頁、Anthropic 支援地區清單、OpenAI 發表頁（dots 的地區說明頁沒找到）
+官方沒排除也沒點名。推論：多半在內，要實際用台灣帳號看才算數
+Meta 宣布 Muse 台灣上線的官方新聞稿
+Meta 新聞室中文版、英文 Muse 標籤頁
+中央社和 iThome 都寫是 Meta 宣布，原文沒看到。上線日和台幣價格以媒體為準
+Gemini agent 何時到台灣
+Google 部落格、release notes
+只寫「early next year」擴到更多國家，沒列國名
+LINE 的 AI 助理推出後，第三方自架 agent 的空間
+LINE BIZ CONVERGE 2026
+只有預告，沒有寫是否開放第三方
+OpenClaw 的 LINE 外掛用免費回覆還是推播
+OpenClaw LINE 外掛文件
+文件沒寫。影響 LINE 帳單
+TWNIC 報告裡 Telegram、Slack 的比例
+ETtoday 的報導
+原報告沒開，報導沒列這兩個
+WhatsApp 的訊息價目，和一般條款對非官方用戶端的規定
+Meta Business Platform 條款
+只確認條款 4.7。其餘沒查到
+群聊對單一 Bot 的品質或成本實測
+xAI 文件、Anthropic 兩份研究
+沒有直接對照。只有「每則都算用量」和兩家各自的觀察
+team scaling factor 有沒有獨立重做
+Anthropic 12-15 報告
+只有公司內部測試，題目不公開
+自己架每月實際要顧幾小時
+主機商教學、dev.to 的成本文章
+只有賣代管的人公布過 4 到 7 小時。裝了就不管的人是 0 小時，風險另計
+台灣企業或機關對自己架 agent 的規定
+中文新聞搜尋、Taipei Times、iThome
+沒找到。推論：停在示警階段
+資安署新聞稿、Varonis 報告的原文
+數發部網站（只讀到導覽列）、iThome 2026-06-11
+都以媒體報導為準
+虛擬辦公室實測多花多少 token
+Pixel Agents、AI Town 的說明文件
+沒有人量過。依機制推論：只讀紀錄的接近零，演對話的跟台詞量成正比
+OpenClaw 公告裡多少有 CVE 編號；企業代管的稽核紀錄長什麼樣
+GitHub 安全公告頁、Managed Agents 概覽
+CVE 數沒有算出來。文件寫事件紀錄可以整份取回，專講稽核的頁面沒找到
+
+# Q50 v3 查證紀錄：五家個人 agent 在台灣能不能用
+
+查詢日：2026-12-19。對象：Claude Duet、OpenAI dots、Meta Muse、xAI Grok Bot、Google Gemini agent（以及 Gemini 的 Task 模式，原名 Spark）。
+
+作者的說法是「台灣只要付錢，Muse、dots、Duet、Grok Bot 都能用了，只是功能有限」。查證結果：四家在台灣能用，這點成立。但 Muse 不用付錢，免費版就能用；Duet、dots 有官方國家清單可以佐證；Grok Bot 只有「全球」這種說法和部落格的台幣結帳價，沒有國家清單。
+
+標記：【原文】＝開過官方頁；【轉述】＝媒體或部落格；【推論】＝依來源推出。
+
+---
+
+## 1. Claude Duet：證實能用（v2 寫的「推論」改為官方證實）
+
+| 查了什麼 | 結論 | 來源 |
+|---|---|---|
+| 台灣在不在支援國家 | **證實**。說明中心「你可以在哪裡存取 Claude Duet」列 153 個國家／地區，清單裡有「台灣」。能不能用看「你的付費方案所在的國家/地區」（帳單國家）。排除英國、瑞士、歐洲經濟區 | https://support.claude.com/zh-TW/articles/17631495-%E9%96%8B%E5%A7%8B%E4%BD%BF%E7%94%A8-claude-duet 【原文】 |
+| 方案 | Pro、Max、Ultra、Team 不另收費，免費方案不能用；Team 12-17 起對支援國家的組織自動開啟；Enterprise 要申請私人 beta | 同上；https://claude.com/blog/claude-duet 【原文】 |
+| 價格 | Pro 20、Max 100、Ultra 200、Team 每席 20 美元（v2 已有）。台幣價：官方頁只有美元，**查不到** | v2 既有來源 |
+| 在台灣受限的功能 | Link（Stripe 錢包）只在美國、巴西、加拿大、日本、墨西哥、新加坡；Shop Pay 只在美國；兩者都只給 Pro、Max、Ultra。所以**台灣不能讓 Duet 代買付款** | 說明中心【原文】；部落格「In the US, you can also use Claude Duet to purchase things…」【原文】 |
+| 不分地區的限制 | 不打電話、不傳簡訊；交易證券、帳戶間轉帳即使核准也不做；Slack 等部分連接器功能有限；個人理財功能不能用；Pro 與 Team Standard 不能選模型；晨間簡報和檢查算進每週額度 | 說明中心「限制」「定價和使用限制」【原文】 |
+| 語言 | 官方頁**沒寫**支援哪些語言 | 說明中心、部落格 |
+| 台灣實測 | 帳單在台灣的 Max 帳號登入 claude.ai/duet 直接開用，不必候補；產出繁中 PDF；介面「中英混用小地方還沒對齊」 | https://cyberq.tw/2026/12/11/real-world-testing-of-claude-duet/ （Chen Glenn，2026-12-11）【轉述】 |
+
+## 2. OpenAI dots：證實能用（v2 的「推論」改為官方證實），Plus 分批開放
+
+| 查了什麼 | 結論 | 來源 |
+|---|---|---|
+| 地區 | 發表頁 12-14 更新：「available globally on ChatGPT Plus, Pro, and all Business plans」。說明中心：「ChatGPT Pro and Plus include dots for users aged 18 and older in supported regions」。ChatGPT 支援國家清單有 Taiwan。**證實台灣在支援地區** | https://openai.com/index/introducing-dots/ 、https://help.openai.com/en/articles/20001530 、https://help.openai.com/en/articles/7947663-chatgpt-supported-countries 【原文】 |
+| Plus 開放方式 | 「Plus: Rolling out gradually」；找不到入口要到桌機瀏覽器開 chatgpt.com/dots。數位時代寫 11-19 起部分 Plus 測試、12 月正式分批開放，「台灣也在開放範圍內」 | 說明中心【原文】；https://www.bnext.com.tw/article/93196/chatgpt-dots-plus-users-guide （林美欣，2026-12-03）【轉述】 |
+| 價格 | Plus 每月 20 美元，dots 不另收費（數位時代，美元，沒有台幣價）。官方：Plus 有每日工作量上限，「temporarily raised」，之後可能調降 | 數位時代【轉述】；說明中心【原文】 |
+| 在台灣受限的功能 | 傳簡訊給 dot：「available in beta to a limited number of Pro users in the US, Canada, and Mexico」，Plus、Business、Enterprise 都沒有。代結帳：壹蘋新聞網寫 ChatGPT 錢包代購「目前僅限美國 Plus、Pro」 | 說明中心【原文】；壹蘋【轉述】。OpenAI 的「ChatGPT balance」說明頁只寫餘額限美國、美元，跟 dots 代購的關係**查不到** |
+| 不分地區的限制 | 手機瀏覽器不支援；上線時 dot 不會主動打電話給你（可在 App 裡打給它）；UAE 資料駐留的工作區不能用 | 說明中心【原文】 |
+| 語言 | **沒寫** | 說明中心 |
+| 台灣實測 | 記者用台灣 Plus 帳號測：整理 Gmail、追訂閱、比價可用，比 ChatGPT 慢 | https://news.nextapple.com/aitech/20261203/4D23BF04A75C5966F01A19ADEFB6A734 （趙筱文，2026-12-03）【轉述】 |
+| 台幣價 | **查不到**官方台幣價 | — |
+
+## 3. Meta Muse：維持「能用」，補上「不用付錢」和受限功能
+
+| 查了什麼 | 結論 | 來源 |
+|---|---|---|
+| 台灣上線 | 12-10 上線（中央社：Meta「即日起在台灣推出」；iThome：App Store、Google Play 搜「Muse from Meta」或網頁版）。**Meta 官方的台灣公告原文仍查不到**；Meta 新聞室 Muse 標籤頁這次只看到澳洲（11-17）和 Loblaw（11-18） | https://www.cna.com.tw/news/ait/202612100045.aspx （吳家豪）、https://www.ithome.com.tw/news/181196 （林妍溱）【轉述】；https://about.fb.com/news/tag/muse/ 【原文】 |
+| 要不要付錢 | **更正作者說法**：免費版就能用（每週重置額度，額度大小沒公布）。付費：強力 網頁 530／App 650 元、極致 網頁 2,700／App 3,300 元 | https://www.managertoday.com.tw/articles/view/72980 （支琬清，2026-12-14）【轉述】 |
+| 在台灣受限的功能 | 直接付款「目前只在美國提供，台灣還不能使用」；WhatsApp 入口寫成美國用戶；合作商家「陸續上線，不是第一天就全部能用」；AI 眼鏡台灣開放時間未公布 | 經理人【轉述】 |
+| 入口 | 12-10 起擴到 Messenger 與 Facebook | iThome【轉述】 |
+| 語言 | 台灣介面是繁體中文（經理人作者實測） | 經理人【轉述】 |
+
+## 4. xAI Grok Bot：可以訂、可以用，但官方沒有國家清單（v2「沒寫地區」補強）
+
+| 查了什麼 | 結論 | 來源 |
+|---|---|---|
+| 地區 | 產品頁、FAQ 都沒有國家清單。X 訂閱公告：「we'll make it available to everyone globally」。唯一的地區規定是在 X 上標記 @bot：「not yet available for accounts based in Australia, the United Kingdom, the European Union, Iceland, Liechtenstein, or Norway」，看 X 帳號登記的國家，VPN 無效。**台灣不在排除名單**。台灣 App Store、Google Play 有上架（部落格） | https://grok.com/news/x-subscription 、https://docs.grok.com/grok-bot/tag-on-x.md 【原文】；https://pcrookie.com/grok-bot-ai-agent-guide-2026/ 【轉述】 |
+| 方案 | Premium、Super、Ultra 含 Grok Bot；**「The Plus plan doesn't include Grok Bot」**（v2 的推論改為官方證實） | https://docs.grok.com/x-subscription/grok-bot.md 【原文】 |
+| 價格 | 官方美元：Plus 8、Premium 30、Super 100、Ultra 200（未稅，結帳時可能加稅）。台灣網頁結帳約 Plus 261、Premium 1,040、Super 3,560、Ultra 7,025 元（含 5% 營業稅，約略數） | https://docs.grok.com/x-subscription/pricing.md 【原文】；https://klab.tw/2026/11/grok-premium-x-subscription-services/ （Kyle，2026-11-07）【轉述】 |
+| 受限功能 | 官方文件**沒寫台灣專屬限制**。跟方案有關：Bot 進 Google Meet、Zoom、Teams 會議只給 Team、Enterprise、Ultra、Super，Premium 沒有 | https://docs.grok.com/grok-bot/meetings.md 【原文】 |
+| 語言 | App 有 38 種介面語言；部落格寫桌面版選單有繁體中文；中文對話品質官方沒寫 | FAQ【原文】；軟體玩家【轉述】 |
+| 台灣實測 | 部落格作者用來整理信用卡帳單成 Excel（部分實測） | 軟體玩家（阿正老師，2026-10-24）【轉述】 |
+
+## 5. Google Gemini agent：保留「台灣還沒開」；**新增**：Gemini 的 Task 模式（原 Spark）台灣能用
+
+| 查了什麼 | 結論 | 來源 |
+|---|---|---|
+| 新 agent（Agent 分頁） | **維持原判斷**。說明中心：「Available in the US, Australia, Canada, and South Korea」；「Some capabilities, such as Text with Gemini and purchases and payments, are currently only available in the US」。部落格：明年初擴大，沒列國名；打電話只在美、加、澳、紐；Google Pay 只在美國。12 月沒有看到擴大到其他國家的報導 | https://support.google.com/gemini/answer/19051148?hl=en 、https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/ 【原文】；https://9to5google.com/2026/12/16/gemini-agent-rollout/ 【轉述】 |
+| Spark 在台灣 | **v2 漏了**。Google 台灣 2026-07-29：「將在未來的幾週內，陸續開放給台灣的 Google AI Pro 訂閱用戶」，繁中、英文都可。ETtoday 寫 Pro、Ultra 可用，免費和 Plus 不在名單；記者當時的 Pro 帳號還沒看到入口 | https://blog.google/intl/zh-tw/products/devices-services/gemini-spark-ai/ 【原文】；https://ai.ettoday.net/news/3209634 【轉述】 |
+| Spark 現況 | 改名為 Task（「we renamed it Task」）。說明中心：tasks「Available everywhere Gemini Apps are supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom」。11-17 release notes：Task 免費開放，但只列美國、印度、加拿大、澳洲、日本、南韓 | https://support.google.com/gemini/answer/17094507?hl=en 【原文】；https://gemini.google/release-notes/ 【原文】 |
+| 台灣免費帳號能不能用 Task | **查不到**明確說法（方案表四欄都打勾，但免費開放的國家沒有台灣） | https://support.google.com/gemini/answer/16275805?hl=en 【原文】 |
+| Google AI Pro 台幣價 | 這次**沒核對**（只在搜尋摘要看到 650 元，沒有開到原文） | — |
+
+---
+
+## 報告 v3 改了哪些地方
+
+- 頁首：加 ar-tag「Q50 · v3 · 查詢日 2026-12-19」。
+- 頁 00：結論標題改成「在台灣付費能用四家但功能打折」；「站得住的」加兩條（四家能用、少了付款和簡訊）；「還不知道的」把 Duet、dots 換成 dots Plus 分批進度、Grok Bot 沒國家清單；首格查詢日改 12-19。
+- 頁 01：h2 改成「台灣付費能用四家，付款和簡訊先給美國」；表的「地區與台灣」與價格格更新（Duet、dots 改為官方證實，Muse 加免費，Grok Bot 加 @bot 排除名單、Plus 官方不含、台幣價，Gemini 加 Task 模式）；「在台灣」小標與四格 tiles 改寫；Spark 那段補台灣開放與改名；新增小節與表格「付費就能用，但在台灣少了這些」；頁尾 mark 句改寫；來源加說明中心與台灣實測。
+- 頁 07：補一句「台灣付費能用的四家，入口也都沒有 LINE 和 Telegram」。
+- 頁 13：「現成的在台灣不齊」改成「打了折」。
+- 頁 14：h2 改「十六格」；刪「Duet、dots 用台灣帳號能不能用」，加 dots Plus 進度、Grok Bot 國家清單、Gemini Task 免費帳號與台幣價三格。
+- 附錄 B：更新 dots 開放範圍、Duet 地區、Gemini Spark、Muse 台灣、X Subscription 五列；新增 Grok Bot 台灣價格、dots／Duet 台灣實測兩列。
+- 沒刪任何有來源的數字；沒動圖（SVG）與 datatable 的數字；沒加 script 或 storage API。
+
+## 查不到的
+
+1. Meta 宣布 Muse 台灣上線的官方新聞稿原文。
+2. Duet、dots、Gemini AI Pro 的官方台幣價。
+3. dots Plus 開到所有台灣帳號的日期。
+4. Grok Bot 的官方國家清單。
+5. Gemini Task 模式在台灣免費帳號能不能用。
+6. dots 代結帳（ChatGPT 錢包）限美國的官方原文（只有媒體寫）。
+7. 五家的支援語言清單（Muse 有繁中介面；Grok Bot 有 38 種介面語言；Duet、dots、Gemini agent 官方頁沒寫）。
+
+---
+
+## 給 podcast 稿的重點
+
+1. 在台灣，五家裡有四家現在就能用：Claude Duet、ChatGPT 的 dots、Meta 的 Muse、xAI 的 Grok Bot。Google 的新 Gemini agent 還沒來，官方說明年初擴大。
+2. Muse 不用付錢，免費版就能用，付費版每月台幣 530 元起（網頁訂比 App 便宜）。另外三家要付費：Claude 從 Pro 每月 20 美元起，ChatGPT 從 Plus 每月 20 美元起，Grok Bot 要 X 訂閱的 Premium、每月 30 美元起，台灣網頁結帳大約台幣一千出頭。
+3. Duet 和 dots 不是猜的：Anthropic 的說明中心國家清單有台灣，OpenAI 的支援國家也有台灣。只是 ChatGPT Plus 是分批開，有人還看不到入口，可以先用電腦瀏覽器開 chatgpt.com/dots 試。
+4. 「功能有限」主要少在三件事。第一是替你付錢：Duet 的代買、Muse 的直接付款都只在美國（Duet 的 Link 另外還有巴西、加拿大、日本、墨西哥、新加坡）。第二是用簡訊找它：dots 和 Gemini 的簡訊都先給美國。第三是 WhatsApp 入口：Muse 只在美國。
+5. 讀信、排日曆、擬稿、上網查資料、背景跑任務這些核心功能，台灣跟美國一樣。
+6. 有些限制看方案不看地區：Grok Bot 最便宜的 8 美元 Plus 沒有 Bot，Premium 不能進視訊會議；Claude Pro 不能自己選模型；ChatGPT Plus 每天有工作量上限。
+7. Gemini 在台灣其實有一個付費的背景 agent，叫「Task」（以前叫 Spark），7 月底開給台灣的 Google AI Pro 訂戶。只是 12 月新出的那個會主動找你的 Agent 分頁，台灣還沒有。
+8. 四家能用的，入口都沒有 LINE 和 Telegram。想在 LINE 裡跟 AI 助理講話，現在還是只能自己架。
+

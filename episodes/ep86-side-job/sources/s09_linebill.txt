@@ -1,0 +1,76 @@
+頁 07 · LINE 跟自己架的關係 · 四個原因
+LINE 跟自己架綁在一起，是因為五家現成的都不給；這個理由可能只到 2027 年
+LINE 和自己架沒有必然關係。LINE 是「現成產品不給的通道」，要接它，現在只能自己架；架在家裡或雲上都可以。兩件事常被講在一起，有四個原因。
+原因
+來源怎麼寫
+所以
+一、現成的都沒有 LINE
+Duet、dots、Muse、Grok Bot、Gemini agent 的官方頁都沒寫 LINE。dots 列的通道是 Slack、Teams，簡訊即將推出
+想在 LINE 裡跟助理講話，五家都給不了。我們沒有逐一翻外掛清單，只能說「頁面沒寫」
+二、LINE 要一個公開的 HTTPS 網址
+OpenClaw 的繁體中文 LINE 外掛文件寫 webhook（讓 LINE 把訊息轉過來的網址）必須使用 HTTPS
+家裡的電腦要另外開通道，接 LINE 的人實際上常放在雲端主機（推論）
+三、回覆權杖一分鐘就過期
+LINE 官方 API 文件：「Reply tokens must be used within one minute after receiving the webhook.」
+免費的回覆只適合一分鐘內答得出來的對話。agent 去查資料、跑多步驟任務，回來只能用推播，推播要算進每月則數（推論）。早上主動送的簡報也一定是推播
+四、LINE 自己也要做
+LINE 台灣 12-07：2027 年陸續推出「Life on LINE with AI」、官方帳號 AI 代理、LINE Biz AI 三種 AI agent。第一個情境是「用戶在群組討論聚餐後，AI 直接幫忙完成訂位、發送通知並建立行事曆」
+「要在 LINE 裡用 AI 助理就只能自己架」這句話，可能只成立到 2027 年
+這個理由不只屬於 LINE。五家現成的也都沒有 Telegram 入口，Telegram 使用者跟 LINE 使用者的處境相同。WhatsApp 只有 Muse 有入口，而且目前只在美國（轉述）。所以自己架的理由要講成「通道」這一類，四個通訊軟體各自的條件在下一頁。
+台灣人自己架最實際的理由是 LINE；這個理由跟著 LINE 的 AI 計畫走，不跟著技術走。
+
+頁 08 · 四個通訊軟體當前端 · 官方文件對過
+Telegram 最開放，LINE 的推播要算錢，WhatsApp 的官方 API 對通用 AI 助理關門，Slack 現成的就有
+LINE
+Telegram
+WhatsApp
+Slack
+機器人怎麼接
+Messaging API，要開官方帳號；webhook 必須 HTTPS
+Bot API，跟 BotFather 申請即可
+官方是 WhatsApp Business Platform。開源 agent 多用非官方的「WhatsApp Web 連結裝置」方式（OpenClaw 用 Baileys）
+Slack app，裝在工作區
+訊息費
+台灣官方帳號（2026-11-01 起，未稅）：輕用量 0 元／200 則、中用量 1,000 元／3,000 則、高用量 1,400 元／6,000 則。只有高用量能加購：前 5 萬則每則 0.2 元，之後 0.15 元。不計費：一對一聊天、自動回應、AI 自動回應、加好友歡迎訊息、Reply API。群組推播按收到的人數算
+官方：「bots are able to message their users at no cost」。限制在速率：同一聊天每秒 1 則、群組每分鐘 20 則
+官方 API 依訊息類型計費，最新價目 查不到
+免費工作區可用 app。非 Marketplace 的商用 app 自 2025-05-29 起讀歷史訊息每分鐘 1 次，自建的內部 app 不受限（轉述）
+平台對 AI 助理的態度
+自己要推 AI agent（2027）
+官方 Bot 功能頁：「Telegram is the only platform where all AI models can compete freely」，有 AI agent 專章
+Meta 條款 4.7：AI 提供者把「general-purpose artificial intelligence assistants」當主要功能時，「strictly prohibited」使用 WhatsApp Business Platform（條款最後修改 2026-09-23）。報導說 12-14 起全面執行，歐洲、巴西、土耳其除外（轉述）
+沒查到特別限制
+群組
+支援。OpenClaw 預設群組要白名單
+支援。預設「Privacy Mode」只看到跟它有關的訊息；bot 之間預設看不到彼此，要開「Bot-to-Bot Communication Mode」
+支援。OpenClaw 預設要被提到才回
+支援（頻道）
+台灣使用者
+2,200 萬用戶（LINE 台灣自述）。79.86% 民眾最常用（TWNIC，轉述）
+TWNIC 的報導沒列，查不到
+最常用比例 0.27%（TWNIC，轉述）
+沒列，查不到
+五家現成的有沒有入口
+沒有
+沒有
+只有 Muse，目前只在美國（轉述）
+dots、Grok Bot 有對話入口；Duet 是連接器，不是對話入口
+來源：LINE 官方帳號價格公告、LINE Developers、LINE BIZ CONVERGE 2026、ETtoday 2026-12-17（轉述 TWNIC《2026 台灣網路報告》，原報告沒開）、Telegram Bot FAQ、Bot features、Meta Terms for WhatsApp Business Platform、MediaPost／Yahoo Finance 2026-12-11、OpenClaw WhatsApp 文件、Slack changelog。
+WhatsApp 那一格的範圍要講清楚。Meta 條款禁的是「把通用 AI 助理當主要功能、透過官方 Business Platform 提供給別人」。個人用開源 agent 經「連結裝置」接自己的帳號，不走 Business Platform，條款 4.7 沒有直接講到；WhatsApp 一般服務條款怎麼看非官方用戶端，查不到。能說的是官方 API 那條路對通用 AI 助理關上了。
+用 LINE 自己架，推播的帳怎麼算
+一個人用裝得進 200 則免費額度；拉進 5 人群組就要付每月 1,000 元
+用 LINE 官方帳號接自架 agent，兩種用法每個月的推播則數，對照免費額度和中用量方案01,0002,0003,000一個人用早上簡報加幾則提醒30–100 則拉進 5 人群組每天主動回 10 則1,500 則免費額度 200 則中用量 3,000 則，每月 1,000 元
+每月推播則數，舉例，自己算的。假設多數任務超過一分鐘、只能用推播；群組推播按收到的人數算，10 則 × 5 人 × 30 天 = 1,500 則。價格是台灣 LINE 官方帳號 2026-11-01 起的方案，未稅。來源：LINE 官方帳號價格公告、LINE Developers。
+圖的數字用法
+每月推播則數
+落在哪個方案
+一個人用：每天早上一則簡報加幾則提醒
+約 30 到 100 則
+輕用量，0 元（200 則內）
+5 人群組：agent 每天主動回 10 則
+10 × 5 × 30 = 1,500 則
+超過 200 則，要升中用量，每月 1,000 元（3,000 則內）
+同樣用量放在 Telegram
+—
+不收訊息費；群組每分鐘 20 則
+同樣的用量放在 Telegram，不用付訊息費，限制是群組每分鐘 20 則。OpenClaw 的 LINE 外掛用的是免費回覆還是推播，文件沒寫（查不到），這會直接影響上面那張帳單。

@@ -1,0 +1,43 @@
+{
+ "id": "ep86-side-job",
+ "number": 86,
+ "type": "full",
+ "guid": "debug-after-dark:ep86",
+ "title": "EP86 自己養一隻 AI 助理，是多了幫手，還是多了一份兼差？",
+ "description": "台灣人把它叫「養龍蝦」：開源的 AI 助理 OpenClaw，裝在自己的電腦上二十四小時幫你看信、排行程，GitHub 將近四十萬顆星；它的安全公告也有七百多則。2026 年 12 月，Anthropic、OpenAI、Google、Meta、xAI 都有了現成、會主動找你的 AI 助理。這集用 imitator 自動研究〈自己架 AI 助理，你就多了一份兼差〉算三件事：自己架到底多接下了什麼；台灣人自己架最實際的理由為什麼是 LINE，而這個理由可能只撐到 2027 年；多開幾個 agent、讓 AI 分角色開會，到底買到什麼。\n\n00:00 養龍蝦：自己架的 AI 助理，安全公告七百多則\n01:01 五家大公司的現成助理，十二月都到了\n01:57 在台灣：四家能用，但功能打了折\n02:54 自己架不等於放在家裡：住飯店和買房子\n03:46 月費便宜，是拿時間換：這就是兼差\n04:46 管家拿著你整串鑰匙\n05:41 真的做過的測試：Pinchy 被一封信騙走金鑰\n06:33 規則寫在交代裡，擋不住；擋得住的是碰不到的那一層\n07:28 什麼時候值得自己架：四種情況，台灣是 LINE\n08:22 接 LINE 的帳：一分鐘的通行證和推送則數\n09:21 轉折：LINE 自己 2027 年要推 AI 助理\n10:10 多開幾隻 agent：拿用量換時間，不是換聰明\n11:14 「你是財務長」沒用，帳本和印章才有用\n12:23 還查不到的地方\n13:13 今晚的 breakpoint\n\n出處與但書：\n・原文是 imitator 自動研究 Q50 v3（查詢日 2026-12-19），日期與數字為當天查閱所見。Ping 只轉述報告。\n・利益揭露：本節目日常使用 Claude（Anthropic 的產品）。文中 Anthropic 的產品與研究和其他家同一個標準處理，只當公司自己說的。\n・OpenClaw 星數 39.6 萬、安全公告 723 則，Hermes Agent 安全公告 4 則（3 則高風險），都是 2026-12-17 的 GitHub 數字。公告多可能是漏洞多，也可能是被檢查得多，不能直接當成危險程度的比較。\n・Meta Muse 台灣上線（12-10）與台幣價格出自中央社、經理人的報導，Meta 的台灣公告原文報告沒有找到。Claude Duet、OpenAI dots 的官方頁沒點名也沒排除台灣，台灣可用是推論。Google Gemini agent 首波是美國、加拿大、澳洲、南韓。\n・每月約 6.5 小時的維護時數出自一位賣代管產品的開發者（dev.to），他的總價表其實用 4 小時計算；立場明顯，只能看方向。主機費、模型 token 費另計。\n・Varonis 的 Pinchy 測試是模擬，用的是假的金鑰與客戶資料（多家英文媒體報導，iThome 2026-06-11 中文報導）。\n・數位發展部資安署 2026-03-25 對導入 OpenClaw 的提醒，依中央社報導。\n・LINE：回覆權杖一分鐘內有效（LINE Developers）。台灣官方帳號輕用量每月 200 則免費、中用量 3,000 則每月 1,000 元（2026-11-01 起、未稅，報告依 LINE 價格公告）；群組推播按收到的人數計。五人群組每天 10 則 = 1,500 則是舉例試算。「近八成民眾最常用 LINE」是 ETtoday 轉述 TWNIC 報告。LINE 2027 年 AI agent 計畫出自 LINE BIZ CONVERGE 2026。節目只解釋費用怎麼算，不是建議。\n・多 agent 的 team scaling factor（14 項測試 0.38–0.91）、「100 個對 10 個快約 4 到 10 倍」出自 Anthropic 2026-12-15 的內部測試，題目不公開，沒有獨立重做。\n・只加頭銜的角色：Zheng 等人 162 個角色、2,410 題沒有提升。帶規格的角色：ChatDev 拿掉角色設定，品質分數從 0.3953 掉到 0.2212（GPT-3.5）。Grok Bot 群聊每則 Bot 訊息都算用量，出自 xAI 文件。\n・「住飯店／買房子」「管家拿整串鑰匙」「請朋友搬家」「名片和印章」是節目為了好聽懂的比喻。報告另外有 Claude 的四層產品、寫程式的 agent 與個人 agent 的比較、四個通訊軟體的對照、虛擬辦公室，本集略過，細節在原文。\n\n原文：〈自己架 AI 助理，你就多了一份兼差〉https://imitator.ai-apps.work/r/self-hosted-agent-side-job\n\n今晚的 breakpoint：\n1. 自己架的分界不是機器放在哪，是出事時誰要處理；月費便宜，是拿每個月的時間去換。\n2. 台灣人自己架最實際的理由是 LINE，但這個理由跟著 LINE 自己的 AI 計畫走。\n3. 多開 agent 是拿用量換時間，不是換聰明；有用的角色帶著自己的資料、權限和規格。\n\n延伸收聽：EP81 AI 跑完全綠燈，為什麼還是錯的？\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "self-hosted-agent-side-job",
+ "source_url": "https://imitator.ai-apps.work/r/self-hosted-agent-side-job",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-lite-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-lite-tts"
+ },
+ "report_version": "自動研究 Q50 v3（查詢日 2026-12-19）",
+ "audio": {
+  "file": "ep86-side-job.mp3",
+  "bytes": 13446488,
+  "sha256": "ad754d6b3948cdae36ca1ee0fbde1e85bd37912e5fb7ef49d26ad90535056d58",
+  "duration_s": 840.4,
+  "duration": "14:00",
+  "lufs": -17.3
+ },
+ "youtube": {
+  "title": "自己架 AI 助理（養龍蝦）划算嗎？五家現成的都上線了，台灣人自己架的理由只剩 LINE",
+  "thumbnail": [
+   [
+    "自己養 AI 助理",
+    "多一份兼差"
+   ],
+   [
+    "養龍蝦",
+    "誰來修水管？"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-25T20:00:00+08:00"
+}

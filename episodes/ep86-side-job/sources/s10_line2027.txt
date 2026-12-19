@@ -1,0 +1,20 @@
+頁 07 · LINE 跟自己架的關係 · 四個原因
+LINE 跟自己架綁在一起，是因為五家現成的都不給；這個理由可能只到 2027 年
+LINE 和自己架沒有必然關係。LINE 是「現成產品不給的通道」，要接它，現在只能自己架；架在家裡或雲上都可以。兩件事常被講在一起，有四個原因。
+原因
+來源怎麼寫
+所以
+一、現成的都沒有 LINE
+Duet、dots、Muse、Grok Bot、Gemini agent 的官方頁都沒寫 LINE。dots 列的通道是 Slack、Teams，簡訊即將推出
+想在 LINE 裡跟助理講話，五家都給不了。我們沒有逐一翻外掛清單，只能說「頁面沒寫」
+二、LINE 要一個公開的 HTTPS 網址
+OpenClaw 的繁體中文 LINE 外掛文件寫 webhook（讓 LINE 把訊息轉過來的網址）必須使用 HTTPS
+家裡的電腦要另外開通道，接 LINE 的人實際上常放在雲端主機（推論）
+三、回覆權杖一分鐘就過期
+LINE 官方 API 文件：「Reply tokens must be used within one minute after receiving the webhook.」
+免費的回覆只適合一分鐘內答得出來的對話。agent 去查資料、跑多步驟任務，回來只能用推播，推播要算進每月則數（推論）。早上主動送的簡報也一定是推播
+四、LINE 自己也要做
+LINE 台灣 12-07：2027 年陸續推出「Life on LINE with AI」、官方帳號 AI 代理、LINE Biz AI 三種 AI agent。第一個情境是「用戶在群組討論聚餐後，AI 直接幫忙完成訂位、發送通知並建立行事曆」
+「要在 LINE 裡用 AI 助理就只能自己架」這句話，可能只成立到 2027 年
+這個理由不只屬於 LINE。五家現成的也都沒有 Telegram 入口，Telegram 使用者跟 LINE 使用者的處境相同。WhatsApp 只有 Muse 有入口，而且目前只在美國（轉述）。所以自己架的理由要講成「通道」這一類，四個通訊軟體各自的條件在下一頁。
+台灣人自己架最實際的理由是 LINE；這個理由跟著 LINE 的 AI 計畫走，不跟著技術走。
