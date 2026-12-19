@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif">
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
     <style>
@@ -9,22 +9,26 @@
       .me{fill:#fff4e5;stroke:#d08a1f;stroke-width:2.5}
       .bank{fill:#fffbe8;stroke:#b9a23a;stroke-width:2}
       .exp{fill:#fdecec;stroke:#c0392b;stroke-width:1.5;stroke-dasharray:5 4;rx:8}
+      .note{fill:#f6f6f2;stroke:#aaa;stroke-width:1.2;rx:8}
       .t{font-size:17px;font-weight:700;fill:#222}
       .s{font-size:13px;fill:#444}
       .c{font-size:13px;fill:#7a5bc4;font-weight:700}
       .g{font-size:13px;fill:#4c9a5f;font-weight:700}
       .x{font-size:12.5px;fill:#b03a2e;font-weight:700}
       .xs{font-size:12.5px;fill:#8a3b33}
+      .n{font-size:12.5px;fill:#555}
+      .nb{font-size:12.5px;fill:#333;font-weight:700}
+      .st{font-size:12px;fill:#fff;font-weight:700}
       .ln{stroke:#555;stroke-width:1.8;fill:none;marker-end:url(#a)}
       .dash{stroke:#999;stroke-width:1.5;fill:none;stroke-dasharray:6 5;marker-end:url(#a)}
       .h{font-size:22px;font-weight:700;fill:#222}
     </style>
   </defs>
-  <rect width="1200" height="980" fill="#fafaf7"/>
-  <text x="30" y="40" class="h">Podcast 製作流程（docs/recipe.md，11/27 現況）</text>
-  <text x="30" y="64" class="s">藍＝題目來源　紫＝用模型（花錢）　綠＝零 token／本機或送的 GPU　橘＝Clarence 本人　紅虛線＝實驗中</text>
+  <rect width="1200" height="1100" fill="#fafaf7"/>
+  <text x="30" y="40" class="h">Podcast 製作流程（docs/recipe.md，12/19 現況，照 EP84–86 實際做法）</text>
+  <text x="30" y="64" class="s">藍＝題目來源　紫＝用模型（花錢）　綠＝零 token／本機或送的 GPU　橘＝Clarence 本人　灰＝規則與教訓　紅虛線＝實驗中　黑標籤＝state 階段</text>
 
-  <!-- ① sources -->
+  <!-- ===== left column: sources, schedule ===== -->
   <rect x="30" y="95" width="250" height="78" class="box src"/>
   <text x="45" y="122" class="t">imitator 報告</text>
   <text x="45" y="145" class="s">既有報告＋重製（冷飯）</text>
@@ -35,119 +39,163 @@
   <text x="45" y="240" class="s">你審過、上 imitator 的才能做</text>
   <text x="45" y="259" class="s">（流程見自動研究流程圖）</text>
 
-  <rect x="320" y="110" width="250" height="140" class="box bank"/>
-  <text x="335" y="138" class="t">推薦表＋暫定排檔</text>
-  <text x="335" y="162" class="s">docs/report-candidates.md</text>
-  <text x="335" y="186" class="s">五天 10 集：4 天 AI、1 天錢</text>
-  <text x="335" y="208" class="s">一天兩集，排定時間 08:00／20:00</text>
-  <text x="335" y="230" class="s">庫存要 ≥ 4 集做好的</text>
+  <rect x="320" y="95" width="250" height="173" class="box bank"/>
+  <text x="335" y="122" class="t">推薦表＋暫定排檔</text>
+  <text x="335" y="145" class="s">docs/report-candidates.md</text>
+  <text x="335" y="168" class="s">一天一集，20:00 上架</text>
+  <text x="335" y="189" class="s">五天一輪：4 天 AI、1 天錢</text>
+  <text x="335" y="210" class="s">錢的那集另有影片版 12:00</text>
+  <text x="335" y="231" class="s">＋Short 20:00（見影片版流程圖）</text>
+  <text x="335" y="252" class="s">舊集影片版另外排（每天 12:00）</text>
   <path d="M280,134 L318,150" class="ln"/>
   <path d="M280,229 L318,214" class="ln"/>
 
-  <!-- production column -->
-  <text x="620" y="100" class="t">每集一個 thread，照 recipe 做</text>
-  <rect x="620" y="110" width="270" height="70" class="box ai"/>
-  <text x="635" y="137" class="t">① 選題、草稿、素材</text>
-  <text x="635" y="160" class="c">Claude（thread 本身）</text>
-  <path d="M570,160 L618,150" class="ln"/>
-  <text x="905" y="132" class="s">開工就建專案資料夾 episodes/epNN</text>
-  <text x="905" y="152" class="s">→ 儀表板「製作中」</text>
+  <rect x="30" y="290" width="540" height="150" class="box"/>
+  <text x="45" y="318" class="t">一集多少（約 11–13 分鐘、13–15 段）</text>
+  <text x="45" y="343" class="s">Gemini：配音 ≈ US$0.9＋驗收 0.3–0.6 ≈ US$1.2–1.5（12/17–19 粗估）</text>
+  <text x="45" y="366" class="s">EP87 起配音走 Batch 半價，約省 0.45；稿子手寫，沒有改寫費用</text>
+  <text x="45" y="389" class="s">Colab：約 0.1 CU（AI Pro 附送）；Modal 只在 Colab 失敗時用</text>
+  <text x="45" y="412" class="s">Claude：每集 thread 用訂閱額度（寫稿、跑工具、挑 take）</text>
+  <text x="45" y="432" class="s">實際用量看儀表板「花費與額度」（tools/usage_log.py 自動記）</text>
 
-  <rect x="620" y="198" width="270" height="70" class="box ai"/>
-  <text x="635" y="225" class="t">② 台灣口語改寫</text>
-  <text x="635" y="248" class="c">Gemini Flash · 每段 3 候選 · US$0.35</text>
-  <path d="M755,180 L755,196" class="ln"/>
+  <rect x="30" y="460" width="540" height="112" class="box"/>
+  <text x="45" y="487" class="t">狀態正本：state 分支（tools/state.py）</text>
+  <text x="45" y="511" class="s">寫稿 → 錄製 → 等試聽 → 等合併 → 已排程 → 已上線</text>
+  <text x="45" y="534" class="s">前四個由這集的 thread 寫（不用等 PR），後兩個 state_sync 自己推</text>
+  <text x="45" y="557" class="s">儀表板只讀它；每天 08:05 一致性檢查（12/14 起取代每 4 小時重算）</text>
 
-  <rect x="620" y="286" width="270" height="70" class="box free"/>
-  <text x="635" y="313" class="t">③ 檢查稿子</text>
-  <text x="635" y="336" class="g">script_lint、twtone（AI 味）· 0 元</text>
-  <path d="M755,268 L755,284" class="ln"/>
+  <rect x="320" y="592" width="250" height="88" class="exp"/>
+  <text x="333" y="615" class="x">實驗：一天一集</text>
+  <text x="333" y="635" class="xs">12/5 起，觀察兩週</text>
+  <text x="333" y="655" class="xs">12/19 檢討（只看自然流量）</text>
 
-  <rect x="620" y="374" width="270" height="78" class="box ai"/>
-  <text x="635" y="401" class="t">④ 配音 TTS</text>
-  <text x="635" y="423" class="c">每段念 3 次，D1 聲音，語氣 v5</text>
-  <text x="635" y="442" class="c">約 US$0.35（Flash）／0.22（Lite）</text>
-  <path d="M755,356 L755,372" class="ln"/>
-  <rect x="905" y="374" width="270" height="78" class="exp"/>
-  <text x="918" y="396" class="x">實驗：11/27 起整集用 Flash-Lite TTS</text>
-  <text x="918" y="416" class="xs">便宜約 37%，有時語氣偏淡，試聽特別聽</text>
-  <text x="918" y="436" class="x">實驗：Batch API 半價？等 11/28 帳單</text>
-  <path d="M903,413 L892,413" class="dash"/>
+  <!-- ===== middle column: production ===== -->
+  <text x="610" y="100" class="t">每集一個 thread，照 recipe 做</text>
 
-  <rect x="620" y="470" width="270" height="96" class="box free"/>
-  <text x="635" y="497" class="t">⑤ 挑選 select_takes</text>
-  <text x="635" y="519" class="g">Breeze：Colab L4 → Modal → 本機</text>
-  <text x="635" y="538" class="g">清楚、專名、穩定、語速、聲紋</text>
-  <text x="635" y="557" class="s">Colab 一集約 0.1 CU（AI Pro 附送）</text>
-  <path d="M755,452 L755,468" class="ln"/>
-  <rect x="905" y="470" width="270" height="96" class="exp"/>
-  <text x="918" y="492" class="x">實驗：語氣太淡／太激動</text>
-  <text x="918" y="512" class="xs">每集抽 4 段：Gemini 先選（affect_judge）</text>
-  <text x="918" y="531" class="xs">你在 take_review 試聽頁挑戰，</text>
-  <text x="918" y="550" class="xs">選得一樣算 1，不一樣就改並記錄</text>
-  <path d="M903,518 L892,518" class="dash"/>
+  <rect x="610" y="110" width="300" height="62" class="box free"/>
+  <text x="625" y="136" class="t">⓪ 開工</text>
+  <text x="625" y="158" class="g">建 /mnt/project-files/episodes/epNN/</text>
+  <rect x="842" y="121" width="56" height="20" rx="4" fill="#333"/><text x="852" y="136" class="st">寫稿</text>
+  <path d="M570,160 L608,148" class="ln"/>
 
-  <rect x="620" y="584" width="270" height="62" class="box free"/>
-  <text x="635" y="611" class="t">⑥ 後製</text>
-  <text x="635" y="633" class="g">ffmpeg 音量、音色、片頭尾 · 0 元</text>
-  <path d="M755,566 L755,582" class="ln"/>
+  <rect x="610" y="188" width="300" height="78" class="box ai"/>
+  <text x="625" y="214" class="t">① 選題、手寫稿</text>
+  <text x="625" y="236" class="c">Claude（thread 本身）手寫 13–15 段</text>
+  <text x="625" y="256" class="s">EP77 起不跑 Gemini 改寫</text>
+  <path d="M760,172 L760,186" class="ln"/>
 
-  <rect x="620" y="664" width="270" height="78" class="box ai"/>
-  <text x="635" y="691" class="t">⑦ 驗收</text>
-  <text x="635" y="713" class="c">Breeze＋Gemini 盲聽 · US$0.06</text>
-  <text x="635" y="732" class="g">聲紋、音高跳動 ≤ 0.23</text>
-  <path d="M755,646 L755,662" class="ln"/>
-  <path d="M620,703 C560,703 560,413 618,413" class="dash"/>
-  <text x="455" y="560" class="s">不合格：補錄那幾段</text>
-  <text x="455" y="580" class="s">回 ④（或改稿回 ③）</text>
+  <rect x="610" y="282" width="300" height="70" class="box free"/>
+  <text x="625" y="308" class="t">② 檢查稿子</text>
+  <text x="625" y="331" class="g">script_lint、twtone、逐段對照原文 · 0 元</text>
+  <path d="M760,266 L760,280" class="ln"/>
 
-  <rect x="620" y="760" width="270" height="70" class="box free"/>
-  <text x="635" y="787" class="t">⑧ 交付、試聽稿</text>
-  <text x="635" y="810" class="g">package_episode、review_html · 0 元</text>
-  <path d="M755,742 L755,758" class="ln"/>
+  <rect x="610" y="368" width="300" height="78" class="box ai"/>
+  <text x="625" y="394" class="t">③ 配音 TTS</text>
+  <text x="625" y="416" class="c">Flash-Lite · Batch 半價 · D1 · 語氣 v5</text>
+  <text x="625" y="436" class="c">每段 4 個 take（EP76 起；之前 3 個）</text>
+  <rect x="842" y="379" width="56" height="20" rx="4" fill="#333"/><text x="852" y="394" class="st">錄製</text>
+  <path d="M760,352 L760,366" class="ln"/>
 
-  <rect x="620" y="848" width="270" height="70" class="box me"/>
-  <text x="635" y="875" class="t">你試聽、點頭</text>
-  <text x="635" y="898" class="s">儀表板「打開試聽稿」，點時間就跳播</text>
-  <path d="M755,830 L755,846" class="ln"/>
+  <rect x="610" y="462" width="300" height="118" class="box free"/>
+  <text x="625" y="488" class="t">④ 挑選</text>
+  <text x="625" y="510" class="g">select_takes · Breeze 聽寫（Colab L4）</text>
+  <text x="625" y="529" class="g">清楚、專名、穩定、語速、聲紋、相鄰段</text>
+  <text x="625" y="550" class="c">affect_judge 抽 4 段給 Gemini 選</text>
+  <text x="625" y="570" class="s">take_review 試聽頁 → thread 自己定 take</text>
+  <path d="M760,446 L760,460" class="ln"/>
 
-  <!-- publish column -->
-  <rect x="320" y="848" width="250" height="70" class="box me"/>
-  <text x="335" y="875" class="t">開 PR → 你合併</text>
-  <text x="335" y="898" class="s">每集 PR 只動 episodes/epNN/</text>
-  <path d="M620,883 L572,883" class="ln"/>
+  <rect x="610" y="596" width="300" height="98" class="box free"/>
+  <text x="625" y="622" class="t">⑤ 後製 master · 0 元</text>
+  <text x="625" y="644" class="g">--pitch-align（12/18 起）--match-eq</text>
+  <text x="625" y="664" class="g">B12 環境音：隨機停頓、殘響、底噪、鍵盤</text>
+  <text x="625" y="684" class="g">--deess 0.25 --dewhistle --tame</text>
+  <path d="M760,580 L760,594" class="ln"/>
 
-  <rect x="30" y="848" width="250" height="70" class="box free"/>
-  <text x="45" y="875" class="t">上架 rss.xml</text>
-  <text x="45" y="898" class="g">到點自動上（Worker 08:02／20:02）</text>
-  <path d="M320,883 L282,883" class="ln"/>
+  <rect x="610" y="710" width="300" height="98" class="box ai"/>
+  <text x="625" y="736" class="t">⑥ 驗收</text>
+  <text x="625" y="758" class="c">Breeze＋Gemini 盲聽、Ping/pong 念法</text>
+  <text x="625" y="778" class="g">相鄰段 ≥ 0.93、跟整集 ≥ 0.96、跳動 ≤ 0.23</text>
+  <text x="625" y="798" class="g">尖音、口哨、怪音（sibilance、artifact）</text>
+  <path d="M760,694 L760,708" class="ln"/>
+  <path d="M610,759 C585,759 585,412 608,412" class="dash"/>
+  <text x="588" y="742" class="s" text-anchor="end">不合格：那幾段補 3–4 個 take</text>
+  <text x="588" y="762" class="s" text-anchor="end">回 ③（或改稿回 ②）</text>
 
-  <rect x="30" y="740" width="250" height="88" class="box free"/>
-  <text x="45" y="767" class="t">YouTube 自動匯入</text>
-  <text x="45" y="790" class="g">yt_autofix 每小時：AI 標示、公開</text>
-  <text x="45" y="810" class="s">各平台從 RSS 抓</text>
-  <path d="M155,848 L155,830" class="ln"/>
+  <rect x="610" y="824" width="300" height="78" class="box free"/>
+  <text x="625" y="850" class="t">⑦ 交付、試聽稿</text>
+  <text x="625" y="872" class="g">package_episode、match_voice track</text>
+  <text x="625" y="892" class="g">review_html（掛待辦給你）· 0 元</text>
+  <rect x="830" y="835" width="68" height="20" rx="4" fill="#333"/><text x="840" y="850" class="st">等試聽</text>
+  <path d="M760,808 L760,822" class="ln"/>
 
-  <rect x="30" y="610" width="250" height="110" class="box free"/>
-  <text x="45" y="637" class="t">成效報表</text>
-  <text x="45" y="660" class="g">每週一自動，只看自然流量</text>
-  <text x="45" y="680" class="s">建議動作回饋選題、標題</text>
-  <text x="45" y="700" class="s">→ 儀表板「成效」</text>
-  <path d="M155,740 L155,722" class="ln"/>
-  
-  <rect x="320" y="610" width="250" height="110" class="exp"/>
-  <text x="333" y="633" class="x">實驗：上架時間</text>
-  <text x="333" y="652" class="xs">08:00 組 11/21–27、20:00 組 11/28–12/4</text>
-  <text x="333" y="672" class="x">實驗：EP07 標題縮圖 A/B、舊集改標</text>
-  <text x="333" y="691" class="xs">12/4 檢討，之前不動標題縮圖</text>
-  <text x="333" y="710" class="xs">上架時間 12/10 檢討（前 3 天自然觀看）</text>
+  <rect x="610" y="918" width="300" height="70" class="box me"/>
+  <text x="625" y="945" class="t">你試聽、點頭</text>
+  <text x="625" y="968" class="s">聽起來怪的段落才出手（12/8 起）</text>
+  <path d="M760,902 L760,916" class="ln"/>
 
-  <!-- cost box -->
-  <rect x="30" y="290" width="540" height="160" class="box"/>
-  <text x="45" y="318" class="t">一集多少（約 7–9 分鐘）</text>
-  <text x="45" y="344" class="s">Gemini：改寫 0.35＋配音 0.22–0.35＋驗收 0.06 ≈ US$0.65–0.8</text>
-  <text x="45" y="368" class="s">Colab：約 0.1 CU（AI Pro 附送）；Modal 只在 Colab 失敗時用</text>
-  <text x="45" y="392" class="s">Claude：每集 thread 用訂閱額度（選題、寫稿、跑工具）</text>
-  <text x="45" y="416" class="s">實際用量看儀表板「花費與額度」（tools/usage_log.py 自動記）</text>
-  <text x="45" y="440" class="s">Short／影片版另外畫（之後再建）</text>
+  <!-- ===== right column: rules and lessons ===== -->
+  <rect x="935" y="160" width="245" height="192" class="note"/>
+  <text x="947" y="183" class="nb">寫稿規則（你定的）</text>
+  <text x="947" y="205" class="n">· podcast-only 也要 10 分鐘以上</text>
+  <text x="947" y="226" class="n">· 開頭一個具體事件，中段有轉折</text>
+  <text x="947" y="247" class="n">· 只靠耳朵也聽得懂：比喻、少概念</text>
+  <text x="947" y="268" class="n">· 像聊天：短句、欸、齁</text>
+  <text x="947" y="289" class="n">· 不用兩個字的簡稱（第 21 條）</text>
+  <text x="947" y="310" class="n">· 會聽錯的詞換掉（矽谷、校驗…）</text>
+  <text x="947" y="331" class="n">· 只回顧上一集，不預告下一集</text>
+  <path d="M933,228 L912,228" class="dash"/>
+
+  <rect x="935" y="368" width="245" height="78" class="note"/>
+  <text x="947" y="390" class="nb">Batch API 半價：預設開</text>
+  <text x="947" y="411" class="n">12/19 你決定，EP87 起生效</text>
+  <text x="947" y="431" class="n">趕時間才加 --no-batch</text>
+  <path d="M933,407 L912,407" class="dash"/>
+
+  <rect x="935" y="462" width="245" height="118" class="exp"/>
+  <text x="947" y="484" class="x">實驗：語氣太淡／太激動</text>
+  <text x="947" y="504" class="xs">每集抽 4 段讓 Gemini 先選</text>
+  <text x="947" y="524" class="xs">正倒序常不一致（EP85 4/4）</text>
+  <text x="947" y="544" class="xs">12/8 起 thread 自己選，不等 tag；</text>
+  <text x="947" y="564" class="xs">你只標怪的（例如相鄰段跳太多）</text>
+  <path d="M933,521 L912,521" class="dash"/>
+
+  <rect x="935" y="710" width="245" height="98" class="note"/>
+  <text x="947" y="732" class="nb">EP85 教訓（12/18）</text>
+  <text x="947" y="753" class="n">「跟整集」&lt; 0.96 的段落，你聽起來</text>
+  <text x="947" y="773" class="n">像「感冒、換了一個人」→ 補錄</text>
+  <text x="947" y="793" class="n">挑跟其他段最像的那個 take</text>
+  <path d="M933,759 L912,759" class="dash"/>
+
+  <!-- ===== publish row (bottom, right to left) ===== -->
+  <rect x="320" y="918" width="250" height="70" class="box me"/>
+  <text x="335" y="945" class="t">開 PR → 你合併</text>
+  <text x="335" y="968" class="s">每集 PR 只動 episodes/epNN/</text>
+  <rect x="490" y="929" width="68" height="20" rx="4" fill="#333"/><text x="500" y="944" class="st">等合併</text>
+  <path d="M610,953 L572,953" class="ln"/>
+
+  <rect x="30" y="918" width="250" height="70" class="box free"/>
+  <text x="45" y="945" class="t">上架 rss.xml</text>
+  <text x="45" y="968" class="g">到點自動上（Worker 20:02）</text>
+  <rect x="200" y="929" width="68" height="20" rx="4" fill="#333"/><text x="210" y="944" class="st">已排程</text>
+  <path d="M320,953 L282,953" class="ln"/>
+
+  <rect x="30" y="800" width="250" height="98" class="box free"/>
+  <text x="45" y="827" class="t">YouTube 自動匯入</text>
+  <text x="45" y="850" class="g">yt_autofix 每小時：AI 標示、公開</text>
+  <text x="45" y="870" class="s">有影片版的集數，RSS 那份設私人</text>
+  <text x="45" y="889" class="s">各平台從 RSS 抓</text>
+  <rect x="200" y="811" width="68" height="20" rx="4" fill="#333"/><text x="210" y="826" class="st">已上線</text>
+  <path d="M155,918 L155,900" class="ln"/>
+
+  <rect x="30" y="640" width="250" height="140" class="box free"/>
+  <text x="45" y="667" class="t">成效報表</text>
+  <text x="45" y="690" class="g">每週一自動，只看自然流量</text>
+  <text x="45" y="712" class="s">（排除廣告）</text>
+  <text x="45" y="734" class="s">建議動作回饋選題、標題</text>
+  <text x="45" y="756" class="s">→ 儀表板「成效」</text>
+  <path d="M155,800 L155,782" class="ln"/>
+
+  <text x="30" y="1030" class="s">影片版與 Short 的流程另見 docs/video-version-flow.svg。每一步的指令、通過條件與為什麼見 docs/recipe.md；選語氣見 docs/voice.md。</text>
+  <text x="30" y="1054" class="s">Gemini Decision 2 只用在影片版和 Short 的畫面檢查（visual_check）；12/18 試過挑 take、聽尖音念錯都不準，所以 podcast 不用。</text>
+  <text x="30" y="1072" class="s">take 數：EP66–75 每段 3 個，EP76 起每段 4 個；被驗收標出的段落再補 3–4 個，所以會看到 take5、take6 以上。</text>
 </svg>

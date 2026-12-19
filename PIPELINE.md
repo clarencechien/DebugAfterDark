@@ -74,7 +74,7 @@
     EP01 的結尾段靠這一步從 0.917 拉到 0.955。
 
 ### 最後兩個 commit 定下來的事（`87d6a2e`、`29ace11`）
-16. **正式製作的預設是 D1 + v5**：設計聲線 `voice_b3c8x0jsntqc`、`styles.json` 的 v5、每段 3 次、Breeze 挑選、
+16. **正式製作的預設是 D1 + v5**：設計聲線 `voice_b3c8x0jsntqc`、`styles.json` 的 v5、每段 3 次（EP76 起改成 4 次，見 docs/recipe.md 第 4 步）、Breeze 挑選、
     逐段 -20 LUFS、音色匹配。ElevenLabs Hardy 降為替代方案：最清楚，但長停頓是 D1 的兩倍。
 17. **驗收門檻有數字了**：Breeze 盲聽 CER 各段平均 ≤ 3.5%（EP01 是 3.0%）、兩套辨識都聽錯的內容詞 0 處、
     `consistency_check.py` 全部段落在範圍內。不合格的段用 `--only <段> --add-takes 3` 補生成，只新增不覆蓋。

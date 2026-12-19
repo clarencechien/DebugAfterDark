@@ -1,139 +1,179 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1060" viewBox="0 0 1200 1060" font-family="Noto Sans TC, Noto Sans CJK TC, sans-serif">
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
     <style>
       .box{fill:#fff;stroke:#888;stroke-width:1.5}
       .src{fill:#eef4ff;stroke:#5b7fc4}
       .free{fill:#eef9f0;stroke:#4c9a5f}
+      .ai{fill:#f3f0ff;stroke:#7a5bc4}
       .me{fill:#fff4e5;stroke:#d08a1f;stroke-width:2.5}
       .yt{fill:#fdecec;stroke:#c0392b;stroke-width:1.8}
-      .exp{fill:#f3f0ff;stroke:#7a5bc4;stroke-width:1.5;stroke-dasharray:5 4}
+      .exp{fill:#fffbe8;stroke:#b9a23a;stroke-width:1.5;stroke-dasharray:5 4}
+      .note{fill:#f6f6f2;stroke:#aaa;stroke-width:1.2}
       .t{font-size:17px;font-weight:700;fill:#222}
       .s{font-size:13px;fill:#444}
       .x{font-size:13px;fill:#b03a2e;font-weight:700}
       .p{font-size:13px;fill:#7a5bc4;font-weight:700}
+      .g{font-size:13px;fill:#4c9a5f;font-weight:700}
+      .y{font-size:13px;fill:#8a7414;font-weight:700}
+      .st{font-size:12px;fill:#fff;font-weight:700}
       .ln{stroke:#555;stroke-width:1.8;fill:none;marker-end:url(#a)}
       .dash{stroke:#999;stroke-width:1.5;fill:none;stroke-dasharray:6 5;marker-end:url(#a)}
       .h{font-size:22px;font-weight:700;fill:#222}
     </style>
   </defs>
-  <rect width="1200" height="1010" fill="#fafaf7"/>
-  <text x="30" y="40" class="h">非 AI 舊集影片版：每集流程（11/27 定，12/5 起每天 12:00 一支）</text>
-  <text x="30" y="64" class="s">藍＝已有的素材　綠＝零 token、雲端跑　橘＝Clarence 本人　紅＝動 YouTube（不可逆前都先排程私人）　紫虛線＝實驗量測</text>
+  <rect width="1200" height="1060" fill="#fafaf7"/>
+  <text x="30" y="40" class="h">影片版＋Short：每集流程（docs/video-web.md，12/19 現況）</text>
+  <text x="30" y="64" class="s">藍＝素材與排程　綠＝零 token、雲端跑　紫＝用模型（花錢）　橘＝Clarence 本人　紅＝動 YouTube（公開前都是排程私人）　黃虛線＝實驗　黑標籤＝state 階段</text>
 
-  <!-- row 1: inputs -->
-  <rect x="30" y="90" width="260" height="96" rx="10" class="box src"/>
-  <text x="45" y="117" class="t">這集已經有的</text>
-  <text x="45" y="140" class="s">mp3、script.json、select_log</text>
-  <text x="45" y="159" class="s">imitator 報告的圖</text>
-  <text x="45" y="178" class="s">episode.json 的 youtube 標題、縮圖字</text>
+  <!-- row 0: which episodes -->
+  <rect x="30" y="85" width="370" height="100" rx="10" class="box src"/>
+  <text x="45" y="111" class="t">非 AI 舊集的影片版</text>
+  <text x="45" y="134" class="s">每天 12:00 一支，錢和其他輪流，排到約 1/5</text>
+  <text x="45" y="154" class="s">隨時保持 4 集做好、看過的庫存</text>
+  <text x="45" y="174" class="s">RSS 匯入的那支在公開當天改私人</text>
 
-  <rect x="330" y="90" width="260" height="96" rx="10" class="box free"/>
-  <text x="345" y="117" class="t">① 時間與字卡</text>
-  <text x="345" y="140" class="s">make_video.py --no-video</text>
-  <text x="345" y="159" class="s">→ srt、render_log、visuals.json</text>
-  <text x="345" y="178" class="s">圖表用報告數字重畫成深色</text>
+  <rect x="415" y="85" width="370" height="100" rx="10" class="box src"/>
+  <text x="430" y="111" class="t">錢的新集（五天一次）</text>
+  <text x="430" y="134" class="s">跟 podcast 同一天：影片 12:00、podcast 20:00</text>
+  <text x="430" y="154" class="s">EP67、72、77、82 → 12/26 EP87、12/31 EP92</text>
+  <text x="430" y="174" class="s">用 podcast 的母帶做，要在 podcast 上架前排好</text>
 
-  <rect x="630" y="90" width="260" height="96" rx="10" class="box free"/>
-  <text x="645" y="117" class="t">② 網頁時間軸</text>
-  <text x="645" y="140" class="s">webvideo/build_timeline.py</text>
-  <text x="645" y="159" class="s">→ timeline.json</text>
-  <text x="645" y="178" class="s">開機封面＋EP 編號＋標題</text>
+  <rect x="800" y="85" width="370" height="100" rx="10" class="box src"/>
+  <text x="815" y="111" class="t">每支影片版都配一支 Short</text>
+  <text x="815" y="134" class="s">同一天 20:00 上（12/2 起，原本只有錢的集數）</text>
+  <text x="815" y="154" class="s">素材：這集的 mp3、script.json、</text>
+  <text x="815" y="174" class="s">imitator 報告的表格和數字</text>
 
-  <rect x="930" y="90" width="240" height="96" rx="10" class="box free"/>
-  <text x="945" y="117" class="t">③ 錄製（約 4 分鐘）</text>
-  <text x="945" y="140" class="s">render.js --theme</text>
-  <text x="945" y="159" class="x">opening（A）或 opening-b（B）</text>
-  <text x="945" y="178" class="s">照下面的 ABBA 表</text>
+  <!-- row 1: build, left to right -->
+  <rect x="30" y="215" width="260" height="118" rx="10" class="box free"/>
+  <text x="45" y="241" class="t">① 字卡 visuals.json</text>
+  <text x="45" y="263" class="s">數字卡只用腳本講過的數字</text>
+  <text x="45" y="283" class="g">畫面、字幕一律阿拉伯數字</text>
+  <text x="45" y="303" class="s">display 對照：零零五零 → 0050</text>
+  <text x="45" y="323" class="s">（旁白照念中文，12/15 定）</text>
+  <rect x="208" y="226" width="70" height="20" rx="4" fill="#333"/><text x="218" y="241" class="st">做畫面</text>
 
-  <path d="M290,138 L326,138" class="ln"/>
-  <path d="M590,138 L626,138" class="ln"/>
-  <path d="M890,138 L926,138" class="ln"/>
+  <rect x="330" y="215" width="260" height="118" rx="10" class="box free"/>
+  <text x="345" y="241" class="t">② 圖表重畫</text>
+  <text x="345" y="263" class="s">charts.json → make_charts.py</text>
+  <text x="345" y="283" class="s">用報告的數字重畫成深色底</text>
+  <text x="345" y="303" class="s">一集 2–4 張，不貼淺色截圖</text>
+  <text x="345" y="323" class="s">重點橘、主角紅、其他灰</text>
 
-  <!-- row 2 -->
-  <rect x="930" y="230" width="240" height="96" rx="10" class="box free"/>
-  <text x="945" y="257" class="t">④ 自動驗收</text>
-  <text x="945" y="280" class="s">長度、響度、字幕對齊</text>
-  <text x="945" y="299" class="s">數字卡對得到 script</text>
-  <text x="945" y="318" class="s">sha256、縮圖（EP07 贏的版型）</text>
-  <path d="M1050,186 L1050,226" class="ln"/>
+  <rect x="630" y="215" width="260" height="118" rx="10" class="box free"/>
+  <text x="645" y="241" class="t">③ 時間、字幕、章節</text>
+  <text x="645" y="263" class="s">make_video.py --no-video</text>
+  <text x="645" y="283" class="g">六項檢查都要 PASS</text>
+  <text x="645" y="303" class="s">邊界、字幕對時與文字、章節、</text>
+  <text x="645" y="323" class="s">數字卡、圖表</text>
 
-  <rect x="630" y="230" width="260" height="96" rx="10" class="box me"/>
-  <text x="645" y="257" class="t">⑤ Clarence 看審核單</text>
-  <text x="645" y="280" class="s">video/&lt;ep&gt;/review.md：預覽總表、</text>
-  <text x="645" y="299" class="s">標題、說明欄、排程時間</text>
-  <text x="645" y="318" class="s">回「好」＝同意上傳</text>
-  <path d="M930,278 L894,278" class="ln"/>
+  <rect x="930" y="215" width="240" height="118" rx="10" class="box free"/>
+  <text x="945" y="241" class="t">④ 節奏 B（12/7 定）</text>
+  <text x="945" y="263" class="s">tighten.py：停頓縮到 ≤ 0.45 秒</text>
+  <text x="945" y="283" class="s">整集快 10%，長度剩約 85%</text>
+  <text x="945" y="303" class="s">只動影片版，podcast 不動</text>
+  <text x="945" y="323" class="s">舊集先 dewhistle 再餵進來</text>
 
-  <rect x="330" y="230" width="260" height="96" rx="10" class="box yt"/>
-  <text x="345" y="257" class="t">⑥ API 上傳、排程</text>
-  <text x="345" y="280" class="s">yt_upload.py：private＋publishAt 12:00</text>
-  <text x="345" y="299" class="s">AI 標示、縮圖、播放清單</text>
-  <text x="345" y="318" class="x">字幕：captions.insert（11/27 授權已通過）</text>
-  <path d="M630,278 L594,278" class="ln"/>
+  <path d="M290,274 L326,274" class="ln"/>
+  <path d="M590,274 L626,274" class="ln"/>
+  <path d="M890,274 L926,274" class="ln"/>
 
-  <rect x="30" y="230" width="260" height="96" rx="10" class="box me"/>
-  <text x="45" y="257" class="t">公開前最後一道</text>
-  <text x="45" y="280" class="s">publishAt 前都是私人：</text>
-  <text x="45" y="299" class="s">工作室看到真的版本，</text>
-  <text x="45" y="318" class="s">不對就保持私人＝取消</text>
-  <path d="M330,278 L294,278" class="dash"/>
+  <!-- row 2: render + check, right to left -->
+  <rect x="930" y="365" width="240" height="118" rx="10" class="box free"/>
+  <text x="945" y="391" class="t">⑤ 錄製長片</text>
+  <text x="945" y="413" class="s">build_timeline → render.js</text>
+  <text x="945" y="433" class="y">開場 A（trace）或 B（大數字）</text>
+  <text x="945" y="453" class="s">照 ABBA 排；先看幾張 --still</text>
+  <text x="945" y="473" class="s">縮圖用 EP07 那個版型</text>
+  <rect x="1088" y="376" width="70" height="20" rx="4" fill="#333"/><text x="1098" y="391" class="st">已渲染</text>
+  <path d="M1050,333 L1050,361" class="ln"/>
 
-  <!-- row 3: publish-time actions -->
-  <rect x="330" y="370" width="260" height="116" rx="10" class="box yt"/>
-  <text x="345" y="397" class="t">⑦ 12:00 公開之後</text>
-  <text x="345" y="420" class="s">RSS 匯入的那支改私人</text>
-  <text x="345" y="439" class="s">videoId 加進 yt_autofix</text>
-  <text x="345" y="458" class="s">KEEP_PRIVATE（PR）</text>
-  <text x="345" y="477" class="s">影片版 id 填 experiments.json</text>
-  <path d="M460,326 L460,366" class="ln"/>
+  <rect x="630" y="365" width="260" height="118" rx="10" class="box ai"/>
+  <text x="645" y="391" class="t">⑥ 畫面檢查 visual_check</text>
+  <text x="645" y="413" class="p">Gemini Decision 2（12/18 起）</text>
+  <text x="645" y="433" class="s">製作痕跡、文字重疊、豆腐字、簡體字</text>
+  <text x="645" y="453" class="s">國字數字改用文字比對抓</text>
+  <text x="645" y="473" class="s">一支 6 分鐘約 US$0.012</text>
+  <path d="M930,424 L894,424" class="ln"/>
 
-  <rect x="630" y="370" width="260" height="116" rx="10" class="box me"/>
-  <text x="645" y="397" class="t">⑧ 只有 EP24–27</text>
-  <text x="645" y="420" class="s">Short 的「相關影片」</text>
-  <text x="645" y="439" class="s">在工作室改連到新影片版</text>
-  <text x="645" y="458" class="s">（API 沒有這個欄位）</text>
-  <path d="M590,428 L626,428" class="dash"/>
+  <rect x="330" y="365" width="260" height="118" rx="10" class="box free"/>
+  <text x="345" y="391" class="t">⑦ Short</text>
+  <text x="345" y="413" class="s">make_short.py，從 cold open 剪約 35 秒</text>
+  <text x="345" y="433" class="s">也用節奏 B（EP32 起）</text>
+  <text x="345" y="453" class="s">結尾停在停頓裡，不吃到下一句</text>
+  <text x="345" y="473" class="p">一樣跑 visual_check</text>
+  <rect x="508" y="376" width="70" height="20" rx="4" fill="#333"/><text x="518" y="391" class="st">製作中</text>
+  <path d="M630,424 L594,424" class="ln"/>
 
-  <rect x="930" y="370" width="240" height="116" rx="10" class="box exp"/>
-  <text x="945" y="397" class="t">⑨ 第 7 天量測</text>
-  <text x="945" y="420" class="s">只看自然流量（排除廣告）</text>
-  <text x="945" y="439" class="p">主要：30 秒留存</text>
-  <text x="945" y="458" class="s">次要：1 分鐘留存、觀看比例</text>
-  <text x="945" y="477" class="s">週報 yt_report.py 自動拉</text>
-  <path d="M890,428 L926,428" class="ln"/>
+  <rect x="30" y="365" width="260" height="118" rx="10" class="box me"/>
+  <text x="45" y="391" class="t">⑧ Clarence 看</text>
+  <text x="45" y="413" class="s">mp4、預覽總表、縮圖、標題、</text>
+  <text x="45" y="433" class="s">說明欄、排程時間、visual_check</text>
+  <text x="45" y="453" class="s">的 flag；旁白跟報告不一致的地方</text>
+  <text x="45" y="473" class="s">回「ok」＝同意上傳</text>
+  <path d="M330,424 L294,424" class="ln"/>
 
-  <!-- schedule table -->
-  <text x="30" y="535" class="h">上架順序（錢和其他輪流，開場在各類裡照 ABBA）</text>
-  <g font-size="13.5">
-  <rect x="30" y="550" width="1140" height="190" rx="10" fill="#fff" stroke="#ccc"/>
-  <text x="45" y="578" font-weight="700" fill="#222">錢（11 集）</text>
-  <text x="45" y="602" fill="#444">12/5 EP41 A　12/7 EP45 B　12/9 EP34 B　12/11 EP35 A　12/13 EP28 A　12/15 EP29 B</text>
-  <text x="45" y="624" fill="#444">12/17 EP24 B　12/19 EP25 A　12/21 EP26 A　12/23 EP12 B　12/24 EP20 B</text>
-  <text x="45" y="660" font-weight="700" fill="#222">其他（9 集）</text>
-  <text x="45" y="684" fill="#444">12/6 EP30 A　12/8 EP27 B　12/10 EP22 B　12/12 EP23 A　12/14 EP14 A　12/16 EP18 B</text>
-  <text x="45" y="706" fill="#444">12/18 EP19 B　12/20 EP32 A　12/22 EP40 A</text>
-  <text x="45" y="728" fill="#888">日期是預排；哪天卡住就整串往後推，順序和 A/B 不變。</text>
-  </g>
+  <!-- row 3: publish, left to right -->
+  <rect x="30" y="515" width="260" height="138" rx="10" class="box yt"/>
+  <text x="45" y="541" class="t">⑨ API 上傳、排程</text>
+  <text x="45" y="563" class="s">yt_upload.py：private＋publishAt</text>
+  <text x="45" y="583" class="s">影片 12:00、Short 20:00</text>
+  <text x="45" y="603" class="s">AI 標示、字幕、縮圖、播放清單</text>
+  <text x="45" y="623" class="s">uploads.json 記實際開場 A/B</text>
+  <text x="45" y="643" class="s">開 PR（記錄檔＋影片素材）</text>
+  <rect x="208" y="526" width="70" height="20" rx="4" fill="#333"/><text x="218" y="541" class="st">已排程</text>
+  <path d="M160,483 L160,511" class="ln"/>
 
-  <!-- decision -->
-  <rect x="30" y="770" width="560" height="210" rx="10" class="box exp"/>
-  <text x="45" y="798" class="t">怎麼判斷（事先定好）</text>
-  <text x="45" y="824" class="s">12/19：兩類各前 4 集到第 7 天，第一次看</text>
-  <text x="45" y="846" class="s">12/31：20 集全部到第 7 天，定案</text>
-  <text x="45" y="872" class="s">A 的 30 秒留存中位數比 B 高 ≥5 個百分點，</text>
-  <text x="45" y="892" class="s">且相鄰 A、B 配對至少 3 組同方向 → 用 A</text>
-  <text x="45" y="914" class="s">反過來 → 用 B；其他 → 平手，用 B（錄得快一半）</text>
-  <text x="45" y="940" class="s">錢和其他分開看：若一類適合 A、一類適合 B，</text>
-  <text x="45" y="960" class="s">就改成按類型固定</text>
+  <rect x="330" y="515" width="260" height="138" rx="10" class="box yt"/>
+  <text x="345" y="541" class="t">⑩ 公開當天</text>
+  <text x="345" y="563" class="s">舊集：12:05 排程工作把 RSS</text>
+  <text x="345" y="583" class="s">匯入的那支改私人＋KEEP_PRIVATE</text>
+  <text x="345" y="603" class="s">新集：yt_autofix 看到已有影片版，</text>
+  <text x="345" y="623" class="s">RSS 那支本來就不會公開</text>
+  <rect x="508" y="526" width="70" height="20" rx="4" fill="#333"/><text x="518" y="541" class="st">已上線</text>
+  <path d="M290,584 L326,584" class="ln"/>
 
-  <rect x="630" y="770" width="540" height="210" rx="10" class="box"/>
-  <text x="645" y="798" class="t">不在這批、要注意的</text>
-  <text x="645" y="824" class="s">先不翻：EP06、07、13、15、16（RSS 版還有真流量），</text>
-  <text x="645" y="844" class="s">EP37（等 12/7 改標題結果）；12/19 再決定</text>
-  <text x="645" y="870" class="s">AI 的集數（含 EP38 之後的新集）照舊只有 RSS 版</text>
-  <text x="645" y="896" class="s">沒有「音訊自己上傳」對照組：影片版贏 RSS 版，</text>
-  <text x="645" y="916" class="s">分不出是畫面還是不走 RSS 匯入</text>
-  <text x="645" y="942" class="s">舊集題目會過時：只比同批的 A 和 B，</text>
-  <text x="645" y="962" class="s">不跟 EP36 這種新集直接比</text>
+  <rect x="630" y="515" width="260" height="138" rx="10" class="box me"/>
+  <text x="645" y="541" class="t">⑪ 相關影片</text>
+  <text x="645" y="563" class="s">影片版公開後，在工作室</text>
+  <text x="645" y="583" class="s">把 Short 連到影片版（約 30 秒）</text>
+  <text x="645" y="603" class="s">API 沒有這個欄位；儀表板</text>
+  <text x="645" y="623" class="s">前一天放到「你下一步」最上面</text>
+  <rect x="758" y="526" width="120" height="20" rx="4" fill="#333"/><text x="768" y="541" class="st">已設相關影片</text>
+  <path d="M590,584 L626,584" class="ln"/>
+
+  <rect x="930" y="515" width="240" height="138" rx="10" class="box exp"/>
+  <text x="945" y="541" class="t">⑫ 第 7 天量測</text>
+  <text x="945" y="563" class="s">只看自然流量（排除廣告）</text>
+  <text x="945" y="583" class="y">主要：30 秒留存</text>
+  <text x="945" y="603" class="s">次要：1 分鐘留存、觀看比例</text>
+  <text x="945" y="623" class="s">每週一 yt_report.py 自動拉</text>
+  <path d="M890,584 L926,584" class="ln"/>
+
+  <!-- bottom: rules + experiments -->
+  <rect x="30" y="690" width="560" height="250" rx="10" class="box note"/>
+  <text x="45" y="718" class="t">固定規則（你定的）</text>
+  <text x="45" y="744" class="s">· 公開過的影片不重傳（會失去觀看）；要改就在公開前換掉</text>
+  <text x="45" y="768" class="s">· 畫面和字幕用阿拉伯數字，旁白照念中文</text>
+  <text x="45" y="792" class="s">· 影片版和 Short 都削口哨、去齒音（音檔來自同一個母帶）</text>
+  <text x="45" y="816" class="s">· 錢的集數只解釋、不給建議；畫面不能出現「快買」這類字</text>
+  <text x="45" y="840" class="s">· 開場 A/B 跑完之前，影片版不下廣告</text>
+  <text x="45" y="864" class="s">· 公開時間固定 12:00，不做時間實驗</text>
+  <text x="45" y="888" class="s">· 狀態寫 state 檔：影片 排隊 → 做畫面 → 已渲染 → 已上傳 → 已排程 → 已上線</text>
+  <text x="45" y="912" class="s">　Short 製作中 → 已上傳 → 已排程 → 已上線 → 已設相關影片</text>
+
+  <rect x="630" y="690" width="540" height="250" rx="10" class="box exp"/>
+  <text x="645" y="718" class="t">進行中的實驗</text>
+  <text x="645" y="744" class="y">開場 A/B（舊集，錢和其他各自 ABBA）</text>
+  <text x="645" y="766" class="s">12/19 第一次看，12/31 定案。A 的 30 秒留存中位數</text>
+  <text x="645" y="786" class="s">高 B ≥ 5 個百分點、相鄰配對 ≥ 3 組同方向 → 用 A；</text>
+  <text x="645" y="806" class="s">反過來用 B；平手用 B（錄得快一半）。新集只記錄、不算</text>
+  <text x="645" y="834" class="y">每支影片版都配 Short（12/2 起，兩週）</text>
+  <text x="645" y="856" class="s">錢 vs 非錢的 Short：訂閱數、點到長片的次數</text>
+  <text x="645" y="884" class="y">片尾畫面（12/14 起）</text>
+  <text x="645" y="906" class="s">結果記在每週報表（yt_report）</text>
+
+  <text x="30" y="975" class="s">Gemini Decision 2 只在這條線的第 ⑥、⑦ 步用（看畫面），podcast 不用：12/18 試過挑 take、聽尖音和念錯都不準。</text>
+  <text x="30" y="999" class="s">每一步的指令與門檻見 docs/video-web.md「每集的配方」；上傳見 docs/publish.md；podcast 那條線見 docs/podcast-pipeline.svg。</text>
 </svg>

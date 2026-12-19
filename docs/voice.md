@@ -61,6 +61,10 @@ python3 tools/affect_judge.py apply out/segments/D1_<ep> --tags <資料夾>/take
 - 順帶記錄：`select_takes.py` 每個 take 也寫 `affect`（音高範圍等）和 `affect_flag`（`excited?`），不花錢，只抓得到「起伏太大」
   的激動（EP56 s01 Lite take2 9.8 半音），抓不到「太趕」的（s11 Flash）。
 
+**12/8 起的做法**（Clarence：「語氣差不多了」）：不再等他標 tag。thread 照上面跑 `judge` 和試聽頁，**自己定每段的 take**，
+把結果存成 `takes-tags.json` 再 `apply`；他只在聽起來怪的時候出手，最常是相鄰兩段的音高、亮度、語速跳一下（EP74 s05→s06）。
+Gemini 正倒序常不一致（EP85 4/4 段不一致、EP86 4 段一段都沒採用 Gemini 的選擇），不一致的段落 thread 自己聽、自己選。
+
 **注意**：預選會讓人傾向同意，所以這個 0/1 會比盲選時偏高。累積約 30 段後，如果改的很少，可以考慮直接用 Gemini 選、不再給他看；
 要接進 `select_takes.py` 前先問他。
 

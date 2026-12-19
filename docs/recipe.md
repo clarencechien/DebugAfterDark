@@ -13,9 +13,9 @@
 |---|---|---|---|
 | 0. 環境 | 一次性 | pip、轉換 Breeze | 套件、`/home/user/models/breeze-asr-25-ct2-int8` |
 | 1. 選題、草稿與素材 | agent 自己寫 | — | `draft.json`、`sources/<段>.txt`、`episode.json` |
-| 2. 台灣口語改寫 | Gemini 3.8 Flash | `tools/rewrite_episode.py` | `script.json`、`rewrites/<段>.json` |
+| 2. 台灣口語稿 | EP77 起 agent 手寫（以前是 Gemini 3.8 Flash 改寫） | 手寫；舊做法 `tools/rewrite_episode.py` | `script.json`、`rewrites/<段>.json`（手寫的 `model` 記 `hand-written`） |
 | 3. 檢查稿子 | 工具加 agent 逐段核對 | `tools/script_lint.py`、`tools/twtone_check.py` | 修正後的 `script.json`，修正紀錄在 `manual_edits` |
-| 4. 生成語音 | Gemini 3.8 Flash TTS | `tools/make_podcast.py episode` | `out/segments/D1_<ep>/` 每段三次 |
+| 4. 生成語音 | Gemini 3.8 Flash-Lite TTS | `tools/make_podcast.py episode` | `out/segments/D1_<ep>/` 每段 4 次（EP76 起；之前 3 次） |
 | 5. 挑選 | Breeze-ASR-25（Modal GPU，或本機 CPU）、Resemblyzer | `tools/select_takes.py` | 每段一個 `<段>.wav`、`select_log.json` |
 | 6. 後製 | ffmpeg | `tools/make_podcast.py master` | `<ep>.mp3` |
 | 7. 驗收 | Breeze、Resemblyzer、Gemini | `stt_check.py`、`consistency_check.py`、`measures.py`、`gemini_check.py` | `qa/`，不合格回第 4 或第 3 步 |
@@ -32,6 +32,8 @@ python3 tools/state.py set epNN --stage 等合併 --clear-wait --why "Clarence �
 ```
 
 合併進 main 之後的「已排程」、上架後的「已上線」由 `tools/state_sync.py` 自己推（合併時和每小時）。
+
+整條流程的圖：[`docs/podcast-pipeline.svg`](podcast-pipeline.svg)（12/19 照 EP84–86 的實際做法更新）。
 
 YouTube 影片版（第 9 步）見 [`docs/video.md`](video.md)；11/28 起的做法（網頁錄製、圖表重新配色）照 [`docs/video-web.md`](video-web.md)「每集的配方」。
 
@@ -80,7 +82,16 @@ ct2-transformers-converter --model MediaTek-Research/Breeze-ASR-25 \
 **選題**：public 的報告，不會很快過時，有故事可講。先讀完全文，只挑 **2 到 3 個重點**（降低門檻：聽眾沒看過原文，
 不追求完整），其他明說「細節在原文」或直接略過。
 
-切成 8 到 10 段，每段 150 到 350 字；財經、學術題材每段 300 字內（EP06：超過 350 字的段落念得最不穩）。**結構固定**：
+切成 13 到 15 段（EP83–86；早期是 8 到 10 段），每段 150 到 350 字；財經、學術題材每段 300 字內（EP06：超過 350 字的段落念得最不穩）。
+
+**長度與好不好聽**（Clarence 定的）：
+
+- 只出 podcast 的集數也要 **10 分鐘以上**（12/17：7 分鐘太短；影片版會加速，所以 podcast 不用為它縮短）。EP83–85 是 10.5 到 13 分鐘。
+- **只靠耳朵也要聽得懂**（12/14，EP81）：多用比喻、概念少一點，不要依賴報告的圖和架構。
+- **開頭用一個具體事件，中段要有轉折或人物**（12/17）：平鋪直敘的稿子他會聽到睡著。
+- **像聊天、不要照本宣科**（12/9）：短句、欸、齁、生活比喻；少用「這份報告」開頭。
+
+**結構固定**：
 
 | 位置 | 內容 |
 |---|---|
@@ -137,6 +148,10 @@ ct2-transformers-converter --model MediaTek-Research/Breeze-ASR-25 \
 範例：`episodes/ep02-harness-probe/`。
 
 ## 2. 台灣口語改寫
+
+> **EP77 起都是 thread 手寫，不跑這一步。** 寫法照下面「Gemini 改寫不能用、要自己重寫時」和第 1 步的「長度與好不好聽」，
+> 每段寫進 `rewrites/<段>.json`（`"model": "hand-written"`）再組成 `script.json`；EP84–86 的組稿腳本放在專案檔案 `episodes/epNN/work/build.py`。
+> 第 3 步的檢查照做。下面是改寫工具本身的說明，要回頭用時參考。
 
 ```bash
 python3 tools/rewrite_episode.py --episode episodes/<ep> --n 3 --resume
@@ -209,12 +224,14 @@ python3 tools/twtone_check.py episodes/<ep>/script.json      # 報告存到 epis
 ## 4. 生成語音
 
 ```bash
-python3 tools/make_podcast.py episode --voice D1 --script episodes/<ep>/script.json --tag <ep> --takes 3
+python3 tools/make_podcast.py episode --voice D1 --script episodes/<ep>/script.json --tag <ep> --takes 4 \
+  --model gemini-3.8-flash-lite-tts
 ```
 
-- **2026-11-27 起試用 Flash-Lite**（Clarence 決定，下一集開始整集用）：上面指令加 `--model gemini-3.8-flash-lite-tts`，補錄也一樣。便宜約 37%，但有時語氣偏淡，試聽時要特別聽。依據見 [`cost.md`](cost.md)「實驗：TTS 和驗收降本」的結果。
+- **2026-11-27 起整集用 Flash-Lite**（Clarence 決定）：`--model gemini-3.8-flash-lite-tts`，補錄也一樣。便宜約 37%，但有時語氣偏淡，試聽時要特別聽。依據見 [`cost.md`](cost.md)「實驗：TTS 和驗收降本」的結果。
 - **D1** 是設計聲線 `voice_b3c8x0jsntqc`，閒置一年才會刪除。**語氣預設 v5**（`prompts/styles.json`）。
-- **每段念三次**：沒有種子，每次差很多。每次都自動檢查時長，太短或太長就重念，最多重試 2 次。
+- **每段念 4 次**（EP76 起；EP66–75 是 3 次）：沒有種子，每次差很多。驗收被標出的段落再用 `--only <段> --add-takes 3`（或 4）補，所以常看到 take5、take6，最多到 take9。每次都自動檢查時長，太短或太長就重念，最多重試 2 次。
+- **Batch API 預設開**（12/19 Clarence 決定，EP87 起）：`--batch` 是預設，所有 take 打包成一個批次工作送出，半價（11/28 帳單驗證過；當時驗的是 Flash，Flash-Lite 的批次價第一次帳單出來要再對一次）。EP57 的 33 次約 3.5 分鐘回來，比一般呼叫慢一點；批次失敗的 take 會自動改用一般呼叫重念。趕時間或要立刻聽一兩段時加 `--no-batch`。EP73–86 都沒開。
 - **全部的生成同時送**（`--parallel`，預設 6 個同時進行），每次各自做時長檢查和最多 3 次網路重試。EP11 的 30 次生成 70 秒（EP10 逐一生成約 8 分鐘）。
 - 中斷後重下同一指令即可，已存在的生成檔不會重做。
 - **一定要帶 `--tag <ep>`**：漏了會寫進 `out/segments/D1/`，兩集先後漏帶就會互相蓋掉同名的 take（2026-11-07 EP10、EP11 一起重錄時發生過）。
@@ -312,12 +329,13 @@ python3 tools/gemini_check.py terms --segments out/segments/D1_<ep> --script epi
 |---|---|
 | Breeze 盲聽錯誤率，各段平均 | 3.5% 以下（EP01 3.0%） |
 | 兩套辨識都聽錯的內容詞 | 0 處 |
-| `consistency_check.py` | 全部段落在範圍內：相鄰段聲紋 ≥ 0.93、音高 ±6 Hz、音色重心 ±350 Hz、響度 ±1 dB、**接縫亮度 ±400 Hz、語速 ±10%** |
+| `consistency_check.py` | 全部段落在範圍內：相鄰段聲紋 ≥ 0.93、**跟整集 ≥ 0.96**、音高 ±6 Hz、音色重心 ±350 Hz、響度 ±1 dB、**接縫亮度 ±400 Hz、語速 ±10%** |
 | 整集音高跳動 | 0.23 半音以下（EP00 定稿 0.20；聽起來抖的那版 0.26） |
 | 尖音、口哨（`sibilance.py`，成品） | 沒有警告：尖度 > +3 dB 的格數 ≤ 200、最尖 ≤ +9 dB、口哨 ≤ 10 格、0 個削峰、true peak ≤ -1.0 dBFS（EP66 加 `--deess --dewhistle` 後 20 格、+4.3、口哨 0）。有警告就到列出的時間點聽 |
 | 怪音（`artifact_check.py`，各段） | 沒有段被標：持續單音（金屬聲）≤ 12 dB、停頓嘶嘶聲 ≤ -45 dB、段尾雜音 ≤ 15 dB。口哨只記格數不標：master `--dewhistle` 每次都削，不用為口哨換 take 或重念；成品再由 `sibilance.py` 確認 ≤ 10 格。其他三種被標就換 take 或重念那段 |
 | Ping／pong | `gemini_check.py terms` 判為英文念法（粗篩，人耳為準） |
 
+- **跟整集 < 0.96**（EP85，12/18）：Clarence 聽 s01（0.960）、s09（0.949）說「聲音的本質不一樣了，是感冒了嗎」。那段補 4 個 take，挑跟其他已選段落聲紋最像的那個（EP85 補完是 0.990、0.983）。12/19 起 `consistency_check.py` 會直接標出來；EP76–85 上架版每段都在 0.97 以上。
 - **兩邊都錯**：念不清楚或用字有問題，回第 3 步改稿或第 4 步重念。
 - **只有 Breeze 標**：常是英文詞拼錯（Claude、Three.js、Ping→pin）；中文內容詞到標註時間點聽一下。
 - **只有 Gemini 標**：Gemini 常把「二零二六」聽成「二零二四」。
@@ -346,7 +364,7 @@ python3 tools/match_voice.py track episodes/<ep>   # 聲紋跟參考錄音比，
 
 **每集的 PR 只動 `episodes/<ep>/`**。兩集常常同時做，兩個 PR 只要改到同一個共用檔（以前是 `docs/report-candidates.md` 的製作中表和 `voices/drift.json`），後合的那個一定衝突。所以進度、聲紋、QA 都寫在那一集自己的資料夾，彙整的表用腳本現算。`git diff --name-only origin/main` 出現 `episodes/<ep>/` 以外的檔案，就拆成另一個 PR。
 
-**工廠儀表板會自己更新**：PR 開、關、合併到 main 時，GitHub Action（`.github/workflows/factory-state.yml`）會重算 `dashboard-data` 分支的 `repo.json`，每 4 小時也會再算一次，不用手動跑。儀表板讀不到 GitHub（Clarence 的 GitHub 連接器失敗）時才用專案檔案的備份 `factory/repo.json` 和 `factory/view.json`，頁面頂端會寫「⚠ 讀不到 GitHub，顯示專案資料夾 X/X HH:MM 的備份」。備份要更新就把 `dashboard-data` 分支的兩個檔案原樣複製過去：`git fetch origin dashboard-data && git show origin/dashboard-data:repo.json > /mnt/project-files/factory/repo.json && git show origin/dashboard-data:view.json > /mnt/project-files/factory/view.json`（幾秒、不花 token）。
+**工廠儀表板會自己更新**：狀態以 `state` 分支的狀態檔為準（見上面「狀態正本」和 [`docs/state.md`](state.md)）。PR 開、關、合併到 main 時，GitHub Action（`.github/workflows/factory-state.yml`）會重算 `dashboard-data` 分支的 `repo.json`（集數標題、排程表、實驗），12/14 起每 4 小時的重算改成每天 08:05 一次一致性檢查，不用手動跑。儀表板讀不到 GitHub（Clarence 的 GitHub 連接器失敗）時才用專案檔案的備份 `factory/repo.json` 和 `factory/view.json`，頁面頂端會寫「⚠ 讀不到 GitHub，顯示專案資料夾 X/X HH:MM 的備份」。備份要更新就把 `dashboard-data` 分支的兩個檔案原樣複製過去：`git fetch origin dashboard-data && git show origin/dashboard-data:repo.json > /mnt/project-files/factory/repo.json && git show origin/dashboard-data:view.json > /mnt/project-files/factory/view.json`（幾秒、不花 token）。
 
 ## 10. Short（長片公開後）
 
@@ -378,6 +396,8 @@ python3 tools/match_voice.py track episodes/<ep>   # 聲紋跟參考錄音比，
 - 不要每段用不同的 mood：語速和語調會在接縫換檔，音色匹配救不回來。
 
 ## 時間與費用（一集約 7 到 9 分鐘）
+
+> 現在一集 11 到 13 分鐘、13 到 15 段、每段 4 個 take、稿子手寫：Gemini 約 US$1.2–1.5（配音約 0.9、驗收 0.3–0.6，12/17–19 的 `usage.jsonl` 粗估）；EP87 起配音走 Batch 半價，配音約降到 0.45。下表是 EP10、EP11 當時量的，留著看速度怎麼變快。
 
 | 步驟 | 以前（EP10，逐一、本機） | 現在（EP11，同時送、Modal） | 費用（2026 年底前） |
 |---|---|---|---|
