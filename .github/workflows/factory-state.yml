@@ -97,4 +97,10 @@ jobs:
           git add repo.json $( [ -f view.json ] && echo view.json )
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "factory state $(date -u +%FT%TZ)"
-          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dashboard-data
+          # main 和 PR 兩組會同時跑（例如合併當下），同一秒推 dashboard-data 會撞到
+          # "cannot lock ref"。輸的那次通常帶著比較新的 state_sync 結果，重推一次就好（12/20 ep28-video）。
+          for i in 1 2 3 4; do
+            git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dashboard-data && exit 0
+            sleep $((i * 3))
+          done
+          exit 1
