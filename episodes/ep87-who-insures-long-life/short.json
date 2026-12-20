@@ -1,0 +1,111 @@
+{
+ "note": "PACE B (Clarence 12/17): rendered from the tighten.py shadow folder /tmp/vb87 (tools/webvideo/tighten.py episodes/<ep> /tmp/vb87), python3 tools/make_short.py /tmp/vb87/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s 3.273); cues copied from the paced srt; audio.end inside the pause after 「要多靠自己一點？」 (measured loudness, 12/19). On-screen numbers in digits.",
+ "label": "EP87",
+ "audio": {
+  "start": 3.273,
+  "end": 36.22
+ },
+ "endcard_s": 2.0,
+ "cue_end": 32.947,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "日本，這個月",
+   "box": "上限拉高快 3 倍",
+   "label": "自己存退休金的帳戶：每月 2.3 萬 → 6.2 萬日圓",
+   "source": "資料：日本厚生勞動省"
+  },
+  {
+   "at": 15.613,
+   "type": "number",
+   "top": "同一個政府自己算的",
+   "box": "年金慢慢變薄",
+   "label": "接下來 30 年",
+   "source": "資料：日本厚生勞動省"
+  },
+  {
+   "at": 22.809,
+   "type": "number",
+   "top": "一邊變薄",
+   "box": "一邊加大",
+   "label": "國家的年金 vs 你自己的帳戶"
+  },
+  {
+   "at": 28.685,
+   "group": "q",
+   "type": "choice",
+   "title": "退休的錢，後面要靠誰？",
+   "options": [
+    "國家的保險？",
+    "自己的帳戶？"
+   ],
+   "shown": 2
+  }
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP87・13 分鐘",
+  "lines": [
+   "國家的保險不會倒，它會改數字",
+   "日韓台中，各轉了哪顆旋鈕"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "1.5": "01-open",
+  "17.0": "02-thin",
+  "25.0": "03-both",
+  "31.0": "04-question"
+ },
+ "cues": [
+  [
+   0.0,
+   "這個月\n日本的上班族多了一個選擇"
+  ],
+  [
+   3.268,
+   "自己存退休金的那個帳戶\n每個月能放的錢"
+  ],
+  [
+   6.905,
+   "上限一口氣拉高"
+  ],
+  [
+   8.468,
+   "很多人從2.3萬日圓\n變成6.2萬"
+  ],
+  [
+   12.236,
+   "差不多3倍"
+  ],
+  [
+   13.395,
+   "聽起來是好消息齁"
+  ],
+  [
+   15.613,
+   "可是同一個政府\n自己算過另一筆帳"
+  ],
+  [
+   18.801,
+   "國家發的年金\n接下來30年會慢慢變薄"
+  ],
+  [
+   22.809,
+   "一邊讓年金變薄\n一邊把你自己的帳戶加大"
+  ],
+  [
+   26.825,
+   "欸\n這兩件事放在一起看"
+  ],
+  [
+   28.685,
+   "是不是有點像在跟你說\n後面的路"
+  ],
+  [
+   31.423,
+   "要多靠自己一點？"
+  ]
+ ]
+}
