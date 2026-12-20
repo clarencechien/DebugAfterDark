@@ -1,160 +1,182 @@
-{
- "file": "/mnt/project-files/video/ep87/ep87-who-insures-long-life-A.mp4",
- "duration": 766.3,
- "model": "gemini-decision-2",
- "input_tokens": 274138,
- "chunks": [
-  {
-   "start": 0.0,
-   "end": 60.0,
-   "p": {
-    "simplified": 0.048,
-    "advice": 0.005,
-    "tofu": 0.02,
-    "text_overlap": 0.742,
-    "production_trace": 0.213
+[
+ {
+  "file": "/mnt/project-files/video/ep87/ep87-who-insures-long-life-A.mp4",
+  "duration": 778.6,
+  "model": "gemini-decision-2",
+  "input_tokens": 278610,
+  "chunks": [
+   {
+    "start": 0.0,
+    "end": 60.0,
+    "p": {
+     "advice": 0.006,
+     "production_trace": 0.413,
+     "simplified": 0.054,
+     "text_overlap": 0.685,
+     "tofu": 0.018
+    }
+   },
+   {
+    "start": 60.0,
+    "end": 120.0,
+    "p": {
+     "production_trace": 0.007,
+     "advice": 0.005,
+     "tofu": 0.01,
+     "text_overlap": 0.015,
+     "simplified": 0.043
+    }
+   },
+   {
+    "start": 120.0,
+    "end": 180.0,
+    "p": {
+     "production_trace": 0.004,
+     "tofu": 0.006,
+     "simplified": 0.029,
+     "text_overlap": 0.014,
+     "advice": 0.003
+    }
+   },
+   {
+    "start": 180.0,
+    "end": 240.0,
+    "p": {
+     "simplified": 0.013,
+     "tofu": 0.008,
+     "advice": 0.003,
+     "text_overlap": 0.015,
+     "production_trace": 0.006
+    }
+   },
+   {
+    "start": 240.0,
+    "end": 300.0,
+    "p": {
+     "advice": 0.004,
+     "production_trace": 0.005,
+     "tofu": 0.008,
+     "simplified": 0.024,
+     "text_overlap": 0.028
+    }
+   },
+   {
+    "start": 300.0,
+    "end": 360.0,
+    "p": {
+     "simplified": 0.013,
+     "text_overlap": 0.016,
+     "production_trace": 0.005,
+     "tofu": 0.007,
+     "advice": 0.003
+    }
+   },
+   {
+    "start": 360.0,
+    "end": 420.0,
+    "p": {
+     "tofu": 0.01,
+     "production_trace": 0.005,
+     "simplified": 0.027,
+     "advice": 0.003,
+     "text_overlap": 0.017
+    }
+   },
+   {
+    "start": 420.0,
+    "end": 480.0,
+    "p": {
+     "production_trace": 0.007,
+     "tofu": 0.007,
+     "text_overlap": 0.019,
+     "advice": 0.004,
+     "simplified": 0.016
+    }
+   },
+   {
+    "start": 480.0,
+    "end": 540.0,
+    "p": {
+     "simplified": 0.011,
+     "text_overlap": 0.01,
+     "production_trace": 0.006,
+     "tofu": 0.007,
+     "advice": 0.004
+    }
+   },
+   {
+    "start": 540.0,
+    "end": 600.0,
+    "p": {
+     "tofu": 0.007,
+     "advice": 0.005,
+     "production_trace": 0.006,
+     "text_overlap": 0.017,
+     "simplified": 0.05
+    }
+   },
+   {
+    "start": 600.0,
+    "end": 660.0,
+    "p": {
+     "simplified": 0.019,
+     "tofu": 0.006,
+     "advice": 0.004,
+     "production_trace": 0.005,
+     "text_overlap": 0.011
+    }
+   },
+   {
+    "start": 660.0,
+    "end": 720.0,
+    "p": {
+     "production_trace": 0.006,
+     "advice": 0.004,
+     "simplified": 0.017,
+     "tofu": 0.006,
+     "text_overlap": 0.017
+    }
+   },
+   {
+    "start": 720.0,
+    "end": 778.6,
+    "p": {
+     "production_trace": 0.008,
+     "advice": 0.004,
+     "text_overlap": 0.025,
+     "tofu": 0.008,
+     "simplified": 0.023
+    }
    }
-  },
-  {
-   "start": 60.0,
-   "end": 120.0,
-   "p": {
-    "advice": 0.004,
-    "tofu": 0.008,
-    "production_trace": 0.005,
-    "text_overlap": 0.026,
-    "simplified": 0.04
+  ],
+  "flags": [
+   {
+    "check": "chinese_numerals",
+    "file": "/mnt/project-files/video/ep87/ep87-who-insures-long-life-A.srt",
+    "line": 174,
+    "word": "二",
+    "text": "第二個怕比較麻煩"
    }
-  },
-  {
-   "start": 120.0,
-   "end": 180.0,
-   "p": {
-    "advice": 0.003,
-    "tofu": 0.008,
-    "production_trace": 0.006,
-    "text_overlap": 0.028,
-    "simplified": 0.013
+  ]
+ },
+ {
+  "file": "/mnt/project-files/shorts/ep87/ep87-short.mp4",
+  "duration": 43.7,
+  "model": "gemini-decision-2",
+  "input_tokens": 15954,
+  "chunks": [
+   {
+    "start": 0.0,
+    "end": 43.7,
+    "p": {
+     "simplified": 0.02,
+     "advice": 0.004,
+     "text_overlap": 0.151,
+     "tofu": 0.006,
+     "production_trace": 0.006
+    }
    }
-  },
-  {
-   "start": 180.0,
-   "end": 240.0,
-   "p": {
-    "advice": 0.003,
-    "text_overlap": 0.03,
-    "tofu": 0.009,
-    "simplified": 0.032,
-    "production_trace": 0.005
-   }
-  },
-  {
-   "start": 240.0,
-   "end": 300.0,
-   "p": {
-    "production_trace": 0.005,
-    "advice": 0.003,
-    "text_overlap": 0.023,
-    "tofu": 0.006,
-    "simplified": 0.05
-   }
-  },
-  {
-   "start": 300.0,
-   "end": 360.0,
-   "p": {
-    "tofu": 0.008,
-    "text_overlap": 0.016,
-    "advice": 0.003,
-    "production_trace": 0.006,
-    "simplified": 0.043
-   }
-  },
-  {
-   "start": 360.0,
-   "end": 420.0,
-   "p": {
-    "advice": 0.003,
-    "simplified": 0.018,
-    "tofu": 0.008,
-    "production_trace": 0.006,
-    "text_overlap": 0.022
-   }
-  },
-  {
-   "start": 420.0,
-   "end": 480.0,
-   "p": {
-    "advice": 0.004,
-    "production_trace": 0.006,
-    "text_overlap": 0.017,
-    "tofu": 0.009,
-    "simplified": 0.024
-   }
-  },
-  {
-   "start": 480.0,
-   "end": 540.0,
-   "p": {
-    "text_overlap": 0.027,
-    "advice": 0.004,
-    "simplified": 0.02,
-    "production_trace": 0.006,
-    "tofu": 0.009
-   }
-  },
-  {
-   "start": 540.0,
-   "end": 600.0,
-   "p": {
-    "simplified": 0.019,
-    "advice": 0.004,
-    "production_trace": 0.006,
-    "text_overlap": 0.014,
-    "tofu": 0.009
-   }
-  },
-  {
-   "start": 600.0,
-   "end": 660.0,
-   "p": {
-    "tofu": 0.008,
-    "advice": 0.005,
-    "production_trace": 0.005,
-    "text_overlap": 0.011,
-    "simplified": 0.011
-   }
-  },
-  {
-   "start": 660.0,
-   "end": 720.0,
-   "p": {
-    "simplified": 0.019,
-    "tofu": 0.008,
-    "text_overlap": 0.016,
-    "advice": 0.005,
-    "production_trace": 0.005
-   }
-  },
-  {
-   "start": 720.0,
-   "end": 766.3,
-   "p": {
-    "text_overlap": 0.011,
-    "production_trace": 0.006,
-    "tofu": 0.007,
-    "advice": 0.004,
-    "simplified": 0.028
-   }
-  }
- ],
- "flags": [
-  {
-   "check": "chinese_numerals",
-   "file": "/mnt/project-files/video/ep87/ep87-who-insures-long-life-A.srt",
-   "line": 174,
-   "word": "二",
-   "text": "第二個怕比較麻煩"
-  }
- ]
-}
+  ],
+  "flags": []
+ }
+]

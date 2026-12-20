@@ -1,12 +1,12 @@
 {
- "note": "PACE B (Clarence 12/17): rendered from the tighten.py shadow folder /tmp/vb87 (tools/webvideo/tighten.py episodes/<ep> /tmp/vb87), python3 tools/make_short.py /tmp/vb87/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s 3.273); cues copied from the paced srt; audio.end inside the pause after 「要多靠自己一點？」 (measured loudness, 12/19). On-screen numbers in digits.",
+ "note": "PACE B (Clarence 12/17): rendered from the tighten.py shadow folder /tmp/vb87 (tools/webvideo/tighten.py episodes/<ep> /tmp/vb87), python3 tools/make_short.py /tmp/vb87/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s 3.273); cues copied from the paced srt; audio.end inside the pause after 「要多靠自己一點？」 (measured loudness, v3 12/20: s00 re-recorded, 年金占薪水比例 wording per MHLW). On-screen numbers in digits.",
  "label": "EP87",
  "audio": {
-  "start": 3.273,
-  "end": 36.22
+  "start": 13.05,
+  "end": 45.0
  },
  "endcard_s": 2.0,
- "cue_end": 32.947,
+ "cue_end": 31.653,
  "cards": [
   {
    "at": 0.0,
@@ -17,22 +17,22 @@
    "source": "資料：日本厚生勞動省"
   },
   {
-   "at": 15.613,
+   "at": 8.462,
    "type": "number",
    "top": "同一個政府自己算的",
-   "box": "年金慢慢變薄",
-   "label": "接下來 30 年",
+   "box": "年金占薪水的比例變小",
+   "label": "跟薪水比，不是已定案減發",
    "source": "資料：日本厚生勞動省"
   },
   {
-   "at": 22.809,
+   "at": 20.213,
    "type": "number",
-   "top": "一邊變薄",
+   "top": "一邊變輕",
    "box": "一邊加大",
    "label": "國家的年金 vs 你自己的帳戶"
   },
   {
-   "at": 28.685,
+   "at": 27.422,
    "group": "q",
    "type": "choice",
    "title": "退休的錢，後面要靠誰？",
@@ -53,58 +53,50 @@
   "cta": "頻道首頁 ▶ 深夜 Debug"
  },
  "previews": {
-  "1.5": "01-open",
-  "17.0": "02-thin",
-  "25.0": "03-both",
-  "31.0": "04-question"
+  "1.0": "01-open",
+  "14.0": "02-ratio",
+  "22.0": "03-both",
+  "29.0": "04-question"
  },
  "cues": [
   [
-   0.0,
-   "這個月\n日本的上班族多了一個選擇"
+   0.031,
+   "很多人從2.3萬日圓"
   ],
   [
-   3.268,
-   "自己存退休金的那個帳戶\n每個月能放的錢"
+   3.263,
+   "變成6.2萬\n差不多3倍"
   ],
   [
-   6.905,
-   "上限一口氣拉高"
-  ],
-  [
-   8.468,
-   "很多人從2.3萬日圓\n變成6.2萬"
-  ],
-  [
-   12.236,
-   "差不多3倍"
-  ],
-  [
-   13.395,
+   6.718,
    "聽起來是好消息齁"
   ],
   [
-   15.613,
+   8.462,
    "可是同一個政府\n自己算過另一筆帳"
   ],
   [
-   18.801,
-   "國家發的年金\n接下來30年會慢慢變薄"
+   12.298,
+   "國家發的年金\n跟上班族的薪水比起來"
   ],
   [
-   22.809,
-   "一邊讓年金變薄\n一邊把你自己的帳戶加大"
+   15.898,
+   "接下來30年\n份量會越來越輕"
   ],
   [
-   26.825,
+   20.213,
+   "一邊讓年金的份量變輕\n一邊把你自己的帳戶加大"
+  ],
+  [
+   25.433,
    "欸\n這兩件事放在一起看"
   ],
   [
-   28.685,
+   27.422,
    "是不是有點像在跟你說\n後面的路"
   ],
   [
-   31.423,
+   30.595,
    "要多靠自己一點？"
   ]
  ]
