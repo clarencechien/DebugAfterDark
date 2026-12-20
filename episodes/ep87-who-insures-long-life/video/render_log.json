@@ -1,0 +1,713 @@
+{
+ "episode": "ep87-who-insures-long-life",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 47.501,
+   "gap_silence": [
+    3.13,
+    3.61
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 48.101,
+   "end": 57.221,
+   "method": "cross-correlation, peak ratio 10.0",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 57.821,
+   "fit": 57.821,
+   "end": 107.681,
+   "gap_silence": [
+    56.87,
+    57.95
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_two_risks",
+   "start": 108.281,
+   "fit": 108.281,
+   "end": 157.1,
+   "gap_silence": [
+    107.43,
+    108.3
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_knobs",
+   "start": 157.7,
+   "fit": 157.661,
+   "end": 209.82,
+   "gap_silence": [
+    157.11,
+    157.7
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_japan",
+   "start": 210.42,
+   "fit": 210.43,
+   "end": 266.9,
+   "gap_silence": [
+    209.46,
+    210.42
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_korea",
+   "start": 267.5,
+   "fit": 267.54,
+   "end": 327.0,
+   "gap_silence": [
+    266.73,
+    267.5
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_china",
+   "start": 327.6,
+   "fit": 327.61,
+   "end": 374.82,
+   "gap_silence": [
+    327.11,
+    327.6
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_taiwan",
+   "start": 375.42,
+   "fit": 375.45,
+   "end": 431.91,
+   "gap_silence": [
+    374.52,
+    375.42
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_table",
+   "start": 432.51,
+   "fit": 432.51,
+   "end": 487.0,
+   "gap_silence": [
+    431.42,
+    432.79
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_two_tools",
+   "start": 487.6,
+   "fit": 487.64,
+   "end": 548.75,
+   "gap_silence": [
+    486.74,
+    487.6
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_lumpsum",
+   "start": 549.35,
+   "fit": 549.38,
+   "end": 605.51,
+   "gap_silence": [
+    548.52,
+    549.35
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_tax",
+   "start": 606.11,
+   "fit": 606.14,
+   "end": 659.71,
+   "gap_silence": [
+    604.95,
+    606.11
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_tw_account",
+   "start": 660.31,
+   "fit": 660.31,
+   "end": 718.1,
+   "gap_silence": [
+    659.24,
+    660.45
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_care",
+   "start": 718.7,
+   "fit": 718.7,
+   "end": 777.41,
+   "gap_silence": [
+    717.51,
+    718.84
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s14_back",
+   "start": 778.01,
+   "fit": 778.02,
+   "end": 842.15,
+   "gap_silence": [
+    777.38,
+    778.01
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s15_outro",
+   "start": 842.75,
+   "fit": 842.77,
+   "end": 888.263,
+   "gap_silence": [
+    841.82,
+    842.75
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "這個月／日本的上班族多了一個選擇",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 884.22,
+     "speech_onset_video_t": 884.1,
+     "error_s": 0.12
+    },
+    {
+     "point": "數字句",
+     "cue": "差不多3倍",
+     "video_t": 13.94,
+     "speech_onset_video_t": 13.53,
+     "error_s": 0.41
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "講保險的上一集／我們停在一個問題上",
+     "video_t": 54.22,
+     "speech_onset_video_t": 54.35,
+     "error_s": 0.13
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "中國是晚點領／台灣主要是政府撥錢來補",
+     "video_t": 862.35,
+     "speech_onset_video_t": 862.37,
+     "error_s": 0.02
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 263,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 16,
+   "shortest_s": 44.5,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 39,
+   "problems": []
+  },
+  "figures": {
+   "count": 8,
+   "rows": [
+    {
+     "seg": "s03_knobs",
+     "figure": "visuals/chart-knobs.png",
+     "t": 174.58,
+     "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_japan",
+     "figure": "visuals/chart-japan.png",
+     "t": 255.78,
+     "source": "日本厚生勞動省",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_korea",
+     "figure": "visuals/chart-korea.png",
+     "t": 295.3,
+     "source": "韓國保健福祉部",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_taiwan",
+     "figure": "visuals/chart-taiwan.png",
+     "t": 405.38,
+     "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_table",
+     "figure": "visuals/chart-four.png",
+     "t": 434.27,
+     "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_two_tools",
+     "figure": "visuals/chart-tools.png",
+     "t": 527.88,
+     "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_lumpsum",
+     "figure": "visuals/chart-lump.png",
+     "t": 563.63,
+     "source": "韓國雇用勞動部、金融監督院",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_tw_account",
+     "figure": "visuals/chart-ruler.png",
+     "t": 683.35,
+     "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "2.3萬 → 6.2萬",
+   "t": 9.8,
+   "source": "日本厚生勞動省",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "年金慢慢變薄",
+   "t": 21.56,
+   "source": "日本厚生勞動省",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "保險 vs 帳戶",
+   "t": 40.12,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "不倒，改數字",
+   "t": 71.26,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "各算各的",
+   "t": 98.61,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_two_risks",
+   "value": "年金保活太久",
+   "t": 132.6,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_two_risks",
+   "value": "領的多、繳的少",
+   "t": 146.24,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_knobs",
+   "figure": "visuals/chart-knobs.png",
+   "t": 174.58,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_knobs",
+   "value": "上班族／退休族／納稅人",
+   "t": 200.02,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_japan",
+   "value": "保費有天花板",
+   "t": 213.92,
+   "source": "日本厚生勞動省",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_japan",
+   "value": "每年少漲一點",
+   "t": 223.06,
+   "source": "日本厚生勞動省",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_japan",
+   "figure": "visuals/chart-japan.png",
+   "t": 255.78,
+   "source": "日本厚生勞動省",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_korea",
+   "value": "費率 9% → 13%",
+   "t": 271.86,
+   "source": "韓國保健福祉部",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_korea",
+   "figure": "visuals/chart-korea.png",
+   "t": 295.3,
+   "source": "韓國保健福祉部",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_korea",
+   "value": "差不多 4 成",
+   "t": 307.53,
+   "source": "OECD",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_korea",
+   "value": "別人補，做成制度",
+   "t": 315.02,
+   "source": "韓國保健福祉部",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_china",
+   "value": "延後退休",
+   "t": 334.4,
+   "source": "新華社",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_china",
+   "value": "男生延 3 年",
+   "t": 340.8,
+   "source": "新華社",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_china",
+   "value": "再多繳 5 年",
+   "t": 350.24,
+   "source": "新華社",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_taiwan",
+   "value": "2027 年到上限",
+   "t": 376.17,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_taiwan",
+   "value": "7 年 5100 多億",
+   "t": 397.34,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_taiwan",
+   "figure": "visuals/chart-taiwan.png",
+   "t": 405.38,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_taiwan",
+   "value": "政府負最後責任",
+   "t": 418.46,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_table",
+   "figure": "visuals/chart-four.png",
+   "t": 434.27,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_table",
+   "value": "沒倒，但都改數字",
+   "t": 447.52,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_two_tools",
+   "value": "保險＋帳戶",
+   "t": 488.91,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_two_tools",
+   "figure": "visuals/chart-tools.png",
+   "t": 527.88,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_lumpsum",
+   "figure": "visuals/chart-lump.png",
+   "t": 563.63,
+   "source": "韓國雇用勞動部、金融監督院",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_lumpsum",
+   "value": "稅少 3 成到一半",
+   "t": 578.95,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_lumpsum",
+   "value": "免稅、隨時能領",
+   "t": 591.07,
+   "source": "日本金融廳",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_tax",
+   "value": "減稅也是別人補",
+   "t": 609.87,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_tax",
+   "value": "1600 vs 6600",
+   "t": 635.19,
+   "source": "工商時報 2026-10 試算",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_tax",
+   "value": "薪水低抵得多",
+   "t": 649.47,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_tw_account",
+   "value": "雇主 6%＋自提 6%",
+   "t": 666.77,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_tw_account",
+   "value": "5 人只有 1 人自提",
+   "t": 674.23,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_tw_account",
+   "figure": "visuals/chart-ruler.png",
+   "t": 683.35,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_tw_account",
+   "value": "還沒有稅的優惠",
+   "t": 700.35,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_care",
+   "value": "做成保險",
+   "t": 732.3,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_care",
+   "value": "靠稅，不是保險",
+   "t": 745.5,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_care",
+   "value": "第一次超過 1 兆",
+   "t": 757.21,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_care",
+   "value": "長照 60–120 萬／年",
+   "t": 769.98,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_back",
+   "value": "勞保打 7 折",
+   "t": 781.85,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_back",
+   "value": "約少 1 成 8",
+   "t": 789.89,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_back",
+   "value": "10 家有 9 家",
+   "t": 814.33,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "不倒，改數字",
+   "t": 841.47,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "4 國都動了",
+   "t": 856.27,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "保險 vs 帳戶",
+   "t": 867.55,
+   "source": "〈活太久這件事，誰來保？— 保險課 番外〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "日本一手讓年金變薄，一手把退休帳戶加大"
+  },
+  {
+   "t": 44.5,
+   "name": "保險課上一集：國家倒的方式是改數字"
+  },
+  {
+   "t": 104.68,
+   "name": "退休怕 2 件事：活太久，和整個世代一起變老"
+  },
+  {
+   "t": 154.1,
+   "name": "4 顆旋鈕：多繳、晚領、少領、別人補"
+  },
+  {
+   "t": 206.82,
+   "name": "日本：自動少領"
+  },
+  {
+   "t": 263.9,
+   "name": "韓國：多繳，還有 5 年空窗"
+  },
+  {
+   "t": 324.0,
+   "name": "中國：晚領"
+  },
+  {
+   "t": 371.82,
+   "name": "台灣：主要靠別人補"
+  },
+  {
+   "t": 428.91,
+   "name": "4 國都沒讓年金倒，但都改了數字"
+  },
+  {
+   "t": 484.0,
+   "name": "2 種工具：保險和帳戶，弱點剛好相反"
+  },
+  {
+   "t": 545.75,
+   "name": "帳戶的漏洞：8 成多一次領光"
+  },
+  {
+   "t": 602.51,
+   "name": "減稅也是別人補，誰省得多？"
+  },
+  {
+   "t": 656.71,
+   "name": "台灣的帳戶：勞退和 TISA"
+  },
+  {
+   "t": 715.1,
+   "name": "最大的洞：長期照顧"
+  },
+  {
+   "t": 774.41,
+   "name": "接回退休三部曲：為什麼打 7 折"
+  },
+  {
+   "t": 839.15,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}
