@@ -44,6 +44,7 @@ STAGES = {
     "video": ["排隊", "做畫面", "已渲染", "已上傳", "已排程", "已上線", "擱置"],
     "short": ["製作中", "已上傳", "已排程", "已上線", "已設相關影片", "擱置"],
     "report": ["候選", "排隊", "研究中", "等你看", "已上線", "不收"],
+    "article": ["寫稿", "草稿已上傳", "已排程", "已上線", "擱置"],
 }
 # 到了這一階（含之後，擱置除外）一定要有的欄位
 REQUIRED = {
@@ -51,6 +52,7 @@ REQUIRED = {
     "video": {"已上傳": ["youtube.id"], "已排程": ["youtube.id", "publishAt"], "已上線": ["youtube.id"]},
     "short": {"已上傳": ["youtube.id"], "已排程": ["youtube.id"], "已上線": ["youtube.id"], "已設相關影片": ["youtube.id"]},
     "report": {"已上線": ["url"]},
+    "article": {"草稿已上傳": ["url"], "已排程": ["url", "publishAt"], "已上線": ["url"]},
 }
 # 這些欄位被換掉時，舊值記進 replaced
 TRACKED = ("youtube.id", "version", "url", "files.mp4", "files.mp3", "files.report")
@@ -74,7 +76,9 @@ def kind_of(item_id):
         return "report"
     if item_id.startswith("ep") and item_id[2:].isdigit():
         return "episode"
-    raise StateError(f"看不出 {item_id} 是哪一種項目：用 epNN、epNN-video、epNN-short、Qnn")
+    if item_id.startswith("nl") and item_id[2:].isdigit():
+        return "article"
+    raise StateError(f"看不出 {item_id} 是哪一種項目：用 epNN、epNN-video、epNN-short、Qnn、nlNN")
 
 
 def dig(d, path):
