@@ -29,6 +29,7 @@ button{font:inherit;min-height:36px;border:1px solid var(--line);background:var(
 .muted{color:var(--ink3);font-size:13px}
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}
 @media(min-width:720px){.tiles{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:720px){#dash .tiles{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
 .tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
 .tile .k{font-size:12px;color:var(--ink2)}
 .tile .v{font-size:22px;font-weight:650;line-height:1.25;margin-top:2px;overflow-wrap:anywhere}
@@ -83,6 +84,38 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 .flow .l{font-size:13px;color:var(--ink2)}
 .flow .h{font-size:11px;color:var(--ink3)}
 section.next{border-color:var(--accent)}
+/* 浮動選單：桌機在上方黏著（圖示＋字），手機在底部只放圖示；點了跳到那一區，捲到哪一區就亮哪一格 */
+#nav{position:sticky;top:0;z-index:10;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+#nav::-webkit-scrollbar{display:none}
+#nav a{flex:0 0 auto;display:flex;align-items:center;gap:4px;padding:6px 10px;border-radius:8px;color:var(--ink2);font-size:13px;white-space:nowrap;position:relative}
+#nav a.on{background:var(--accent);color:#fff}
+#nav .i{font-size:16px;line-height:1}
+#nav .b{min-width:16px;padding:0 4px;border-radius:8px;background:#c2410c;color:#fff;font-size:10px;line-height:16px;text-align:center}
+#nav:empty{display:none}
+section{scroll-margin-top:64px}
+@media(max-width:640px){
+  #nav{position:fixed;top:auto;left:0;right:0;bottom:0;margin:0;border-radius:0;border-width:1px 0 0;justify-content:space-around;padding:4px 4px calc(4px + env(safe-area-inset-bottom,0px))}
+  #nav a{flex:1 1 0;flex-direction:column;gap:0;padding:6px 2px;min-width:40px;justify-content:center}
+  #nav .l{display:none}
+  #nav .i{font-size:20px}
+  #nav .b{position:absolute;top:1px;right:calc(50% - 20px)}
+  main{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+  section{scroll-margin-top:8px}
+  #dash .week{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+  #dash .week > *{flex:0 0 62%;scroll-snap-align:start}
+  #dash .tiles{grid-template-columns:repeat(3,1fr);gap:6px}
+  #dash .tile{padding:8px}
+  #dash .tile .v{font-size:18px}
+  #dash .tile .k,#dash .tile .n{font-size:11px}
+  .flow{grid-template-columns:repeat(auto-fit,minmax(58px,1fr));gap:4px}
+  .flow a{padding:6px 4px !important}
+  .flow .n{font-size:17px !important}
+  .flow .l{font-size:11px !important}
+  .flow .h{display:none !important}
+  #research .rows .t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+}
+details.fold > summary{font-size:13px;color:var(--ink2);padding:4px 0}
+details.fold > summary b{color:var(--ink)}
 .dots{display:inline-flex;gap:3px;margin:0 6px 0 2px;vertical-align:middle}
 .dots i{width:7px;height:7px;border-radius:50%;background:var(--bar-bg);border:1px solid var(--line)}
 .dots i.on{background:var(--good);border-color:var(--good)}
@@ -120,6 +153,7 @@ table.mt .wi{margin-top:1px}
 </style>
 <main>
 <header><h1>深夜 Debug 工廠</h1><span class="muted" id="loaded"></span><button id="reload" type="button">重新整理</button></header>
+<nav id="nav" aria-label="區塊"></nav>
 <div id="app"><p class="muted">讀取中…</p></div>
 <div id="viewer" hidden><div class="vh"><h2 id="vtitle"></h2><button type="button" id="vdl">存到裝置</button><button type="button" id="vclose">關閉</button></div><audio id="vaudio" controls preload="metadata" hidden></audio><div class="vb" id="vbody"></div></div>
 </main>
@@ -164,6 +198,28 @@ function tile(k,v,n){return '<div class="tile"><div class="k">'+esc(k)+'</div><d
 
 // 重畫時保留畫面：哪些區塊展開著、捲到哪裡。資料沒變就不重畫。
 var lastSig = null, lastLoad = 0;
+var NAV = [["next","✅","下一步"],["drift","⚠️","對不上"],["dash","📅","總覽"],["podcast","🎙️","Podcast"],["video","🎬","影片"],["news","📰","電子報"],["research","🔬","研究"],["spend","💰","花費"],["more","⋯","其他"]];
+var navItems = [], navTick = false;
+// 捲到哪一區就亮哪一格：取頂端已經捲過選單下緣的最後一區
+function navSpy(){
+  navTick = false;
+  var nav = document.getElementById("nav"), line = window.innerWidth <= 640 ? 24 : nav.getBoundingClientRect().bottom + 16, cur = navItems[0] && navItems[0][0];
+  navItems.forEach(function(n){ var el = document.getElementById(n[0]); if(el && el.getBoundingClientRect().top <= line) cur = n[0]; });
+  if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4 && navItems.length) cur = navItems[navItems.length-1][0];
+  Array.prototype.forEach.call(nav.querySelectorAll("a"), function(a){ var on = a.getAttribute("data-nav") === cur; if(on !== a.classList.contains("on")){ a.classList.toggle("on", on); if(on && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = a.offsetLeft - nav.clientWidth/2 + a.offsetWidth/2; } });
+}
+window.addEventListener("scroll", function(){ if(!navTick){ navTick = true; requestAnimationFrame(navSpy); } }, {passive: true});
+function buildNav(badges){
+  var nav = document.getElementById("nav");
+  var items = NAV.filter(function(n){ return document.getElementById(n[0]) && (n[0] !== "drift" || badges.drift); });
+  nav.innerHTML = items.map(function(n){ var b = badges[n[0]];
+    return '<a href="#'+n[0]+'" data-nav="'+n[0]+'" title="'+esc(n[2])+'"><span class="i" aria-hidden="true">'+n[1]+'</span><span class="l">'+esc(n[2])+'</span>'+(b ? '<span class="b">'+esc(b > 99 ? "99+" : b)+'</span>' : "")+'</a>'; }).join("");
+  navItems = items; navSpy();
+}
+document.getElementById("nav").addEventListener("click", function(ev){
+  var a = ev.target.closest && ev.target.closest("[data-nav]"); if(!a) return; ev.preventDefault();
+  var el = document.getElementById(a.getAttribute("data-nav")); if(el) el.scrollIntoView({behavior: "smooth", block: "start"});
+});
 function detailsKey(el){
   var sec = el.closest("section"), h = sec && sec.querySelector("h2");
   var sum = el.querySelector("summary");
@@ -421,11 +477,11 @@ function _render(d){
       (x.links ? '<div class="opens">'+x.links.map(function(l){ return '<a class="btn" href="'+safeUrl(l[1])+'" target="_blank" rel="noopener">'+esc(l[0])+'</a>'; }).join("")+'</div>' : "")+
       (x.jump ? '<div class="opens"><a class="btn" href="#'+x.jump+'" data-step="'+x.jump+'">看清單</a></div>' : "")+'</div></li>';
   }).join("");
-  html += '<section class="next"><div class="sh"><h2>你下一步</h2></div>'+(y ? '<ul class="rows">'+y+'</ul>' : '<p class="empty">目前沒有等你的事。</p>')+'</section>';
+  html += '<section class="next" id="next"><div class="sh"><h2>你下一步</h2></div>'+(y ? '<ul class="rows">'+y+'</ul>' : '<p class="empty">目前沒有等你的事。</p>')+'</section>';
   // 對不上：狀態正本跟 YouTube、main 上的檔案不一致（tools/state_view.py）。跟舊推測的比對（shadow）只給 thread 看，不列在這裡
   if(view){
     var drift = (view.drift || []).filter(function(x){ return !x.shadow; });
-    html += '<section><div class="sh"><h2>狀態對不上'+(drift.length ? "（"+drift.length+"）" : "")+'</h2></div>'+
+    html += '<section id="drift"><div class="sh"><h2>狀態對不上'+(drift.length ? "（"+drift.length+"）" : "")+'</h2></div>'+
       (drift.length ? '<ul class="rows">'+drift.map(function(x){ return '<li><div class="when"><span class="chip bad">'+esc(x.id)+'</span></div><div class="body"><div class="t">'+esc(x.what)+'</div><div class="sub">'+esc(x.detail || "")+'；在專案聊天說「修 '+esc(x.id)+' 的狀態」</div></div></li>'; }).join("")+'</ul>'
         : '<p class="empty">狀態檔跟 YouTube、repo 都對得上。</p>')+
       '<p class="sub">狀態更新於 '+esc(String(view.generated || "").replace("T"," ").slice(0,16))+(view.stateCommit ? "（state@"+esc(view.stateCommit)+"）" : "")+'；'+esc(Object.keys(view.checks || {}).map(function(k){ return view.checks[k]; }).join("、"))+'</p></section>';
@@ -566,17 +622,20 @@ function _render(d){
     var RS2 = ["等 GPT","排隊","研究中","等你看","已上線"], split = {gpt: {}, opus: {}};
     allQ.forEach(function(x){ var w = waitGpt(x) && x.rstate === "排隊" ? "等 GPT" : x.rstate; if(RS2.indexOf(w) < 0) return; var k = isGpt(x) ? "gpt" : "opus"; split[k][w] = (split[k][w]||0) + 1; });
     var srow = function(name, o){ var tot = RS2.reduce(function(a,w){ return a + (o[w]||0); }, 0); return '<tr><td>'+esc(name)+'</td>'+RS2.map(function(w){ return '<td class="num">'+esc(o[w]||0)+'</td>'; }).join("")+'<td class="num"><b>'+tot+'</b></td></tr>'; };
-    rl += '<div class="scroll"><table class="split"><thead><tr><th>初稿</th>'+RS2.map(function(w){ return '<th class="num">'+w+'</th>'; }).join("")+'<th class="num">合計</th></tr></thead><tbody>'+
+    var rfold = "";
+    rfold += '<div class="scroll"><table class="split"><thead><tr><th>初稿</th>'+RS2.map(function(w){ return '<th class="num">'+w+'</th>'; }).join("")+'<th class="num">合計</th></tr></thead><tbody>'+
       srow("Opus", split.opus)+srow("GPT", split.gpt)+'</tbody></table></div>';
     // 來源統計：還沒上線的（排隊、研究中、等你看）和全部
     var sc = {}, scOpen = {}; allQ.forEach(function(x){ var s = srcOf(x); if(!s || x.rstate === "不收") return; sc[s] = (sc[s]||0) + 1; if(x.rstate !== "已上線") scOpen[s] = (scOpen[s]||0) + 1; });
-    if(Object.keys(sc).length) rl += '<div class="sub">題目來源（還沒上線／全部）：'+Object.keys(SRC).filter(function(s){ return sc[s]; }).map(function(s){
+    if(Object.keys(sc).length) rfold += '<div class="sub">題目來源（還沒上線／全部）：'+Object.keys(SRC).filter(function(s){ return sc[s]; }).map(function(s){
       return chip(SRC[s][0], SRC[s][1])+'<span class="muted">'+esc((scOpen[s]||0)+"／"+sc[s])+'</span>'; }).join(" ")+'</div>';
     var tq = {}; allQ.forEach(function(x){ var g = isGpt(x) && x.rstate === "排隊" && trust(x); if(g) (tq[g] = tq[g] || []).push(x.id); });
-    if(Object.keys(tq).length) rl += '<div class="sub">GPT 初稿信任等級：'+["A","B","C"].filter(function(g){ return tq[g]; }).map(function(g){
+    if(Object.keys(tq).length) rfold += '<div class="sub">GPT 初稿信任等級：'+["A","B","C"].filter(function(g){ return tq[g]; }).map(function(g){
       return chip("信任 "+g+" · "+tq[g].length, TRUST[g][0])+'<span class="muted">'+esc(TRUST[g][1])+'：'+esc(tq[g].join("、"))+'</span>'; }).join("<br>")+'</div>'+
       (rs.readiness ? '<div class="opens">'+openBtn(rs.readiness, "GPT 初稿信任等級的理由", "看等級理由")+'</div>' : "");
-    rl += flowHtml;
+    var nOf = function(o){ return RS2.reduce(function(a,w){ return a + (o[w]||0); }, 0); };
+    rl += flowHtml + '<details class="fold" id="rfold"><summary>分流與信任等級：Opus <b>'+nOf(split.opus)+'</b>・GPT <b>'+nOf(split.gpt)+'</b>'+
+      ["A","B","C"].filter(function(g){ return tq[g]; }).map(function(g){ return "・"+g+" <b>"+tq[g].length+"</b>"; }).join("")+'</summary>'+rfold+'</details>';
     rl += '<div class="opens">'+openBtn(path("research/pipeline.svg"), "自動研究流程圖", "看流程圖")+'</div>';
   }
   html += '<section id="research">'+sectionHead("自動研究線",rs,24*8)+rl+'</section>';
@@ -709,16 +768,53 @@ function _render(d){
     '</tbody></table></div>';
   var mLabel = Number(mEnd.toISOString().slice(5,7))+" 月";
   var podStock = queuedShort;
+  // ── 電子報（方格子）：狀態檔的 article（nl01…）：寫稿 → 草稿已上傳 → 已排程 → 已上線；發佈要 Clarence 自己按 ──
+  var arts = view ? Object.keys(view.items).filter(function(id){ return view.items[id].kind === "article"; }).map(function(id){ var it = view.items[id]; it.id = id; return it; }) : [];
+  var aT = function(a){ return a.publishAt ? new Date(a.publishAt).getTime() : Infinity; };
+  var artTodo = arts.filter(function(a){ return a.stage !== "已上線" && a.stage !== "擱置"; }).sort(function(a,b){ return aT(a) - aT(b) || (a.id < b.id ? -1 : 1); });
+  var artDone = arts.filter(function(a){ return a.stage === "已上線"; }).sort(function(a,b){ return aT(b) - aT(a); });
+  var ASTAGE = {"寫稿": "", "草稿已上傳": "warn", "已排程": "good", "已上線": "good", "擱置": ""};
+  var artRow = function(a){
+    var t = a.publishAt ? new Date(a.publishAt) : null, w = a.waitingOn;
+    return '<li><div class="when">'+(t ? esc(fmtDay.format(t)) : "未定")+'</div><div class="body"><div class="t">'+esc(a.id.toUpperCase())+' '+esc(a.title || "")+'</div>'+
+      chip(a.stage, ASTAGE[a.stage])+(a.episode ? chip(String(a.episode).toUpperCase()) : "")+(w && w.who === "clarence" ? chip("等你："+(w.what || "按發佈"), "warn") : "")+
+      (a.url ? ' '+link(a.stage === "已上線" ? "看文章" : "打開草稿", a.url) : "")+
+      (a.source ? ' <span class="muted">'+link("原報告", "https://imitator.ai-apps.work/r/"+a.source)+'</span>' : "")+'</div></li>';
+  };
+  var newsHtml = !view ? '<p class="empty">讀不到狀態檔。</p>' : !arts.length ? '<p class="empty">還沒有電子報文章。</p>' :
+    '<h3>待上線（'+artTodo.length+'）</h3>'+rowsOf(artTodo, artRow)+
+    (artDone.length ? '<details class="fold" id="newsdone"><summary>已上線（'+artDone.length+'）</summary>'+rowsOf(artDone, artRow)+'</details>' : "");
+  html += '<section id="news"><div class="sh"><h2>電子報</h2></div>'+newsHtml+'</section>';
   var dash = '<section id="dash"><div class="sh"><h2>總覽</h2></div><div class="tiles">'+
     tile("Podcast 已排程", '<span class="'+(podStock < 4 ? "stale" : "")+'">'+esc(podStock)+'</span>', "門檻 4 集"+(listening.length + merging.length ? "；另有 "+(listening.length + merging.length)+" 集等試聽或合併" : ""))+
     tile("影片版庫存", '<span class="'+(vStock < 4 ? "stale" : "")+'">'+esc(vStock)+'</span>', "門檻 4 集；已上傳 "+vBy("已上傳").length)+
     tile("Short 已排程", esc(shorts.filter(function(x){ return pubT(x) > now; }).length), "每支影片版那天 20:00")+
-    tile("研究等你看", '<span class="'+(toReview.length ? "stale" : "")+'">'+esc(toReview.length)+'</span>', "排隊 "+queued.length+" 題・等 GPT "+gptQueued.length)+'</div>'+
+    tile("研究等你看", '<span class="'+(toReview.length ? "stale" : "")+'">'+esc(toReview.length)+'</span>', "排隊 "+queued.length+" 題・等 GPT "+gptQueued.length)+
+    (arts.length ? tile("電子報待上線", esc(artTodo.length), artTodo[0] ? "下一篇 "+(artTodo[0].publishAt ? fmtDay.format(new Date(artTodo[0].publishAt)) : "未定") : "") : "")+'</div>'+
     (risk.length ? '<div class="err">⚠ '+esc(risk.slice(0,4).join("；"))+'</div>' : "")+
     '<div class="week">'+wkHtml+'</div><div class="muted">綠＝已排程或已上傳，黃＝做好或做到一半，灰＝還沒做，紅＝快到了還沒好。</div>'+
     '<details id="month"><summary>排程到 '+esc(mLabel)+'底（'+mDays.length+' 天，每天三條線）</summary>'+monthHtml+'</details></section>';
   html = dash + html;
   app.innerHTML = html;
+  // 區塊順序：先等你的事，再總覽，再各條線
+  var driftN = view ? (view.drift || []).filter(function(x){ return !x.shadow; }).length : 0;   // 沒有對不上的就放到最後（只剩更新時間）
+  (driftN ? ["next","drift","dash","podcast","video","news","research","spend","more"] : ["next","dash","podcast","video","news","research","spend","more","drift"]).forEach(function(id){ var el = document.getElementById(id); if(el) app.appendChild(el); });
+  // 花費：每個服務收成一行（摘要寫前兩格數字），點開才看細節
+  var sp = document.getElementById("spend");
+  if(sp) Array.prototype.slice.call(sp.querySelectorAll(":scope > h3")).forEach(function(h, i){
+    var det = document.createElement("details"); det.className = "fold"; det.id = "spend-"+i;
+    var sum = document.createElement("summary"), tl = [];
+    var n = h.nextSibling, parts = [];
+    while(n && !(n.nodeType === 1 && n.tagName === "H3")){ parts.push(n); n = n.nextSibling; }
+    parts.forEach(function(x){ if(x.nodeType === 1) Array.prototype.forEach.call(x.matches(".tiles") ? x.querySelectorAll(".tile") : [], function(t){ tl.push([t.querySelector(".k").textContent, t.querySelector(".v").textContent]); }); });
+    // 摘要挑「本月／餘額／還剩」那幾格，沒有才用前兩格
+    var pick = tl.filter(function(x){ return /本月|餘額|還剩/.test(x[0]); }); if(pick.length < 2) pick = pick.concat(tl.filter(function(x){ return pick.indexOf(x) < 0; })).slice(0, 2);
+    tl = pick.slice(0, 2).map(function(x){ return esc(x[0])+" <b>"+esc(x[1])+"</b>"; });
+    sum.innerHTML = "<b>"+esc(h.textContent)+"</b>"+(tl.length ? "　"+tl.join("・") : "");
+    det.appendChild(sum); parts.forEach(function(x){ det.appendChild(x); });
+    h.parentNode.replaceChild(det, h);
+  });
+  buildNav({next: todo.length, research: toReview.length, news: artTodo.filter(function(a){ return a.waitingOn && a.waitingOn.who === "clarence"; }).length, drift: driftN});
   document.getElementById("loaded").textContent = fmtSec.format(new Date())+" 載入";
 }
 
