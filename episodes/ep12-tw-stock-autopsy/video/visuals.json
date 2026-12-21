@@ -1,0 +1,402 @@
+{
+ "report_label": "〈台股必勝法驗屍報告〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "讓 AI agent 驗台股必勝法",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "用 agent 跑，居然幾個小時就搞定了",
+     "top": "手工跑好幾個晚上沒跑完",
+     "value": "幾個小時",
+     "label": "換成 AI agent 跑",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "兩百三十一萬筆公開資料",
+     "top": "台股 13 年",
+     "value": "231 萬筆",
+     "label": "公開資料，任何人都能重做",
+     "source": "FinMind"
+    },
+    {
+     "type": "number",
+     "anchor": "全部都破功了",
+     "top": "跟大戶買、追漲停、無腦正 2",
+     "value": "3 招全破功",
+     "label": "而且量出同一條曲線",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "如果十萬個人明天都開始這樣做",
+     "top": "聽到必勝法，先問",
+     "value": "10 萬人照做？",
+     "label": "那個方法還會有效嗎",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s01_rules",
+   "chapter": "規則：只看贏過大盤的部分",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "只看贏過大盤的部分",
+     "top": "績效怎麼算",
+     "value": "超額報酬",
+     "label": "漲 5%、大盤也漲 5%，等於沒賺",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "你隔天開盤才買得到",
+     "top": "法人資料收盤後才公布",
+     "value": "隔天開盤進場",
+     "label": "用當天收盤價算的回測，現實中買不到",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s02_bigplayer",
+   "chapter": "第一招：跟著大戶買",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "答案是，完全不行",
+     "top": "跟著大戶買？",
+     "value": "不行",
+     "label": "漲幅發生在你知道之前",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "超過九成在公布前就消化完了",
+     "top": "法人買賣跟股價的關聯",
+     "value": "9 成以上",
+     "label": "在公布前就消化完了",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s03_streak",
+   "chapter": "投信連買：以前有肉，現在賠錢",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "結果那個走勢就像一齣三幕劇",
+     "image": "visuals/chart-streak.png",
+     "caption": "2022 年後，跟著買平均在賠",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "訊號越強、越多人看見，反而賠越慘",
+     "top": "連買更久",
+     "value": "賠越慘",
+     "label": "訊號越強，越多人看見",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "變成幫別人抬轎啦",
+     "top": "不是訊號壞掉",
+     "value": "幫別人抬轎",
+     "label": "它換了方向",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s04_curve",
+   "chapter": "知道的人越多，壽命越短",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "就是知道的人太多了啦",
+     "top": "為什麼現在會賠？",
+     "value": "知道的人太多",
+     "label": "你在跟所有看榜單的人擠",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "那個排行榜，就是那篇報導",
+     "top": "巷口小吃",
+     "value": "排行榜＝報導",
+     "label": "排隊只代表大家都看過文章",
+     "source": "報告"
+    },
+    {
+     "type": "figure",
+     "anchor": "報告裡把這叫做有效、衰減、反噬的曲線",
+     "image": "visuals/chart-curve.png",
+     "caption": "這個形狀後面還會出現 2 次",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s05_sell",
+   "chapter": "外資賣超還有效，買超沒了",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "外資賣超的股票，後面真的持續偏弱",
+     "top": "外資賣超",
+     "value": "10 幾年沒失效",
+     "label": "賣超的股票後面持續偏弱",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "效果薄得跟紙一樣",
+     "top": "外資買超",
+     "value": "薄得像紙",
+     "label": "扣掉大盤之後",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "沒人搶的資訊，反而才能活下來",
+     "top": "為什麼賣的活著？",
+     "value": "沒人搶的資訊",
+     "label": "沒人跟著外資賣",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "是手續費跟證交稅在持續放血啦",
+     "top": "散戶每年賠錢，主要是",
+     "value": "手續費＋證交稅",
+     "label": "不是被法人輾壓",
+     "source": "學術研究（報告引用）"
+    }
+   ]
+  },
+  {
+   "id": "s06_limitup",
+   "chapter": "第二招：追漲停，勝率 48%",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "一萬多次漲停事件",
+     "top": "漲停事件",
+     "value": "1 萬多次漲停",
+     "label": "隔天開盤買進，抱 5 天",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "勝率只有百分之四十八",
+     "top": "追漲停的勝率",
+     "value": "48%",
+     "label": "比擲硬幣還低",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "說穿了，這就是在買彩券啦",
+     "top": "平均靠少數飆股撐",
+     "value": "是彩券",
+     "label": "單次追進，大部分在賠",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s07_tombstone",
+   "chapter": "回測的 2 個陷阱：消失的公司、減資",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "但後來就是抓出兩個陷阱",
+     "top": "作者自己也被騙過",
+     "value": "2 個陷阱",
+     "label": "倒掉的公司消失、減資被當成漲停",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "修完之後，賺的幅度直接縮水四成",
+     "top": "修正之後",
+     "value": "縮水 4 成",
+     "label": "數字漂亮，是因為失敗的被略過",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "多數只是你躲過的墓碑啦",
+     "top": "買不到的一字漲停",
+     "value": "躲過的墓碑",
+     "label": "只有傳奇活到今天被看到",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s08_lev2",
+   "chapter": "最後一招：正 2 的 3 具引擎",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "年化有百分之三十九",
+     "top": "無腦買正 2",
+     "value": "年化 39%",
+     "label": "台股 2 倍槓桿 ETF",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "這背後其實靠三具引擎",
+     "top": "拆開來看",
+     "value": "3 具引擎",
+     "label": "運氣、波動稅、轉倉紅利",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "其實天天都在扣血",
+     "top": "每天重設 2 倍槓桿",
+     "value": "天天扣血",
+     "label": "盤整時本金被磨掉",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "不過，這具引擎現在已經熄火了",
+     "top": "轉倉紅利",
+     "value": "已經熄火",
+     "label": "以前換月合約常白撿紅利",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s09_bonus",
+   "chapter": "隱藏紅利縮水了",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "這筆紅利以前平均每年有一成耶",
+     "image": "visuals/chart-bonus.png",
+     "caption": "被正 2 自己的流行吃掉",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "就是正二自己",
+     "top": "凶手是誰？",
+     "value": "正 2 自己",
+     "label": "買的人太多，便宜好處被吃光",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "那個賭注就是台股會繼續大漲",
+     "top": "現在買正 2",
+     "value": "只剩一注",
+     "label": "台股繼續大漲",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s10_water",
+   "chapter": "帳戶在水下的日子",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "過去十一年多，有四成的日子",
+     "image": "visuals/chart-water.png",
+     "caption": "帳戶比最高點少 1 成以上的日子",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "最慘的時候直接跌掉百分之五十五",
+     "top": "最慘的時候",
+     "value": "−55%",
+     "label": "多數人在水最深時棄船",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "其實你的人生，早就是一檔台灣兩倍槓桿基金了",
+     "top": "薪水、房子、存款都在台灣",
+     "value": "人生＝台灣 2 倍",
+     "label": "再買正 2 是加倍",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s11_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，公開又人人能照做的方法",
+     "top": "breakpoint 1",
+     "value": "越紅越短命",
+     "label": "公開又人人能照做的方法",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，散戶最有價值的動作，其實是不做",
+     "top": "breakpoint 2",
+     "value": "不做",
+     "label": "不跟投信連買、不追漲停、不接刀",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，正二現在只剩繼續大多頭這一注",
+     "top": "breakpoint 3",
+     "value": "先決定能忍多深",
+     "label": "再談報酬",
+     "source": "報告"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "display": {
+  "兩百三十一萬筆": "231萬筆",
+  "百分之五十五": "55%",
+  "百分之四十八": "48%",
+  "百分之三十九": "39%",
+  "十一年多": "11年多",
+  "十萬個人": "10萬個人",
+  "百分之五": "5%",
+  "一萬多次": "1萬多次",
+  "兩個陷阱": "2個陷阱",
+  "三具引擎": "3具引擎",
+  "十三年": "13年",
+  "十幾年": "10幾年",
+  "十萬人": "10萬人",
+  "三幕劇": "3幕劇",
+  "兩件事": "2件事",
+  "六月": "6月",
+  "正二": "正2",
+  "三招": "3招",
+  "三個": "3個",
+  "九成": "9成",
+  "五天": "5天",
+  "兩次": "2次",
+  "四成": "4成",
+  "兩倍": "2倍",
+  "一成": "1成",
+  "一倍": "1倍"
+ }
+}

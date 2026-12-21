@@ -1,0 +1,568 @@
+{
+ "episode": "ep12-tw-stock-autopsy",
+ "trim_start_s": 3.462,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.462,
+   "fit": 3.462,
+   "end": 55.068,
+   "gap_silence": [
+    3.0,
+    3.625
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 55.645,
+   "end": 64.414,
+   "method": "cross-correlation, peak ratio 11.9",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_rules",
+   "start": 64.991,
+   "fit": 64.991,
+   "end": 107.683,
+   "gap_silence": [
+    64.068,
+    65.308
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_bigplayer",
+   "start": 107.828,
+   "fit": 107.828,
+   "end": 151.435,
+   "gap_silence": [
+    107.529,
+    107.992
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_streak",
+   "start": 151.65,
+   "fit": 151.66,
+   "end": 195.647,
+   "gap_silence": [
+    151.144,
+    151.65
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_curve",
+   "start": 195.649,
+   "fit": 195.649,
+   "end": 244.313,
+   "gap_silence": [
+    195.428,
+    195.899
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_sell",
+   "start": 244.532,
+   "fit": 244.532,
+   "end": 285.561,
+   "gap_silence": [
+    244.108,
+    244.754
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_limitup",
+   "start": 285.789,
+   "fit": 285.789,
+   "end": 325.542,
+   "gap_silence": [
+    285.346,
+    286.02
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_tombstone",
+   "start": 325.629,
+   "fit": 325.629,
+   "end": 370.394,
+   "gap_silence": [
+    325.263,
+    325.783
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_lev2",
+   "start": 370.702,
+   "fit": 370.73,
+   "end": 416.406,
+   "gap_silence": [
+    370.125,
+    370.702
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_bonus",
+   "start": 416.621,
+   "fit": 416.64,
+   "end": 450.368,
+   "gap_silence": [
+    416.199,
+    416.621
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_water",
+   "start": 450.498,
+   "fit": 450.498,
+   "end": 492.395,
+   "gap_silence": [
+    450.147,
+    450.739
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_outro",
+   "start": 492.613,
+   "fit": 492.632,
+   "end": 535.962,
+   "gap_silence": [
+    492.186,
+    492.613
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "如果你拿到一個可以自／己長時間跑的 AI agent",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.17,
+     "error_s": 0.17
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 581.05,
+     "speech_onset_video_t": 581.1,
+     "error_s": 0.05
+    },
+    {
+     "point": "數字句",
+     "cue": "後來換成 Anthropic／6月發表的 Fable 5",
+     "video_t": 15.8,
+     "speech_onset_video_t": 15.84,
+     "error_s": 0.04
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先打個預防針／這集不是投資建議喔",
+     "video_t": 69.17,
+     "speech_onset_video_t": 69.07,
+     "error_s": 0.1
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "選策略前／先決定你能忍多深、抱多久",
+     "video_t": 561.97,
+     "speech_onset_video_t": 562.01,
+     "error_s": 0.04
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 173,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 12,
+   "shortest_s": 37.5,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 33,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s03_streak",
+     "figure": "visuals/chart-streak.png",
+     "t": 181.7,
+     "source": "報告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_curve",
+     "figure": "visuals/chart-curve.png",
+     "t": 254.63,
+     "source": "報告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_bonus",
+     "figure": "visuals/chart-bonus.png",
+     "t": 452.67,
+     "source": "報告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_water",
+     "figure": "visuals/chart-water.png",
+     "t": 493.23,
+     "source": "報告",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "幾個小時",
+   "t": 17.972,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "231 萬筆",
+   "t": 23.227,
+   "source": "FinMind",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "3 招全破功",
+   "t": 33.492,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "10 萬人照做？",
+   "t": 47.368,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_rules",
+   "value": "超額報酬",
+   "t": 71.342,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_rules",
+   "value": "隔天開盤進場",
+   "t": 102.163,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_bigplayer",
+   "value": "不行",
+   "t": 113.959,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_bigplayer",
+   "value": "9 成以上",
+   "t": 137.068,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_streak",
+   "figure": "visuals/chart-streak.png",
+   "t": 166.446,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_streak",
+   "value": "賠越慘",
+   "t": 180.752,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_streak",
+   "value": "幫別人抬轎",
+   "t": 190.437,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_curve",
+   "value": "知道的人太多",
+   "t": 197.544,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_curve",
+   "value": "排行榜＝報導",
+   "t": 217.583,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_curve",
+   "figure": "visuals/chart-curve.png",
+   "t": 233.587,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_sell",
+   "value": "10 幾年沒失效",
+   "t": 248.378,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_sell",
+   "value": "薄得像紙",
+   "t": 256.839,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_sell",
+   "value": "沒人搶的資訊",
+   "t": 269.996,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_sell",
+   "value": "手續費＋證交稅",
+   "t": 279.066,
+   "source": "學術研究（報告引用）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_limitup",
+   "value": "1 萬多次漲停",
+   "t": 290.971,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_limitup",
+   "value": "48%",
+   "t": 295.987,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_limitup",
+   "value": "是彩券",
+   "t": 319.553,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_tombstone",
+   "value": "2 個陷阱",
+   "t": 329.911,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_tombstone",
+   "value": "縮水 4 成",
+   "t": 347.457,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_tombstone",
+   "value": "躲過的墓碑",
+   "t": 364.884,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_lev2",
+   "value": "年化 39%",
+   "t": 377.936,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_lev2",
+   "value": "3 具引擎",
+   "t": 380.941,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_lev2",
+   "value": "天天扣血",
+   "t": 389.44,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_lev2",
+   "value": "已經熄火",
+   "t": 410.672,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_bonus",
+   "figure": "visuals/chart-bonus.png",
+   "t": 414.602,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_bonus",
+   "value": "正 2 自己",
+   "t": 420.968,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_bonus",
+   "value": "只剩一注",
+   "t": 433.891,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_water",
+   "figure": "visuals/chart-water.png",
+   "t": 451.421,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_water",
+   "value": "−55%",
+   "t": 457.487,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_water",
+   "value": "人生＝台灣 2 倍",
+   "t": 473.387,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "越紅越短命",
+   "t": 493.104,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "不做",
+   "t": 498.932,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "先決定能忍多深",
+   "t": 511.431,
+   "source": "報告",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "讓 AI agent 驗台股必勝法"
+  },
+  {
+   "t": 52.183,
+   "name": "規則：只看贏過大盤的部分"
+  },
+  {
+   "t": 104.366,
+   "name": "第一招：跟著大戶買"
+  },
+  {
+   "t": 148.188,
+   "name": "投信連買：以前有肉，現在賠錢"
+  },
+  {
+   "t": 192.187,
+   "name": "知道的人越多，壽命越短"
+  },
+  {
+   "t": 241.07,
+   "name": "外資賣超還有效，買超沒了"
+  },
+  {
+   "t": 282.327,
+   "name": "第二招：追漲停，勝率 48%"
+  },
+  {
+   "t": 322.167,
+   "name": "回測的 2 個陷阱：消失的公司、減資"
+  },
+  {
+   "t": 367.24,
+   "name": "最後一招：正 2 的 3 具引擎"
+  },
+  {
+   "t": 413.159,
+   "name": "隱藏紅利縮水了"
+  },
+  {
+   "t": 447.036,
+   "name": "帳戶在水下的日子"
+  },
+  {
+   "t": 489.151,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "dw.wav",
+  "tempo": 1.04,
+  "tempo_measured": 1.03999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 149,
+  "removed_s": 27.34,
+  "duration_in_s": 588.88,
+  "duration_out_s": 539.27,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
