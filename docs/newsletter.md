@@ -39,10 +39,10 @@ node /path/to/tools/vocus/draft.js <草稿網址> "<標題>" article.html
 
 ## 狀態
 
-狀態檔用 `nlNN`（種類 article），階段：寫稿 → 草稿已上傳 → 已排程 → 已上線（或擱置）。從「草稿已上傳」起要 `url`，「已排程」再要 `publishAt`。另外記 `title`、`source`（imitator slug）、`episode`、`plan`（預計發佈日）。等 Clarence 按發佈時用 `--wait clarence`。
+狀態檔用 `nlNN`（種類 article），階段：寫稿 → 草稿已上傳 → 已排程 → 已上線（或擱置）。從「草稿已上傳」起要 `url`，「已排程」再要 `publishAt`。另外記 `title`、`source`（imitator slug）、`episode`。預計發佈日也寫在 `publishAt`（dashboard 讀這一欄），Clarence 在方格子排程後再把階段改成「已排程」。等 Clarence 按發佈時用 `--wait clarence`。
 
 ```bash
 python3 tools/state.py set nl02 --stage 草稿已上傳 --set url=https://vocus.cc/new-editor/<id> \
-  --set title="…" --set source=<slug> --set plan=2026-12-29 --why "草稿上傳" --by "電子報 thread" \
+  --set title="…" --set source=<slug> --set publishAt=2026-12-29T20:00:00+08:00 --why "草稿上傳" --by "電子報 thread" \
   --wait clarence --what "看草稿、按發佈" --where "方格子草稿" --say "第 2 篇草稿好了"
 ```
