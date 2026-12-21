@@ -85,11 +85,43 @@ def repo_episodes():
     return eps
 
 
-def match_episode(v, eps):
+def known_video_ids():
+    """影片 id → 集數：youtube/uploads.json（影片版、Short）和 experiments.json 寫過的 id。"""
+    ids = {}
+    try:
+        for k, x in json.load(open(os.path.join(ROOT, "youtube/uploads.json"), encoding="utf-8")).items():
+            m = re.fullmatch(r"ep(\d{1,3})", k)
+            if m and isinstance(x, dict):
+                for vid in (x.get("video"), x.get("short")):
+                    if vid: ids[vid] = int(m.group(1))
+    except (OSError, ValueError):
+        pass
+    try:
+        for x in json.load(open(os.path.join(ROOT, "youtube/experiments.json"), encoding="utf-8"))["experiments"]:
+            for key in ("videos", "inserts_videos"):
+                val = x.get(key)
+                if isinstance(val, dict):
+                    for ep, vid in val.items():
+                        if vid and str(ep).isdigit(): ids[vid] = int(ep)
+                elif isinstance(val, list):
+                    for it in val:
+                        if isinstance(it, dict) and it.get("video") and it.get("ep") is not None:
+                            ids[it["video"]] = int(it["ep"])
+    except (OSError, ValueError, KeyError):
+        pass
+    return ids
+
+
+def match_episode(v, eps, known=None):
     m = re.search(r"EP\s?(\d{1,3})", v["title"])
     if m:
         return int(m.group(1))
-    for e in eps:  # 標題改掉 EPxx 的（例如 EP07 A/B），用說明欄裡的原文網址對回去
+    if known and v["id"] in known:  # 影片版／Short 標題沒有 EPxx，用上傳紀錄對回去
+        return known[v["id"]]
+    for e in eps:  # 標題和 episode.json 的 YouTube 標題一樣
+        if v["title"].strip() in {(e["yt_title"] or "").strip(), e["title"].strip()} - {""}:
+            return e["number"]
+    for e in eps:  # 說明欄可能連到上一集，所以放最後  # 標題改掉 EPxx 的（例如 EP07 A/B），用說明欄裡的原文網址對回去
         if e["source_url"] and e["source_url"] in v["description"]:
             return e["number"]
     return None
@@ -113,6 +145,7 @@ def fetch(api, data_dir, today):
         page = r.get("nextPageToken")
         if not page: break
     eps = repo_episodes()
+    known = known_video_ids()
     videos = []
     for i in range(0, len(ids), 50):
         r = api.get(DATA + "/videos", part="snippet,contentDetails,statistics,status", id=",".join(ids[i:i + 50]))
@@ -120,7 +153,7 @@ def fetch(api, data_dir, today):
             v = dict(id=it["id"], title=it["snippet"]["title"], description=it["snippet"].get("description", ""),
                      published=it["snippet"]["publishedAt"][:10], duration=iso_seconds(it["contentDetails"]["duration"]),
                      privacy=it["status"]["privacyStatus"], stats=it.get("statistics", {}))
-            v["ep"] = match_episode(v, eps)
+            v["ep"] = match_episode(v, eps, known)
             v["short"] = v["duration"] <= 180
             videos.append(v)
     snap["videos"] = videos
