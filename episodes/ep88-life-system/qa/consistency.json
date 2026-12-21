@@ -1,0 +1,222 @@
+{
+ "limits": {
+  "neighbour_sim": 0.93,
+  "episode_sim": 0.96,
+  "pitch_hz": 6.0,
+  "centroid_hz": 350.0,
+  "lufs_db": 1.0,
+  "seam_hz": 400.0,
+  "pace": 0.1
+ },
+ "segments": [
+  {
+   "id": "s00_open",
+   "start": "0:03",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2554,
+   "lufs": -20.0,
+   "sim_prev": null,
+   "sim_next": 0.977,
+   "sim_episode": 0.982,
+   "seam_hz": null,
+   "chars_per_s": 3.84,
+   "issues": []
+  },
+  {
+   "id": "s01_promise",
+   "start": "0:53",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2383,
+   "lufs": -20.0,
+   "sim_prev": 0.977,
+   "sim_next": 0.969,
+   "sim_episode": 0.985,
+   "seam_hz": 1179,
+   "chars_per_s": 4.08,
+   "issues": [
+    "接縫亮度跳 +1179 Hz"
+   ]
+  },
+  {
+   "id": "s02_exam",
+   "start": "1:51",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2332,
+   "lufs": -20.0,
+   "sim_prev": 0.969,
+   "sim_next": 0.976,
+   "sim_episode": 0.989,
+   "seam_hz": 1178,
+   "chars_per_s": 3.79,
+   "issues": [
+    "接縫亮度跳 +1178 Hz"
+   ]
+  },
+  {
+   "id": "s03_worksheet",
+   "start": "2:49",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2385,
+   "lufs": -20.0,
+   "sim_prev": 0.976,
+   "sim_next": 0.967,
+   "sim_episode": 0.991,
+   "seam_hz": -208,
+   "chars_per_s": 3.98,
+   "issues": []
+  },
+  {
+   "id": "s04_evernote",
+   "start": "3:50",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2383,
+   "lufs": -20.0,
+   "sim_prev": 0.967,
+   "sim_next": 0.971,
+   "sim_episode": 0.982,
+   "seam_hz": -277,
+   "chars_per_s": 4.04,
+   "issues": []
+  },
+  {
+   "id": "s05_lost",
+   "start": "4:50",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2340,
+   "lufs": -20.0,
+   "sim_prev": 0.971,
+   "sim_next": 0.975,
+   "sim_episode": 0.987,
+   "seam_hz": 335,
+   "chars_per_s": 4.15,
+   "issues": []
+  },
+  {
+   "id": "s06_paper",
+   "start": "5:47",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2525,
+   "lufs": -20.0,
+   "sim_prev": 0.975,
+   "sim_next": 0.97,
+   "sim_episode": 0.983,
+   "seam_hz": 542,
+   "chars_per_s": 3.72,
+   "issues": [
+    "接縫亮度跳 +542 Hz"
+   ]
+  },
+  {
+   "id": "s07_muse_us",
+   "start": "6:43",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2403,
+   "lufs": -20.0,
+   "sim_prev": 0.97,
+   "sim_next": 0.966,
+   "sim_episode": 0.987,
+   "seam_hz": -256,
+   "chars_per_s": 3.63,
+   "issues": []
+  },
+  {
+   "id": "s08_retention",
+   "start": "7:34",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2343,
+   "lufs": -20.0,
+   "sim_prev": 0.966,
+   "sim_next": 0.978,
+   "sim_episode": 0.981,
+   "seam_hz": 514,
+   "chars_per_s": 3.98,
+   "issues": [
+    "接縫亮度跳 +514 Hz"
+   ]
+  },
+  {
+   "id": "s09_chatgpt",
+   "start": "8:35",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2041,
+   "lufs": -20.0,
+   "sim_prev": 0.978,
+   "sim_next": 0.977,
+   "sim_episode": 0.989,
+   "seam_hz": 1698,
+   "chars_per_s": 4.22,
+   "issues": [
+    "接縫亮度跳 +1698 Hz"
+   ]
+  },
+  {
+   "id": "s10_keys",
+   "start": "9:34",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2337,
+   "lufs": -20.0,
+   "sim_prev": 0.977,
+   "sim_next": 0.977,
+   "sim_episode": 0.991,
+   "seam_hz": 1426,
+   "chars_per_s": 4.04,
+   "issues": [
+    "接縫亮度跳 +1426 Hz"
+   ]
+  },
+  {
+   "id": "s11_taiwan",
+   "start": "10:40",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2364,
+   "lufs": -20.0,
+   "sim_prev": 0.977,
+   "sim_next": 0.97,
+   "sim_episode": 0.984,
+   "seam_hz": -46,
+   "chars_per_s": 3.8,
+   "issues": []
+  },
+  {
+   "id": "s12_who",
+   "start": "11:34",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2282,
+   "lufs": -20.0,
+   "sim_prev": 0.97,
+   "sim_next": 0.979,
+   "sim_episode": 0.987,
+   "seam_hz": 365,
+   "chars_per_s": 3.72,
+   "issues": []
+  },
+  {
+   "id": "s13_homecooked",
+   "start": "12:31",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2653,
+   "lufs": -20.0,
+   "sim_prev": 0.979,
+   "sim_next": 0.973,
+   "sim_episode": 0.989,
+   "seam_hz": -957,
+   "chars_per_s": 4.07,
+   "issues": [
+    "接縫亮度跳 -957 Hz"
+   ]
+  },
+  {
+   "id": "s14_outro",
+   "start": "13:30",
+   "pitch_hz": 96.8,
+   "centroid_hz": 2496,
+   "lufs": -20.0,
+   "sim_prev": 0.973,
+   "sim_next": null,
+   "sim_episode": 0.988,
+   "seam_hz": 233,
+   "chars_per_s": 3.98,
+   "issues": []
+  }
+ ]
+}
