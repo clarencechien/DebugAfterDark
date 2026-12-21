@@ -31,6 +31,16 @@ class StateTest(unittest.TestCase):
         self.assertEqual(it["youtube"]["id"], "bbb")
         self.assertEqual(it["replaced"], [{"field": "youtube.id", "old": "aaa", "at": "2026-12-07", "why": "節奏 B 重傳"}])
 
+    def test_article(self):
+        self.assertEqual(S.kind_of("nl01"), "article")
+        with self.assertRaises(S.StateError):
+            S.apply(self.st, "nl01", stage="草稿已上傳", why="up")   # 沒有 url
+        S.apply(self.st, "nl01", stage="草稿已上傳", sets=[("url", "https://vocus.cc/new-editor/x")], why="up")
+        with self.assertRaises(S.StateError):
+            S.apply(self.st, "nl01", stage="已排程", why="排")        # 沒有 publishAt
+        S.apply(self.st, "nl01", stage="已排程", sets=[("publishAt", "2026-12-23T20:00:00+08:00")], why="排")
+        self.assertEqual(self.st["items"]["nl01"]["stage"], "已排程")
+
     def test_unknown_stage(self):
         with self.assertRaises(S.StateError):
             S.apply(self.st, "Q83", stage="已上傳", why="x")
