@@ -1,0 +1,149 @@
+{
+ "note": "PACE B (Clarence 12/17: Shorts use pace B from EP32): rendered from the tighten.py shadow folder (tools/webvideo/tighten.py episodes/<ep> <out> --src <dewhistled wav> --tempo 1.04), i.e. python3 tools/make_short.py <out>/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s); cues copied from the paced srt; audio is already dewhistled. audio.end sits in the measured pause before the s00→s01 sting. On-screen numbers in digits.",
+ "label": "EP12",
+ "audio": {
+  "start": 3.462,
+  "end": 55.4
+ },
+ "endcard_s": 2.0,
+ "cue_end": 51.798,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "拿最強的 AI 去驗",
+   "box": "台股必勝法",
+   "label": "跟大戶買、追漲停、無腦正 2"
+  },
+  {
+   "at": 13.878,
+   "type": "number",
+   "top": "手工跑好幾晚都沒跑完",
+   "box": "幾個小時",
+   "label": "換成 AI agent 跑"
+  },
+  {
+   "at": 20.958,
+   "type": "number",
+   "top": "台股 13 年",
+   "box": "231 萬筆",
+   "label": "公開資料，任何人都能重做",
+   "source": "FinMind"
+  },
+  {
+   "at": 25.542,
+   "type": "number",
+   "top": "專門測",
+   "box": "散戶最愛 3 招",
+   "label": "跟大戶買、追漲停、無腦正 2"
+  },
+  {
+   "at": 33.492,
+   "type": "number",
+   "top": "結果",
+   "box": "全部破功",
+   "label": "3 個不相干的方法，量出同一條曲線"
+  },
+  {
+   "at": 47.368,
+   "group": "q",
+   "type": "choice",
+   "title": "10 萬人明天都照做，還有效嗎？",
+   "options": [
+    "還有效？",
+    "失效？"
+   ],
+   "shown": 2
+  }
+ ],
+ "cues": [
+  [
+   0.0,
+   "如果你拿到一個可以\n自己長時間跑的 AI agent"
+  ],
+  [
+   3.564,
+   "你會叫它做什麼？"
+  ],
+  [
+   5.367,
+   "這份報告的作者\n拿它去驗台股的必勝法"
+  ],
+  [
+   9.8,
+   "他原本在 Colab\n手工跑了好幾個晚上"
+  ],
+  [
+   12.569,
+   "還是沒跑完"
+  ],
+  [
+   13.878,
+   "後來換成 Anthropic\n6月發表的 Fable 5"
+  ],
+  [
+   17.972,
+   "用 agent 跑\n居然幾個小時就搞定了"
+  ],
+  [
+   20.958,
+   "他總共驗了台股13年、\n231萬筆公開資料"
+  ],
+  [
+   25.542,
+   "專門測散戶最愛的3招"
+  ],
+  [
+   27.965,
+   "像是跟大戶買、追漲停\n還有無腦買正2"
+  ],
+  [
+   32.398,
+   "你猜結果怎樣？"
+  ],
+  [
+   33.492,
+   "全部都破功了"
+  ],
+  [
+   35.377,
+   "最扯的是\n3個完全不相干的方法"
+  ],
+  [
+   38.557,
+   "最後竟然量出同一條衰減曲線"
+  ],
+  [
+   41.289,
+   "我看到這邊真的起雞皮疙瘩耶"
+  ],
+  [
+   44.456,
+   "下次再聽到必勝法\n不妨先想一下"
+  ],
+  [
+   47.368,
+   "如果10萬個人\n明天都開始這樣做"
+  ],
+  [
+   50.05,
+   "那個方法還會有效嗎？"
+  ]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP12・9 分鐘",
+  "lines": [
+   "跟著投信連買，為什麼現在會賠",
+   "正 2 的 3 具引擎"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "1.5": "01-open",
+  "15.0": "02-hours",
+  "22.0": "03-data",
+  "34.5": "04-fail",
+  "49.0": "05-question"
+ }
+}
