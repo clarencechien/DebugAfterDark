@@ -1430,14 +1430,14 @@
    "kind": "video",
    "parent": "ep25",
    "title": "一千萬夠不夠，先問地板有多硬",
-   "stage": "已排程",
+   "stage": "已上線",
    "line": "錢",
    "opening": {
     "planned": "A",
     "actual": "A"
    },
-   "updatedAt": "2026-12-17T10:27:13+08:00",
-   "updatedBy": "影片版 thread",
+   "updatedAt": "2026-12-22T12:17:59+08:00",
+   "updatedBy": "state_sync.py",
    "publishAt": "2026-12-22T12:00+08:00",
    "files": {
     "dir": "episodes/ep25-floor-and-dose/video"
@@ -1449,7 +1449,7 @@
    },
    "youtube": {
     "id": "lIMVfOokmhY",
-    "privacy": "private"
+    "privacy": "public"
    },
    "pr": 169
   },
@@ -1458,11 +1458,18 @@
    "parent": "ep25",
    "title": "一千萬夠不夠，先問地板有多硬",
    "stage": "已上線",
-   "updatedAt": "2026-12-07T14:08:31+08:00",
-   "updatedBy": "dashboard state thread",
+   "updatedAt": "2026-12-22T12:17:59+08:00",
+   "updatedBy": "state_sync.py",
    "youtube": {
     "id": "dz9_woAyWEQ",
     "privacy": "public"
+   },
+   "waitingOn": {
+    "who": "clarence",
+    "what": "在 YouTube Studio 把 EP25 Short 的相關影片設成 EP25 影片版（lIMVfOokmhY）",
+    "where": "YouTube Studio",
+    "say": "設好會自動清掉，不用回報",
+    "link": "https://studio.youtube.com/video/dz9_woAyWEQ/edit"
    }
   },
   "ep32-video": {
