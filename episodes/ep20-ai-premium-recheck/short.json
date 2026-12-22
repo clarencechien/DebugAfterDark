@@ -1,0 +1,114 @@
+{
+ "note": "PACE B (Clarence 12/17: Shorts use pace B from EP32): rendered from the tighten.py shadow folder (tools/webvideo/tighten.py episodes/<ep> <out> --src <dewhistled wav> --tempo 1.04), i.e. python3 tools/make_short.py <out>/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s); cues copied from the paced srt; audio is already dewhistled. audio.end sits in the measured pause before 「先說好喔」. On-screen numbers in digits.",
+ "label": "EP20",
+ "audio": {
+  "start": 3.462,
+  "end": 39.1
+ },
+ "endcard_s": 2.0,
+ "cue_end": 35.719,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "費城半導體指數",
+   "box": "1 天跌 1 成多",
+   "label": "2026 年 11 月 5 日"
+  },
+  {
+   "at": 8.154,
+   "type": "number",
+   "top": "隔天台股盤中",
+   "box": "−3737 點",
+   "label": "史上最大盤中跌點",
+   "source": "經濟日報"
+  },
+  {
+   "at": 16.612,
+   "type": "number",
+   "top": "台股短短 1 個月",
+   "box": "跌 2 成",
+   "label": "從 10 月高點"
+  },
+  {
+   "at": 20.95,
+   "type": "number",
+   "top": "大家都在問",
+   "box": "AI 熄火了？",
+   "label": ""
+  },
+  {
+   "at": 28.181,
+   "type": "number",
+   "top": "把市場當車子複檢",
+   "box": "3 個系統",
+   "label": "用量、基本面、價格"
+  },
+  {
+   "at": 31.95,
+   "group": "q",
+   "type": "choice",
+   "title": "熄火的是哪一個？",
+   "options": [
+    "用量？",
+    "基本面？",
+    "價格？"
+   ],
+   "shown": 3
+  }
+ ],
+ "cues": [
+  [
+   0.0,
+   "上週那個盤面\n真的很嚇人"
+  ],
+  [
+   3.846,
+   "費城半導體指數\n一天跌掉1成多"
+  ],
+  [
+   8.154,
+   "隔天台股盤中直接摔了\n3737點"
+  ],
+  [
+   13.077,
+   "對\n這是史上最大的盤中跌點"
+  ],
+  [
+   16.612,
+   "短短1個月就跌掉2成耶"
+  ],
+  [
+   20.95,
+   "你一定也想問\nAI 真的熄火了嗎？"
+  ],
+  [
+   24.219,
+   "其實這份報告\n把市場當成車子在複檢"
+  ],
+  [
+   28.181,
+   "分成用量、基本面\n還有價格3個系統"
+  ],
+  [
+   31.95,
+   "然後把7月的全市場實驗\n整個重跑一次"
+  ]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP20・9 分鐘",
+  "lines": [
+   "熄火的是哪一個系統",
+   "台股有沒有 AI 溢酬"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "1.5": "01-open",
+  "10.0": "02-3737",
+  "18.0": "03-month",
+  "22.5": "04-question",
+  "34.0": "05-choice"
+ }
+}
