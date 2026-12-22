@@ -1580,8 +1580,8 @@
    "opening": {
     "planned": "B"
    },
-   "updatedAt": "2026-12-21T18:18:37+08:00",
-   "updatedBy": "render.js",
+   "updatedAt": "2026-12-22T08:13:21+08:00",
+   "updatedBy": "yt_upload.py",
    "publishAt": "2026-12-27T12:00+08:00",
    "files": {
     "dir": "episodes/ep12-tw-stock-autopsy/video"
@@ -1591,9 +1591,17 @@
     "mp4": "/root/ep12/ep12-tw-stock-autopsy-B.mp4"
    },
    "youtube": {
-    "id": "N1UWXxjsvUA",
+    "id": "E0s82DxNZNc",
     "privacy": "private"
-   }
+   },
+   "replaced": [
+    {
+     "field": "youtube.id",
+     "old": "N1UWXxjsvUA",
+     "at": "2026-12-22",
+     "why": "yt_upload 上傳成功（重傳）"
+    }
+   ]
   },
   "ep20-video": {
    "kind": "video",
