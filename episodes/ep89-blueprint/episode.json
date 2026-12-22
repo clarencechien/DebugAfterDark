@@ -1,0 +1,43 @@
+{
+ "id": "ep89-blueprint",
+ "number": 89,
+ "type": "full",
+ "guid": "debug-after-dark:ep89",
+ "title": "EP89 說好年底消失的寫程式，消失了嗎？",
+ "description": "二月的一個晚上，馬斯克在自己 AI 公司的全員大會上說：也許今年底，你根本不用寫程式了。傳到台灣，變成「今年底，寫程式這個職業會消失」。現在就是年底，寫程式消失了嗎？這集用 imitator 自動研究〈他說寫程式年底就消失。變少的是打字〉來對帳：他說的「AI 跳過程式碼、直接做出成品」沒有發生；存進 GitHub 的修改次數反而是兩年前的三倍多；真的在快速縮水的，是人親手打字的那一段。\n\n00:00 今年底，寫程式這個職業會消失？\n00:51 「寫程式」裝了三樣東西：打字、程式碼、工作\n01:45 設計圖、施工隊和房子：他說的是跳過設計圖\n02:39 也許、大概，還有緊接著的下一句\n03:33 傳話遊戲：四個月前的話變成「最新消息」\n04:36 做得到嗎？不用設計圖，蓋得出一間狗屋\n05:33 為什麼狗屋不能直接放大成大樓\n06:31 他自己家的工具，也是設計圖蓋出來的\n07:27 程式碼沒有變少：一年三百四十三億次\n08:21 真的在縮水的是打字：半年從不到兩成到超過四成\n09:17 人改成審圖，可是圖要留著\n10:21 不看圖的工程師，和一則漫畫\n11:18 美國職缺：他講完那句話以後，多了快兩成\n12:11 台灣職缺：小小往下，104 沒有拆多少算 AI 的\n13:09 下次看到這種標題，先問三個問題\n13:52 今晚的 breakpoint\n\n出處與但書：\n・原文是 imitator 自動研究 Q143 v1.1（查詢日 2026-12-18），日期與數字為當天查閱所見。「沒有發生」指查得到的範圍、到查詢日為止。Ping 只轉述報告。\n・利益揭露：本節目日常使用 Claude（Anthropic 的產品），xAI 是它的競爭對手。Anthropic 的數字都是公司自己說的，沒有獨立驗證。本集不評比哪一家的工具。\n・馬斯克原話出自 The Singju Post 的第三方逐字稿（xAI 全員大會，2026-02-10，日期依 TechCrunch），影片沒有看到。原句是「maybe even by the end of this year」「probably by, I'd say, the end of this year」。同段「Grok code to be state-of-the-art in two to three months」；3 月改口年中、4 到 5 月承認落後，依 SaveDelete、經濟日報轉述彭博、美聯社，都是媒體報導。\n・轉述：2 月中鳳凰網、AIBase 報過一輪；影片 6 月 7 日被重貼，6 月 8 日 24/7 Wall St. 寫「at a recent conference」；Threads 貼文只見搜尋截圖；「死刑」是鉅亨號 8 月 5 日轉載文的標題，講的是他 8 月 3 日另一則沒給期限的貼文。\n・直接寫機器碼的實驗：Xenos、Giannopoulos〈Programming in the Machine Code Space〉（2026-11，個人部落格，沒有同儕審查，每題只試一次；檔案比編譯器版本小，但對照組用什麼選項編沒有寫）。最大的檔案 4,144 位元組，「一千多個中文字」是用每字 3 位元組換算的。10 MB 約需 2,400 萬 token。設計圖、施工隊、狗屋是節目的比喻，報告沒有這樣寫。\n・GitHub Octoverse 2026：一年 343 億次提交；代理人起草的合併請求 3 月 17%、9 月超過 40%，只算偵測得到的。貢獻者人數包含 AI 代為提交的，沒有拆開。\n・Spotify 共同執行長 Gustav Söderström 2 月法說會，依 TechCrunch 2026-02-12。Anthropic〈When AI builds itself〉：自家合併的程式碼八成以上由 Claude 撰寫。Stack Overflow 2026 調查：73% 每天用 AI 寫程式工具，48% 說容易驗證時才信任。\n・James Douma 與馬斯克 8 月 3 日的對話看的是貼文鏡像站。Grady Booch 那句出自 2026-02-11 InfoQ 播客，他回應的是 Anthropic 執行長的說法，不是回馬斯克。\n・美國職缺：Indeed 軟體開發職缺指數（FRED IHLIDXUSTPSOFTDEVE，2020-02-01 = 100），2026-02-10 為 69.9、12-11 為 82.4、2022-02 高點 233.9；量的是刊登中的職缺，不是在職人數，回升原因報告沒有下判斷。\n・台灣：104〈2026 年科技業人才報告書〉（2026-04-28）。軟體／工程類每月徵才約 2.5 萬人、年減 5%；軟體網路業從 2024 年下半年高點約 8 萬人到約 6.3 萬人。多少來自 AI，104 沒有拆。\n・報告另外有學界讓 AI 接手編譯器一段的實驗、八則轉述逐條對照、六句流行說法對帳，本集略過，細節在原文。\n\n原文：〈他說寫程式年底就消失。變少的是打字〉https://imitator.ai-apps.work/r/musk-code-ends-typing-shrinks\n\n今晚的 breakpoint：\n1. 馬斯克說的是跳過程式碼、讓 AI 直接做出成品；到年底沒有發生，現在做得到的是狗屋，還不是大樓。\n2. 真的在縮水的是人用手打字：AI 打草稿的比例半年從不到兩成變成超過四成，交出來的仍是人看得懂的程式碼。\n3. 工作變少了，沒有消失。看到這種標題先問：是打字、是程式碼，還是工作？\n\n延伸收聽：EP79 轉職班少了七成，是 AI 害的嗎？\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "musk-code-ends-typing-shrinks",
+ "source_url": "https://imitator.ai-apps.work/r/musk-code-ends-typing-shrinks",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-tts"
+ },
+ "report_version": "自動研究 Q143 v1.1（查詢日 2026-12-18）",
+ "audio": {
+  "file": "ep89-blueprint.mp3",
+  "bytes": 14117291,
+  "sha256": "0f5addd6dc8eb5976811ac23a2e2d27cce3ce94beb172a76f3ba3a588e872f80",
+  "duration_s": 882.3,
+  "duration": "14:42",
+  "lufs": -17.4
+ },
+ "youtube": {
+  "title": "馬斯克說寫程式 2026 年底消失，年底到了：GitHub 提交量變 3 倍，變少的是打字",
+  "thumbnail": [
+   [
+    "寫程式消失了？",
+    "少的是打字"
+   ],
+   [
+    "馬斯克的年底",
+    "跳票了"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2026-12-28T20:00:00+08:00"
+}
