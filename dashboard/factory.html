@@ -84,23 +84,23 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var
 .flow .l{font-size:13px;color:var(--ink2)}
 .flow .h{font-size:11px;color:var(--ink3)}
 section.next{border-color:var(--accent)}
-/* 浮動選單：桌機在上方黏著（圖示＋字），手機在底部只放圖示；點了跳到那一區，捲到哪一區就亮哪一格 */
-#nav{position:sticky;top:0;z-index:10;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:12px}
-#nav::-webkit-scrollbar{display:none}
-#nav a{flex:0 0 auto;display:flex;align-items:center;gap:4px;padding:6px 10px;border-radius:8px;color:var(--ink2);font-size:13px;white-space:nowrap;position:relative}
-#nav a.on{background:var(--accent);color:#fff}
-#nav .i{font-size:16px;line-height:1}
-#nav .b{min-width:16px;padding:0 4px;border-radius:8px;background:#c2410c;color:#fff;font-size:10px;line-height:16px;text-align:center}
+/* 導覽（Material 3）：手機（<600px）底部導覽列 5 格，圖示＋標籤、選中的有藥丸底色，第 5 格「更多」開底部清單；
+   600px 以上改成左側導覽欄（rail），圖示＋標籤，主內容往右讓出 88px。觸控區至少 48px。 */
+#nav{position:fixed;z-index:15;background:var(--card);display:flex}
 #nav:empty{display:none}
-section{scroll-margin-top:64px}
-@media(max-width:640px){
-  #nav{position:fixed;top:auto;left:0;right:0;bottom:0;margin:0;border-radius:0;border-width:1px 0 0;justify-content:space-around;padding:4px 4px calc(4px + env(safe-area-inset-bottom,0px))}
-  #nav a{flex:1 1 0;flex-direction:column;gap:0;padding:6px 2px;min-width:40px;justify-content:center}
-  #nav .l{display:none}
-  #nav .i{font-size:20px}
-  #nav .b{position:absolute;top:1px;right:calc(50% - 20px)}
-  main{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+#nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--ink2);font-size:12px;font-weight:500;line-height:16px;min-height:48px;-webkit-tap-highlight-color:transparent;cursor:pointer}
+#nav .pill{position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:32px;border-radius:16px;transition:background .15s}
+#nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#nav a.on{color:var(--ink);font-weight:650}
+#nav a.on .pill{background:color-mix(in srgb, var(--accent) 22%, transparent);color:var(--accent)}
+#nav .b{position:absolute;top:-2px;left:32px;min-width:16px;height:16px;padding:0 4px;border-radius:8px;background:#b3261e;color:#fff;font-size:11px;font-weight:600;line-height:16px;text-align:center}
+#nav .b.dot{min-width:6px;width:6px;height:6px;padding:0;top:2px;left:38px}
+@media(max-width:599px){
+  #nav{left:0;right:0;bottom:0;height:calc(72px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);border-top:1px solid var(--line);justify-content:space-around;box-shadow:0 -1px 3px rgba(0,0,0,.06)}
+  #nav a{flex:1 1 0}
+  main{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
   section{scroll-margin-top:8px}
+  #navsheet{left:0;right:0;bottom:calc(72px + env(safe-area-inset-bottom,0px));border-radius:16px 16px 0 0;border-width:1px 0 0}
   #dash .week{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
   #dash .week > *{flex:0 0 62%;scroll-snap-align:start}
   #dash .tiles{grid-template-columns:repeat(3,1fr);gap:6px}
@@ -114,6 +114,18 @@ section{scroll-margin-top:64px}
   .flow .h{display:none !important}
   #research .rows .t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 }
+@media(min-width:600px){
+  #nav{top:0;bottom:0;left:0;width:88px;flex-direction:column;justify-content:flex-start;gap:12px;padding:16px 0;border-right:1px solid var(--line);overflow-y:auto}
+  #nav a{padding:0 4px;text-align:center}
+  body{padding-left:88px}
+  section{scroll-margin-top:12px}
+  #navsheet{left:96px;bottom:16px;width:280px;border-radius:16px}
+}
+#navsheet{position:fixed;z-index:16;background:var(--card);border:1px solid var(--line);box-shadow:0 4px 16px rgba(0,0,0,.18);padding:8px 0}
+#navsheet a{display:flex;align-items:center;gap:16px;min-height:56px;padding:0 24px;color:var(--ink);font-size:15px}
+#navsheet a svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:var(--ink2)}
+#navsheet .b{margin-left:auto;min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:#b3261e;color:#fff;font-size:12px;line-height:20px;text-align:center}
+#navscrim{position:fixed;inset:0;z-index:14;background:rgba(0,0,0,.32)}
 details.fold > summary{font-size:13px;color:var(--ink2);padding:4px 0}
 details.fold > summary b{color:var(--ink)}
 .dots{display:inline-flex;gap:3px;margin:0 6px 0 2px;vertical-align:middle}
@@ -153,7 +165,7 @@ table.mt .wi{margin-top:1px}
 </style>
 <main>
 <header><h1>深夜 Debug 工廠</h1><span class="muted" id="loaded"></span><button id="reload" type="button">重新整理</button></header>
-<nav id="nav" aria-label="區塊"></nav>
+<nav id="nav" aria-label="區塊"></nav><div id="navscrim" hidden></div><div id="navsheet" role="menu" hidden></div>
 <div id="app"><p class="muted">讀取中…</p></div>
 <div id="viewer" hidden><div class="vh"><h2 id="vtitle"></h2><button type="button" id="vdl">存到裝置</button><button type="button" id="vclose">關閉</button></div><audio id="vaudio" controls preload="metadata" hidden></audio><div class="vb" id="vbody"></div></div>
 </main>
@@ -198,28 +210,63 @@ function tile(k,v,n){return '<div class="tile"><div class="k">'+esc(k)+'</div><d
 
 // 重畫時保留畫面：哪些區塊展開著、捲到哪裡。資料沒變就不重畫。
 var lastSig = null, lastLoad = 0;
-var NAV = [["next","✅","下一步"],["drift","⚠️","對不上"],["dash","📅","總覽"],["podcast","🎙️","Podcast"],["video","🎬","影片"],["news","📰","電子報"],["research","🔬","研究"],["spend","💰","花費"],["more","⋯","其他"]];
-var navItems = [], navTick = false;
-// 捲到哪一區就亮哪一格：取頂端已經捲過選單下緣的最後一區
+// 導覽：主要幾區放在列上，其餘收進「更多」（手機 5 格；側邊欄 7 格）。圖示是 24px 線條 SVG（不用 emoji，各家手機長得不一樣）
+var ICON = {
+  next: '<path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/>',
+  dash: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  research: '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3M7.5 14h9"/>',
+  news: '<rect x="3" y="4" width="14" height="16" rx="2"/><path d="M17 8h3v10a2 2 0 0 1-2 2M7 8h6M7 12h6M7 16h4"/>',
+  podcast: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+  video: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/>',
+  spend: '<circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/>',
+  more: '<path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/>',
+  drift: '<path d="M12 3l9 16H3zM12 10v4M12 17h.01"/>',
+  menu: '<path d="M4 7h16M4 12h16M4 17h16"/>'
+};
+function svg(k){ return '<svg viewBox="0 0 24 24" aria-hidden="true">'+(ICON[k] || "")+'</svg>'; }
+var NAV = [["next","待辦"],["dash","總覽"],["research","研究"],["news","電子報"],["podcast","Podcast"],["video","影片"],["spend","花費"],["more","其他"],["drift","對不上"]];   // 跟頁面區塊同順序（對不上有的話緊接待辦，見下方 drift 處理）
+var navItems = [], navTick = false, navBadges = {}, navMain = [];
+function isPhone(){ return window.innerWidth < 600; }
 function navSpy(){
   navTick = false;
-  var nav = document.getElementById("nav"), line = window.innerWidth <= 640 ? 24 : nav.getBoundingClientRect().bottom + 16, cur = navItems[0] && navItems[0][0];
+  var line = 24, cur = navItems[0] && navItems[0][0];
   navItems.forEach(function(n){ var el = document.getElementById(n[0]); if(el && el.getBoundingClientRect().top <= line) cur = n[0]; });
   if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4 && navItems.length) cur = navItems[navItems.length-1][0];
-  Array.prototype.forEach.call(nav.querySelectorAll("a"), function(a){ var on = a.getAttribute("data-nav") === cur; if(on !== a.classList.contains("on")){ a.classList.toggle("on", on); if(on && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = a.offsetLeft - nav.clientWidth/2 + a.offsetWidth/2; } });
+  var main = navMain.indexOf(cur) >= 0 ? cur : "_more";   // 捲到收在「更多」裡的區塊，就亮「更多」
+  Array.prototype.forEach.call(document.querySelectorAll("#nav a"), function(a){ var on = a.getAttribute("data-nav") === main; a.classList.toggle("on", on); if(on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
 }
 window.addEventListener("scroll", function(){ if(!navTick){ navTick = true; requestAnimationFrame(navSpy); } }, {passive: true});
-function buildNav(badges){
-  var nav = document.getElementById("nav");
-  var items = NAV.filter(function(n){ return document.getElementById(n[0]) && (n[0] !== "drift" || badges.drift); });
-  nav.innerHTML = items.map(function(n){ var b = badges[n[0]];
-    return '<a href="#'+n[0]+'" data-nav="'+n[0]+'" title="'+esc(n[2])+'"><span class="i" aria-hidden="true">'+n[1]+'</span><span class="l">'+esc(n[2])+'</span>'+(b ? '<span class="b">'+esc(b > 99 ? "99+" : b)+'</span>' : "")+'</a>'; }).join("");
-  navItems = items; navSpy();
+window.addEventListener("resize", function(){ if(navItems.length) drawNav(); });
+function badge(n, dot){ return n ? '<span class="b'+(dot ? " dot" : "")+'">'+(dot ? "" : esc(n > 99 ? "99+" : n))+'</span>' : ""; }
+function drawNav(){
+  var nav = document.getElementById("nav"), cap = isPhone() ? 4 : 7;
+  navMain = navItems.slice(0, cap).map(function(n){ return n[0]; });
+  var rest = navItems.slice(cap), restN = rest.reduce(function(a, n){ return a + (navBadges[n[0]] || 0); }, 0);
+  var cell = function(id, icon, label, b){ return '<a href="#'+id+'" data-nav="'+id+'"><span class="pill">'+svg(icon)+badge(b)+'</span><span class="l">'+esc(label)+'</span></a>'; };
+  nav.innerHTML = navItems.slice(0, cap).map(function(n){ return cell(n[0], n[0], n[1], navBadges[n[0]]); }).join("")+
+    (rest.length ? cell("_more", "menu", "更多", restN) : "");
+  document.getElementById("navsheet").innerHTML = rest.map(function(n){ return '<a href="#'+n[0]+'" data-nav="'+n[0]+'" role="menuitem">'+svg(n[0])+'<span>'+esc(n[1])+'</span>'+(navBadges[n[0]] ? '<span class="b">'+esc(navBadges[n[0]])+'</span>' : "")+'</a>'; }).join("");
+  navSpy();
 }
-document.getElementById("nav").addEventListener("click", function(ev){
+function buildNav(badges){
+  navBadges = badges;
+  navItems = NAV.filter(function(n){ return document.getElementById(n[0]) && (n[0] !== "drift" || badges.drift); });
+  // 照頁面上實際的順序（有對不上時它排在待辦後面）
+  navItems.sort(function(a, b){ var x = document.getElementById(a[0]), y = document.getElementById(b[0]); return x.compareDocumentPosition(y) & 4 ? -1 : 1; });
+  drawNav();
+}
+function sheet(open){ document.getElementById("navsheet").hidden = !open; document.getElementById("navscrim").hidden = !open; }
+document.getElementById("navscrim").addEventListener("click", function(){ sheet(false); });
+document.addEventListener("keydown", function(ev){ if(ev.key === "Escape") sheet(false); });
+function navGo(ev){
   var a = ev.target.closest && ev.target.closest("[data-nav]"); if(!a) return; ev.preventDefault();
-  var el = document.getElementById(a.getAttribute("data-nav")); if(el) el.scrollIntoView({behavior: "smooth", block: "start"});
-});
+  var id = a.getAttribute("data-nav");
+  if(id === "_more"){ sheet(document.getElementById("navsheet").hidden); return; }
+  sheet(false);
+  var el = document.getElementById(id); if(el) el.scrollIntoView({behavior: "smooth", block: "start"});
+}
+document.getElementById("nav").addEventListener("click", navGo);
+document.getElementById("navsheet").addEventListener("click", navGo);
 function detailsKey(el){
   var sec = el.closest("section"), h = sec && sec.querySelector("h2");
   var sum = el.querySelector("summary");
@@ -798,7 +845,7 @@ function _render(d){
   app.innerHTML = html;
   // 區塊順序：先等你的事，再總覽，再各條線
   var driftN = view ? (view.drift || []).filter(function(x){ return !x.shadow; }).length : 0;   // 沒有對不上的就放到最後（只剩更新時間）
-  (driftN ? ["next","drift","dash","podcast","video","news","research","spend","more"] : ["next","dash","podcast","video","news","research","spend","more","drift"]).forEach(function(id){ var el = document.getElementById(id); if(el) app.appendChild(el); });
+  (driftN ? ["next","drift","dash","research","news","podcast","video","spend","more"] : ["next","dash","research","news","podcast","video","spend","more","drift"]).forEach(function(id){ var el = document.getElementById(id); if(el) app.appendChild(el); });
   // 花費：每個服務收成一行（摘要寫前兩格數字），點開才看細節
   var sp = document.getElementById("spend");
   if(sp) Array.prototype.slice.call(sp.querySelectorAll(":scope > h3")).forEach(function(h, i){
