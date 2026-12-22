@@ -1,0 +1,428 @@
+{
+ "report_label": "〈AI 熄火了嗎？4 個月後的複檢〉",
+ "segments": [
+  {
+   "id": "s00_open",
+   "chapter": "費半一天跌 12%：AI 熄火了嗎？",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "費城半導體指數一天跌掉一成多",
+     "top": "費城半導體指數",
+     "value": "1 天跌 1 成多",
+     "label": "隔天台股也崩",
+     "source": "Schwab"
+    },
+    {
+     "type": "number",
+     "anchor": "隔天台股盤中直接摔了三千七百三十七點",
+     "top": "隔天台股盤中",
+     "value": "−3737 點",
+     "label": "史上最大盤中跌點",
+     "source": "經濟日報"
+    },
+    {
+     "type": "number",
+     "anchor": "你一定也想問，AI 真的熄火了嗎？",
+     "top": "大家都在問",
+     "value": "AI 熄火了？",
+     "label": "台股 1 個月跌 2 成",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "分成用量、基本面還有價格三個系統",
+     "top": "把市場當車子複檢",
+     "value": "3 個系統",
+     "label": "用量、基本面、價格",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s01_july",
+   "chapter": "7 月的實驗：台股沒有 AI 溢酬",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "居然是乾淨的零",
+     "top": "7 月的實驗：台股",
+     "value": "AI 溢酬＝0",
+     "label": "測了快 2000 檔股票",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "但風險定價留在美國",
+     "top": "作者的結論",
+     "value": "訂單在台灣",
+     "label": "風險定價留在美國",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "最怕 AI 的，反而擠滿半導體公司",
+     "top": "最怕 AI 的那一組",
+     "value": "半導體公司",
+     "label": "最敏感的是廣告平台、二手車電商",
+     "source": "AI Premium 論文"
+    }
+   ]
+  },
+  {
+   "id": "s02_fuel",
+   "chapter": "油料：token 用量半年快 9 倍",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "十月底那一週，衝到了一百九十四兆",
+     "image": "visuals/chart-tokens.png",
+     "caption": "半年成長將近 9 倍",
+     "source": "OpenRouter"
+    },
+    {
+     "type": "number",
+     "anchor": "成長甚至稍微變快耶",
+     "top": "股價大跌這幾個月",
+     "value": "用量沒變慢",
+     "label": "成長甚至稍微變快",
+     "source": "OpenRouter"
+    },
+    {
+     "type": "number",
+     "anchor": "因為排第一名的，是主打便宜的模型",
+     "top": "用量第 1 名",
+     "value": "便宜的模型",
+     "label": "每公升油變便宜，大家狂踩油門",
+     "source": "OpenRouter"
+    }
+   ]
+  },
+  {
+   "id": "s03_compress",
+   "chapter": "引擎：台積電、雲端資本支出還在上修",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第三季營收年增大概五成",
+     "top": "台積電第 3 季營收",
+     "value": "年增約 5 成",
+     "label": "連續 6 季創新高",
+     "source": "Bloomberg"
+    },
+    {
+     "type": "number",
+     "anchor": "今年預估砸了八千億美元買設備",
+     "top": "4 大雲端今年設備支出",
+     "value": "約 8000 億美元",
+     "label": "還在往上調",
+     "source": "Hargreaves Lansdown"
+    },
+    {
+     "type": "number",
+     "anchor": "而是買設備的錢要從哪裡來啦",
+     "top": "市場擔心的不是訂單",
+     "value": "錢從哪裡來",
+     "label": "利率變高，利息變重",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s04_ignite",
+   "chapter": "點火：熄火的是價格",
+   "items": [
+    {
+     "type": "figure",
+     "anchor": "費城半導體從六月的高點跌了三成多",
+     "image": "visuals/chart-price.png",
+     "caption": "費半從 6 月高點跌 3 成多，台股從 10 月高點跌 2 成",
+     "source": "Yahoo Finance"
+    },
+    {
+     "type": "number",
+     "anchor": "全都在吵成本太高、利率要升",
+     "top": "大跌的理由",
+     "value": "成本、利率、審查",
+     "label": "沒有一條是 AI 沒人用",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "這就是市場說的打折賣，也就是估值壓縮啦",
+     "top": "熄火的是價格",
+     "value": "估值壓縮",
+     "label": "同一份基本面重新開價",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "台股晚了三個半月才跌",
+     "top": "台股比費半",
+     "value": "晚 3 個半月",
+     "label": "然後 1 個月就追完",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s05_rerun",
+   "chapter": "把 7 月的實驗重跑一次",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "然後每週把股票分成五組",
+     "top": "依 AI 用量敏感度",
+     "value": "每週分 5 組",
+     "label": "最敏感那組該賺最多？",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "這次作者把資料拉長了四個月",
+     "top": "資料拉長",
+     "value": "多 4 個月",
+     "label": "剛好包含這波大跌",
+     "source": "報告"
+    },
+    {
+     "type": "figure",
+     "anchor": "市場多付給 AI 的報酬，平均依然是零",
+     "image": "visuals/chart-quintile.png",
+     "caption": "最敏感的那組沒有賺比較多",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s06_crash",
+   "chapter": "跟 AI 最有關的股票：漲多也跌多",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "整整領先了十六個百分點",
+     "top": "10 月初之前，最敏感那組",
+     "value": "多漲 16 個百分點",
+     "label": "然後 1 個月全部吐光",
+     "source": "報告"
+    },
+    {
+     "type": "figure",
+     "anchor": "到了崩盤那一週，最敏感的那組跌了兩成多",
+     "image": "visuals/chart-crash.png",
+     "caption": "最敏感 −23%，最不敏感 −13%",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "跌最慘的，就是 AI 伺服器、載板跟記憶體",
+     "top": "跌最慘的",
+     "value": "伺服器、載板、記憶體",
+     "label": "市場用 AI 用量重新分組",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s07_priced",
+   "chapter": "放大漲跌，不給補償",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "報告裡說，答案其實是沒有",
+     "top": "分組之後，有多給錢嗎？",
+     "value": "沒有",
+     "label": "放大漲跌，不給補償",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "跌幅是別人的快兩倍",
+     "top": "伺服器、載板族群",
+     "value": "跌幅快 2 倍",
+     "label": "崩盤那一週",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "市場其實只替「用 AI」的公司買單",
+     "top": "市場買單的是",
+     "value": "用 AI 的公司",
+     "label": "不是造零件的公司",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s08_rule",
+   "chapter": "先寫死「真的熄火」的判準",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "直接寫死",
+     "top": "下次怎樣才算熄火",
+     "value": "先寫死判準",
+     "label": "免得翻資料翻到想要的答案",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "最近三個月有沒有比前三個月低",
+     "top": "條件 1：用量",
+     "value": "比前 3 個月低",
+     "label": "模型平台的 token 用量",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "合計下修超過一成",
+     "top": "條件 2：基本面",
+     "value": "下修超過 1 成",
+     "label": "台積電高效能運算季減，或 4 大雲端資本支出",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "價格只是儀表板，不是判準啦",
+     "top": "股價跌算不算？",
+     "value": "只是儀表板",
+     "label": "不是判準",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s09_qa",
+   "chapter": "現在可以撿便宜嗎？",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "他說引擎沒壞，跌的只是價格",
+     "top": "報告的回答",
+     "value": "引擎沒壞",
+     "label": "跌的是價格",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "跟定價完了是兩回事嘛",
+     "top": "跌夠了沒？",
+     "value": "報告答不了",
+     "label": "開始重新定價 ≠ 定價完了",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "而且它占台股權重將近四成",
+     "top": "台積電占台股權重",
+     "value": "將近 4 成",
+     "label": "台股晚熄火＝台積電晚熄火",
+     "source": "報告"
+    }
+   ]
+  },
+  {
+   "id": "s10_limits",
+   "chapter": "這份報告的限制",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "像樣本時間其實只有兩年八個月",
+     "top": "樣本只有",
+     "value": "2 年 8 個月",
+     "label": "大部分在漲，下跌才幾個月",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "作者也只算了 token",
+     "top": "用量只算了",
+     "value": "token",
+     "label": "還沒算美元營收",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "就是程式碼跟資料全部公開在 GitHub",
+     "top": "程式碼和資料",
+     "value": "全部公開",
+     "label": "任何人都能重跑",
+     "source": "GitHub"
+    }
+   ]
+  },
+  {
+   "id": "s11_outro",
+   "chapter": "今晚的 breakpoint",
+   "items": [
+    {
+     "type": "number",
+     "anchor": "第一，熄火說的是價格",
+     "top": "breakpoint 1",
+     "value": "熄火的是價格",
+     "label": "不是技術停下來",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "第二，台股沒有 AI 溢酬",
+     "top": "breakpoint 2",
+     "value": "放大漲跌",
+     "label": "長期沒有多給報酬",
+     "source": "報告"
+    },
+    {
+     "type": "number",
+     "anchor": "第三，有沒有真的熄火",
+     "top": "breakpoint 3",
+     "value": "看用量和基本面",
+     "label": "股價只是儀表板",
+     "source": "報告"
+    }
+   ]
+  }
+ ],
+ "end_card": [
+  "原文與來源在說明欄",
+  "深夜 Debug",
+  "每集十分鐘，把一篇深度文章講成聽得懂的版本"
+ ],
+ "display": {
+  "三千七百三十七點": "3737點",
+  "一百九十四兆": "194兆",
+  "十六個百分點": "16個百分點",
+  "三百八十兆": "380兆",
+  "八千億美元": "8000億美元",
+  "兩年八個月": "2年8個月",
+  "三個半月": "3個半月",
+  "快兩千檔": "快2000檔",
+  "一成出頭": "1成出頭",
+  "將近四成": "將近4成",
+  "三個系統": "3個系統",
+  "連續六季": "連續6季",
+  "兩個條件": "2個條件",
+  "前三個月": "前3個月",
+  "乾淨的零": "乾淨的0",
+  "依然是零": "依然是0",
+  "零還是零": "0還是0",
+  "一成多": "1成多",
+  "兩成多": "2成多",
+  "三成多": "3成多",
+  "快兩倍": "快2倍",
+  "十月底": "10月底",
+  "十月初": "10月初",
+  "第三季": "第3季",
+  "四個月": "4個月",
+  "一個月": "1個月",
+  "三個月": "3個月",
+  "兩成": "2成",
+  "五成": "5成",
+  "一成": "1成",
+  "九倍": "9倍",
+  "十月": "10月",
+  "六月": "6月",
+  "七月": "7月",
+  "四大": "4大",
+  "五組": "5組"
+ }
+}

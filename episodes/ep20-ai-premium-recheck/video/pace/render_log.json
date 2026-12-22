@@ -1,0 +1,582 @@
+{
+ "episode": "ep20-ai-premium-recheck",
+ "trim_start_s": 3.462,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.462,
+   "fit": 3.462,
+   "end": 42.701,
+   "gap_silence": [
+    3.0,
+    3.587
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 43.278,
+   "end": 52.047,
+   "method": "cross-correlation, peak ratio 9.9",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_july",
+   "start": 52.624,
+   "fit": 52.624,
+   "end": 97.855,
+   "gap_silence": [
+    51.71,
+    52.855
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_fuel",
+   "start": 97.872,
+   "fit": 97.872,
+   "end": 141.93,
+   "gap_silence": [
+    97.648,
+    98.074
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_compress",
+   "start": 142.153,
+   "fit": 142.163,
+   "end": 188.266,
+   "gap_silence": [
+    141.726,
+    142.153
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_ignite",
+   "start": 188.484,
+   "fit": 188.494,
+   "end": 234.868,
+   "gap_silence": [
+    188.057,
+    188.484
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_rerun",
+   "start": 235.126,
+   "fit": 235.145,
+   "end": 275.6,
+   "gap_silence": [
+    234.724,
+    235.126
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_crash",
+   "start": 275.822,
+   "fit": 275.822,
+   "end": 321.124,
+   "gap_silence": [
+    275.37,
+    276.014
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_priced",
+   "start": 321.337,
+   "fit": 321.337,
+   "end": 354.956,
+   "gap_silence": [
+    320.909,
+    321.337
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_rule",
+   "start": 355.098,
+   "fit": 355.098,
+   "end": 396.909,
+   "gap_silence": [
+    354.699,
+    355.165
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_qa",
+   "start": 397.002,
+   "fit": 397.194,
+   "end": 434.57,
+   "gap_silence": [
+    396.755,
+    397.175
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_limits",
+   "start": 434.892,
+   "fit": 434.892,
+   "end": 477.536,
+   "gap_silence": [
+    434.522,
+    435.132
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_outro",
+   "start": 477.557,
+   "fit": 477.557,
+   "end": 511.816,
+   "gap_silence": [
+    477.235,
+    477.759
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "上週那個盤面／真的很嚇人",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.16,
+     "error_s": 0.16
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 548.1,
+     "speech_onset_video_t": 548.12,
+     "error_s": 0.02
+    },
+    {
+     "point": "數字句",
+     "cue": "短短1個月就跌掉2成耶",
+     "video_t": 17.4,
+     "speech_onset_video_t": 17.45,
+     "error_s": 0.05
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "7月的實驗到底發現了什麼？",
+     "video_t": 51.34,
+     "speech_onset_video_t": 51.58,
+     "error_s": 0.24
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／有沒有真的熄火",
+     "video_t": 532.9,
+     "speech_onset_video_t": 532.88,
+     "error_s": 0.02
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 152,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 12,
+   "shortest_s": 37.0,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 35,
+   "problems": []
+  },
+  "figures": {
+   "count": 4,
+   "rows": [
+    {
+     "seg": "s02_fuel",
+     "figure": "visuals/chart-tokens.png",
+     "t": 112.89,
+     "source": "OpenRouter",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_ignite",
+     "figure": "visuals/chart-price.png",
+     "t": 206.47,
+     "source": "Yahoo Finance",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_rerun",
+     "figure": "visuals/chart-quintile.png",
+     "t": 282.76,
+     "source": "報告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_crash",
+     "figure": "visuals/chart-crash.png",
+     "t": 321.4,
+     "source": "報告",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "1 天跌 1 成多",
+   "t": 3.846,
+   "source": "Schwab",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "−3737 點",
+   "t": 8.154,
+   "source": "經濟日報",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "AI 熄火了？",
+   "t": 20.95,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "3 個系統",
+   "t": 28.181,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_july",
+   "value": "AI 溢酬＝0",
+   "t": 73.963,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_july",
+   "value": "訂單在台灣",
+   "t": 81.578,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_july",
+   "value": "半導體公司",
+   "t": 91.311,
+   "source": "AI Premium 論文",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_fuel",
+   "figure": "visuals/chart-tokens.png",
+   "t": 106.148,
+   "source": "OpenRouter",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_fuel",
+   "value": "用量沒變慢",
+   "t": 117.86,
+   "source": "OpenRouter",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_fuel",
+   "value": "便宜的模型",
+   "t": 126.18,
+   "source": "OpenRouter",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_compress",
+   "value": "年增約 5 成",
+   "t": 143.774,
+   "source": "Bloomberg",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_compress",
+   "value": "約 8000 億美元",
+   "t": 154.791,
+   "source": "Hargreaves Lansdown",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_compress",
+   "value": "錢從哪裡來",
+   "t": 169.234,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_ignite",
+   "figure": "visuals/chart-price.png",
+   "t": 191.618,
+   "source": "Yahoo Finance",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_ignite",
+   "value": "成本、利率、審查",
+   "t": 207.171,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_ignite",
+   "value": "估值壓縮",
+   "t": 221.383,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_ignite",
+   "value": "晚 3 個半月",
+   "t": 226.397,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_rerun",
+   "value": "每週分 5 組",
+   "t": 240.626,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_rerun",
+   "value": "多 4 個月",
+   "t": 250.615,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_rerun",
+   "figure": "visuals/chart-quintile.png",
+   "t": 262.642,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_crash",
+   "value": "多漲 16 個百分點",
+   "t": 287.729,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_crash",
+   "figure": "visuals/chart-crash.png",
+   "t": 298.542,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_crash",
+   "value": "伺服器、載板、記憶體",
+   "t": 305.841,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_priced",
+   "value": "沒有",
+   "t": 321.96,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_priced",
+   "value": "跌幅快 2 倍",
+   "t": 336.871,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_priced",
+   "value": "用 AI 的公司",
+   "t": 344.737,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_rule",
+   "value": "先寫死判準",
+   "t": 357.465,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_rule",
+   "value": "比前 3 個月低",
+   "t": 375.469,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_rule",
+   "value": "下修超過 1 成",
+   "t": 385.71,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_rule",
+   "value": "只是儀表板",
+   "t": 390.889,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_qa",
+   "value": "引擎沒壞",
+   "t": 400.829,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_qa",
+   "value": "報告答不了",
+   "t": 409.847,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_qa",
+   "value": "將近 4 成",
+   "t": 419.937,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_limits",
+   "value": "2 年 8 個月",
+   "t": 438.34,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_limits",
+   "value": "token",
+   "t": 451.845,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_limits",
+   "value": "全部公開",
+   "t": 463.719,
+   "source": "GitHub",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "熄火的是價格",
+   "t": 481.09,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "放大漲跌",
+   "t": 485.449,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "看用量和基本面",
+   "t": 493.383,
+   "source": "報告",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "費半一天跌 12%：AI 熄火了嗎？"
+  },
+  {
+   "t": 39.816,
+   "name": "7 月的實驗：台股沒有 AI 溢酬"
+  },
+  {
+   "t": 94.41,
+   "name": "油料：token 用量半年快 9 倍"
+  },
+  {
+   "t": 138.691,
+   "name": "引擎：台積電、雲端資本支出還在上修"
+  },
+  {
+   "t": 185.022,
+   "name": "點火：熄火的是價格"
+  },
+  {
+   "t": 231.664,
+   "name": "把 7 月的實驗重跑一次"
+  },
+  {
+   "t": 272.36,
+   "name": "跟 AI 最有關的股票：漲多也跌多"
+  },
+  {
+   "t": 317.875,
+   "name": "放大漲跌，不給補償"
+  },
+  {
+   "t": 351.636,
+   "name": "先寫死「真的熄火」的判準"
+  },
+  {
+   "t": 393.54,
+   "name": "現在可以撿便宜嗎？"
+  },
+  {
+   "t": 431.43,
+   "name": "這份報告的限制"
+  },
+  {
+   "t": 474.095,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "dw.wav",
+  "tempo": 1.04,
+  "tempo_measured": 1.03998,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 110,
+  "removed_s": 19.85,
+  "duration_in_s": 556.08,
+  "duration_out_s": 515.13,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
