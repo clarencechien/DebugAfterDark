@@ -15,7 +15,7 @@
 | 1. 選題、草稿與素材 | agent 自己寫 | — | `draft.json`、`sources/<段>.txt`、`episode.json` |
 | 2. 台灣口語稿 | EP77 起 agent 手寫（以前是 Gemini 3.8 Flash 改寫） | 手寫；舊做法 `tools/rewrite_episode.py` | `script.json`、`rewrites/<段>.json`（手寫的 `model` 記 `hand-written`） |
 | 3. 檢查稿子 | 工具加 agent 逐段核對 | `tools/script_lint.py`、`tools/twtone_check.py` | 修正後的 `script.json`，修正紀錄在 `manual_edits` |
-| 4. 生成語音 | Gemini 3.8 Flash-Lite TTS | `tools/make_podcast.py episode` | `out/segments/D1_<ep>/` 每段 4 次（EP76 起；之前 3 次） |
+| 4. 生成語音 | Gemini 3.8 Flash TTS（EP89 起；EP57–88 是 Flash-Lite） | `tools/make_podcast.py episode` | `out/segments/D1_<ep>/` 每段 4 次（EP76 起；之前 3 次） |
 | 5. 挑選 | Breeze-ASR-25（Modal GPU，或本機 CPU）、Resemblyzer | `tools/select_takes.py` | 每段一個 `<段>.wav`、`select_log.json` |
 | 6. 後製 | ffmpeg | `tools/make_podcast.py master` | `<ep>.mp3` |
 | 7. 驗收 | Breeze、Resemblyzer、Gemini | `stt_check.py`、`consistency_check.py`、`measures.py`、`gemini_check.py` | `qa/`，不合格回第 4 或第 3 步 |
@@ -224,11 +224,10 @@ python3 tools/twtone_check.py episodes/<ep>/script.json      # 報告存到 epis
 ## 4. 生成語音
 
 ```bash
-python3 tools/make_podcast.py episode --voice D1 --script episodes/<ep>/script.json --tag <ep> --takes 4 \
-  --model gemini-3.8-flash-lite-tts
+python3 tools/make_podcast.py episode --voice D1 --script episodes/<ep>/script.json --tag <ep> --takes 4
 ```
 
-- **2026-11-27 起整集用 Flash-Lite**（Clarence 決定）：`--model gemini-3.8-flash-lite-tts`，補錄也一樣。便宜約 37%，但有時語氣偏淡，試聽時要特別聽。依據見 [`cost.md`](cost.md)「實驗：TTS 和驗收降本」的結果。
+- **EP89 起整集用 Flash、走 Batch**（Clarence 12/22 決定）：`gemini-3.8-flash-tts` 是預設，不用帶 `--model`，補錄也一樣。EP20 盲聽 4 題他選了 3 題 Flash，說「比較穩、咬字比較正常」，Flash-Lite「有一些口齒沒有很清楚」。每集約多 NT$6。EP57–88 用的是 Flash-Lite；那些集數要補錄時照舊帶 `--model gemini-3.8-flash-lite-tts`，免得同一集混兩種模型。依據見 [`cost.md`](cost.md)「換回 Flash」。
 - **D1** 是設計聲線 `voice_b3c8x0jsntqc`，閒置一年才會刪除。**語氣預設 v5**（`prompts/styles.json`）。
 - **每段念 4 次**（EP76 起；EP66–75 是 3 次）：沒有種子，每次差很多。驗收被標出的段落再用 `--only <段> --add-takes 3`（或 4）補，所以常看到 take5、take6，最多到 take9。每次都自動檢查時長，太短或太長就重念，最多重試 2 次。
 - **Batch API 預設開**（12/19 Clarence 決定，EP87 起）：`--batch` 是預設，所有 take 打包成一個批次工作送出，半價（11/28 帳單驗證過；當時驗的是 Flash，Flash-Lite 的批次價第一次帳單出來要再對一次）。EP57 的 33 次約 3.5 分鐘回來，比一般呼叫慢一點；批次失敗的 take 會自動改用一般呼叫重念。趕時間或要立刻聽一兩段時加 `--no-batch`。EP73–86 都沒開。
