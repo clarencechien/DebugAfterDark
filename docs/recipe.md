@@ -218,6 +218,7 @@ python3 tools/twtone_check.py episodes/<ep>/script.json      # 報告存到 epis
 - **每段 1 到 2 個數字**，其他改成約略說法（差不多一半、三成、十倍、好幾千億）。精確數字、利差、出處放說明欄。改約略說法時要對原文算一次：EP61 v2 草稿寫「利息貴一倍多」（實際是利差 2.25 到 5.5 個百分點）、「帳外比帳上多好幾倍」（實際 2.7 倍），都是查證時抓到的。
 - **語助詞和問句留到 EP58 的程度**：整集約 10 個「喔、啦、嘛、齁」，每段至少一個問句或「你想想看」「對吧」這類對聽眾說話的句子。這是聊天口氣，跟 Ping 的情緒評語是兩回事：評語（很扯、很殘酷、我覺得）照樣不放。
 - **專有名詞第一次出現就用一句白話解釋**（「先買後付，就是先拿東西、之後再分期付錢」），收尾可以用比喻（「多付一點利息，換一個比較乾淨的帳面」），但比喻不能加原文沒有的判斷。
+- **句子接起來寫，每段 `<short pause>` 大約兩個**（EP90 起，Clarence 12/22）：只放在真的換話題的地方，其他停頓交給標點。手寫稿的停頓標記從每千字約 5 個（EP76 以前）漲到 16–19 個（EP86–89），聽起來一句一句斷開。EP89 盲聽三段，同樣用 Flash-Lite，他選少停頓的新稿兩段、平手一段；樣本小，但方向一致。
 - 重寫後跑一次 `script_lint.py`，看 `particles_per_100` 和 `precise_numbers`：每段 0 個語助詞、或 `precise_numbers` 超過 2 個，就是又寫回書面稿了。
 
 
@@ -227,8 +228,9 @@ python3 tools/twtone_check.py episodes/<ep>/script.json      # 報告存到 epis
 python3 tools/make_podcast.py episode --voice D1 --script episodes/<ep>/script.json --tag <ep> --takes 4
 ```
 
-- **EP89 起整集用 Flash、走 Batch**（Clarence 12/22 決定）：`gemini-3.8-flash-tts` 是預設，不用帶 `--model`，補錄也一樣。EP20 盲聽 4 題他選了 3 題 Flash，說「比較穩、咬字比較正常」，Flash-Lite「有一些口齒沒有很清楚」。每集約多 NT$6。EP57–88 用的是 Flash-Lite；那些集數要補錄時照舊帶 `--model gemini-3.8-flash-lite-tts`，免得同一集混兩種模型。依據見 [`cost.md`](cost.md)「換回 Flash」。
+- **EP89 起整集用 Flash、走 Batch**（Clarence 12/22 決定）：`gemini-3.8-flash-tts` 是預設，不用帶 `--model`，補錄也一樣。EP20 盲聽 4 題他選了 3 題 Flash，說「比較穩、咬字比較正常」，Flash-Lite「有一些口齒沒有很清楚」。每集約多 NT$6。EP57–88 用的是 Flash-Lite；那些集數要補錄時照舊帶 `--model gemini-3.8-flash-lite-tts`，免得同一集混兩種模型。EP89 第二次盲聽他反而選了 Flash-Lite（三段都是），兩次加起來分不出勝負；Google 公布的評測和 Artificial Analysis 排行榜上兩者也很接近，而且都沒有單獨測中文。Clarence 12/22 看過後決定維持 Flash，力氣放在稿子。依據見 [`cost.md`](cost.md)「換回 Flash」。
 - **D1** 是設計聲線 `voice_b3c8x0jsntqc`，閒置一年才會刪除。**語氣預設 v5**（`prompts/styles.json`）。
+- **挑 take 時看音高離整集中位數多遠，盡量在 ±2 Hz 內**：`--pitch-align` 用重新取樣推音高，音色會跟著變。EP89 v1 推最多的兩段（−5.3、+3.7 Hz）剛好就是 Clarence 說「激動」「尖、不穩」的段落（推測的原因，沒有單獨驗證）。
 - **每段念 4 次**（EP76 起；EP66–75 是 3 次）：沒有種子，每次差很多。驗收被標出的段落再用 `--only <段> --add-takes 3`（或 4）補，所以常看到 take5、take6，最多到 take9。每次都自動檢查時長，太短或太長就重念，最多重試 2 次。
 - **Batch API 預設開**（12/19 Clarence 決定，EP87 起）：`--batch` 是預設，所有 take 打包成一個批次工作送出，半價（11/28 帳單驗證過；當時驗的是 Flash，Flash-Lite 的批次價第一次帳單出來要再對一次）。EP57 的 33 次約 3.5 分鐘回來，比一般呼叫慢一點；批次失敗的 take 會自動改用一般呼叫重念。趕時間或要立刻聽一兩段時加 `--no-batch`。EP73–86 都沒開。
 - **全部的生成同時送**（`--parallel`，預設 6 個同時進行），每次各自做時長檢查和最多 3 次網路重試。EP11 的 30 次生成 70 秒（EP10 逐一生成約 8 分鐘）。
