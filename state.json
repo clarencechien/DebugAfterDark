@@ -5394,19 +5394,33 @@
    "title": "介紹案子的人不介紹了：顧問、接案者與代理商在 AI 之後",
    "stage": "等你看",
    "priority": 42,
-   "updatedAt": "2026-12-20T21:15:32+08:00",
+   "updatedAt": "2026-12-22T10:36:21+08:00",
    "updatedBy": "api_draft.py",
-   "version": "v1",
+   "version": "v1.1",
    "files": {
-    "report": "research/runs/2026-W51/api/Q208-report.html"
+    "report": "research/runs/2026-W51/api/Q208-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q208 報告 v1",
+    "what": "看 Q208 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q208 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-22",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W51/api/Q208-report.html",
+     "at": "2026-12-22",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "Q209": {
    "kind": "report",
