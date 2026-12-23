@@ -166,7 +166,7 @@ python3 tools/progress.py --done   # 已做（依集數）
 | 分層讀法 | `who-is-using`（番外一）、`who-is-using-micro`（番外二）、`layers-of-llm`（上篇）、`no-exchange-rate`（下篇） | 已做：EP38（番外一）、EP39（上篇，併入下篇的三本帳）、EP47（番外二） |
 | jevlike | `jevlike-tw-script`、`jevlike-primer`、`jevlike-audio` | 只做繁簡那篇；另外兩篇是自家實驗，偏技術 |
 | 架構系列 | `agent-arch` 到 `agent-arch-6`、`test-agent-arch` | 可做，工程師向；挑一兩篇合成一集 |
-| 尋租系列〈一樓的帳〉 | `ground-floor-1`～`ground-floor-6`，含 `ground-floor-3-5`；`ground-floor-5-5` 是方法附錄 | 可做，8 篇已上線，連續排。主答四題裡的前三題，竹竹苗以後的集數還在研究中。EP5.5 是方法附錄，不單獨做成一集，併進 EP5 或略過。偏理財、生活向，可以排在錢日以外的日子 |
+| 尋租系列〈一樓的帳〉 | `ground-floor-1`～`ground-floor-10`，含 `ground-floor-3-5`；`ground-floor-5-5` 是方法附錄 | 可做，12 篇已上線，連續排。四題都有答案，有幾題只答了一部分，把握和缺口看終集的總表。EP5.5 是方法附錄，不單獨做成一集，併進 EP5 或略過。偏理財、生活向，可以排在錢日以外的日子 |
 
 ## 已做（依集數）
 
