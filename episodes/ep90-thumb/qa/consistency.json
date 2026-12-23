@@ -1,0 +1,242 @@
+{
+ "limits": {
+  "neighbour_sim": 0.93,
+  "episode_sim": 0.96,
+  "pitch_hz": 6.0,
+  "centroid_hz": 350.0,
+  "lufs_db": 1.0,
+  "seam_hz": 400.0,
+  "pace": 0.1
+ },
+ "segments": [
+  {
+   "id": "s00_open",
+   "start": "0:03",
+   "pitch_hz": 96.0,
+   "centroid_hz": 2468,
+   "lufs": -20.0,
+   "sim_prev": null,
+   "sim_next": 0.963,
+   "sim_episode": 0.974,
+   "seam_hz": null,
+   "chars_per_s": 3.99,
+   "issues": []
+  },
+  {
+   "id": "s01_six",
+   "start": "0:46",
+   "pitch_hz": 95.6,
+   "centroid_hz": 2047,
+   "lufs": -20.0,
+   "sim_prev": 0.963,
+   "sim_next": 0.97,
+   "sim_episode": 0.986,
+   "seam_hz": 168,
+   "chars_per_s": 4.5,
+   "issues": []
+  },
+  {
+   "id": "s02_dice",
+   "start": "1:41",
+   "pitch_hz": 95.6,
+   "centroid_hz": 2199,
+   "lufs": -20.0,
+   "sim_prev": 0.97,
+   "sim_next": 0.967,
+   "sim_episode": 0.985,
+   "seam_hz": 79,
+   "chars_per_s": 4.16,
+   "issues": []
+  },
+  {
+   "id": "s03_eyes",
+   "start": "2:40",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2235,
+   "lufs": -20.0,
+   "sim_prev": 0.967,
+   "sim_next": 0.949,
+   "sim_episode": 0.979,
+   "seam_hz": -121,
+   "chars_per_s": 4.26,
+   "issues": []
+  },
+  {
+   "id": "s04_pen",
+   "start": "3:30",
+   "pitch_hz": 95.6,
+   "centroid_hz": 2222,
+   "lufs": -20.0,
+   "sim_prev": 0.949,
+   "sim_next": 0.961,
+   "sim_episode": 0.979,
+   "seam_hz": 461,
+   "chars_per_s": 4.08,
+   "issues": [
+    "接縫亮度跳 +461 Hz"
+   ]
+  },
+  {
+   "id": "s05_keyboard",
+   "start": "4:27",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2164,
+   "lufs": -20.0,
+   "sim_prev": 0.961,
+   "sim_next": 0.949,
+   "sim_episode": 0.978,
+   "seam_hz": -369,
+   "chars_per_s": 3.87,
+   "issues": []
+  },
+  {
+   "id": "s06_2005",
+   "start": "5:20",
+   "pitch_hz": 96.0,
+   "centroid_hz": 2086,
+   "lufs": -20.0,
+   "sim_prev": 0.949,
+   "sim_next": 0.979,
+   "sim_episode": 0.984,
+   "seam_hz": -787,
+   "chars_per_s": 4.17,
+   "issues": [
+    "接縫亮度跳 -787 Hz"
+   ]
+  },
+  {
+   "id": "s07_thumb",
+   "start": "6:17",
+   "pitch_hz": 95.6,
+   "centroid_hz": 2667,
+   "lufs": -20.0,
+   "sim_prev": 0.979,
+   "sim_next": 0.966,
+   "sim_episode": 0.99,
+   "seam_hz": -75,
+   "chars_per_s": 4.45,
+   "issues": [
+    "音色偏亮 +406 Hz"
+   ]
+  },
+  {
+   "id": "s08_five_shots",
+   "start": "7:14",
+   "pitch_hz": 95.6,
+   "centroid_hz": 2160,
+   "lufs": -20.0,
+   "sim_prev": 0.966,
+   "sim_next": 0.968,
+   "sim_episode": 0.983,
+   "seam_hz": 382,
+   "chars_per_s": 4.44,
+   "issues": []
+  },
+  {
+   "id": "s09_refused",
+   "start": "8:09",
+   "pitch_hz": 95.8,
+   "centroid_hz": 2287,
+   "lufs": -20.0,
+   "sim_prev": 0.968,
+   "sim_next": 0.961,
+   "sim_episode": 0.984,
+   "seam_hz": -413,
+   "chars_per_s": 4.39,
+   "issues": [
+    "接縫亮度跳 -413 Hz"
+   ]
+  },
+  {
+   "id": "s10_lock",
+   "start": "9:11",
+   "pitch_hz": 95.6,
+   "centroid_hz": 2468,
+   "lufs": -20.0,
+   "sim_prev": 0.961,
+   "sim_next": 0.971,
+   "sim_episode": 0.986,
+   "seam_hz": -512,
+   "chars_per_s": 4.08,
+   "issues": [
+    "接縫亮度跳 -512 Hz"
+   ]
+  },
+  {
+   "id": "s11_try",
+   "start": "10:13",
+   "pitch_hz": 95.6,
+   "centroid_hz": 2084,
+   "lufs": -20.0,
+   "sim_prev": 0.971,
+   "sim_next": 0.973,
+   "sim_episode": 0.987,
+   "seam_hz": -989,
+   "chars_per_s": 3.82,
+   "issues": [
+    "接縫亮度跳 -989 Hz"
+   ]
+  },
+  {
+   "id": "s12_atm",
+   "start": "11:12",
+   "pitch_hz": 96.4,
+   "centroid_hz": 2396,
+   "lufs": -20.0,
+   "sim_prev": 0.973,
+   "sim_next": 0.966,
+   "sim_episode": 0.987,
+   "seam_hz": -705,
+   "chars_per_s": 4.22,
+   "issues": [
+    "接縫亮度跳 -705 Hz"
+   ]
+  },
+  {
+   "id": "s13_phone",
+   "start": "12:10",
+   "pitch_hz": 96.0,
+   "centroid_hz": 2497,
+   "lufs": -20.0,
+   "sim_prev": 0.966,
+   "sim_next": 0.966,
+   "sim_episode": 0.983,
+   "seam_hz": -775,
+   "chars_per_s": 4.24,
+   "issues": [
+    "接縫亮度跳 -775 Hz"
+   ]
+  },
+  {
+   "id": "s14_birthday",
+   "start": "12:58",
+   "pitch_hz": 95.6,
+   "centroid_hz": 2529,
+   "lufs": -20.0,
+   "sim_prev": 0.966,
+   "sim_next": 0.968,
+   "sim_episode": 0.975,
+   "seam_hz": -730,
+   "chars_per_s": 4.28,
+   "issues": [
+    "接縫亮度跳 -730 Hz"
+   ]
+  },
+  {
+   "id": "s15_outro",
+   "start": "13:55",
+   "pitch_hz": 96.0,
+   "centroid_hz": 2760,
+   "lufs": -20.0,
+   "sim_prev": 0.968,
+   "sim_next": null,
+   "sim_episode": 0.989,
+   "seam_hz": -1640,
+   "chars_per_s": 3.89,
+   "issues": [
+    "音色偏亮 +499 Hz",
+    "接縫亮度跳 -1640 Hz"
+   ]
+  }
+ ]
+}
