@@ -1,0 +1,121 @@
+{
+ "note": "PACE B: rendered from the tighten.py shadow folder (tools/webvideo/tighten.py episodes/<ep> <out> --src <dewhistled wav> --tempo 1.04), i.e. python3 tools/make_short.py <out>/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s); cues copied from the paced srt; audio is already dewhistled. audio.end sits in the measured pause after s00, before the ident sting. On-screen numbers in digits.",
+ "label": "EP07",
+ "audio": {
+  "start": 3.462,
+  "end": 40.3
+ },
+ "endcard_s": 2.0,
+ "cue_end": 36.6,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "成長率近 40 年最高",
+   "box": "台幣卻一直貶？",
+   "label": "2026 年 10 月，台灣"
+  },
+  {
+   "at": 7.663,
+   "type": "number",
+   "top": "新聞都在說",
+   "box": "台灣錢淹腳目",
+   "label": "那個年代回來了？"
+  },
+  {
+   "at": 14.593,
+   "type": "number",
+   "top": "外資幾天就匯出",
+   "box": "快 200 億美元",
+   "label": "央行盤中發聲明"
+  },
+  {
+   "at": 24.879,
+   "type": "number",
+   "top": "40 年前那次",
+   "box": "台幣一路在升",
+   "label": "1986 年，也說台灣錢淹腳目"
+  },
+  {
+   "at": 29.12,
+   "type": "number",
+   "top": "為什麼同一句話",
+   "box": "結局完全相反？",
+   "label": ""
+  },
+  {
+   "at": 32.105,
+   "type": "number",
+   "top": "答案不在錢有多少",
+   "box": "錢去了哪裡？",
+   "label": ""
+  }
+ ],
+ "cues": [
+  [
+   0.048,
+   "10月中\n經濟成長率上修到12%"
+  ],
+  [
+   3.779,
+   "對\n這可是快40年來最高的一次喔"
+  ],
+  [
+   7.663,
+   "新聞都在說\n台灣錢淹腳目的年代回來了"
+  ],
+  [
+   11.587,
+   "但更扯的是\n同一週台幣居然一直貶"
+  ],
+  [
+   14.593,
+   "然後外資幾天就匯出了\n快200億美元"
+  ],
+  [
+   17.766,
+   "你可能會想\n經濟這麼好"
+  ],
+  [
+   19.979,
+   "錢怎麼往外跑？"
+  ],
+  [
+   21.363,
+   "看到央行盤中發聲明\n我整個滿頭問號"
+  ],
+  [
+   24.879,
+   "40年前那次\n台幣可是一路在升耶"
+  ],
+  [
+   29.12,
+   "為什麼同一句話\n結局完全相反？"
+  ],
+  [
+   32.105,
+   "其實答案不在錢有多少\n就是看那些錢"
+  ],
+  [
+   35.186,
+   "到底可以去哪裡啦"
+  ]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP07・8 分鐘",
+  "lines": [
+   "多出來的美元誰接走",
+   "這次淹在誰的腳下"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "1.0": "01-hook",
+  "9.0": "02-news",
+  "16.0": "03-out",
+  "26.0": "04-1986",
+  "30.5": "05-why",
+  "34.0": "06-where"
+ }
+}

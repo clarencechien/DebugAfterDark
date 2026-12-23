@@ -1,0 +1,594 @@
+{
+ "episode": "ep07-taiwan-money-again",
+ "trim_start_s": 3.462,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.462,
+   "fit": 3.462,
+   "end": 40.038,
+   "gap_silence": [
+    3.0,
+    3.49
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 40.615,
+   "end": 49.384,
+   "method": "cross-correlation, peak ratio 10.7",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_words",
+   "start": 49.961,
+   "fit": 49.961,
+   "end": 97.763,
+   "gap_silence": [
+    49.038,
+    49.99
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_1986",
+   "start": 97.927,
+   "fit": 97.927,
+   "end": 155.528,
+   "gap_silence": [
+    97.555,
+    98.119
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_bubble",
+   "start": 155.741,
+   "fit": 155.76,
+   "end": 202.479,
+   "gap_silence": [
+    155.32,
+    155.741
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_reservoir",
+   "start": 202.533,
+   "fit": 202.533,
+   "end": 259.884,
+   "gap_silence": [
+    202.274,
+    202.697
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_ai",
+   "start": 259.898,
+   "fit": 259.898,
+   "end": 304.686,
+   "gap_silence": [
+    259.626,
+    260.091
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_reverse",
+   "start": 304.916,
+   "fit": 304.916,
+   "end": 349.051,
+   "gap_silence": [
+    304.365,
+    304.935
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_foreign",
+   "start": 349.32,
+   "fit": 349.32,
+   "end": 401.031,
+   "gap_silence": [
+    348.845,
+    349.512
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_why",
+   "start": 401.347,
+   "fit": 401.347,
+   "end": 451.875,
+   "gap_silence": [
+    400.82,
+    401.539
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_outro",
+   "start": 452.089,
+   "fit": 452.089,
+   "end": 505.857,
+   "gap_silence": [
+    451.647,
+    452.089
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "10月中／經濟成長率上修到12%",
+     "video_t": 0.05,
+     "speech_onset_video_t": 0.25,
+     "error_s": 0.2
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 542.61,
+     "speech_onset_video_t": 542.57,
+     "error_s": 0.04
+    },
+    {
+     "point": "數字句",
+     "cue": "然後外資幾天就匯出了快200億美元",
+     "video_t": 15.43,
+     "speech_onset_video_t": 15.48,
+     "error_s": 0.05
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先打個預防針／這集不是投資建議喔",
+     "video_t": 48.82,
+     "speech_onset_video_t": 48.85,
+     "error_s": 0.03
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "要看錢能去哪裡、／多出來的美元誰接走",
+     "video_t": 518.65,
+     "speech_onset_video_t": 518.78,
+     "error_s": 0.13
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 166,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 10,
+   "shortest_s": 39.1,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 33,
+   "problems": []
+  },
+  "figures": {
+   "count": 8,
+   "rows": [
+    {
+     "seg": "s02_1986",
+     "figure": "visuals/chart-saving.png",
+     "t": 117.19,
+     "source": "政大論文引主計處（二手資料）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_1986",
+     "figure": "visuals/chart-fx.png",
+     "t": 146.19,
+     "source": "中央銀行",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_bubble",
+     "figure": "visuals/chart-bubble.png",
+     "t": 190.21,
+     "source": "工商時報",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_ai",
+     "figure": "visuals/chart-outside.png",
+     "t": 278.1,
+     "source": "中央銀行",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_reverse",
+     "figure": "visuals/chart-cbc.png",
+     "t": 339.92,
+     "source": "中央銀行",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_foreign",
+     "figure": "visuals/chart-foreign.png",
+     "t": 389.7,
+     "source": "旺得富",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_why",
+     "figure": "visuals/chart-korea.png",
+     "t": 463.61,
+     "source": "Korea JoongAng Daily",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_outro",
+     "figure": "visuals/chart-two.png",
+     "t": 493.97,
+     "source": "報告",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "上修到 12%",
+   "t": 0.75,
+   "source": "經濟日報",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "台幣一直貶",
+   "t": 12.673,
+   "source": "自由財經",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "快 200 億美元",
+   "t": 14.593,
+   "source": "自由財經",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "錢可以去哪裡",
+   "t": 34.143,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_words",
+   "value": "不是投資建議",
+   "t": 47.942,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_words",
+   "value": "放在外面",
+   "t": 58.532,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_words",
+   "value": "央行收走",
+   "t": 61.955,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_words",
+   "value": "美元誰接走？",
+   "t": 76.65,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_1986",
+   "value": "占經濟 2 成",
+   "t": 100.581,
+   "source": "舊金山聯準銀行",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_1986",
+   "figure": "visuals/chart-saving.png",
+   "t": 110.135,
+   "source": "政大論文引主計處（二手資料）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_1986",
+   "value": "外匯管制",
+   "t": 120.211,
+   "source": "天下雜誌",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_1986",
+   "figure": "visuals/chart-fx.png",
+   "t": 136.586,
+   "source": "中央銀行",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_bubble",
+   "value": "多出 4 成",
+   "t": 158.197,
+   "source": "NBER",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_bubble",
+   "value": "搶 200 檔股票",
+   "t": 171.14,
+   "source": "工商時報",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_bubble",
+   "figure": "visuals/chart-bubble.png",
+   "t": 177.409,
+   "source": "工商時報",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_bubble",
+   "value": "沒有排水口",
+   "t": 197.312,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_reservoir",
+   "value": "當大水庫",
+   "t": 208.11,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_reservoir",
+   "value": "阻升不阻貶",
+   "t": 216.551,
+   "source": "經濟論文叢刊",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_reservoir",
+   "value": "約 6000 億美元",
+   "t": 221.143,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_reservoir",
+   "value": "產業不升級",
+   "t": 229.389,
+   "source": "《致富的特權》",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_reservoir",
+   "value": "逐條反駁",
+   "t": 236.218,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_ai",
+   "figure": "visuals/chart-outside.png",
+   "t": 259.464,
+   "source": "中央銀行",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_ai",
+   "value": "92% 放在外面",
+   "t": 269.68,
+   "source": "中央銀行",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_ai",
+   "value": "大廠去美國蓋廠",
+   "t": 281.25,
+   "source": "中央銀行",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_ai",
+   "value": "將近 2000 億美元",
+   "t": 292.241,
+   "source": "工商時報",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_reverse",
+   "value": "在賣美元",
+   "t": 310.566,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_reverse",
+   "figure": "visuals/chart-cbc.png",
+   "t": 315.066,
+   "source": "中央銀行",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_reverse",
+   "value": "一體兩面",
+   "t": 336.659,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_foreign",
+   "value": "外資的量太大",
+   "t": 354.569,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_foreign",
+   "figure": "visuals/chart-foreign.png",
+   "t": 360.797,
+   "source": "旺得富",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_foreign",
+   "value": "AI 股的放大版",
+   "t": 376.229,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_foreign",
+   "value": "2 天升 6%",
+   "t": 387.503,
+   "source": "關鍵評論網",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_why",
+   "value": "台幣就會升？",
+   "t": 407.17,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_why",
+   "value": "有 100 個出口",
+   "t": 422.38,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_why",
+   "figure": "visuals/chart-korea.png",
+   "t": 428.133,
+   "source": "Korea JoongAng Daily",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_why",
+   "value": "好幾條水管",
+   "t": 438.659,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "figure": "visuals/chart-two.png",
+   "t": 456.106,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_outro",
+   "value": "美元一起回家",
+   "t": 470.981,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "錢能去哪裡",
+   "t": 478.745,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "擋水變放水",
+   "t": 483.006,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "沒有單一原因",
+   "t": 489.547,
+   "source": "報告",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "經濟成長 12%，台幣卻一直貶？"
+  },
+  {
+   "t": 37.153,
+   "name": "賺到的美元，只有 2 個去處"
+  },
+  {
+   "t": 94.465,
+   "name": "1986 年：錢被關在台灣"
+  },
+  {
+   "t": 152.279,
+   "name": "沒有排水口：股市衝到 1 萬 2000 點又摔回來"
+  },
+  {
+   "t": 199.071,
+   "name": "央行當大水庫：阻升不阻貶"
+  },
+  {
+   "t": 256.436,
+   "name": "AI 時代：92% 的錢放在外面"
+  },
+  {
+   "t": 301.454,
+   "name": "央行反過來賣美元"
+  },
+  {
+   "t": 345.858,
+   "name": "10 月急貶：外資的量太大"
+  },
+  {
+   "t": 397.885,
+   "name": "賺得多，台幣就會升嗎？"
+  },
+  {
+   "t": 448.627,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "dw.wav",
+  "tempo": 1.04,
+  "tempo_measured": 1.03997,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 121,
+  "removed_s": 20.52,
+  "duration_in_s": 550.6,
+  "duration_out_s": 509.18,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}

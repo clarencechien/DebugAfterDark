@@ -133,32 +133,52 @@ def timeline(ep_dir, mp3, ids, phr):
     ident_at, peak = find_ident(a, load_pcm(ident_p))
     if peak < 3: sys.exit(f"ident not found (peak ratio {peak:.1f})")
     db = envelope_db(a); ons = onsets(db); sil = silences(db)
-    S = {ids[0]: TRIM, ids[1]: ident_at + ident_len + GAP}
-    fit = dict(S); prev = ids[1]
-    for sid in ids[2:]:
-        lo = S[prev] + phr[prev][-1][0] + 0.8
-        ps0 = np.array([p for p, _ in phr[sid]])
-        best = None
-        for cand in np.arange(lo, lo + 15, 0.01):
-            d = np.abs((cand + ps0)[:, None] - ons[None, :]).min(1)
-            sc = float(np.clip(d, 0, 0.3).sum())
-            if best is None or sc < best[0]: best = (sc, cand)
-        fit[sid] = float(best[1])
-        # snap into the gap: the 0.6 s before a segment is pure silence, and speech cannot start before the segment does
-        gap = min(sil, key=lambda s: 0 if s[0] - 0.15 <= fit[sid] <= s[1] + 0.15 else min(abs(fit[sid] - s[0]), abs(fit[sid] - s[1])))
-        S[sid] = float(np.clip(fit[sid], gap[0] + GAP, gap[1] - ps0[0]))
-        prev = sid
-    ends = {}
-    for k, sid in enumerate(ids):
-        if k == 0: ends[sid] = ident_at - GAP
-        elif k < len(ids) - 1: ends[sid] = S[ids[k + 1]] - GAP
-        else: ends[sid] = total - LEAD - OUTRO
+    def place(by_silence):
+        S = {ids[0]: TRIM, ids[1]: ident_at + ident_len + GAP}
+        fit = dict(S); prev = ids[1]
+        for sid in ids[2:]:
+            lo = S[prev] + phr[prev][-1][0] + 0.8
+            ps0 = np.array([p for p, _ in phr[sid]])
+            best = None
+            for cand in np.arange(lo, lo + 15, 0.01):
+                d = np.abs((cand + ps0)[:, None] - ons[None, :]).min(1)
+                sc = float(np.clip(d, 0, 0.3).sum())
+                if best is None or sc < best[0]: best = (sc, cand)
+            if by_silence:
+                # the gap between segments (GAP plus the takes' own head and tail silence) is usually the longest one in range
+                for s0, s1 in sil:
+                    if s1 - s0 < GAP - 0.05 or not lo - 0.5 <= s1 <= lo + 15: continue
+                    c = np.arange(s1 - ps0[0] - 0.2, s1 - ps0[0] + 0.05, 0.01)
+                    miss = np.clip(np.abs((c[:, None] + ps0)[:, :, None] - ons).min(2), 0, 0.3).sum(1)
+                    sc = float(miss.min()) - 3 * min(s1 - s0, 1.2)
+                    if sc < best[0]: best = (sc, c[miss.argmin()])
+            fit[sid] = float(best[1])
+            # snap into the gap: the 0.6 s before a segment is pure silence, and speech cannot start before the segment does
+            gap = min(sil, key=lambda s: 0 if s[0] - 0.15 <= fit[sid] <= s[1] + 0.15 else min(abs(fit[sid] - s[0]), abs(fit[sid] - s[1])))
+            S[sid] = float(np.clip(fit[sid], gap[0] + GAP, gap[1] - ps0[0]))
+            prev = sid
+        ends = {}
+        for k, sid in enumerate(ids):
+            if k == 0: ends[sid] = ident_at - GAP
+            elif k < len(ids) - 1: ends[sid] = S[ids[k + 1]] - GAP
+            else: ends[sid] = total - LEAD - OUTRO
+        return S, fit, ends
+
+    # A segment must be long enough to hold its own last phrase. If one is not, a boundary locked onto a wrong pause and
+    # pushed the rest late (EP07: the last segment started 44 s late), so place them again by the long silences.
+    overrun = lambda S, ends: {i: S[i] + phr[i][-1][0] - ends[i] for i in ids}
+    S, fit, ends = place(False)
+    if max(overrun(S, ends).values()) > 0.3:
+        alt = place(True)
+        if max(overrun(alt[0], alt[2]).values()) < max(overrun(S, ends).values()): S, fit, ends = alt
+    over = overrun(S, ends)
     # check: each boundary sits in a silence of at least GAP (tolerance 0.15 s), i.e. a gap of silence ends within 0.15 s of it
     rows = []
     for k, sid in enumerate(ids):
         b = S[sid]
         inside = [s for s in sil if s[0] - 0.15 <= b - GAP and b <= s[1] + 0.15]
         err = 0.0 if inside else min(min(abs(b - GAP - s[0]), abs(b - s[1])) for s in sil)
+        err = max(err, over[sid] if over[sid] > 0.3 else 0.0)      # the segment is shorter than its own speech
         rows.append({"id": sid, "start": round(b, 3), "fit": round(fit[sid], 3), "end": round(ends[sid], 3),
                      "gap_silence": [round(x, 2) for x in inside[0]] if inside else None, "error_s": round(err, 3)})
     rows.insert(1, {"id": "ident", "start": round(ident_at, 3), "end": round(ident_at + ident_len, 3),
