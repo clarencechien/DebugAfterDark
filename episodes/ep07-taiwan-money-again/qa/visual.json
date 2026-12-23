@@ -1,0 +1,115 @@
+{
+ "file": "/root/ep07/ep07-taiwan-money-again-A.mp4",
+ "duration": 505.7,
+ "model": "gemini-decision-2",
+ "input_tokens": 181426,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "advice": 0.007,
+    "text_overlap": 0.069,
+    "simplified": 0.033,
+    "tofu": 0.019,
+    "production_trace": 0.744
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "advice": 0.004,
+    "production_trace": 0.006,
+    "text_overlap": 0.015,
+    "simplified": 0.028,
+    "tofu": 0.006
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "production_trace": 0.006,
+    "text_overlap": 0.039,
+    "advice": 0.005,
+    "tofu": 0.01,
+    "simplified": 0.036
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "tofu": 0.008,
+    "simplified": 0.011,
+    "production_trace": 0.005,
+    "advice": 0.007,
+    "text_overlap": 0.014
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "text_overlap": 0.017,
+    "advice": 0.004,
+    "production_trace": 0.005,
+    "tofu": 0.006,
+    "simplified": 0.054
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "advice": 0.006,
+    "simplified": 0.02,
+    "text_overlap": 0.013,
+    "production_trace": 0.006,
+    "tofu": 0.007
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "simplified": 0.015,
+    "tofu": 0.008,
+    "advice": 0.007,
+    "text_overlap": 0.014,
+    "production_trace": 0.007
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "production_trace": 0.01,
+    "tofu": 0.01,
+    "advice": 0.006,
+    "simplified": 0.026,
+    "text_overlap": 0.012
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 505.7,
+   "p": {
+    "tofu": 0.007,
+    "simplified": 0.126,
+    "production_trace": 0.009,
+    "advice": 0.005,
+    "text_overlap": 0.016
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "production_trace",
+   "start": 0.0,
+   "end": 60.0,
+   "p": 0.744
+  }
+ ]
+}
