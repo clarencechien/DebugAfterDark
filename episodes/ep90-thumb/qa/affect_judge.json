@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash",
+ "reference": "gemini-3.8-flash_d1-magnetic-night.flac",
+ "segments": {
+  "s04_pen": {
+   "best": null,
+   "votes": [
+    "s04_pen.take2.wav",
+    "s04_pen.take6.wav"
+   ],
+   "why": [
+    "低沉慵懶且聊天節奏最貼近參考",
+    "語速鬆弛自然，像深夜聊天般親切"
+   ]
+  },
+  "s09_refused": {
+   "best": null,
+   "votes": [
+    "s09_refused.take2.wav",
+    "s09_refused.take3.wav"
+   ],
+   "why": [
+    "慵懶放鬆且自然，最像深夜聊天",
+    "慵懶磁性最自然，如深夜聊天"
+   ]
+  },
+  "s13_phone": {
+   "best": null,
+   "votes": [
+    "s13_phone.take1.wav",
+    "s13_phone.take0.wav"
+   ],
+   "why": [
+    "語調慵懶放鬆，聊天的節奏最自然",
+    "語調慵懶放鬆，深夜閒聊感最自然"
+   ]
+  },
+  "s14_birthday": {
+   "best": "s14_birthday.take1.wav",
+   "votes": [
+    "s14_birthday.take1.wav",
+    "s14_birthday.take1.wav"
+   ],
+   "why": [
+    "低沉磁性且慵懶自然，極具聊天感",
+    "語氣慵懶放鬆富有深夜聊天感"
+   ]
+  }
+ }
+}
