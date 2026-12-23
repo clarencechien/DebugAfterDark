@@ -1,0 +1,631 @@
+{
+ "episode": "ep15-japan-white-goods",
+ "trim_start_s": 3.462,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.462,
+   "fit": 3.462,
+   "end": 46.468,
+   "gap_silence": [
+    3.0,
+    3.731
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 47.045,
+   "end": 55.814,
+   "method": "cross-correlation, peak ratio 12.5",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_three",
+   "start": 56.391,
+   "fit": 56.391,
+   "end": 104.926,
+   "gap_silence": [
+    55.478,
+    56.603
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_home",
+   "start": 105.153,
+   "fit": 105.153,
+   "end": 144.455,
+   "gap_silence": [
+    104.592,
+    105.249
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_tv",
+   "start": 144.582,
+   "fit": 144.582,
+   "end": 187.088,
+   "gap_silence": [
+    144.252,
+    144.669
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_korea",
+   "start": 187.127,
+   "fit": 187.127,
+   "end": 233.389,
+   "gap_silence": [
+    186.875,
+    187.339
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_slips",
+   "start": 233.62,
+   "fit": 233.62,
+   "end": 281.691,
+   "gap_silence": [
+    233.024,
+    233.717
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_nojima",
+   "start": 281.891,
+   "fit": 281.891,
+   "end": 321.36,
+   "gap_silence": [
+    281.487,
+    281.891
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_damage",
+   "start": 321.599,
+   "fit": 321.599,
+   "end": 376.044,
+   "gap_silence": [
+    321.15,
+    321.782
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_aircon",
+   "start": 376.256,
+   "fit": 376.265,
+   "end": 425.257,
+   "gap_silence": [
+    375.831,
+    376.256
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_why",
+   "start": 425.285,
+   "fit": 425.285,
+   "end": 479.682,
+   "gap_silence": [
+    425.041,
+    425.467
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_taiwan",
+   "start": 479.83,
+   "fit": 479.83,
+   "end": 524.267,
+   "gap_silence": [
+    479.452,
+    480.109
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_outro",
+   "start": 524.481,
+   "fit": 524.49,
+   "end": 574.996,
+   "gap_silence": [
+    523.956,
+    524.481
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你挑家電的時候／是不是也常聽長輩說這句話？",
+     "video_t": 0.3,
+     "speech_onset_video_t": 0.29,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 618.05,
+     "speech_onset_video_t": 618.03,
+     "error_s": 0.02
+    },
+    {
+     "point": "數字句",
+     "cue": "結果交回來的／是一張30年的轉讓單",
+     "video_t": 34.46,
+     "speech_onset_video_t": 34.45,
+     "error_s": 0.01
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "這份報告裡直接給了3個震撼的結論",
+     "video_t": 56.54,
+     "speech_onset_video_t": 56.76,
+     "error_s": 0.22
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "中國廠是接手的人",
+     "video_t": 599.21,
+     "speech_onset_video_t": 599.13,
+     "error_s": 0.08
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 177,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 12,
+   "shortest_s": 43.2,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 36,
+   "problems": []
+  },
+  "figures": {
+   "count": 7,
+   "rows": [
+    {
+     "seg": "s02_home",
+     "figure": "visuals/chart-demand.png",
+     "t": 138.72,
+     "source": "アジア経済研究所",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_tv",
+     "figure": "visuals/chart-tv.png",
+     "t": 168.37,
+     "source": "報告（2011 年全球市占）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_korea",
+     "figure": "visuals/chart-us.png",
+     "t": 220.3,
+     "source": "Korea Herald",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_slips",
+     "figure": "visuals/chart-slips.png",
+     "t": 262.99,
+     "source": "日本財務省、各公司公告",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_damage",
+     "figure": "visuals/chart-global.png",
+     "t": 353.79,
+     "source": "Euromonitor",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_aircon",
+     "figure": "visuals/chart-compressor.png",
+     "t": 438.29,
+     "source": "中証網",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_taiwan",
+     "figure": "visuals/chart-three.png",
+     "t": 545.33,
+     "source": "報告",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "買日本的就對了",
+   "t": 4.942,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "還是日本牌？",
+   "t": 18.492,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "30 年轉讓單",
+   "t": 33.639,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "是被賣掉的",
+   "t": 39.653,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_three",
+   "value": "資本先垮",
+   "t": 64.242,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_three",
+   "value": "電視和面板",
+   "t": 74.784,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_three",
+   "value": "接手的人",
+   "t": 90.03,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_three",
+   "value": "鐵道、能源、AI",
+   "t": 94.146,
+   "source": "時事通信",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_home",
+   "value": "市占超過 9 成",
+   "t": 112.042,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_home",
+   "value": "國內的王",
+   "t": 123.211,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_home",
+   "figure": "visuals/chart-demand.png",
+   "t": 129.045,
+   "source": "アジア経済研究所",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_tv",
+   "value": "液晶",
+   "t": 149.609,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_tv",
+   "figure": "visuals/chart-tv.png",
+   "t": 156.443,
+   "source": "報告（2011 年全球市占）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_tv",
+   "value": "交給創維",
+   "t": 168.855,
+   "source": "36Kr Japan",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_tv",
+   "value": "TCL 拿 51%",
+   "t": 174.278,
+   "source": "科技新報",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_korea",
+   "value": "2007 年",
+   "t": 193.509,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_korea",
+   "figure": "visuals/chart-us.png",
+   "t": 204.727,
+   "source": "Korea Herald",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_korea",
+   "value": "日本家電的靠山",
+   "t": 226.269,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_slips",
+   "value": "併購桌",
+   "t": 232.644,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_slips",
+   "figure": "visuals/chart-slips.png",
+   "t": 243.719,
+   "source": "日本財務省、各公司公告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_slips",
+   "value": "一張一張簽掉",
+   "t": 269.75,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_nojima",
+   "value": "不准打折",
+   "t": 286.836,
+   "source": "家電Watch",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_nojima",
+   "value": "賣給野島",
+   "t": 304.469,
+   "source": "家電Watch",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_nojima",
+   "value": "67 年後",
+   "t": 310.916,
+   "source": "家電Watch",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_damage",
+   "figure": "visuals/chart-global.png",
+   "t": 327.461,
+   "source": "Euromonitor",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_damage",
+   "value": "沒有萎縮",
+   "t": 342.674,
+   "source": "電波新聞",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_damage",
+   "value": "中國品牌過半",
+   "t": 351.163,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_damage",
+   "value": "日本產線歸零",
+   "t": 363.048,
+   "source": "家電Watch",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_aircon",
+   "value": "6 家純日資",
+   "t": 376.856,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_aircon",
+   "value": "壓縮機",
+   "t": 389.114,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_aircon",
+   "figure": "visuals/chart-compressor.png",
+   "t": 405.084,
+   "source": "中証網",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_aircon",
+   "value": "一家都沒賣",
+   "t": 418.131,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_why",
+   "value": "被自己人放棄",
+   "t": 429.813,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_why",
+   "value": "買品牌、留人",
+   "t": 446.434,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_why",
+   "value": "可能是韓國",
+   "t": 465.991,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_taiwan",
+   "value": "有自己的工廠",
+   "t": 481.235,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_taiwan",
+   "value": "本土品牌",
+   "t": 493.782,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_taiwan",
+   "figure": "visuals/chart-three.png",
+   "t": 503.605,
+   "source": "報告",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_taiwan",
+   "value": "看機身銘牌",
+   "t": 509.721,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "TCL 控股",
+   "t": 537.909,
+   "source": "科技新報",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "被母公司放棄",
+   "t": 549.28,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "買品牌、留人",
+   "t": 555.334,
+   "source": "報告",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_outro",
+   "value": "看銘牌最準",
+   "t": 559.853,
+   "source": "報告",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "日本家電被打敗了嗎？一張 30 年的轉讓清單"
+  },
+  {
+   "t": 43.583,
+   "name": "3 個結論：資本先垮，市占最後才掉"
+  },
+  {
+   "t": 101.691,
+   "name": "日本白電從來不是世界的王"
+  },
+  {
+   "t": 141.12,
+   "name": "韓國打贏的是電視：2011 年三星是 Sony 的 2 倍多"
+  },
+  {
+   "t": 183.665,
+   "name": "韓國從沒攻進日本的冰箱洗衣機"
+  },
+  {
+   "t": 230.158,
+   "name": "轉讓清單：三洋、東芝、夏普、日立"
+  },
+  {
+   "t": 278.429,
+   "name": "野島買下日立家電：67 年後的下剋上"
+  },
+  {
+   "t": 318.137,
+   "name": "傷得多重：全球、日本國內、製造 3 層"
+  },
+  {
+   "t": 372.794,
+   "name": "冷氣為什麼活下來：壓縮機自己做"
+  },
+  {
+   "t": 421.823,
+   "name": "下一張轉讓單，賣方會是誰？"
+  },
+  {
+   "t": 476.368,
+   "name": "台灣：日本設計、資本、製造是 3 件事"
+  },
+  {
+   "t": 521.019,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "dw.wav",
+  "tempo": 1.04,
+  "tempo_measured": 1.03999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 145,
+  "removed_s": 23.82,
+  "duration_in_s": 625.92,
+  "duration_out_s": 578.3,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}

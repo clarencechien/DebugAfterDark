@@ -1,0 +1,128 @@
+{
+ "note": "PACE B: rendered from the tighten.py shadow folder (tools/webvideo/tighten.py episodes/<ep> <out> --src <dewhistled wav> --tempo 1.04), i.e. python3 tools/make_short.py <out>/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s); cues copied from the paced srt; audio is already dewhistled. audio.end sits in the measured pause after s00, before the ident sting. On-screen numbers in digits.",
+ "label": "EP15",
+ "audio": {
+  "start": 3.462,
+  "end": 46.9
+ },
+ "endcard_s": 2.0,
+ "cue_end": 43.198,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "Sony、東芝、日立",
+   "box": "還是日本牌嗎？",
+   "label": "長輩說：買日本的就對了"
+  },
+  {
+   "at": 7.353,
+   "type": "number",
+   "top": "現在挑冰箱",
+   "box": "韓國牌？中國牌？",
+   "label": "很多年輕人更常考慮"
+  },
+  {
+   "at": 15.199,
+   "type": "number",
+   "top": "日本家電",
+   "box": "被打敗了？",
+   "label": ""
+  },
+  {
+   "at": 22.733,
+   "type": "number",
+   "top": "用 Google 查了幾個網頁",
+   "box": "查不出答案",
+   "label": "後來叫 agent 去查"
+  },
+  {
+   "at": 32.194,
+   "type": "number",
+   "top": "交回來的是一張",
+   "box": "30 年轉讓單",
+   "label": "三洋、東芝、夏普、日立、Sony 電視"
+  },
+  {
+   "at": 38.494,
+   "type": "number",
+   "top": "不是被打敗",
+   "box": "是被賣掉的",
+   "label": "賣給誰？為什麼賣？"
+  }
+ ],
+ "cues": [
+  [
+   0.288,
+   "你挑家電的時候\n是不是也常聽長輩說這句話？"
+  ],
+  [
+   4.942,
+   "買日本的就對了啦"
+  ],
+  [
+   7.353,
+   "可是現在挑冰箱\n很多年輕人"
+  ],
+  [
+   10.3,
+   "可能更常考慮韓國牌"
+  ],
+  [
+   13.69,
+   "或中國牌耶"
+  ],
+  [
+   15.199,
+   "那\n日本家電是真的被打敗了嗎？"
+  ],
+  [
+   18.492,
+   "Sony 跟 Panasonic\n還是原本那個日本品牌嗎？"
+  ],
+  [
+   22.733,
+   "這份報告的作者\n本來想用 Google 查"
+  ],
+  [
+   26.425,
+   "可是查了幾個網頁\n根本查不出答案嘛"
+  ],
+  [
+   29.986,
+   "他後來叫 agent 去查"
+  ],
+  [
+   32.194,
+   "結果交回來的\n是一張30年的轉讓單"
+  ],
+  [
+   36.168,
+   "我看到結論整個嚇了一跳"
+  ],
+  [
+   38.494,
+   "上面寫說\n日本家電不是被打敗"
+  ],
+  [
+   41.852,
+   "是被賣掉的"
+  ]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP15・10 分鐘",
+  "lines": [
+   "哪幾牌賣給了誰",
+   "冷氣為什麼沒被賣掉"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "9.0": "02-now",
+  "17.0": "03-lost",
+  "28.0": "04-google",
+  "34.0": "05-slip",
+  "42.5": "06-sold"
+ }
+}
