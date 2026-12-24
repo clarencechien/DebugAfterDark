@@ -1,0 +1,180 @@
+{
+ "file": "/home/user/ep92v/ep92-vt-forty-B.mp4",
+ "duration": 768.6,
+ "model": "gemini-decision-2",
+ "input_tokens": 275170,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "simplified": 0.019,
+    "tofu": 0.067,
+    "production_trace": 0.525,
+    "advice": 0.007,
+    "text_overlap": 0.017
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "production_trace": 0.007,
+    "text_overlap": 0.019,
+    "advice": 0.202,
+    "tofu": 0.009,
+    "simplified": 0.035
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "tofu": 0.008,
+    "production_trace": 0.005,
+    "simplified": 0.02,
+    "text_overlap": 0.017,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "advice": 0.008,
+    "text_overlap": 0.013,
+    "simplified": 0.021,
+    "production_trace": 0.006,
+    "tofu": 0.007
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "tofu": 0.007,
+    "advice": 0.005,
+    "text_overlap": 0.021,
+    "simplified": 0.016,
+    "production_trace": 0.005
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "tofu": 0.01,
+    "text_overlap": 0.014,
+    "simplified": 0.021,
+    "advice": 0.004,
+    "production_trace": 0.007
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "text_overlap": 0.009,
+    "production_trace": 0.008,
+    "tofu": 0.008,
+    "simplified": 0.02,
+    "advice": 0.003
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "simplified": 0.017,
+    "text_overlap": 0.012,
+    "production_trace": 0.005,
+    "advice": 0.004,
+    "tofu": 0.007
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 540.0,
+   "p": {
+    "simplified": 0.017,
+    "production_trace": 0.008,
+    "tofu": 0.007,
+    "advice": 0.011,
+    "text_overlap": 0.036
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 600.0,
+   "p": {
+    "production_trace": 0.007,
+    "advice": 0.005,
+    "tofu": 0.007,
+    "text_overlap": 0.022,
+    "simplified": 0.02
+   }
+  },
+  {
+   "start": 600.0,
+   "end": 660.0,
+   "p": {
+    "advice": 0.004,
+    "production_trace": 0.009,
+    "simplified": 0.017,
+    "tofu": 0.009,
+    "text_overlap": 0.017
+   }
+  },
+  {
+   "start": 660.0,
+   "end": 720.0,
+   "p": {
+    "tofu": 0.011,
+    "production_trace": 0.01,
+    "advice": 0.005,
+    "text_overlap": 0.018,
+    "simplified": 0.02
+   }
+  },
+  {
+   "start": 720.0,
+   "end": 768.6,
+   "p": {
+    "tofu": 0.009,
+    "advice": 0.004,
+    "simplified": 0.041,
+    "production_trace": 0.008,
+    "text_overlap": 0.025
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "production_trace",
+   "start": 0.0,
+   "end": 60.0,
+   "p": 0.525
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep92-vt-forty/video/visuals.json",
+   "line": 155,
+   "word": "十萬",
+   "text": "1 年幾十萬到 100 多萬"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep92-vt-forty/video/visuals.json",
+   "line": 176,
+   "word": "三",
+   "text": "〈三筆退休金，只有一筆寫著你的名字〉"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep92-vt-forty/video/visuals.json",
+   "line": 181,
+   "word": "千萬",
+   "text": "先不要問要存幾千萬"
+  }
+ ]
+}

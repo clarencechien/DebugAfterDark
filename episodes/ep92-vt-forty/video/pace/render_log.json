@@ -1,0 +1,831 @@
+{
+ "episode": "ep92-vt-forty",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 40.81,
+   "gap_silence": [
+    2.855,
+    3.3
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 41.355,
+   "end": 49.647,
+   "method": "cross-correlation, peak ratio 11.0",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_map",
+   "start": 50.192,
+   "fit": 50.192,
+   "end": 101.965,
+   "gap_silence": [
+    49.328,
+    50.119
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_machine",
+   "start": 102.511,
+   "fit": 102.529,
+   "end": 145.847,
+   "gap_silence": [
+    101.474,
+    102.511
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_eight",
+   "start": 146.118,
+   "fit": 146.155,
+   "end": 193.294,
+   "gap_silence": [
+    145.783,
+    146.118
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_sixty",
+   "start": 193.505,
+   "fit": 193.523,
+   "end": 242.362,
+   "gap_silence": [
+    193.14,
+    193.505
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_seventy",
+   "start": 242.557,
+   "fit": 242.575,
+   "end": 288.751,
+   "gap_silence": [
+    242.155,
+    242.557
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_cake",
+   "start": 289.029,
+   "fit": 289.029,
+   "end": 331.627,
+   "gap_silence": [
+    288.688,
+    289.029
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_compare",
+   "start": 332.172,
+   "fit": 332.218,
+   "end": 379.497,
+   "gap_silence": [
+    331.318,
+    332.172
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_worst",
+   "start": 379.574,
+   "fit": 379.574,
+   "end": 428.979,
+   "gap_silence": [
+    379.306,
+    379.701
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_twd",
+   "start": 429.302,
+   "fit": 429.32,
+   "end": 472.819,
+   "gap_silence": [
+    428.979,
+    429.302
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_bond",
+   "start": 473.021,
+   "fit": 473.03,
+   "end": 518.597,
+   "gap_silence": [
+    472.624,
+    473.021
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_missing",
+   "start": 518.791,
+   "fit": 518.809,
+   "end": 566.494,
+   "gap_silence": [
+    518.407,
+    518.791
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_estate",
+   "start": 566.916,
+   "fit": 566.961,
+   "end": 614.659,
+   "gap_silence": [
+    566.622,
+    566.916
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_reverse",
+   "start": 615.029,
+   "fit": 615.048,
+   "end": 681.632,
+   "gap_silence": [
+    614.714,
+    615.029
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s14_answer",
+   "start": 681.833,
+   "fit": 681.87,
+   "end": 728.671,
+   "gap_silence": [
+    681.442,
+    681.833
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s15_outro",
+   "start": 728.931,
+   "fit": 729.141,
+   "end": 768.68,
+   "gap_silence": [
+    728.753,
+    729.186
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "有一個人40歲／手上有1000萬",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.23,
+     "error_s": 0.23
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 880.22,
+     "speech_onset_video_t": 880.52,
+     "error_s": 0.3
+    },
+    {
+     "point": "數字句",
+     "cue": "他每個月花2.5萬",
+     "video_t": 15.64,
+     "speech_onset_video_t": 15.67,
+     "error_s": 0.03
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "今天剛好是今年的最後一天",
+     "video_t": 52.21,
+     "speech_onset_video_t": 52.13,
+     "error_s": 0.08
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／看到漂亮的退休數字",
+     "video_t": 861.66,
+     "speech_onset_video_t": 861.97,
+     "error_s": 0.31
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 225,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 16,
+   "shortest_s": 42.5,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 44,
+   "problems": []
+  },
+  "figures": {
+   "count": 13,
+   "rows": [
+    {
+     "seg": "s02_machine",
+     "figure": "visuals/chart-how.png",
+     "t": 118.33,
+     "source": "〈持有 VT 幾歲能退休〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_eight",
+     "figure": "visuals/chart-ruin.png",
+     "t": 178.69,
+     "source": "〈持有 VT 幾歲能退休〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_sixty",
+     "figure": "visuals/chart-years.png",
+     "t": 230.61,
+     "source": "〈持有 VT 幾歲能退休〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_seventy",
+     "figure": "visuals/chart-avg.png",
+     "t": 289.17,
+     "source": "主計總處 114 年家庭收支調查",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_cake",
+     "figure": "visuals/chart-cake.png",
+     "t": 340.91,
+     "source": "〈持有 VT 幾歲能退休〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_compare",
+     "figure": "visuals/chart-two.png",
+     "t": 388.92,
+     "source": "〈持有 VT 幾歲能退休〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_worst",
+     "figure": "visuals/chart-fear.png",
+     "t": 460.15,
+     "source": "〈持有 VT 幾歲能退休〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_twd",
+     "figure": "visuals/chart-fx.png",
+     "t": 522.23,
+     "source": "〈持有 VT 幾歲能退休〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_bond",
+     "figure": "visuals/chart-bond.png",
+     "t": 557.48,
+     "source": "〈持有 VT 幾歲能退休〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_missing",
+     "figure": "visuals/chart-fee.png",
+     "t": 616.53,
+     "source": "報告的倍數，節目自己乘",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_estate",
+     "figure": "visuals/chart-estate.png",
+     "t": 682.86,
+     "source": "節目粗算（IRS 稅率表）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s13_reverse",
+     "figure": "visuals/chart-need.png",
+     "t": 747.72,
+     "source": "〈40 歲開始，退休金該怎麼算？〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s14_answer",
+     "figure": "visuals/chart-answer.png",
+     "t": 786.38,
+     "source": "〈持有 VT 幾歲能退休〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "40 歲，1000 萬",
+   "t": -0.0,
+   "source": "假設情境",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "剩 7000 萬以上",
+   "t": 13.944,
+   "source": "bysq 模擬（16 國股票 1873–2020）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "10 次有 1 次",
+   "t": 26.506,
+   "source": "bysq 模擬（16 國股票 1873–2020）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "只差 8 千塊",
+   "t": 33.928,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "不倒，改數字",
+   "t": 56.556,
+   "source": "EP87",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "不是投資建議",
+   "t": 73.002,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "沒勞保、沒勞退",
+   "t": 81.203,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "1 萬多家公司",
+   "t": 95.056,
+   "source": "基金持股資料，2026 年 12 月",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_machine",
+   "value": "翻舊帳",
+   "t": 102.879,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_machine",
+   "figure": "visuals/chart-how.png",
+   "t": 106.158,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_machine",
+   "value": "1 萬個阿德",
+   "t": 136.282,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_eight",
+   "value": "金額固定",
+   "t": 146.551,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_eight",
+   "figure": "visuals/chart-ruin.png",
+   "t": 158.118,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_eight",
+   "value": "差 25 年",
+   "t": 183.542,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_sixty",
+   "value": "4% 法則",
+   "t": 191.596,
+   "source": "流行說法",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_sixty",
+   "figure": "visuals/chart-years.png",
+   "t": 203.26,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_sixty",
+   "value": "跌在最前面",
+   "t": 216.674,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_seventy",
+   "value": "97 / 100",
+   "t": 244.525,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_seventy",
+   "figure": "visuals/chart-avg.png",
+   "t": 253.599,
+   "source": "主計總處 114 年家庭收支調查",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_seventy",
+   "value": "沒花的錢，留給別人",
+   "t": 276.229,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_cake",
+   "value": "每年重新算",
+   "t": 290.355,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_cake",
+   "figure": "visuals/chart-cake.png",
+   "t": 296.877,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_cake",
+   "value": "第 1 年 3 萬",
+   "t": 310.624,
+   "source": "照報告公式計算",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_cake",
+   "value": "生活費也少約 3 成",
+   "t": 319.228,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_compare",
+   "figure": "visuals/chart-two.png",
+   "t": 339.0,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_compare",
+   "value": "前面少，後面多",
+   "t": 365.054,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_worst",
+   "value": "每月約 2.5 萬",
+   "t": 389.126,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_worst",
+   "figure": "visuals/chart-fear.png",
+   "t": 400.837,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_twd",
+   "value": "便當付台幣",
+   "t": 431.332,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_twd",
+   "value": "32 → 不到 30",
+   "t": 436.633,
+   "source": "美國聯準會匯率資料（FRED）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_twd",
+   "figure": "visuals/chart-fx.png",
+   "t": 454.558,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_twd",
+   "value": "拿掉不算",
+   "t": 467.709,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_bond",
+   "value": "8 成股、2 成債",
+   "t": 473.7,
+   "source": "EP25",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_bond",
+   "figure": "visuals/chart-bond.png",
+   "t": 485.109,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_bond",
+   "value": "阿德沒有心臟",
+   "t": 500.143,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_bond",
+   "value": "1.5 到 2 倍",
+   "t": 512.497,
+   "source": "退休三部曲（EP25）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_missing",
+   "value": "每年約 0.7%",
+   "t": 531.082,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_missing",
+   "figure": "visuals/chart-fee.png",
+   "t": 538.245,
+   "source": "報告的倍數，節目自己乘",
+   "scale": 1.075
+  },
+  {
+   "seg": "s11_missing",
+   "value": "方向一樣",
+   "t": 550.097,
+   "source": "深夜 Debug 重跑（JST 歷史資料庫）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_missing",
+   "value": "長照",
+   "t": 560.255,
+   "source": "退休三部曲（EP25）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_estate",
+   "value": "算美國的財產",
+   "t": 570.444,
+   "source": "美國國稅局（IRS）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_estate",
+   "value": "6 萬美元",
+   "t": 581.276,
+   "source": "美國國稅局（IRS）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_estate",
+   "figure": "visuals/chart-estate.png",
+   "t": 596.556,
+   "source": "節目粗算（IRS 稅率表）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_estate",
+   "value": "每個人不一樣",
+   "t": 608.668,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_reverse",
+   "value": "2 個勞退專戶",
+   "t": 620.519,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_reverse",
+   "value": "60 歲才能領",
+   "t": 629.84,
+   "source": "〈三筆退休金，只有一筆寫著你的名字〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_reverse",
+   "value": "1 年還缺多少？",
+   "t": 645.019,
+   "source": "〈40 歲開始，退休金該怎麼算？〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_reverse",
+   "figure": "visuals/chart-need.png",
+   "t": 652.678,
+   "source": "〈40 歲開始，退休金該怎麼算？〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s13_reverse",
+   "value": "約 540 萬",
+   "t": 664.666,
+   "source": "〈40 歲開始，退休金該怎麼算？〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_reverse",
+   "value": "100 塊剩 60 塊",
+   "t": 670.564,
+   "source": "〈40 歲開始，退休金該怎麼算？〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_answer",
+   "figure": "visuals/chart-answer.png",
+   "t": 684.905,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s14_answer",
+   "value": "只看花掉幾 %",
+   "t": 703.568,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_answer",
+   "value": "先想長照和年金",
+   "t": 709.378,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_answer",
+   "value": "每月 8 千塊",
+   "t": 723.215,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "一年花掉幾 %？",
+   "t": 728.668,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "固定 vs 每年重算",
+   "t": 737.665,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "先問沒算什麼",
+   "t": 748.541,
+   "source": "〈持有 VT 幾歲能退休〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "40 歲、1000 萬全買 VT，跑 1 萬次人生"
+  },
+  {
+   "t": 38.082,
+   "name": "主角阿德：只有這 1000 萬"
+  },
+  {
+   "t": 99.238,
+   "name": "電腦怎麼把人生跑 1 萬次"
+  },
+  {
+   "t": 142.845,
+   "name": "每個月差 8 千塊，等於差 25 年"
+  },
+  {
+   "t": 190.232,
+   "name": "4% 法則，為什麼對 40 歲不一樣"
+  },
+  {
+   "t": 239.284,
+   "name": "一半的阿德，走的時候還有 7000 萬"
+  },
+  {
+   "t": 285.756,
+   "name": "換一種花法：每年重新切蛋糕"
+  },
+  {
+   "t": 328.899,
+   "name": "2 種花法並排"
+  },
+  {
+   "t": 376.301,
+   "name": "最倒楣的時候，過一樣的日子"
+  },
+  {
+   "t": 426.029,
+   "name": "台幣的帳"
+  },
+  {
+   "t": 469.748,
+   "name": "要不要配債券？"
+  },
+  {
+   "t": 515.518,
+   "name": "沒算進去的：費用、稅、長照"
+  },
+  {
+   "t": 563.643,
+   "name": "報告沒寫的：美國遺產稅"
+  },
+  {
+   "t": 611.756,
+   "name": "倒過來算：要準備多少"
+  },
+  {
+   "t": 678.56,
+   "name": "所以 40 歲到底能不能退休"
+  },
+  {
+   "t": 725.658,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep92-vt-forty.mp3",
+  "tempo": 1.1,
+  "tempo_measured": 1.09998,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -35,
+  "cuts": 230,
+  "removed_s": 38.06,
+  "duration_in_s": 888.2,
+  "duration_out_s": 771.87,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}

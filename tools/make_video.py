@@ -238,11 +238,22 @@ KEEP_TOGETHER = ("九一 APP",)  # names a line break must not cut (EP23: 「九
 DISPLAY_KEEP = []  # visuals.json "display" keys: a spoken number cut by a line break would not get its on-screen form
 
 
+def word_ends(s):
+    """Positions after which a line may break without cutting a word (jieba; None when it is not installed)."""
+    try: import jieba
+    except ImportError: return None
+    jieba.setLogLevel(60)
+    ends, i = set(), 0
+    for w in jieba.cut(s, HMM=False): i += len(w); ends.add(i)
+    # glue what jieba leaves loose: a measure word or 的/了 stays with what comes before it, 一 with what comes after
+    return {e for e in ends if e >= len(s) or not (s[e] in "的了嗎嘛喔啦們個次歲塊年檔" or s[e - 1] in "一這那每第不")}
+
+
 def split_line(s):
     """Break a clause that is too long for one line into two, near the middle, not inside 《》 or an ASCII word."""
     if text_width(s) <= LINE_CHARS: return [s]
     best = None
-    depth = 0
+    depth, ends = 0, word_ends(s)
     for i in range(1, len(s)):
         ch, prev = s[i], s[i - 1]
         depth += (prev in "《「（") - (prev in "》」）")
@@ -251,7 +262,7 @@ def split_line(s):
         if any(j < i < j + len(w) for w in KEEP_TOGETHER + tuple(DISPLAY_KEEP) for j in range(len(s)) if s.startswith(w, j)): continue
         a, b = s[:i].strip(), s[i:].strip()
         if text_width(a) > LINE_CHARS or text_width(b) > LINE_CHARS: continue
-        score = abs(text_width(a) - text_width(b)) - (3 if prev in "、的是了在和跟" else 0)
+        score = abs(text_width(a) - text_width(b)) - (3 if prev in "、的是了在和跟" else 0) + (12 if ends is not None and i not in ends else 0)
         if best is None or score < best[0]: best = (score, [a, b])
     return best[1] if best else None
 
@@ -278,8 +289,12 @@ def cues_for(txt, times):
             take = len(rest)
             while text_width(rest[:take]) > LINE_CHARS * 2 or (take < len(rest) and split_line(rest[:take]) is None): take -= 1
             if take < len(rest):     # prefer breaking after 的/了/，
+                ends = word_ends(rest)
                 for k in range(take, max(take - 6, 1), -1):
-                    if rest[k - 1] in "的了是、" and split_line(rest[:k]): take = k; break
+                    if rest[k - 1] in "的了是、" and split_line(rest[:k]) and (ends is None or k in ends): take = k; break
+                else:
+                    if ends is not None:
+                        take = next((k for k in range(take, max(take - 10, 1), -1) if k in ends and split_line(rest[:k])), take)
             pieces.append((off, rest[:take])); off += take; rest = rest[take:]
         for k, (o, p) in enumerate(pieces):
             units.append([st + o, split_line(p), sentence and k == len(pieces) - 1])

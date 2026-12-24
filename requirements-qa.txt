@@ -8,3 +8,4 @@ resemblyzer
 # only needed once, to convert Breeze-ASR-25 to CTranslate2 (see podcast/PIPELINE.md, step 0)
 transformers<5
 pillow
+jieba  # make_video.py：字幕換行不切斷詞（沒裝就照字數切）

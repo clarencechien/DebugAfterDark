@@ -452,6 +452,14 @@ def cmd_master(a):
                            "deviation_after_db": round(float(np.sqrt(np.mean((band_spectrum(x) - target) ** 2))), 2)})
         (norm_dir / "match_eq.json").write_text(json.dumps(eq_log, ensure_ascii=False, indent=1))
         print("tonal match, spectral deviation dB:", " ".join(f"{e['deviation_before_db']}->{e['deviation_after_db']}" for e in eq_log))
+    if a.match_edges and a.seg_lufs == a.seg_lufs:
+        # Edges (Clarence 12/24, EP92): a TTS request starts louder and duller than it ends, so even with matched
+        # segments every seam jumps. Pull both edges toward the segment's own average; tools/edge_match.py.
+        sys.path.insert(0, str(Path(__file__).parent)); import edge_match
+        seg_files = [x for x in seq if x.parent == norm_dir]; before = edge_match.report(norm_dir)
+        em_log = [dict(id=x.stem, **edge_match.match_edges(x, x)) for x in seg_files]; after = edge_match.report(norm_dir)
+        (norm_dir / "edge_match.json").write_text(json.dumps({"segments": em_log, "before": before, "after": after}, ensure_ascii=False, indent=1))
+        print("edge match, mean seam jump dB per band:", before["seam_mean_db"], "->", after["seam_mean_db"])
     # 0.6 s gap between segments. In ttspoc these two lines sat inside the match-eq block, after the loop, so no gap
     # was ever inserted (found 2026-11-04, episodes/ep00-intro/review/README.md).
     body = seq[2:]; seq = seq[:2]
@@ -551,6 +559,7 @@ if __name__ == "__main__":
     p.add_argument("--ambience", default="", help="ambience asset folder (show/ambience): room tone + a few keyboard/cup sounds in pauses; docs/ambience.md")
     p.add_argument("--out", help="output mp3, default out/<episode>_<voice>_<tag>.mp3")
     p.add_argument("--seg-lufs", type=float, default=-20.0, help="bring every segment to this loudness before joining; pass nan to skip")
+    p.add_argument("--match-edges", action="store_true", help="even out the first and last seconds of each segment (level and tone) toward its own average; tools/edge_match.py")
     p.add_argument("--match-eq", action="store_true", help="tonal matching: EQ each segment toward the episode's median spectrum")
     p.add_argument("--match-strength", type=float, default=0.8); p.add_argument("--match-max-db", type=float, default=6.0)
     p.add_argument("--pitch-align", action="store_true", help="move each segment's median pitch toward the episode median by resampling (needs --seg-lufs); docs/recipe.md step 6")
