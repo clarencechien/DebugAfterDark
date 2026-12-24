@@ -2455,13 +2455,27 @@
    "title": "蓋 AI 機房的錢，有多少是借來的？借錢的條件撐得住嗎？",
    "stage": "已上線",
    "series": "AI／產業與成本",
-   "updatedAt": "2026-12-07T14:22:08+08:00",
-   "updatedBy": "state_bootstrap.py --research",
+   "updatedAt": "2026-12-24T18:21:43+08:00",
+   "updatedBy": "AI 機房的錢系列 thread",
    "url": "https://imitator.ai-apps.work/r/ai-datacenter-debt",
    "files": {
-    "report": "research/runs/2026-W48/api/Q18-report-v2.html"
+    "report": "research/runs/2026-W52/api/Q18-report-v2.7.html"
    },
-   "version": "v2"
+   "version": "v2.7",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v2",
+     "at": "2026-12-24",
+     "why": "PR 226 合併，GET 200"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W48/api/Q18-report-v2.html",
+     "at": "2026-12-24",
+     "why": "PR 226 合併，GET 200"
+    }
+   ]
   },
   "Q21": {
    "kind": "report",
