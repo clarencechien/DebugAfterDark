@@ -5946,21 +5946,35 @@
   "Q178": {
    "kind": "report",
    "stage": "等你看",
-   "updatedAt": "2026-12-24T19:18:41+08:00",
+   "updatedAt": "2026-12-24T19:36:35+08:00",
    "updatedBy": "api_draft.py",
    "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3NdCWwEq8h4ZEmjqmJH2w5x",
    "series": "SpaceX 系列",
-   "version": "v1",
+   "version": "v1.1",
    "files": {
-    "report": "research/runs/2026-W52/api/Q178-report.html"
+    "report": "research/runs/2026-W52/api/Q178-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q178 報告 v1",
+    "what": "看 Q178 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q178 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-24",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W52/api/Q178-report.html",
+     "at": "2026-12-24",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "Q179": {
    "kind": "report",
