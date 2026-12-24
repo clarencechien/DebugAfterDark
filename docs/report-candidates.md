@@ -167,6 +167,26 @@ python3 tools/progress.py --done   # 已做（依集數）
 | jevlike | `jevlike-tw-script`、`jevlike-primer`、`jevlike-audio` | 只做繁簡那篇；另外兩篇是自家實驗，偏技術 |
 | 架構系列 | `agent-arch` 到 `agent-arch-6`、`test-agent-arch` | 可做，工程師向；挑一兩篇合成一集 |
 | 尋租系列〈一樓的帳〉 | `ground-floor-1`～`ground-floor-10`，含 `ground-floor-3-5`；`ground-floor-5-5` 是方法附錄 | 可做，12 篇已上線，連續排。四題都有答案，有幾題只答了一部分，把握和缺口看終集的總表。EP5.5 是方法附錄，不單獨做成一集，併進 EP5 或略過。偏理財、生活向，可以排在錢日以外的日子 |
+| 品牌與代工 | `iphone-last-stop-moves`、`acer-asus-split-who-earned`、`htc-three-customers-fell`、`tsmc-top-customer-left-grew`；番外 `charger-smallest-who-makes-it`、`power-bank-same-cells-solid-claims` | 可做，6 篇都已上線，能做 6 集（正篇 4、番外 2），見下面 |
+
+### 品牌與代工系列做 podcast（12/24 記，還沒排）
+
+能做 6 集：正篇 4 集、番外 2 集，一篇報告一集。每集都能單獨聽，所以照好不好入口排，不照報告的篇號：
+
+| 順序 | 標題方向 | 報告 | 聽眾聽完能回答什麼 |
+|---|---|---|---|
+| 1（先做） | HTC 一年少掉一千七百多億，錢少在哪裡？ | [htc-three-customers-fell](https://imitator.ai-apps.work/r/htc-three-customers-fell)（Q39） | 近八成少在前一年的三個大客戶；為什麼跌，要看產品、iPhone 和三星。從替 Compaq 做掌上電腦講到把團隊賣給 Google |
+| 2 | 四支 iPhone 一支印度做，Apple 離得開中國嗎？ | [iphone-last-stop-moves](https://imitator.ai-apps.work/r/iphone-last-stop-moves)（R07） | 搬得動的是最後組裝，零件廠多半是多開一間，最難做的摺疊機還在中國 |
+| 3 | 同樣切一刀，為什麼宏碁輸、華碩贏？ | [acer-asus-split-who-earned](https://imitator.ai-apps.work/r/acer-asus-split-who-earned)（Q264） | 品牌和代工分家以後誰賺得多；「客戶抽單逼分家」對多少 |
+| 4（收尾） | 最大客戶少買六成，台積電為什麼還在長？ | [tsmc-top-customer-left-grew](https://imitator.ai-apps.work/r/tsmc-top-customer-left-grew)（Q40） | 市場在長，另一個大客戶買到三倍；2009 年大家一起少買就掉了。最後收四集的結論 |
+| 番外 1 | 充電器誰都做得出來，多付的錢買到什麼？ | [charger-smallest-who-makes-it](https://imitator.ai-apps.work/r/charger-smallest-who-makes-it)（Q129） | 65W 以下已經是公版，差在熱和誰負責 |
+| 番外 2 | 行動電源寫「固態」，就不會燒嗎？ | [power-bank-same-cells-solid-claims](https://imitator.ai-apps.work/r/power-bank-same-cells-solid-claims)（Q144） | 形狀、磁吸、「固態」都不保證；能比的是 Wh，能查的是型號和召回名單 |
+
+- **排哪一天**：算「比較難的題目」那一格，不占錢日。第 2 集最好在 2027-01-25 以前上，那天美國對中國商品的關稅提案開公聽會，之後數字可能要改。番外不接正篇，哪天缺題都能補。
+- **先做 HTC**：故事最完整，台灣聽眾也熟。看自然流量（排除廣告）再決定後面排多密；影片版先不排。
+- **不要重講**：EP18 講過「自研」的三個問題，EP76 講過 AI 機櫃台灣賺幾塊，提到就一句帶過。台達電在第 4 集只留一小段。
+- **口徑**：台積電和 HTC 的大客戶是誰，年報都沒寫，節目要說是推論。系列結論只能說「看不出關係」，不能說「沒有關係」。HTC 早年做的是電信商客製機，不要說白牌。只解釋公司的帳，不給投資建議。
+- **用聽的要注意**：緯創和緯穎容易聽混，緯穎改說「緯創做伺服器的子公司」；宏碁的四種算法只講一種，其餘一句帶過；英文公司名多，要先試念。
 
 ### 尋租系列做影片（構想，12/23 記，還沒排）
 
