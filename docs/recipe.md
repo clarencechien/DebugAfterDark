@@ -293,7 +293,7 @@ beam 只影響解碼），但 9 段裡有 3 段選中的不同，單次錯誤率
 ## 6. 後製
 
 ```bash
-python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep>/script.json --pitch-align --match-eq \
+python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep>/script.json --pitch-align --match-eq --match-edges \
   --ident show/ident/ident.flac --gap-range 0.4,1.2 --room-wet -20 --ambience show/ambience --deess 0.25 --dewhistle --tame \
   --out episodes/<ep>/<ep>.mp3
 ```
@@ -303,6 +303,9 @@ python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep
      各段是分開生成的，平均音高會差到 8 Hz，換段時聽得出忽高忽低。EP83 盲聽兩輪：rubberband 保留共振峰的版本有「共鳴聲」，
      重新取樣的版本沒有、換段明顯比較順。紀錄在 `pitch_align.json`。固定開場不動。
 2. `--match-eq` 音色匹配：每段頻譜往整集中位數拉 80%，每頻帶最多 ±6 dB，再調回 -20 LUFS。
+   - `--match-edges` 頭尾對齊（Clarence 12/24，EP92 起）：每次生成的開頭都比段尾大聲約 1 dB、2.5 kHz 以上悶約 3 dB，整段平均對齊了，換段時還是會跳（EP87、EP90、EP91 量起來也一樣）。
+     把每段頭尾約 14 秒慢慢拉回那段自己的平均，中間不動。EP92 接縫落差：音量 1.7 → 0.5 dB，2.5–6 kHz 3.7 → 1.5 dB（同一段裡面的自然起伏是 1.0 和 2.4 dB）。
+     紀錄在 `edge_match.json`；只量不改用 `python3 tools/edge_match.py report <norm 資料夾>`。
 3. 順序：片頭音效 → 第一段（cold open）→ **固定開場**（`show/ident/ident.flac`，每集同一個音檔，不做音色匹配）→ 其餘各段 → 片尾音效，
    段與段之間 0.6 秒（ttspoc 版的這個停頓從來沒插進去，這裡已修）；EP66 起 `--gap-range 0.4,1.2`，每次換段停 0.4 到 1.2 秒，照集數固定亂數。
 4. 空間感與環境音（EP66 起，`--room-wet -20`、`--ambience`）：先加一點小房間殘響，再鋪很小聲的房間底噪，加上 4 次停頓裡的鍵盤或杯子聲，見 [`docs/ambience.md`](ambience.md)。
