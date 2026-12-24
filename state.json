@@ -4095,21 +4095,35 @@
    "title": "【FOMO 系列 3／AI 股】AI 股是不是變成迷因股了？還是整個台股（連 0050）都變得像迷因股一樣抖？漲跌、散戶比例、槓桿和話題熱度，跟 GameStop、比特幣比起來像不像？",
    "stage": "等你看",
    "series": "FOMO 系列",
-   "updatedAt": "2026-12-24T20:32:38+08:00",
+   "updatedAt": "2026-12-24T23:29:03+08:00",
    "updatedBy": "api_draft.py",
    "files": {
     "extraDraft": "research/gpt-drafts/Q125-draft.md",
-    "report": "research/runs/2026-W52/api/Q37-report-v1.html"
+    "report": "research/runs/2026-W52/api/Q37-report-v1.1.html"
    },
    "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3UxaLpAV69T8D27zfcKBkF8",
-   "version": "v1",
+   "version": "v1.1",
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q37 報告 v1",
+    "what": "看 Q37 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q37 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-24",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W52/api/Q37-report-v1.html",
+     "at": "2026-12-24",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "R11": {
    "kind": "report",
