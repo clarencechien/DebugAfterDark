@@ -8352,19 +8352,33 @@
    "stage": "等你看",
    "series": "FOMO 系列",
    "source": "Clarence 投稿",
-   "updatedAt": "2026-12-25T00:40:18+08:00",
+   "updatedAt": "2026-12-25T00:53:14+08:00",
    "updatedBy": "api_draft.py",
-   "version": "v1",
+   "version": "v1.1",
    "files": {
-    "report": "research/runs/2026-W52/api/Q287-report-v1.html"
+    "report": "research/runs/2026-W52/api/Q287-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q287 報告 v1",
+    "what": "看 Q287 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q287 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-25",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W52/api/Q287-report-v1.html",
+     "at": "2026-12-25",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    }
+   ]
   },
   "Q284": {
    "kind": "report",
