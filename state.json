@@ -2248,14 +2248,14 @@
   "Q08": {
    "kind": "report",
    "title": "【AI 機房的錢 3】同樣借錢蓋機房，巨頭賺得回來，算力出租商為什麼不夠付利息",
-   "stage": "已上線",
+   "stage": "等你看",
    "series": "AI 機房的錢系列",
-   "updatedAt": "2026-12-24T18:21:48+08:00",
-   "updatedBy": "AI 機房的錢系列 thread",
+   "updatedAt": "2026-12-25T23:32:57+08:00",
+   "updatedBy": "api_draft.py",
    "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3KdsqmUKwMiMxhnbCpL4y3n",
-   "version": "v1.4",
+   "version": "v1.5",
    "files": {
-    "report": "research/runs/2026-W52/api/Q08-report-v1.4.html"
+    "report": "research/runs/2026-W52/api/Q08-report-v1.5.html"
    },
    "replaced": [
     {
@@ -2323,9 +2323,28 @@
      "old": "v1.2",
      "at": "2026-12-24",
      "why": "PR 226 合併，GET 200"
+    },
+    {
+     "field": "version",
+     "old": "v1.4",
+     "at": "2026-12-25",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W52/api/Q08-report-v1.4.html",
+     "at": "2026-12-25",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
     }
    ],
-   "url": "https://imitator.ai-apps.work/r/gpu-rent-vs-interest"
+   "url": "https://imitator.ai-apps.work/r/gpu-rent-vs-interest",
+   "waitingOn": {
+    "who": "clarence",
+    "what": "看 Q08 報告 v1.5",
+    "where": "自動研究 thread",
+    "say": "Q08 可以上（或說要改哪裡）",
+    "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
+   }
   },
   "Q56": {
    "kind": "report",
