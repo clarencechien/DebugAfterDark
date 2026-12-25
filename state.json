@@ -5848,11 +5848,11 @@
    "kind": "report",
    "stage": "已上線",
    "priority": 34,
-   "updatedAt": "2026-12-24T16:50:49+08:00",
+   "updatedAt": "2026-12-25T10:41:00+08:00",
    "updatedBy": "SpaceX 系列 thread",
-   "version": "v1.2",
+   "version": "v1.3",
    "files": {
-    "report": "research/runs/2026-W52/api/Q162-report-v1.2.html"
+    "report": "research/runs/2026-W52/api/Q162-report-v1.3.html"
    },
    "replaced": [
     {
@@ -5878,6 +5878,18 @@
      "old": "research/runs/2026-W50/api/Q162-report-v1.1.html",
      "at": "2026-12-24",
      "why": "imitator PR 225 上線，補星艦兩節都接回"
+    },
+    {
+     "field": "version",
+     "old": "v1.2",
+     "at": "2026-12-25",
+     "why": "更正小錯（PR 230）"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W52/api/Q162-report-v1.2.html",
+     "at": "2026-12-25",
+     "why": "更正小錯（PR 230）"
     }
    ],
    "url": "https://imitator.ai-apps.work/r/spacex-cheapest-still-raising-price"
