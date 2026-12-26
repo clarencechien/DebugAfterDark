@@ -707,7 +707,15 @@ function _render(d){
     if(r.visuals || L.dir) return "製作中";
     return "待製作";
   };
-  var vrows = ((vl && vl.order) || []).map(function(r){
+  // 只排在狀態正本的影片（1 月起的新集、experiments.json 輪替以外的舊集）也要列：開場 1/6 定案前可能還沒定
+  var vorder = ((vl && vl.order) || []).slice(), vhas = {};
+  vorder.forEach(function(r){ vhas[r.n] = true; });
+  Object.keys((view && view.items) || {}).forEach(function(id){
+    var m = /^ep(\d+)-video$/.exec(id), it = view.items[id], n = m && Number(m[1]);
+    if(!m || vhas[n] || !it.publishAt || it.stage === "擱置") return;
+    vorder.push({ep: "EP"+(n < 10 ? "0" : "")+n, n: n, title: it.title || "", kind: it.line || "", opening: (it.opening && it.opening.planned) || "未定", rendered: !!it.render});
+  });
+  var vrows = vorder.map(function(r){
     var it = view && view.items["ep"+(r.n < 10 ? "0" : "")+r.n+"-video"];   // 狀態正本有就以它為準（重傳後的 id、實際開場）
     if(it){ if(it.youtube && it.youtube.id) r.videoId = it.youtube.id; if(it.opening && it.opening.actual) r.opening = it.opening.actual; else if(it.render && it.render.opening) r.opening = it.render.opening;
       // 日期也以狀態正本為準：experiments.json 的輪替只是原始排法，換集、放備用都只改 state（12/17 EP25 換到 12/22、EP22 放 1/5）
@@ -726,7 +734,7 @@ function _render(d){
     if(sh){ if(sh.md) b += openBtn(sh.md, r.ep+" Short 上架清單", "Short 上架清單"); if(sh.mp4) b += openBtn(sh.mp4, r.ep+" Short", "看 Short"); if(sh.cover) b += openBtn(sh.cover, r.ep+" Short 封面", "Short 封面"); }
     if(r.videoId) b += '<a class="btn" href="https://youtu.be/'+encodeURIComponent(r.videoId)+'" target="_blank" rel="noopener">YouTube</a>';
     return '<li><div class="when">'+(t ? esc(fmtDay.format(new Date(t)))+'<br>'+esc(vtime) : "—")+'</div><div class="body"><div class="t"><span class="ep">'+esc(r.ep)+'</span> '+esc((r.title||"").replace(/^EP\d+\s*/,"").replace(/\s*[|｜]\s*EP\d+\s*$/,""))+'</div>'+
-      chip(r.stage, VCH[r.stage])+chip("開場 "+r.opening)+(r.opening_plan && r.opening_plan !== r.opening ? chip("排程原本是 "+r.opening_plan, "warn") : "")+(r.kind === "錢" ? chip("錢","warn") : "")+
+      chip(r.stage, VCH[r.stage])+chip("開場 "+r.opening)+(r.opening_plan && r.opening_plan !== r.opening ? chip("排程原本是 "+r.opening_plan, "warn") : "")+(/^錢/.test(r.kind || "") ? chip("錢","warn") : "")+
       (sh ? chip("Short "+fmtDay.format(new Date(sh.published))+" "+fmtTime.format(new Date(sh.published))) : r.short && !shortAt[r.n] ? chip("Short 做好了") : shortAt[r.n] ? chip("舊 Short，改相關影片") : !r.short ? chip("Short 還沒做") : "")+
       (b ? '<div class="opens">'+b+'</div>' : "")+'</div></li>';
   };

@@ -1,6 +1,6 @@
 # imitator 2026 報告對照表與待製作清單
 
-更新：2026-11-30（12/5 起 podcast 一天一集，暫定排檔重排到 12/30）。共 154 份 2026 年的報告，分成推薦、可做、不做；已做和製作中的集數用 `tools/progress.py` 看。
+更新：2026-12-26（12/5 起 podcast 一天一集，暫定排檔排到 1/31）。共 154 份 2026 年的報告，分成推薦、可做、不做；已做和製作中的集數用 `tools/progress.py` 看。
 
 這份是 podcast 唯一的選題清單：下一批做哪些報告。哪幾集做到哪一步用 `tools/progress.py` 看。YouTube 頻道上的待辦（舊片改標題、補 AI 標示、縮圖、上傳 Action）在 `youtube/todo.json`，整體順序在 [`strategy.md`](strategy.md)，這裡不重複。
 
@@ -77,7 +77,7 @@ python3 tools/progress.py --done   # 已做（依集數）
 | 16 | **錢** | [持有 VT 幾歲能退休](https://imitator.ai-apps.work/r/bysq-report-twvt)（09）＋[40 歲開始，退休金該怎麼算？](https://imitator.ai-apps.work/r/forties)（08-18） | 手上一千萬全買 VT，幾歲可以退休？ | 流行說法對上試算；兩篇都短，合成一集 | 30–40 分鐘 | 兩篇加起來約四千字；跟 EP25（退休地板）重疊，要先講清楚差在哪；錢的後備 |
 | 17 | **錢** | [熄燈的窗 · 台灣少子化與房價](https://imitator.ai-apps.work/r/birthrate-vs-housing)（08-17） | 生的人變少了，房價為什麼還在漲？ | 流行說法對上資料 | 先評估 | **少子化系列上篇**，下篇＝自動研究 Q19（學校和補教業，主軸「時間差」；尚未發佈），做集數時兩篇連續排（上篇先）。原文是用程式畫的八頁投影片，網頁文字抓不出內容（只有幾十個字），要先把每頁的數字取出來才知道夠不夠一集 |
 
-### 暫定排檔：12/2–12/30（11-25 建；11-30 改成 12/5 起一天一集，同日依自動研究新佇列更新跑的日期，R04 併入 Q41）
+### 暫定排檔：12/2–1/31（12-26 加上 1 月；11-25 建；11-30 改成 12/5 起一天一集，同日依自動研究新佇列更新跑的日期，R04 併入 Q41）
 
 **暫定，隨時會變動**：報告可能被重寫或換成新版、自動研究可能晚上線，開工時以當下的報告為準，換掉就直接改這張表。12/4 以前一天兩集（20:00、20:01），一列兩集；**12/5 起一天一集（20:00），一列一集**，排法照五天一輪（四天 AI、一天錢），理由見 [`strategy.md`](strategy.md)「Podcast 節奏」。EP48–59 照上表預排，不在這裡重複。
 
@@ -114,7 +114,39 @@ python3 tools/progress.py --done   # 已做（依集數）
 | 12/28 | EP89 | AI | [musk-code-ends-typing-shrinks](https://imitator.ai-apps.work/r/musk-code-ends-typing-shrinks)（Q143 寫程式年底消失？年底對帳，接 EP79 轉職班） | 🟢 已上線；12-19 取代 R02 |
 | 12/29 | EP90 | AI | [ai-watch-pin-old-trick-anyone-can-try](https://imitator.ai-apps.work/r/ai-watch-pin-old-trick-anyone-can-try)（Q200 AI 偷看你打密碼；有幾段靠畫面，寫稿要改成用聽的講） | 🟢 已上線；12-19 取代 Q42 |
 | 12/30 | EP91 | AI | [robot-ramen-how-many-shops](https://imitator.ai-apps.work/r/robot-ramen-how-many-shops)（Q99 機器人煮拉麵） | 🟢 已上線；12-19 取代 Q44 |
+| 1/1 | EP93 | AI | [IBM 預測 2027 年的 AI，有三項今天就有了](https://imitator.ai-apps.work/r/ibm-2027-predictions-three-piles)（IBM 的 2027 預測，只挑三堆講） | 🟢 已上線 |
+| 1/2 | EP94 | AI | [Claude 會偷偷搞砸 AI 研究嗎？](https://imitator.ai-apps.work/r/claude-sabotage-slower-not-worse)（Claude 會不會偷偷搞砸 AI 研究；要講明節目用 Claude 製作） | 🟢 已上線 |
+| 1/3 | EP95 | AI | [17 個 AI 辦了一場婚禮，為什麼沒人喊停？](https://imitator.ai-apps.work/r/ai-wedding-break-in-not-stopped)（17 個 AI 辦婚禮；英文名詞要刪減） | 🟢 已上線 |
+| 1/4 | EP96 | AI | [AI 快十倍，你的工作為什麼沒變快？](https://imitator.ai-apps.work/r/ai-10x-work-not-faster)（AI 快十倍，工作沒變快） | 🟢 已上線 |
+| 1/5 | EP97 | **錢** | [央行升息半碼，房貸一個月多繳多少？](https://imitator.ai-apps.work/r/rate-hike-principal-month)（升息與房貸；報告寫在 12/17 升息以前，寫稿前要更新數字） | 🟢 已上線 |
+| 1/6 | EP98 | 生活 | [Google 帳號被鎖，停的是全部](https://imitator.ai-apps.work/r/account-locked-everything)（Google 帳號被鎖） | 🟢 已上線 |
+| 1/7 | EP99 | 產業 | [HTC 一年少掉的營收，少在哪裡？](https://imitator.ai-apps.work/r/htc-three-customers-fell)（品牌與代工 1；大客戶是誰是推論，要講明） | 🟢 已上線 |
+| 1/8 | EP100 | AI | [管一群 AI，先想誰來檢查](https://imitator.ai-apps.work/r/agents-checks-not-titles)（管一群 AI 先想誰檢查；用自家 podcast 工廠當例子） | 🟢 已上線 |
+| 1/9 | EP101 | 生活 | [偷走利息零頭的工程師，真有其人嗎？](https://imitator.ai-apps.work/r/decimal-thief-no-verdict)（偷利息零頭的工程師） | 🟢 已上線 |
+| 1/10 | EP102 | **錢** | [存中華電、存統一，真的贏 0050 嗎？](https://imitator.ai-apps.work/r/winners-on-the-list)（存股對 0050；價格算到 11/20，要說明日期或重算） | 🟢 已上線 |
+| 1/11 | EP103 | AI | [一人抵十人，另外九個人去哪了？](https://imitator.ai-apps.work/r/one-for-ten-agents-fill-gaps)（一人抵十人，上篇） | 🟢 已上線 |
+| 1/12 | EP104 | AI | [接案的人，先少掉的是客戶還是價錢？](https://imitator.ai-apps.work/r/freelancers-lose-clients-first)（接案的人先少客戶還是價錢，下篇） | 🟢 已上線 |
+| 1/13 | EP105 | 產業 | [四支 iPhone 一支印度做，Apple 離得開中國嗎？](https://imitator.ai-apps.work/r/iphone-last-stop-moves)（品牌與代工 2；要在 1/25 美國關稅公聽會前上） | 🟢 已上線 |
+| 1/14 | EP106 | 生活 | [VPN 業配那麼多，是誰在付錢？](https://imitator.ai-apps.work/r/vpn-sponsor-prepaid)（VPN 業配誰付錢；英文品牌名多，要先試念） | 🟢 已上線 |
+| 1/15 | EP107 | **錢** | [竹北房子賣到 2.3 倍，店租為什麼只多兩成五？](https://imitator.ai-apps.work/r/ground-floor-7)（竹北房價與店租；錢來自高薪這段證據弱，要講明） | 🟢 已上線 |
+| 1/16 | EP108 | 生活 | [韓國星巴克的廣告出事，說是問了 AI](https://imitator.ai-apps.work/r/korea-starbucks-tank-day-seven-signed)（韓國星巴克廣告；牽涉光州事件，語氣要收） | 🟢 已上線 |
+| 1/17 | EP109 | 產業 | [AI 短劇便宜九成，錢去了哪？](https://imitator.ai-apps.work/r/ai-short-drama-money-to-bytedance)（AI 短劇的錢去哪；報告最長，只取一條線） | 🟢 已上線 |
+| 1/18 | EP110 | AI | [自己寫 App 拿去賣，一年後月收多少？](https://imitator.ai-apps.work/r/ai-apps-more-made-few-paid)（自己寫 App 拿去賣） | 🟢 已上線 |
+| 1/19 | EP111 | 產業 | [同樣切一刀，為什麼宏碁輸、華碩贏？](https://imitator.ai-apps.work/r/acer-asus-split-who-earned)（品牌與代工 3） | 🟢 已上線 |
+| 1/20 | EP112 | **錢** | [網銀的錢被轉走，誰賠？](https://imitator.ai-apps.work/r/sms-otp-who-pays)（網銀被轉走誰賠；錄音前查簡訊驗證碼退場有沒有公布） | 🟢 已上線 |
+| 1/21 | EP113 | 產業 | [馬斯克說的日期，九個準了幾個？](https://imitator.ai-apps.work/r/spacex-impossible-vs-elon-dates)（馬斯克說的日期；EP19 講過股權，這集只講日期） | 🟢 已上線 |
+| 1/22 | EP114 | **錢** | [互助會說好領 42.8 萬，為什麼家屬只拿到 15.2 萬？](https://imitator.ai-apps.work/r/death-bet-mutual-aid)（只講判決寫的，不講案號） | 🟢 已上線 |
+| 1/23 | EP115 | AI | [AI 會算開你的網銀嗎？](https://imitator.ai-apps.work/r/ai-crypto-one-missing-bit)（AI 會算開網銀嗎；可併入 crypto-lock-change-has-a-date） | 🟢 已上線 |
+| 1/24 | EP116 | **錢** | 一般家庭買得起雙北的房子嗎？（Q186，1/17 前 Clarence 要看完） | 🟠 草稿，Clarence 看過才上線 |
+| 1/25 | EP117 | 產業 | [工廠回台了，工作回來了嗎？](https://imitator.ai-apps.work/r/factory-back-not-jobs)（工廠回台，工作呢；接 EP78） | 🟢 已上線 |
+| 1/26 | EP118 | **錢** | 抽新股每送一次，平均賺多少？（Q82，1/19 前 Clarence 要看完） | 🟠 草稿，Clarence 看過才上線 |
+| 1/27 | EP119 | 產業 | [最大客戶少買六成，台積電為什麼還在長？](https://imitator.ai-apps.work/r/tsmc-top-customer-left-grew)（品牌與代工 4，收尾） | 🟢 已上線 |
+| 1/28 | EP120 | **錢** | [建商倒了，買方為什麼從專戶拿到零？](https://imitator.ai-apps.work/r/builder-failed-buyers)（只講判決寫的，不講案號） | 🟢 已上線 |
+| 1/29 | EP121 | AI | [一件難事拆給 16 個 AI，有比較好嗎？](https://imitator.ai-apps.work/r/one-hard-task-many-agents)（難事拆給 16 個 AI） | 🟢 已上線 |
+| 1/30 | EP122 | **錢** | 都說台灣人存太多，你家存了幾成？（Q126，1/23 前 Clarence 要看完） | 🟠 草稿，Clarence 看過才上線 |
+| 1/31 | EP123 | 生活 | [行動電源寫「固態」，就不會燒嗎？](https://imitator.ai-apps.work/r/power-bank-same-cells-solid-claims)（固態行動電源；錄音前重查搭機規定） | 🟢 已上線 |
 
+- **12-26 排 1 月（Clarence「先訂這樣」）**：EP93–123 接在同一張表。錢日 1/5、1/10、1/15、1/20；1/21 起試兩天一集錢（Clarence 12/26「換」）：1/22、1/24、1/26、1/28、1/30，2 月看數據再決定要不要維持。EP116、EP118、EP122 的報告還是草稿，來不及就用後備：錢 [population-timetable](https://imitator.ai-apps.work/r/population-timetable)；其他 [code-many-times-shipped-tens-percent](https://imitator.ai-apps.work/r/code-many-times-shipped-tens-percent)、[tesla-battery-third-not-in-cars](https://imitator.ai-apps.work/r/tesla-battery-third-not-in-cars)、[nvidia-backs-rent-not-loan](https://imitator.ai-apps.work/r/nvidia-backs-rent-not-loan)（這三篇原本排在 1/22、1/24、1/28）、[founder-came-back](https://imitator.ai-apps.work/r/founder-came-back)、[anthropic-195x-what-it-measures](https://imitator.ai-apps.work/r/anthropic-195x-what-it-measures)、[vietnam-goods-not-money](https://imitator.ai-apps.work/r/vietnam-goods-not-money)、[charger-smallest-who-makes-it](https://imitator.ai-apps.work/r/charger-smallest-who-makes-it)。影片版 1/1–1/31 每天一支、錢與非錢交錯，日期看狀態檔的 `epNN-video.publishAt`，比較方法見 `youtube/experiments.json` 的 `video-money-vs-other`。
 - **12-19 換五格（Clarence「先照你推的 更新12月的」）**：Q05、R01、R02 是暫停中的 GPT 初稿，Q42、Q44 還排在佇列很後面（優先 110、111），12/25、12/27–12/30 都趕不上。改排已上線、還沒做成 podcast 的 AI 報告：Q50（Q161 前篇，先上）、Q161、Q143、Q200、Q99；Q72 claude-sabotage-slower-not-worse 移到 1 月第一個 AI 日（講 Anthropic，要講利益揭露）。錢日不動。
 - **11-30 改一天一集時怎麼重排**：報告和順序都沒換，12/5 起一天放一篇，同一批報告從排到 12/16 拉長到 12/28。原本同一天的兩篇（例如 Q35＋Q36）改成連續兩天。錢日照舊每五天一次（12/6、12/11、12/16、12/21、12/26），每次一集；上下篇分在連續兩個錢日（Meta 上 12/6、下 12/11；ETF 1 12/16、2 12/21），開頭要用「上一集錢的題目」接回來。調過順序的只有錢：ETF 提前到 12/16、12/21（12/18 的 006208 分割表決夾在中間，兩集都能用），保險課番外 12/26、VT／40 歲 12/31（這兩篇已經做好報告，不怕晚）。
 - **11-30 晚上第二次調整**：自動研究把 Q05、R01、R02 往後排到 R13 前面（約 12/18、12/19、12/20 才跑），原本 12/19、12/20 的檔期趕不上，改排到 12/25、12/27、12/28，跑完到上架都留 5 天以上給 Clarence 審和做音檔。空出來的 12/19 放已經上線的 R06（從 12/27 提前），12/20 用後備 loop-engineering。錢日不動。12/29、12/30 排上自動研究的 Q42、Q44（Clarence 11/30）；12/31 是錢日 VT／40 歲。
