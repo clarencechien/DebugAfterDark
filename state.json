@@ -7143,26 +7143,38 @@
    "title": "同一套 coding agent，換個快取斷點、或為了「省 token」刪掉舊工",
    "stage": "等你看",
    "route": "gpt",
-   "updatedAt": "2026-12-27T02:11:50+08:00",
+   "updatedAt": "2026-12-27T02:28:31+08:00",
    "updatedBy": "api_draft.py",
    "trust": "A",
    "files": {
     "draft": "research/gpt-drafts/Q217-draft.md",
-    "report": "research/runs/2026-W52/api/Q217-report.html"
+    "report": "research/runs/2026-W52/api/Q217-report-v1.1.html"
    },
    "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3HHDgAMFbxcVugL7EKbES8c",
-   "version": "v1",
+   "version": "v1.1",
    "replaced": [
     {
      "field": "version",
      "old": "研究稿",
      "at": "2026-12-27",
      "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-27",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W52/api/Q217-report.html",
+     "at": "2026-12-27",
+     "why": "report-finish 完成，規格 10/10，製作痕跡 0"
     }
    ],
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q217 報告 v1",
+    "what": "看 Q217 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q217 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
