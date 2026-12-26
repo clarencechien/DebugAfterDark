@@ -135,18 +135,18 @@ python3 tools/progress.py --done   # 已做（依集數）
 | 1/19 | EP111 | 產業 | [同樣切一刀，為什麼宏碁輸、華碩贏？](https://imitator.ai-apps.work/r/acer-asus-split-who-earned)（品牌與代工 3） | 🟢 已上線 |
 | 1/20 | EP112 | **錢** | [網銀的錢被轉走，誰賠？](https://imitator.ai-apps.work/r/sms-otp-who-pays)（網銀被轉走誰賠；錄音前查簡訊驗證碼退場有沒有公布） | 🟢 已上線 |
 | 1/21 | EP113 | 產業 | [馬斯克說的日期，九個準了幾個？](https://imitator.ai-apps.work/r/spacex-impossible-vs-elon-dates)（馬斯克說的日期；EP19 講過股權，這集只講日期） | 🟢 已上線 |
-| 1/22 | EP114 | AI | [程式多寫好幾倍，為什麼只多交出幾成？](https://imitator.ai-apps.work/r/code-many-times-shipped-tens-percent)（程式多寫好幾倍，只多交出幾成；接 EP96） | 🟢 已上線 |
+| 1/22 | EP114 | **錢** | [互助會說好領 42.8 萬，為什麼家屬只拿到 15.2 萬？](https://imitator.ai-apps.work/r/death-bet-mutual-aid)（只講判決寫的，不講案號） | 🟢 已上線 |
 | 1/23 | EP115 | AI | [AI 會算開你的網銀嗎？](https://imitator.ai-apps.work/r/ai-crypto-one-missing-bit)（AI 會算開網銀嗎；可併入 crypto-lock-change-has-a-date） | 🟢 已上線 |
-| 1/24 | EP116 | 產業 | [Tesla 的電池，三成沒裝進車裡](https://imitator.ai-apps.work/r/tesla-battery-third-not-in-cars)（Tesla 的電池） | 🟢 已上線 |
-| 1/25 | EP117 | **錢** | 抽新股每送一次，平均賺多少？（Q82，1/18 前 Clarence 要看完） | 🟠 草稿，Clarence 看過才上線 |
-| 1/26 | EP118 | 產業 | [工廠回台了，工作回來了嗎？](https://imitator.ai-apps.work/r/factory-back-not-jobs)（工廠回台，工作呢；接 EP78） | 🟢 已上線 |
+| 1/24 | EP116 | **錢** | 一般家庭買得起雙北的房子嗎？（Q186，1/17 前 Clarence 要看完） | 🟠 草稿，Clarence 看過才上線 |
+| 1/25 | EP117 | 產業 | [工廠回台了，工作回來了嗎？](https://imitator.ai-apps.work/r/factory-back-not-jobs)（工廠回台，工作呢；接 EP78） | 🟢 已上線 |
+| 1/26 | EP118 | **錢** | 抽新股每送一次，平均賺多少？（Q82，1/19 前 Clarence 要看完） | 🟠 草稿，Clarence 看過才上線 |
 | 1/27 | EP119 | 產業 | [最大客戶少買六成，台積電為什麼還在長？](https://imitator.ai-apps.work/r/tsmc-top-customer-left-grew)（品牌與代工 4，收尾） | 🟢 已上線 |
-| 1/28 | EP120 | 產業 | [14 家銀行借錢買晶片，輝達保證了什麼？](https://imitator.ai-apps.work/r/nvidia-backs-rent-not-loan)（輝達保證了什麼；接 EP61） | 🟢 已上線 |
+| 1/28 | EP120 | **錢** | [建商倒了，買方為什麼從專戶拿到零？](https://imitator.ai-apps.work/r/builder-failed-buyers)（只講判決寫的，不講案號） | 🟢 已上線 |
 | 1/29 | EP121 | AI | [一件難事拆給 16 個 AI，有比較好嗎？](https://imitator.ai-apps.work/r/one-hard-task-many-agents)（難事拆給 16 個 AI） | 🟢 已上線 |
 | 1/30 | EP122 | **錢** | 都說台灣人存太多，你家存了幾成？（Q126，1/23 前 Clarence 要看完） | 🟠 草稿，Clarence 看過才上線 |
 | 1/31 | EP123 | 生活 | [行動電源寫「固態」，就不會燒嗎？](https://imitator.ai-apps.work/r/power-bank-same-cells-solid-claims)（固態行動電源；錄音前重查搭機規定） | 🟢 已上線 |
 
-- **12-26 排 1 月（Clarence「先訂這樣」）**：EP93–123 接在同一張表。錢日 1/5、1/10、1/15、1/20、1/25、1/30。EP117、EP122 的報告還是草稿，來不及就用後備：錢 [death-bet-mutual-aid](https://imitator.ai-apps.work/r/death-bet-mutual-aid)、[population-timetable](https://imitator.ai-apps.work/r/population-timetable)；其他 [founder-came-back](https://imitator.ai-apps.work/r/founder-came-back)、[anthropic-195x-what-it-measures](https://imitator.ai-apps.work/r/anthropic-195x-what-it-measures)、[vietnam-goods-not-money](https://imitator.ai-apps.work/r/vietnam-goods-not-money)、[charger-smallest-who-makes-it](https://imitator.ai-apps.work/r/charger-smallest-who-makes-it)。影片版 1/1–1/20 每天一支、錢與非錢交錯，日期看狀態檔的 `epNN-video.publishAt`，比較方法見 `youtube/experiments.json` 的 `video-money-vs-other`。
+- **12-26 排 1 月（Clarence「先訂這樣」）**：EP93–123 接在同一張表。錢日 1/5、1/10、1/15、1/20；1/21 起試兩天一集錢（Clarence 12/26「換」）：1/22、1/24、1/26、1/28、1/30，2 月看數據再決定要不要維持。EP116、EP118、EP122 的報告還是草稿，來不及就用後備：錢 [population-timetable](https://imitator.ai-apps.work/r/population-timetable)；其他 [code-many-times-shipped-tens-percent](https://imitator.ai-apps.work/r/code-many-times-shipped-tens-percent)、[tesla-battery-third-not-in-cars](https://imitator.ai-apps.work/r/tesla-battery-third-not-in-cars)、[nvidia-backs-rent-not-loan](https://imitator.ai-apps.work/r/nvidia-backs-rent-not-loan)（這三篇原本排在 1/22、1/24、1/28）、[founder-came-back](https://imitator.ai-apps.work/r/founder-came-back)、[anthropic-195x-what-it-measures](https://imitator.ai-apps.work/r/anthropic-195x-what-it-measures)、[vietnam-goods-not-money](https://imitator.ai-apps.work/r/vietnam-goods-not-money)、[charger-smallest-who-makes-it](https://imitator.ai-apps.work/r/charger-smallest-who-makes-it)。影片版 1/1–1/31 每天一支、錢與非錢交錯，日期看狀態檔的 `epNN-video.publishAt`，比較方法見 `youtube/experiments.json` 的 `video-money-vs-other`。
 - **12-19 換五格（Clarence「先照你推的 更新12月的」）**：Q05、R01、R02 是暫停中的 GPT 初稿，Q42、Q44 還排在佇列很後面（優先 110、111），12/25、12/27–12/30 都趕不上。改排已上線、還沒做成 podcast 的 AI 報告：Q50（Q161 前篇，先上）、Q161、Q143、Q200、Q99；Q72 claude-sabotage-slower-not-worse 移到 1 月第一個 AI 日（講 Anthropic，要講利益揭露）。錢日不動。
 - **11-30 改一天一集時怎麼重排**：報告和順序都沒換，12/5 起一天放一篇，同一批報告從排到 12/16 拉長到 12/28。原本同一天的兩篇（例如 Q35＋Q36）改成連續兩天。錢日照舊每五天一次（12/6、12/11、12/16、12/21、12/26），每次一集；上下篇分在連續兩個錢日（Meta 上 12/6、下 12/11；ETF 1 12/16、2 12/21），開頭要用「上一集錢的題目」接回來。調過順序的只有錢：ETF 提前到 12/16、12/21（12/18 的 006208 分割表決夾在中間，兩集都能用），保險課番外 12/26、VT／40 歲 12/31（這兩篇已經做好報告，不怕晚）。
 - **11-30 晚上第二次調整**：自動研究把 Q05、R01、R02 往後排到 R13 前面（約 12/18、12/19、12/20 才跑），原本 12/19、12/20 的檔期趕不上，改排到 12/25、12/27、12/28，跑完到上架都留 5 天以上給 Clarence 審和做音檔。空出來的 12/19 放已經上線的 R06（從 12/27 提前），12/20 用後備 loop-engineering。錢日不動。12/29、12/30 排上自動研究的 Q42、Q44（Clarence 11/30）；12/31 是錢日 VT／40 歲。
