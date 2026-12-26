@@ -1,0 +1,681 @@
+{
+ "episode": "ep13-cb-autopsy",
+ "trim_start_s": 3.462,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.462,
+   "fit": 3.462,
+   "end": 44.628,
+   "gap_silence": [
+    3.0,
+    3.49
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 45.205,
+   "end": 53.974,
+   "method": "cross-correlation, peak ratio 11.8",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 54.551,
+   "fit": 54.551,
+   "end": 86.88,
+   "gap_silence": [
+    53.638,
+    54.705
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_filters",
+   "start": 86.88,
+   "fit": 86.88,
+   "end": 132.91,
+   "gap_silence": [
+    86.668,
+    87.1
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_reverse",
+   "start": 132.928,
+   "fit": 132.928,
+   "end": 181.2,
+   "gap_silence": [
+    132.707,
+    133.12
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_cheaper",
+   "start": 181.44,
+   "fit": 181.44,
+   "end": 228.135,
+   "gap_silence": [
+    180.975,
+    181.603
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_reprice",
+   "start": 228.253,
+   "fit": 228.253,
+   "end": 267.329,
+   "gap_silence": [
+    228.02,
+    228.474
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_delta",
+   "start": 267.409,
+   "fit": 267.409,
+   "end": 317.687,
+   "gap_silence": [
+    267.204,
+    267.616
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_delta_out",
+   "start": 317.91,
+   "fit": 317.91,
+   "end": 357.218,
+   "gap_silence": [
+    317.48,
+    318.112
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_survivor",
+   "start": 357.438,
+   "fit": 357.438,
+   "end": 412.009,
+   "gap_silence": [
+    357.01,
+    357.438
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_pipe",
+   "start": 412.009,
+   "fit": 412.009,
+   "end": 448.931,
+   "gap_silence": [
+    411.765,
+    412.222
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_rules",
+   "start": 449.14,
+   "fit": 449.159,
+   "end": 490.724,
+   "gap_silence": [
+    448.721,
+    449.159
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_verify",
+   "start": 490.939,
+   "fit": 490.948,
+   "end": 528.858,
+   "gap_silence": [
+    490.519,
+    490.939
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_outro",
+   "start": 529.061,
+   "fit": 529.061,
+   "end": 573.558,
+   "gap_silence": [
+    528.56,
+    529.071
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "這份報告的作者／原本在做台股的分析",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.04,
+     "error_s": 0.04
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 616.46,
+     "speech_onset_video_t": 616.27,
+     "error_s": 0.19
+    },
+    {
+     "point": "數字句",
+     "cue": "這次交給 agent／花了4個多小時",
+     "video_t": 19.88,
+     "speech_onset_video_t": 19.91,
+     "error_s": 0.03
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "上一集我們聊到／作者用231萬筆資料",
+     "video_t": 54.1,
+     "speech_onset_video_t": 54.26,
+     "error_s": 0.16
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "6條規則全都是不做",
+     "video_t": 599.42,
+     "speech_onset_video_t": 599.45,
+     "error_s": 0.03
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 175,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 13,
+   "shortest_s": 39.9,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 37,
+   "problems": []
+  },
+  "figures": {
+   "count": 9,
+   "rows": [
+    {
+     "seg": "s02_filters",
+     "figure": "visuals/chart-filters.png",
+     "t": 100.88,
+     "source": "〈可轉債驗屍報告〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_reverse",
+     "figure": "visuals/chart-reverse.png",
+     "t": 158.04,
+     "source": "〈可轉債驗屍報告〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_cheaper",
+     "figure": "visuals/chart-cards.png",
+     "t": 226.49,
+     "source": "〈可轉債驗屍報告〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_reprice",
+     "figure": "visuals/chart-win.png",
+     "t": 251.07,
+     "source": "〈可轉債驗屍報告〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_delta",
+     "figure": "visuals/chart-eb.png",
+     "t": 322.84,
+     "source": "〈可轉債驗屍報告〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_delta_out",
+     "figure": "visuals/chart-det.png",
+     "t": 357.74,
+     "source": "〈可轉債驗屍報告〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_survivor",
+     "figure": "visuals/chart-live.png",
+     "t": 402.19,
+     "source": "〈可轉債驗屍報告〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_pipe",
+     "figure": "visuals/chart-pipe.png",
+     "t": 452.7,
+     "source": "〈可轉債驗屍報告〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_rules",
+     "figure": "visuals/chart-rules.png",
+     "t": 501.16,
+     "source": "〈可轉債驗屍報告〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "發債就會拉股價？",
+   "t": 9.743,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "台股 20 年資料",
+   "t": 21.358,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "方向整個相反",
+   "t": 31.043,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "躺著 1 個活口",
+   "t": 34.877,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "3 招全部破功",
+   "t": 55.723,
+   "source": "EP12",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "公司借錢的債券",
+   "t": 65.373,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "轉換價",
+   "t": 72.426,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "錢就不用還了",
+   "t": 81.716,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_filters",
+   "figure": "visuals/chart-filters.png",
+   "t": 93.849,
+   "source": "〈可轉債驗屍報告〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_filters",
+   "value": "經營階層自己",
+   "t": 110.446,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_filters",
+   "value": "是後面的活口",
+   "t": 127.611,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_reverse",
+   "value": "通常跌給你看",
+   "t": 140.61,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_reverse",
+   "figure": "visuals/chart-reverse.png",
+   "t": 146.389,
+   "source": "〈可轉債驗屍報告〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_reverse",
+   "value": "3 股賣壓",
+   "t": 160.353,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_reverse",
+   "value": "沒人真的算過",
+   "t": 175.063,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cheaper",
+   "value": "還錢死線",
+   "t": 186.082,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cheaper",
+   "value": "只有 35%",
+   "t": 195.459,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cheaper",
+   "figure": "visuals/chart-cards.png",
+   "t": 209.465,
+   "source": "〈可轉債驗屍報告〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_reprice",
+   "figure": "visuals/chart-win.png",
+   "t": 232.156,
+   "source": "〈可轉債驗屍報告〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_reprice",
+   "value": "付錢的是股東",
+   "t": 241.858,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_reprice",
+   "value": "公司自己沒信心",
+   "t": 248.045,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_reprice",
+   "value": "多了 2 條規則",
+   "t": 254.505,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_delta",
+   "value": "台達電也發債",
+   "t": 267.7,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_delta",
+   "value": "換子公司的股票",
+   "t": 279.74,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_delta",
+   "figure": "visuals/chart-eb.png",
+   "t": 298.608,
+   "source": "〈可轉債驗屍報告〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_delta",
+   "value": "最懂的人覺得貴",
+   "t": 311.249,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_delta_out",
+   "figure": "visuals/chart-det.png",
+   "t": 330.762,
+   "source": "〈可轉債驗屍報告〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_delta_out",
+   "value": "面額的 1.7 倍",
+   "t": 340.73,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_delta_out",
+   "value": "下有地板",
+   "t": 347.567,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_survivor",
+   "value": "死了 3 個半",
+   "t": 355.418,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_survivor",
+   "figure": "visuals/chart-live.png",
+   "t": 372.05,
+   "source": "〈可轉債驗屍報告〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_survivor",
+   "value": "一半整天沒成交",
+   "t": 390.262,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_survivor",
+   "value": "只看不買",
+   "t": 396.493,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_survivor",
+   "value": "回測會說謊",
+   "t": 405.412,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_pipe",
+   "figure": "visuals/chart-pipe.png",
+   "t": 418.474,
+   "source": "〈可轉債驗屍報告〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_pipe",
+   "value": "就是債主收的錢",
+   "t": 435.54,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_rules",
+   "value": "最懂的人為何賣？",
+   "t": 456.512,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_rules",
+   "figure": "visuals/chart-rules.png",
+   "t": 463.437,
+   "source": "〈可轉債驗屍報告〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_rules",
+   "value": "知道什麼不能碰",
+   "t": 484.644,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_verify",
+   "value": "83%",
+   "t": 501.472,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_verify",
+   "value": "也照樣公開",
+   "t": 508.636,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_verify",
+   "value": "程式碼全公開",
+   "t": 517.456,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "傳說剛好相反",
+   "t": 528.713,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "2 個位子",
+   "t": 541.592,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "6 條都是不做",
+   "t": 551.332,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "不是投資建議",
+   "t": 560.993,
+   "source": "〈可轉債驗屍報告〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "發可轉債會拉股價？20 年資料驗屍"
+  },
+  {
+   "t": 41.743,
+   "name": "可轉債是什麼：轉換價與換股"
+  },
+  {
+   "t": 83.418,
+   "name": "發債公司的 3 道篩子"
+  },
+  {
+   "t": 129.466,
+   "name": "傳說是反的：發行後 1 年輸指數 14 個多百分點"
+  },
+  {
+   "t": 177.978,
+   "name": "還錢死線前，公司為什麼不護盤"
+  },
+  {
+   "t": 224.791,
+   "name": "下修轉換價：股東付錢給債主"
+  },
+  {
+   "t": 263.947,
+   "name": "台達電的可交換債：2 個結局都贏"
+  },
+  {
+   "t": 314.448,
+   "name": "台達電賣飛了：最懂的人也會看錯"
+  },
+  {
+   "t": 353.976,
+   "name": "活口：可轉債本身，但是窄門"
+  },
+  {
+   "t": 408.547,
+   "name": "一條水管：同一家公司的 2 個位子"
+  },
+  {
+   "t": 445.678,
+   "name": "6 條規則，全是「不做」"
+  },
+  {
+   "t": 487.477,
+   "name": "不信就自己跑一次"
+  },
+  {
+   "t": 525.599,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "dw.wav",
+  "tempo": 1.04,
+  "tempo_measured": 1.03998,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 143,
+  "removed_s": 23.84,
+  "duration_in_s": 624.42,
+  "duration_out_s": 576.86,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}

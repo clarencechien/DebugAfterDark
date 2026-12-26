@@ -81,6 +81,7 @@ def main():
 
     epj = os.path.join(ep_dir, 'episode.json')
     title = json.load(open(epj, encoding='utf-8')).get('title', '') if os.path.exists(epj) else ''
+    title = re.sub(r'\s*｜EP\d+$', '', title)   # the loader already prints the episode number above the title
     # the title is on screen in the cold open: same digits rule as subtitles (visuals.json display, longest key first)
     for k, v in sorted(vis.get('display', {}).items(), key=lambda kv: -len(kv[0])):
         title = title.replace(k, v)
