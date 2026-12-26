@@ -1,0 +1,127 @@
+{
+ "file": "/root/ep13/out.mp4",
+ "duration": 573.4,
+ "model": "gemini-decision-2",
+ "input_tokens": 205292,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "tofu": 0.094,
+    "production_trace": 0.288,
+    "simplified": 0.05,
+    "advice": 0.008,
+    "text_overlap": 0.034
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "simplified": 0.028,
+    "advice": 0.005,
+    "tofu": 0.009,
+    "production_trace": 0.006,
+    "text_overlap": 0.025
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "tofu": 0.014,
+    "advice": 0.006,
+    "simplified": 0.032,
+    "production_trace": 0.006,
+    "text_overlap": 0.08
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "tofu": 0.011,
+    "advice": 0.005,
+    "simplified": 0.025,
+    "production_trace": 0.005,
+    "text_overlap": 0.022
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "advice": 0.065,
+    "simplified": 0.019,
+    "production_trace": 0.006,
+    "tofu": 0.01,
+    "text_overlap": 0.045
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "production_trace": 0.008,
+    "advice": 0.01,
+    "tofu": 0.011,
+    "simplified": 0.038,
+    "text_overlap": 0.024
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "text_overlap": 0.043,
+    "tofu": 0.007,
+    "production_trace": 0.006,
+    "simplified": 0.074,
+    "advice": 0.007
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "production_trace": 0.006,
+    "simplified": 0.019,
+    "tofu": 0.009,
+    "text_overlap": 0.02,
+    "advice": 0.008
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 540.0,
+   "p": {
+    "advice": 0.045,
+    "production_trace": 0.006,
+    "text_overlap": 0.012,
+    "simplified": 0.035,
+    "tofu": 0.007
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 573.4,
+   "p": {
+    "advice": 0.116,
+    "production_trace": 0.007,
+    "simplified": 0.049,
+    "text_overlap": 0.017,
+    "tofu": 0.007
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep13/out.srt",
+   "line": 303,
+   "word": "零",
+   "text": "完全零成本"
+  }
+ ]
+}

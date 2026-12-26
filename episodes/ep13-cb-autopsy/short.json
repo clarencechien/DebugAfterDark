@@ -1,0 +1,122 @@
+{
+ "note": "PACE B: rendered from the tighten.py shadow folder (tools/webvideo/tighten.py episodes/<ep> <out> --src <dewhistled wav> --tempo 1.04), i.e. python3 tools/make_short.py <out>/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s); cues copied from the paced srt; audio is already dewhistled. audio.end sits in the measured pause after 「一個沒人注意的活口」; the spoken disclaimer that follows is replaced by the on-screen one. On-screen numbers in digits.",
+ "label": "EP13",
+ "audio": {
+  "start": 3.462,
+  "end": 41.88
+ },
+ "endcard_s": 2.0,
+ "cue_end": 38.25,
+ "cards": [
+  {
+   "at": 0.0,
+   "type": "number",
+   "top": "聽說公司發可轉債",
+   "box": "股價就會拉？",
+   "label": "台股流傳 20 年的說法"
+  },
+  {
+   "at": 11.334,
+   "type": "number",
+   "top": "傳說這樣講",
+   "box": "跟著買就對了",
+   "label": "真的嗎？"
+  },
+  {
+   "at": 18.401,
+   "type": "number",
+   "top": "交給 agent 去跑",
+   "box": "台股 20 年資料",
+   "label": "連已經下櫃的債券都算進去"
+  },
+  {
+   "at": 26.532,
+   "type": "number",
+   "top": "結論出來",
+   "box": "方向完全相反",
+   "label": "傳說不只是錯的",
+   "source": "引用：〈可轉債驗屍報告〉"
+  },
+  {
+   "at": 34.877,
+   "type": "number",
+   "top": "屍體旁邊",
+   "box": "躺著 1 個活口",
+   "label": "回測研究，不是投資建議"
+  }
+ ],
+ "cues": [
+  [
+   0.0,
+   "這份報告的作者\n原本在做台股的分析"
+  ],
+  [
+   3.639,
+   "就是上一集的必勝法驗屍"
+  ],
+  [
+   6.764,
+   "後來他聽說了\n一個可轉債的傳說"
+  ],
+  [
+   9.795,
+   "公司發行可轉債"
+  ],
+  [
+   11.334,
+   "就有動機把股價做上去\n跟著買就對了"
+  ],
+  [
+   14.887,
+   "真的嗎？"
+  ],
+  [
+   16.401,
+   "於是他又做了另一組"
+  ],
+  [
+   18.401,
+   "這次交給 agent\n花了4個多小時"
+  ],
+  [
+   21.362,
+   "跑完台股20年的資料"
+  ],
+  [
+   23.647,
+   "連已經下櫃的債券\n都算進去了喔"
+  ],
+  [
+   26.532,
+   "我看到結論真的傻眼"
+  ],
+  [
+   29.493,
+   "那個傳說不只是錯的\n方向根本整個相反"
+  ],
+  [
+   33.28,
+   "但更扯的是"
+  ],
+  [
+   34.877,
+   "屍體旁邊竟然躺著\n一個沒人注意的活口"
+  ]
+ ],
+ "end": {
+  "title": "完整版在這裡",
+  "box": "EP13・9 分鐘",
+  "lines": [
+   "發行後 1 年，股票輸指數多少",
+   "活口是什麼，為什麼是窄門"
+  ],
+  "cta": "頻道首頁 ▶ 深夜 Debug"
+ },
+ "previews": {
+  "1.0": "01-hook",
+  "13.0": "02-follow",
+  "22.0": "03-data",
+  "30.0": "04-opposite",
+  "36.5": "05-alive"
+ }
+}
