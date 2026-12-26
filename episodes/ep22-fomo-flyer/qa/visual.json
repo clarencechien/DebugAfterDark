@@ -1,0 +1,133 @@
+{
+ "file": "/root/ep22/out.mp4",
+ "duration": 559.4,
+ "model": "gemini-decision-2",
+ "input_tokens": 200476,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "simplified": 0.052,
+    "text_overlap": 0.028,
+    "advice": 0.007,
+    "tofu": 0.103,
+    "production_trace": 0.426
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "simplified": 0.264,
+    "production_trace": 0.012,
+    "advice": 0.005,
+    "text_overlap": 0.039,
+    "tofu": 0.012
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "advice": 0.005,
+    "production_trace": 0.024,
+    "simplified": 0.062,
+    "tofu": 0.02,
+    "text_overlap": 0.029
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "advice": 0.003,
+    "text_overlap": 0.105,
+    "tofu": 0.013,
+    "production_trace": 0.015,
+    "simplified": 0.033
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "advice": 0.004,
+    "simplified": 0.2,
+    "text_overlap": 0.048,
+    "production_trace": 0.009,
+    "tofu": 0.012
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "advice": 0.005,
+    "production_trace": 0.059,
+    "text_overlap": 0.022,
+    "simplified": 0.028,
+    "tofu": 0.009
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "simplified": 0.055,
+    "advice": 0.004,
+    "text_overlap": 0.016,
+    "tofu": 0.007,
+    "production_trace": 0.879
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "text_overlap": 0.011,
+    "production_trace": 0.013,
+    "simplified": 0.037,
+    "tofu": 0.011,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 540.0,
+   "p": {
+    "simplified": 0.034,
+    "production_trace": 0.009,
+    "advice": 0.005,
+    "text_overlap": 0.015,
+    "tofu": 0.008
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 559.4,
+   "p": {
+    "production_trace": 0.008,
+    "tofu": 0.007,
+    "text_overlap": 0.01,
+    "simplified": 0.036,
+    "advice": 0.004
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "production_trace",
+   "start": 360.0,
+   "end": 420.0,
+   "p": 0.879
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep22/out.srt",
+   "line": 239,
+   "word": "十萬",
+   "text": "轉眼間又拿到幾十萬次觀看"
+  }
+ ]
+}
