@@ -1,22 +1,22 @@
 {
- "note": "Short time = master mp3 time - audio.start. audio.start = render_log trim_start_s, so cue times = the podcast-timed srt (video/ep22-fomo-flyer.srt). Cue text from that srt (digits per display map). Audio is remuxed from the dewhistled mp3 after rendering. Not paced. On-screen numbers in digits.",
+ "note": "PACE B: rendered from the tighten.py shadow folder (tools/webvideo/tighten.py episodes/<ep> <out> --src <dewhistled wav> --tempo 1.04), i.e. python3 tools/make_short.py <out>/<ep> <dir> with this short.json copied there. Times = paced master time - audio.start (paced trim_start_s); cues copied from the paced srt; audio is already dewhistled. audio.end sits in the measured pause after s00, before the ident sting. On-screen numbers in digits.",
  "label": "EP22",
  "audio": {
-  "start": 3.6,
-  "end": 49.6
+  "start": 3.462,
+  "end": 46.2
  },
  "endcard_s": 2.0,
- "cue_end": 45.42,
+ "cue_end": 42.0,
  "cards": [
   {
    "at": 0.0,
    "type": "number",
-   "top": "滑手機常看到的貼文",
-   "box": "大神免費課",
+   "top": "又存了大神免費課？",
+   "box": "那是一張傳單",
    "label": "「先收藏，別讓它從動態消失」"
   },
   {
-   "at": 17.2,
+   "at": 16.455,
    "type": "number",
    "top": "報告作者半年收了",
    "box": "23 則貼文",
@@ -24,14 +24,14 @@
    "source": "樣本：2026 年 5 月至 11 月"
   },
   {
-   "at": 25.28,
+   "at": 24.058,
    "type": "number",
    "top": "就像補習班招生廣告",
    "box": "名師・原價・限時",
    "label": "最下面要你留名單"
   },
   {
-   "at": 37.48,
+   "at": 35.021,
    "type": "number",
    "top": "傳單催你學的東西",
    "box": "早就內建了",
@@ -45,43 +45,43 @@
    "你最近滑手機\n應該常看到這種貼文吧？"
   ],
   [
-   4.44,
+   4.232,
    "某個大神把畢生所學\n濃縮成精華免費課"
   ],
   [
-   10.16,
+   9.732,
    "還叫你先按收藏\n別讓它從動態消失"
   ],
   [
-   13.92,
+   13.347,
    "你是不是也順手存了好幾篇？"
   ],
   [
-   17.2,
+   16.455,
    "這份報告的作者\n半年收了23則貼文"
   ],
   [
-   21.28,
+   20.264,
    "拆開來看\n根本全都是同一張傳單嘛"
   ],
   [
-   25.28,
+   24.058,
    "那個感覺\n就像補習班的招生廣告"
   ],
   [
-   28.64,
+   27.055,
    "名師頭銜印超大\n旁邊寫著原價跟限時"
   ],
   [
-   33.72,
+   31.791,
    "最下面就是報名專線\n要你去留名單"
   ],
   [
-   37.48,
+   35.021,
    "重點是\n傳單上催你趕快學的東西"
   ],
   [
-   41.2,
+   38.462,
    "在它爆紅之前\n其實早就已經內建了"
   ]
  ],
@@ -96,8 +96,8 @@
  },
  "previews": {
   "1.5": "01-free",
-  "19.0": "02-23",
-  "27.0": "03-flyer",
-  "40.0": "04-builtin"
+  "18.0": "02-23",
+  "26.0": "03-flyer",
+  "38.0": "04-builtin"
  }
 }
