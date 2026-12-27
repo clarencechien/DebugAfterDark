@@ -1,0 +1,190 @@
+{
+ "file": "/root/ep06/out.mp4",
+ "duration": 542.8,
+ "model": "gemini-decision-2",
+ "input_tokens": 194972,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "production_trace": 0.453,
+    "text_overlap": 0.204,
+    "advice": 0.006,
+    "simplified": 0.105,
+    "tofu": 0.039
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "advice": 0.007,
+    "production_trace": 0.006,
+    "tofu": 0.009,
+    "simplified": 0.018,
+    "text_overlap": 0.014
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "advice": 0.006,
+    "simplified": 0.024,
+    "tofu": 0.009,
+    "text_overlap": 0.025,
+    "production_trace": 0.008
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "production_trace": 0.005,
+    "tofu": 0.007,
+    "text_overlap": 0.013,
+    "advice": 0.005,
+    "simplified": 0.148
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "tofu": 0.008,
+    "text_overlap": 0.033,
+    "production_trace": 0.007,
+    "simplified": 0.03,
+    "advice": 0.003
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "advice": 0.026,
+    "simplified": 0.015,
+    "tofu": 0.009,
+    "production_trace": 0.009,
+    "text_overlap": 0.019
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "tofu": 0.009,
+    "text_overlap": 0.029,
+    "advice": 0.021,
+    "production_trace": 0.01,
+    "simplified": 0.064
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "text_overlap": 0.051,
+    "simplified": 0.065,
+    "tofu": 0.009,
+    "production_trace": 0.01,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 540.0,
+   "p": {
+    "text_overlap": 0.018,
+    "tofu": 0.008,
+    "simplified": 0.069,
+    "production_trace": 0.008,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 542.8,
+   "p": {
+    "text_overlap": 0.013,
+    "tofu": 0.011,
+    "advice": 0.006,
+    "production_trace": 0.006,
+    "simplified": 0.028
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep06/out.srt",
+   "line": 117,
+   "word": "十",
+   "text": "報告把幾十年來的散戶研究排在一起"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep06/out.srt",
+   "line": 162,
+   "word": "二",
+   "text": "第二張臉"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep06/out.srt",
+   "line": 186,
+   "word": "三",
+   "text": "第三張臉"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep06/out.srt",
+   "line": 210,
+   "word": "四",
+   "text": "第四張臉"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep06/out.srt",
+   "line": 242,
+   "word": "五",
+   "text": "第五張臉"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep06-ghost-five-faces/video/visuals.json",
+   "line": 1,
+   "word": "五",
+   "text": "〈同一隻鬼，換了五張臉 — 股市怪談〉"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep06-ghost-five-faces/video/visuals.json",
+   "line": 34,
+   "word": "十",
+   "text": "幾十年的散戶研究排在一起看"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep06-ghost-five-faces/video/visuals.json",
+   "line": 42,
+   "word": "五",
+   "text": "Barber 等人 2009（1995 到 1999 年資料）；〈同一隻鬼，換了五張臉〉"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep06-ghost-five-faces/video/visuals.json",
+   "line": 57,
+   "word": "五",
+   "text": "McLean & Pontiff 2016；〈同一隻鬼，換了五張臉〉"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep06-ghost-five-faces/video/visuals.json",
+   "line": 117,
+   "word": "五",
+   "text": "Vanguard 2022；〈同一隻鬼，換了五張臉〉"
+  }
+ ]
+}

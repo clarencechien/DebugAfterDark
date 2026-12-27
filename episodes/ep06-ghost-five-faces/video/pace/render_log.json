@@ -1,0 +1,615 @@
+{
+ "episode": "ep06-ghost-five-faces",
+ "trim_start_s": 3.462,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.462,
+   "fit": 3.462,
+   "end": 52.957,
+   "gap_silence": [
+    3.0,
+    3.654
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 53.534,
+   "end": 62.303,
+   "method": "cross-correlation, peak ratio 11.1",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_rules",
+   "start": 62.88,
+   "fit": 62.88,
+   "end": 104.76,
+   "gap_silence": [
+    61.966,
+    62.909
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_faces",
+   "start": 105.007,
+   "fit": 105.007,
+   "end": 157.261,
+   "gap_silence": [
+    104.452,
+    105.007
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_faces_ai",
+   "start": 157.488,
+   "fit": 157.488,
+   "end": 212.077,
+   "gap_silence": [
+    157.033,
+    157.488
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_name",
+   "start": 212.215,
+   "fit": 212.215,
+   "end": 271.887,
+   "gap_silence": [
+    211.871,
+    212.331
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_mirror",
+   "start": 271.978,
+   "fit": 271.978,
+   "end": 315.879,
+   "gap_silence": [
+    271.677,
+    272.093
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_stronger",
+   "start": 316.093,
+   "fit": 316.093,
+   "end": 374.674,
+   "gap_silence": [
+    315.662,
+    316.093
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_exit",
+   "start": 374.713,
+   "fit": 374.713,
+   "end": 436.866,
+   "gap_silence": [
+    374.473,
+    374.886
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_human",
+   "start": 437.076,
+   "fit": 437.076,
+   "end": 499.059,
+   "gap_silence": [
+    436.617,
+    437.259
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_outro",
+   "start": 499.135,
+   "fit": 499.135,
+   "end": 543.029,
+   "gap_silence": [
+    498.856,
+    499.308
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "今晚來講一個股市怪談",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.2,
+     "error_s": 0.2
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 590.4,
+     "speech_onset_video_t": 590.34,
+     "error_s": 0.06
+    },
+    {
+     "point": "數字句",
+     "cue": "先試了10幾支／一半以上過了他自己設的門檻",
+     "video_t": 27.88,
+     "speech_onset_video_t": 27.95,
+     "error_s": 0.07
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先說清楚／這集不是投資建議",
+     "video_t": 65.46,
+     "speech_onset_video_t": 65.74,
+     "error_s": 0.28
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／讓 AI 幫你踩煞車",
+     "video_t": 573.24,
+     "speech_onset_video_t": 573.21,
+     "error_s": 0.03
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 172,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 10,
+   "shortest_s": 46.9,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 32,
+   "problems": []
+  },
+  "figures": {
+   "count": 10,
+   "rows": [
+    {
+     "seg": "s02_faces",
+     "figure": "visuals/chart-faces3.png",
+     "t": 115.74,
+     "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_faces_ai",
+     "figure": "visuals/chart-decay.png",
+     "t": 185.7,
+     "source": "McLean & Pontiff 2016；〈同一隻鬼，換了五張臉〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_faces_ai",
+     "figure": "visuals/chart-faces5.png",
+     "t": 193.86,
+     "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_name",
+     "figure": "visuals/chart-papers.png",
+     "t": 241.01,
+     "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_mirror",
+     "figure": "visuals/chart-years.png",
+     "t": 305.19,
+     "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_mirror",
+     "figure": "visuals/chart-mirror.png",
+     "t": 313.79,
+     "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_mirror",
+     "figure": "visuals/chart-letter.png",
+     "t": 332.39,
+     "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_stronger",
+     "figure": "visuals/chart-untouched.png",
+     "t": 357.59,
+     "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_stronger",
+     "figure": "visuals/chart-cheap.png",
+     "t": 372.07,
+     "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_exit",
+     "figure": "visuals/chart-uses.png",
+     "t": 436.51,
+     "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "股市怪談",
+   "t": 2.159,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "AI 全抓回來",
+   "t": 21.625,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "一半以上過關",
+   "t": 27.68,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "被虐得很慘",
+   "t": 34.312,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "換了 5 張臉",
+   "t": 47.046,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_rules",
+   "value": "不是投資建議",
+   "t": 60.766,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_rules",
+   "value": "鬼不會先出來",
+   "t": 73.134,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_rules",
+   "value": "只是換了來源",
+   "t": 98.779,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_faces",
+   "figure": "visuals/chart-faces3.png",
+   "t": 102.988,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_faces",
+   "value": "約 GDP 的 2%",
+   "t": 111.293,
+   "source": "Barber 等人 2009（1995 到 1999 年資料）；〈同一隻鬼，換了五張臉〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_faces",
+   "value": "訂閱費",
+   "t": 132.428,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_faces",
+   "value": "你是買單的人",
+   "t": 148.23,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_faces_ai",
+   "value": "其實是廣告",
+   "t": 160.262,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_faces_ai",
+   "figure": "visuals/chart-decay.png",
+   "t": 168.053,
+   "source": "McLean & Pontiff 2016；〈同一隻鬼，換了五張臉〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_faces_ai",
+   "figure": "visuals/chart-faces5.png",
+   "t": 175.408,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_faces_ai",
+   "value": "用相信代替驗證",
+   "t": 196.517,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_name",
+   "value": "相對位置",
+   "t": 213.844,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_name",
+   "figure": "visuals/chart-papers.png",
+   "t": 219.565,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_name",
+   "value": "前面還是後面",
+   "t": 257.987,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_name",
+   "value": "不會都當贏家",
+   "t": 265.436,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_mirror",
+   "value": "會說好話的鏡子",
+   "t": 273.486,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_mirror",
+   "figure": "visuals/chart-years.png",
+   "t": 278.947,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_mirror",
+   "figure": "visuals/chart-mirror.png",
+   "t": 287.162,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_mirror",
+   "figure": "visuals/chart-letter.png",
+   "t": 304.934,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_stronger",
+   "value": "分析變免費",
+   "t": 321.749,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_stronger",
+   "figure": "visuals/chart-untouched.png",
+   "t": 327.81,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_stronger",
+   "figure": "visuals/chart-cheap.png",
+   "t": 339.831,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_stronger",
+   "value": "一起犯錯",
+   "t": 350.733,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_stronger",
+   "value": "2007 年 8 月",
+   "t": 358.942,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_exit",
+   "value": "買大盤、守比例",
+   "t": 375.185,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_exit",
+   "figure": "visuals/chart-uses.png",
+   "t": 396.375,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_exit",
+   "value": "最多約 3%",
+   "t": 413.178,
+   "source": "Vanguard 2022；〈同一隻鬼，換了五張臉〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_exit",
+   "value": "拿舊紀錄給你看",
+   "t": 429.547,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_human",
+   "value": "我撐得住嗎？",
+   "t": 435.056,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_human",
+   "value": "手續費和包裝",
+   "t": 455.829,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_human",
+   "value": "當學費",
+   "t": 465.177,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_human",
+   "value": "在你的工作",
+   "t": 472.593,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_human",
+   "value": "先存起來",
+   "t": 493.731,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "相信代替驗證",
+   "t": 499.523,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "看相對位置",
+   "t": 508.813,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "讓 AI 踩煞車",
+   "t": 523.15,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "不是投資建議",
+   "t": 530.583,
+   "source": "〈同一隻鬼，換了五張臉 — 股市怪談〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "一封信：AI 抓回 200 多支策略，還是被虐"
+  },
+  {
+   "t": 50.072,
+   "name": "鬼不會一開始就出來"
+  },
+  {
+   "t": 101.545,
+   "name": "前 3 張臉：看線、聽老師、聽小道消息"
+  },
+  {
+   "t": 154.026,
+   "name": "後 2 張臉：買策略、叫 AI 選股"
+  },
+  {
+   "t": 208.753,
+   "name": "鬼的名字：相對位置"
+  },
+  {
+   "t": 268.516,
+   "name": "回測是一面會說好話的鏡子"
+  },
+  {
+   "t": 312.631,
+   "name": "AI 時代，鬼為什麼更壯"
+  },
+  {
+   "t": 371.251,
+   "name": "出口：讓 AI 踩煞車"
+  },
+  {
+   "t": 433.614,
+   "name": "做規劃不做預測，最大的報酬在工作"
+  },
+  {
+   "t": 495.673,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "dw.wav",
+  "tempo": 1.04,
+  "tempo_measured": 1.03999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -40,
+  "cuts": 159,
+  "removed_s": 29.43,
+  "duration_in_s": 598.36,
+  "duration_out_s": 546.32,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
