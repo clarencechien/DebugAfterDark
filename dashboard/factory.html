@@ -285,7 +285,7 @@ function backupNote(d){
 var fullSig = null;   // 上一次「全部讀完」的資料，用來說「資料沒變」
 function render(d, o){
   var sig = JSON.stringify(d), full = !o.cached && !o.partial, same = sig === fullSig, el = document.getElementById("loaded");
-  if(full){ try { localStorage.setItem(CACHE_KEY, JSON.stringify({at: Date.now(), d: d})); } catch(e) {} }
+  if(full) saveMemo(CACHE_KEY, {at: Date.now(), d: d, ages: ages});
   if(full || o.cached){ fullSig = sig; lastData = JSON.parse(sig); }   // _render 會改到資料，留一份乾淨的給下次先畫
   if(sig !== lastSig || (full && forceRender)){
     lastSig = sig;
@@ -299,14 +299,14 @@ function render(d, o){
   if(full) forceRender = false;
   var bn = backupNote(d);
   el.textContent = o.cached ? "先顯示 "+fmtTime.format(new Date(o.cached))+" 的資料，更新中…" :
-    o.partial || fmtSec.format(new Date())+" 載入，花了 "+o.took+(same ? "（資料沒變）" : "");
+    o.partial || fmtSec.format(new Date())+" 載入：最新狀態 "+o.fast+"・全部 "+o.took+(same ? "（資料沒變）" : "");
   el.classList.toggle("stale", !!bn && !o.cached); if(bn && !o.cached) el.textContent += "　"+bn;
 }
 // 打開時先畫上次存在這台裝置上的資料，讀完專案檔案再換成最新的（見 load：GitHub 先到先畫，專案檔案到齊再畫一次）
 function showCached(){
   try {
     var c = JSON.parse(localStorage.getItem(CACHE_KEY) || "null");
-    if(c && c.d && !lastSig) render(c.d, {cached: c.at});
+    if(c && c.d && !lastSig){ ages = c.ages || {}; render(c.d, {cached: c.at}); }
   } catch(e) {}
 }
 var REPORT_URL = "https://claude.ai/artifact/TiWp48ojRAq9K5QRUZk1uJ";   // 成效報表（每週一更新，獨立的成品）
@@ -890,18 +890,22 @@ function plainMd(s){return String(s||"").replace(/\[([^\]]+)\]\([^)]+\)/g,"$1").
 function cells(line){return line.trim().replace(/^\||\|$/g,"").split("|").map(function(c){return c.trim();});}
 function isSep(c){return c.every(function(x){return /^:?-+:?$/.test(x);});}
 function path(rel){return (base || "") + rel;}
-// 專案檔案同時最多發 4 個請求；被限流（rate_limited）就減半（最少一次一個）、等 retryAfterMs 再試，最多 6 次。
+// 專案檔案同時最多發 4 個請求；被限流（rate_limited）就減半（最少一次一個）、等 retryAfterMs 再試，最多 6 次；連續 10 次順利再加回一個。
 // first：插到最前面（讀不到 GitHub 時的備份檔，最先要畫的東西）
-var waiting = [], active = 0, maxActive = 4, pauseUntil = 0, pumpTimer = null;
+// 每個請求記下名字、排隊多久、花多久、被限流幾次，畫在「其他 → 這次載入的細節」
+function newStats(){ return {t0: Date.now(), calls: [], limited: 0, saved: [], reused: [], gh: []}; }
+var stats = newStats();
+var waiting = [], active = 0, maxActive = 4, pauseUntil = 0, pumpTimer = null, okRun = 0;
 function pump(){
   var hold = pauseUntil - Date.now();
   if(hold > 0){ if(!pumpTimer) pumpTimer = setTimeout(function(){ pumpTimer = null; pump(); }, hold); return; }
   while(active < maxActive && waiting.length) (function(job){
     active++;
-    Promise.resolve().then(job.fn).then(function(r){ active--; job.ok(r); pump(); }, function(e){
-      active--;
+    var st = Date.now(), note = function(err){ job.stats.calls.push({name: job.name || "", wait: st - job.at, ms: Date.now() - st, err: err || ""}); };
+    Promise.resolve().then(job.fn).then(function(r){ active--; note(); if(++okRun >= 10 && maxActive < 4){ maxActive++; okRun = 0; } job.ok(r); pump(); }, function(e){
+      active--; note((e && e.code) || "error"); if(e && e.code === "rate_limited") job.stats.limited++;
       if(e && e.code === "rate_limited" && job.tries++ < 6){
-        maxActive = Math.max(1, Math.floor(maxActive / 2));
+        okRun = 0; if(Date.now() >= pauseUntil) maxActive = Math.max(1, Math.floor(maxActive / 2));   // 同一波限流只減半一次
         pauseUntil = Math.max(pauseUntil, Date.now() + Math.max(500, e.retryAfterMs || 0) * (job.tries > 3 ? 2 : 1));
         waiting.unshift(job);
       } else job.no(e);
@@ -909,22 +913,26 @@ function pump(){
     });
   })(waiting.shift());
 }
-function call(fn, first){
-  return new Promise(function(ok, no){ var job = {fn: fn, ok: ok, no: no, tries: 0}; if(first) waiting.unshift(job); else waiting.push(job); pump(); });
+function call(fn, first, name){
+  return new Promise(function(ok, no){ var job = {fn: fn, ok: ok, no: no, tries: 0, name: name, at: Date.now(), stats: stats}; if(first) waiting.unshift(job); else waiting.push(job); pump(); });
 }
-function readText(rel, first){return call(function(){return files.read(path(rel));}, first).then(function(r){return dec.decode(r.bytes);});}
+function readText(rel, first){return call(function(){return files.read(path(rel));}, first, "讀 "+rel).then(function(r){return dec.decode(r.bytes);});}
 function readJson(rel, first){return readText(rel, first).then(function(t){return JSON.parse(t);});}
 function listAll(rel, recursive){
   var out = [];
   function page(cursor){
     var o = {path: path(rel), recursive: !!recursive}; if(cursor) o.cursor = cursor;
-    return call(function(){return files.list(o);}).then(function(r){out = out.concat(r.entries); return r.cursor ? page(r.cursor) : out;});
+    return call(function(){return files.list(o);}, false, "列 "+rel).then(function(r){out = out.concat(r.entries); return r.cursor ? page(r.cursor) : out;});
   }
   return page();
 }
 // 存在瀏覽器裡的小抄（存不進去就當沒有）
 function memo(key){ try { return JSON.parse(localStorage.getItem(key) || "null") || {}; } catch(e) { return {}; } }
-function saveMemo(key, v){ try { localStorage.setItem(key, JSON.stringify(v)); } catch(e) {} }
+function saveMemo(key, v){
+  var t = JSON.stringify(v);
+  try { localStorage.setItem(key, t); stats.saved.push([key.replace("factory-dashboard-", ""), Math.round(t.length/1024)+" KB"]); }
+  catch(e) { stats.saved.push([key.replace("factory-dashboard-", ""), "存不進去（"+Math.round(t.length/1024)+" KB，"+(e && e.name || e)+"）"]); }
+}
 // 研究產出的檔案清單：只列「週資料夾」和它的下一層（api/ 等），不列 Q37-data/ 這種原始資料夾（檔案有兩千多個，頁面用不到）。
 // 兩週以前的週資料夾幾乎不會再變，清單一天讀一次
 var RUNS_KEY = "factory-dashboard-runs";
@@ -949,7 +957,7 @@ function listRuns(){
 }
 function findBase(){
   // 專案檔案的路徑寫法由平台決定（可能有前綴），從最上層找 research 資料夾推出前綴
-  return call(function(){return files.list({});}).then(function(r){
+  return call(function(){return files.list({});}, false, "列最上層").then(function(r){
     var hit = r.entries.filter(function(e){return e.isDirectory && /(^|\/)(research|factory)\/?$/.test(e.path);})[0];
     base = hit ? hit.path.replace(/(research|factory)\/?$/,"") : "";
   });
@@ -969,7 +977,8 @@ function isoWeek(d){
   return y + "-W" + (w < 10 ? "0" : "") + w;
 }
 
-function loadResearch(){
+// prev：10 分鐘內讀過的研究資料；有的話只重讀題庫（questions.md），產出清單、費用、來源沿用
+function loadResearch(prev){
   var res = {questions: [], candidates: [], remakes: [], remakeFiles: {}, ledger: [], runs: [], cost: {total: 0, budget: 100, cap: 90, weeks: {}, months: {}, days: {}, runs: [], last: null}, generated: null};
   var newest = 0;
   // 題庫格式還在調：每張表用自己的表頭對欄位（問題、類別、狀態、加入日），對不到就退回位置；編號 Qnn 是正式題、Cnnn 是候選
@@ -999,6 +1008,10 @@ function loadResearch(){
                   status: isCand ? "候選" : col(["狀態"], c.length-1), added: col(["加入日"], null), url: lk ? lk[1] : null};
       (isCand ? res.candidates : res.questions).push(item);
     });
+  });
+  if(prev) return q.then(function(){
+    ["runs","cost","gpt","gptDrafts","readiness","sources","remakeFiles","generated"].forEach(function(k){ if(prev[k] !== undefined) res[k] = prev[k]; });
+    return res;
   });
   // 冷飯研究稿的編號跟重製清單的 # 不同，用開頭「重製自」裡的報告 slug 對回清單
   // 題庫已經有冷飯 R 列（研究稿連結在題庫裡）就不用再一份份讀冷飯稿；只有舊版題庫沒有 R 列時才讀
@@ -1089,7 +1102,7 @@ function loadShorts(){
     var old = memo(SHORTS_KEY), keep = {}, t0 = Date.now();
     return Promise.all(mds.map(function(e){
       var k = e.size+"|"+(e.createdAt || ""), c = old[e.path];
-      var got = c && c.k === k && t0 - c.at < DAY ? Promise.resolve(c) : call(function(){return files.read(e.path);}).then(function(r){
+      var got = c && c.k === k && t0 - c.at < DAY ? Promise.resolve(c) : call(function(){return files.read(e.path);}, false, "讀 "+e.path).then(function(r){
         var md = dec.decode(r.bytes), c2 = {k: k, at: t0, o: null};
         var m = md.match(/排定時間[^\n]*?(\d{1,2})\/(\d{1,2})[^\n]*?(\d{1,2}):(\d{2})/); if(!m) return c2;
         var mm = Number(m[1]), y = yr;
@@ -1210,7 +1223,9 @@ function jsonFromToolResult(res, key){
 // 第一次打開時別的授權視窗開著會回 rate_limited，等一下再試，不要馬上當成讀不到
 var filesReady = null;
 function ghFile(m, p, tries){
-  return m.callTool(GH.server, "get_file_contents", {owner: GH.owner, repo: GH.repo, path: p, ref: GH.ref}, {cache: false}).catch(function(e){
+  var st = Date.now(), S = stats;
+  return m.callTool(GH.server, "get_file_contents", {owner: GH.owner, repo: GH.repo, path: p, ref: GH.ref}, {cache: false}).then(function(x){ S.gh.push([p, Date.now() - st, ""]); return x; }, function(e){
+    S.gh.push([p, Date.now() - st, (e && e.code) || "error"]);
     if(!(e && e.code === "rate_limited") || (tries || 0) >= 4) throw e;
     return new Promise(function(ok){ setTimeout(ok, Math.max(800, e.retryAfterMs || 0)); }).then(function(){ return ghFile(m, p, (tries || 0) + 1); });
   });
@@ -1250,7 +1265,7 @@ function loadLocalEps(maxEp){
     var dirs = es.filter(function(e){ var m = e.isDirectory && /(^|\/)ep(\d+)\/?$/.exec(e.path); return m && Number(m[2]) > maxEp; });
     return Promise.all(dirs.map(function(d){
         var num = Number(/ep(\d+)\/?$/.exec(d.path)[1]), ep = "EP"+(num < 10 ? "0" : "")+num;
-        return call(function(){ return files.list({path: d.path.replace(/\/$/,"")}); }).then(function(r){
+        return call(function(){ return files.list({path: d.path.replace(/\/$/,"")}); }, false, "列 "+d.path).then(function(r){
           var fs = (r.entries || []).filter(function(f){ return !f.isDirectory; });
           // 試聽稿：有套版的 epNN-review.html（tools/review_html.py 產的，時間可以點）就開它，沒有才開 .md
           var mp3 = fs.filter(function(f){ return /\.mp3$/.test(f.path); })[0], rev = fs.filter(function(f){ return /-review\.md$/.test(f.path); })[0];
@@ -1258,7 +1273,7 @@ function loadLocalEps(maxEp){
           var item = {ep: ep, number: num, title: "", stage: mp3 ? "等試聽" : "製作中", audio: !!mp3, review: "⬜", local: true, reviewFile: revHtml ? revHtml.path : rev ? rev.path : null, mp3: mp3 ? mp3.path : null,
                       at: mp3 && mp3.createdAt ? mp3.createdAt : null};
           if(!rev) return item;
-          return call(function(){ return files.read(rev.path, {length: 600}); }).then(function(x){
+          return call(function(){ return files.read(rev.path, {length: 600}); }, false, "讀 "+rev.path).then(function(x){
             var h = /^#\s+EP\d+\s+(.+?)(（[^）]*）)?\s*$/m.exec(dec.decode(x.bytes)); if(h) item.title = h[1];
             return item;
           }, function(){ return item; });
@@ -1298,8 +1313,34 @@ function withLocal(repo, loc){
 // 先到先顯示：GitHub 的 repo.json、view.json（待辦、數字、各區階段）一到就畫，其他用上次的資料頂著；
 // 專案檔案（研究、Shorts、影片成品、流量、花費）全部到齊再畫一次
 var lastData = null, loadSeq = 0;
+// 不常變的來源：這麼多分鐘內讀過就沿用上次的（最新階段看 GitHub 的狀態檔，不靠這些）。「全部重讀」按鈕會略過這張表
+var KEEP_MIN = {research: 10, shorts: 10, videoLocal: 10, usage: 10, traffic: 60}, ages = {}, forceAll = false;
+var SRC_NAME = {research: "研究產出清單", shorts: "Shorts 清單", videoLocal: "影片成品", usage: "用量紀錄", traffic: "成效摘要"};
+function source(k, get){
+  var had = lastData && lastData[k] && !lastData[k].error ? lastData[k] : null, age = Date.now() - (ages[k] || 0);
+  if(!forceAll && had && age >= 0 && age < KEEP_MIN[k]*60000){ stats.reused.push([SRC_NAME[k], Math.round(age/60000)]); return k === "research" ? loadResearch(JSON.parse(JSON.stringify(had))) : Promise.resolve(had); }
+  var t = Date.now();
+  return get().then(function(v){ if(v && !v.error) ages[k] = t; return v; });
+}
+function loadInfo(o){
+  var el = document.getElementById("more"); if(!el) return;
+  var S = stats, ok = S.calls.slice().sort(function(a,b){ return b.ms - a.ms; }), sum = ok.reduce(function(a,c){ return a + c.ms; }, 0), sec = function(ms){ return (ms/1000).toFixed(1)+" 秒"; };
+  var old = document.getElementById("loadinfo"), open = old && old.open; if(old) old.remove();
+  var det = document.createElement("details"); det.id = "loadinfo"; det.open = !!open;
+  det.innerHTML = '<summary>這次載入的細節</summary><ul class="rows">'+[
+    ["最新狀態", o.fast+"；"+(S.gh.map(function(g){ return g[0]+" "+sec(g[1])+(g[2] ? "（"+g[2]+"）" : ""); }).join("、") || "沒讀 GitHub")],
+    ["全部讀完", o.took],
+    ["專案檔案", ok.length+" 次請求，平均 "+sec(ok.length ? sum/ok.length : 0)+"；被限流 "+S.limited+" 次，最後同時發 "+maxActive+" 個"],
+    ["最慢的", ok.slice(0,5).map(function(c){ return c.name+" "+sec(c.ms)+(c.err ? "（"+c.err+"）" : ""); }).join("；") || "—"],
+    ["沿用上次", S.reused.map(function(x){ return x[0]+"（"+x[1]+" 分鐘前）"; }).join("、") || "沒有"],
+    ["存在瀏覽器", S.saved.map(function(x){ return x[0]+" "+x[1]; }).join("、") || "沒有"]
+  ].map(function(x){ return '<li><div class="when">'+esc(x[0])+'</div><div class="body">'+esc(x[1])+'</div></li>'; }).join("")+
+    '</ul><div class="opens"><button type="button" id="reloadall">全部重讀</button></div>';
+  el.appendChild(det);
+  document.getElementById("reloadall").addEventListener("click", function(){ forceRender = true; forceAll = true; load(); });
+}
 function load(){
-  var seq = ++loadSeq, t0 = Date.now(), done = false; lastLoad = t0;
+  var seq = ++loadSeq, t0 = Date.now(), done = false, fast = null; lastLoad = t0; stats = newStats();
   var secs = function(){ return Math.max(1, Math.round((Date.now() - t0) / 1000))+" 秒"; };
   var loaded = document.getElementById("loaded");
   var btn = document.getElementById("reload"); btn.disabled = true; btn.textContent = "更新中…";
@@ -1311,21 +1352,23 @@ function load(){
   });
   var repoP = soft(loadRepo()), viewP = soft(loadView());
   Promise.all([repoP, viewP]).then(function(g){
+    fast = secs();
     if(seq !== loadSeq || done || !g[0]) return;
     var L = lastData || {};
     render({repo: withLocal(g[0], L.local), local: L.local, research: L.research || null, shorts: L.shorts || null, usage: L.usage || null, videoLocal: L.videoLocal || null, view: g[1], traffic: L.traffic || null, base: base, pending: !lastData},
-           {partial: "狀態已更新（"+secs()+"），其他"+(lastData ? "更新中…" : "讀取中…")});
+           {partial: "最新狀態 "+fast+"，其他"+(lastData ? "更新中…" : "讀取中…")});
   }).catch(function(e){ console.warn("partial render", e); });
   filesReady.then(function(){
     var localP = repoP.then(function(repo){
       var maxEp = ((repo && repo.episodes) || []).reduce(function(m, e){ var n = Number(String(e.ep).replace(/\D/g,"")); return n > m ? n : m; }, 0);
       return maxEp ? soft(loadLocalEps(maxEp)) : null;
     });
-    return Promise.all([repoP, localP, soft(loadVideoLocal()), soft(loadShorts()), soft(loadResearch()), viewP, loadTraffic().catch(function(e){ return {error: (e && (e.code || e.message)) || String(e)}; }), soft(loadUsage())]);
+    return Promise.all([repoP, localP, soft(source("videoLocal", loadVideoLocal)), soft(source("shorts", loadShorts)), soft(source("research", loadResearch)), viewP, source("traffic", loadTraffic).catch(function(e){ return {error: (e && (e.code || e.message)) || String(e)}; }), soft(source("usage", loadUsage))]);
   }).then(function(r){
     if(seq !== loadSeq) return;
     done = true;
-    render({repo: withLocal(r[0], r[1]), local: r[1], videoLocal: r[2], shorts: r[3], research: r[4], view: r[5], traffic: r[6], usage: r[7], base: base}, {took: secs()});
+    render({repo: withLocal(r[0], r[1]), local: r[1], videoLocal: r[2], shorts: r[3], research: r[4], view: r[5], traffic: r[6], usage: r[7], base: base}, {took: secs(), fast: fast});
+    forceAll = false; loadInfo({took: secs(), fast: fast});
   }).catch(function(e){
     if(seq !== loadSeq) return;
     var msg = e && e.code === "not_granted" ? "你沒有允許這個頁面讀專案檔案。到頁面右上角的權限設定打開，再按重新整理。" : (e && e.message) || String(e);
@@ -1366,7 +1409,7 @@ function setAudio(mp3){
   if(audioUrl){ URL.revokeObjectURL(audioUrl); audioUrl = null; }
   vaudio.pause(); vaudio.removeAttribute("src"); vaudio.hidden = !mp3;
   if(!mp3) return;
-  call(function(){ return files.read(mp3); }).then(function(r){
+  call(function(){ return files.read(mp3); }, true, "打開 "+mp3).then(function(r){
     if(vpath === null || vaudio.hidden) return;
     audioUrl = URL.createObjectURL(new Blob([r.bytes], {type: "audio/mpeg"})); vaudio.src = audioUrl;
   }).catch(function(e){ console.warn("mp3", e); vaudio.hidden = true; });
@@ -1380,7 +1423,7 @@ function openDoc(p, title, mp3){
   vpath = p; document.getElementById("vtitle").textContent = title;
   vbody.className = "vb"; vbody.innerHTML = '<p class="muted">讀取中…</p>'; viewer.hidden = false; vframe = null;
   setAudio(mp3 || null);
-  call(function(){return files.read(p);}).then(function(r){
+  call(function(){return files.read(p);}, true, "打開 "+p).then(function(r){
     var media = /\.(mp4|png|jpe?g)$/i.exec(p);
     if(media){   // 影片版、預覽總表、縮圖：讀進來做成 blob 給 <video>／<img>
       var mt = {mp4: "video/mp4", png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg"}[media[1].toLowerCase()];
