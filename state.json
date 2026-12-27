@@ -6579,16 +6579,25 @@
   },
   "Q189": {
    "kind": "report",
-   "stage": "研究中",
+   "stage": "等你看",
    "route": "gpt",
-   "updatedAt": "2026-12-27T20:51:33+08:00",
+   "updatedAt": "2026-12-27T21:22:39+08:00",
    "updatedBy": "api_draft.py",
    "trust": "B",
    "files": {
-    "draft": "research/gpt-drafts/Q189-draft.md"
+    "draft": "research/gpt-drafts/Q189-draft.md",
+    "report": "research/runs/2026-W52/api/Q189-report.html"
    },
    "title": "「AI 駭客海嘯」真的來了嗎？多少能算在 AI 頭上",
-   "priority": 84
+   "priority": 84,
+   "version": "v1",
+   "waitingOn": {
+    "who": "clarence",
+    "what": "看 Q189 報告 v1",
+    "where": "自動研究 thread",
+    "say": "Q189 可以上（或說要改哪裡）",
+    "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
+   }
   },
   "Q190": {
    "kind": "report",
