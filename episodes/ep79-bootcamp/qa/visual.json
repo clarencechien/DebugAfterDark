@@ -1,0 +1,112 @@
+{
+ "file": "/root/ep79/out.mp4",
+ "duration": 428.2,
+ "model": "gemini-decision-2",
+ "input_tokens": 153776,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "simplified": 0.028,
+    "production_trace": 0.037,
+    "text_overlap": 0.026,
+    "tofu": 0.035,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "text_overlap": 0.021,
+    "production_trace": 0.007,
+    "advice": 0.003,
+    "simplified": 0.061,
+    "tofu": 0.01
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "text_overlap": 0.048,
+    "advice": 0.003,
+    "production_trace": 0.009,
+    "simplified": 0.014,
+    "tofu": 0.01
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "text_overlap": 0.084,
+    "simplified": 0.033,
+    "tofu": 0.015,
+    "advice": 0.004,
+    "production_trace": 0.019
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "production_trace": 0.089,
+    "tofu": 0.008,
+    "advice": 0.003,
+    "text_overlap": 0.015,
+    "simplified": 0.027
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "advice": 0.004,
+    "production_trace": 0.022,
+    "simplified": 0.04,
+    "text_overlap": 0.143,
+    "tofu": 0.008
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "production_trace": 0.122,
+    "simplified": 0.022,
+    "advice": 0.004,
+    "tofu": 0.007,
+    "text_overlap": 0.018
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 428.2,
+   "p": {
+    "advice": 0.005,
+    "production_trace": 0.073,
+    "simplified": 0.038,
+    "text_overlap": 0.028,
+    "tofu": 0.011
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep79/out.srt",
+   "line": 247,
+   "word": "三",
+   "text": "這第三個"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep79-bootcamp/video/visuals.json",
+   "line": 1,
+   "word": "七",
+   "text": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉"
+  }
+ ]
+}
