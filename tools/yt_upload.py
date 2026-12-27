@@ -261,7 +261,8 @@ def record_state(a, key, vid, status):
             pass
     stage = "已上線" if status.get("privacyStatus") == "public" else "已排程" if pub else "已上傳"
     S.try_set(item, why="yt_upload 上傳成功" + ("（重傳）" if a.force else ""), by="yt_upload.py",
-              stage=stage, sets=sets, parent=f"ep{int(m.group(1)):02d}")
+              stage=stage, sets=sets, parent=f"ep{int(m.group(1)):02d}",
+              clear_wait=True)   # 「看片，回 ok 就上傳」在上傳成功時就做完了
 
 
 def sha256(path):
