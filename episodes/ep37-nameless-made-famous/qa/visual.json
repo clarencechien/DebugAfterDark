@@ -1,0 +1,153 @@
+{
+ "file": "/root/ep37/out.mp4",
+ "duration": 588.0,
+ "model": "gemini-decision-2",
+ "input_tokens": 210452,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "advice": 0.004,
+    "tofu": 0.513,
+    "production_trace": 0.686,
+    "text_overlap": 0.028,
+    "simplified": 0.019
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "advice": 0.003,
+    "simplified": 0.024,
+    "tofu": 0.01,
+    "text_overlap": 0.014,
+    "production_trace": 0.006
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "text_overlap": 0.02,
+    "production_trace": 0.008,
+    "simplified": 0.022,
+    "advice": 0.003,
+    "tofu": 0.011
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "production_trace": 0.007,
+    "advice": 0.004,
+    "simplified": 0.034,
+    "text_overlap": 0.016,
+    "tofu": 0.009
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "tofu": 0.007,
+    "simplified": 0.027,
+    "advice": 0.004,
+    "text_overlap": 0.019,
+    "production_trace": 0.006
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "advice": 0.004,
+    "text_overlap": 0.075,
+    "production_trace": 0.01,
+    "tofu": 0.008,
+    "simplified": 0.036
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "tofu": 0.009,
+    "advice": 0.004,
+    "simplified": 0.089,
+    "text_overlap": 0.014,
+    "production_trace": 0.007
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "production_trace": 0.008,
+    "tofu": 0.008,
+    "text_overlap": 0.021,
+    "simplified": 0.019,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 540.0,
+   "p": {
+    "tofu": 0.01,
+    "advice": 0.005,
+    "production_trace": 0.006,
+    "text_overlap": 0.048,
+    "simplified": 0.02
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 588.0,
+   "p": {
+    "production_trace": 0.007,
+    "advice": 0.005,
+    "tofu": 0.008,
+    "text_overlap": 0.024,
+    "simplified": 0.037
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "tofu",
+   "start": 0.0,
+   "end": 60.0,
+   "p": 0.513
+  },
+  {
+   "check": "production_trace",
+   "start": 0.0,
+   "end": 60.0,
+   "p": 0.686
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep37/out.srt",
+   "line": 341,
+   "word": "二",
+   "text": "第二個"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep37/out.srt",
+   "line": 384,
+   "word": "三",
+   "text": "第三個"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep37/out.srt",
+   "line": 429,
+   "word": "四",
+   "text": "第四個是股東"
+  }
+ ]
+}

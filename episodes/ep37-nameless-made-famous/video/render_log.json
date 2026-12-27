@@ -1,0 +1,696 @@
+{
+ "episode": "ep37-nameless-made-famous",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 35.26,
+   "gap_silence": [
+    3.12,
+    3.76
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 35.86,
+   "end": 44.98,
+   "method": "cross-correlation, peak ratio 11.3",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 45.58,
+   "fit": 45.58,
+   "end": 94.01,
+   "gap_silence": [
+    44.63,
+    45.6
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_craft",
+   "start": 94.61,
+   "fit": 94.61,
+   "end": 145.84,
+   "gap_silence": [
+    93.69,
+    94.68
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_craft2",
+   "start": 146.44,
+   "fit": 146.45,
+   "end": 187.83,
+   "gap_silence": [
+    145.49,
+    146.44
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_cost",
+   "start": 188.43,
+   "fit": 188.43,
+   "end": 250.61,
+   "gap_silence": [
+    187.45,
+    188.43
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_split",
+   "start": 251.21,
+   "fit": 251.22,
+   "end": 295.01,
+   "gap_silence": [
+    250.28,
+    251.21
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_company",
+   "start": 295.61,
+   "fit": 295.61,
+   "end": 342.77,
+   "gap_silence": [
+    294.68,
+    295.88
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_buyout",
+   "start": 343.37,
+   "fit": 343.37,
+   "end": 394.76,
+   "gap_silence": [
+    342.41,
+    343.58
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_parent",
+   "start": 395.36,
+   "fit": 395.36,
+   "end": 441.96,
+   "gap_silence": [
+    394.42,
+    395.56
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_risk",
+   "start": 442.56,
+   "fit": 442.56,
+   "end": 498.12,
+   "gap_silence": [
+    441.64,
+    442.58
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_others",
+   "start": 498.72,
+   "fit": 498.72,
+   "end": 548.27,
+   "gap_silence": [
+    497.73,
+    498.83
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_statement",
+   "start": 548.87,
+   "fit": 548.87,
+   "end": 597.58,
+   "gap_silence": [
+    547.86,
+    549.07
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_outro",
+   "start": 598.18,
+   "fit": 598.18,
+   "end": 636.7,
+   "gap_silence": [
+    597.27,
+    598.26
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "《黑白大廚》連兩季／拿 Netflix 第一名",
+     "video_t": 0.05,
+     "speech_onset_video_t": 0.16,
+     "error_s": 0.11
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 632.34,
+     "speech_onset_video_t": 632.34,
+     "error_s": 0.0
+    },
+    {
+     "point": "數字句",
+     "cue": "30年換過好幾次名字／版權跟著出錢的人走",
+     "video_t": 46.34,
+     "speech_onset_video_t": 45.25,
+     "error_s": 1.09
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "上一集我們說／韓劇片尾那一行製作著作",
+     "video_t": 41.98,
+     "speech_onset_video_t": 42.01,
+     "error_s": 0.03
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "也有2個問題／查不清",
+     "video_t": 615.06,
+     "speech_onset_video_t": 615.07,
+     "error_s": 0.01
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 186,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 13,
+   "shortest_s": 32.3,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 39,
+   "problems": []
+  },
+  "figures": {
+   "count": 10,
+   "rows": [
+    {
+     "seg": "s01_recap",
+     "figure": "visuals/chart-road.png",
+     "t": 80.74,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_craft",
+     "figure": "visuals/chart-line.png",
+     "t": 118.01,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_cost",
+     "figure": "visuals/chart-budget.png",
+     "t": 208.07,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_split",
+     "figure": "visuals/chart-four.png",
+     "t": 250.73,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_split",
+     "figure": "visuals/chart-chef.png",
+     "t": 267.93,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_buyout",
+     "figure": "visuals/chart-flow.png",
+     "t": 370.29,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_parent",
+     "figure": "visuals/chart-parent.png",
+     "t": 417.4,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_risk",
+     "figure": "visuals/chart-risk.png",
+     "t": 443.28,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_others",
+     "figure": "visuals/chart-others.png",
+     "t": 496.72,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_statement",
+     "figure": "visuals/chart-bill.png",
+     "t": 546.77,
+     "source": "〈手藝帶得走，版權帶不走〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "店裡全被訂滿",
+   "t": 4.45,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "聲請重整",
+   "t": 14.29,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "好處進了誰口袋？",
+   "t": 19.69,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "只帶得走手藝",
+   "t": 29.37,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "版權跟著錢走",
+   "t": 48.38,
+   "source": "EP36",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "另組新公司",
+   "t": 67.34,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "figure": "visuals/chart-road.png",
+   "t": 80.74,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_craft",
+   "value": "把無名者推上台",
+   "t": 108.45,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_craft",
+   "figure": "visuals/chart-line.png",
+   "t": 118.01,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_craft",
+   "value": "無名加上階級",
+   "t": 139.69,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_craft2",
+   "value": "職業廚師",
+   "t": 146.04,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_craft2",
+   "value": "500–600 位",
+   "t": 156.16,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_craft2",
+   "value": "你會像秋成勳",
+   "t": 168.28,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_craft2",
+   "value": "找無名者",
+   "t": 176.08,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cost",
+   "value": "1270 萬次",
+   "t": 198.07,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cost",
+   "figure": "visuals/chart-budget.png",
+   "t": 208.07,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_cost",
+   "value": "連那個都不到",
+   "t": 234.63,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cost",
+   "value": "幾乎沒有片酬",
+   "t": 244.51,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_split",
+   "figure": "visuals/chart-four.png",
+   "t": 250.73,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_split",
+   "value": "在 Netflix 手上",
+   "t": 260.69,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_split",
+   "figure": "visuals/chart-chef.png",
+   "t": 267.93,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_split",
+   "value": "不經過平台",
+   "t": 288.71,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_company",
+   "value": "固定利潤",
+   "t": 299.81,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_company",
+   "value": "111 萬訂閱",
+   "t": 315.81,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_company",
+   "value": "第一站拍台灣",
+   "t": 323.45,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_company",
+   "value": "23%",
+   "t": 330.25,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_buyout",
+   "value": "115 億韓圜",
+   "t": 346.36,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_buyout",
+   "value": "386 億韓圜",
+   "t": 357.69,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_buyout",
+   "figure": "visuals/chart-flow.png",
+   "t": 370.29,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_buyout",
+   "value": "是二手整理",
+   "t": 388.89,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_parent",
+   "value": "母集團聲請重整",
+   "t": 401.72,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_parent",
+   "value": "5 億美元",
+   "t": 411.52,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_parent",
+   "figure": "visuals/chart-parent.png",
+   "t": 417.4,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_parent",
+   "value": "本身好好的",
+   "t": 426.99,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_risk",
+   "figure": "visuals/chart-risk.png",
+   "t": 443.28,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_risk",
+   "value": "查出 6 件前科",
+   "t": 463.6,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_risk",
+   "value": "厲害的人就這麼多",
+   "t": 473.6,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_risk",
+   "value": "同店揪團組隊",
+   "t": 486.6,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_others",
+   "figure": "visuals/chart-others.png",
+   "t": 496.72,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_others",
+   "value": "1 分鐘賣完",
+   "t": 516.43,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_others",
+   "value": "不在他名下",
+   "t": 524.2,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_others",
+   "value": "0–1%",
+   "t": 530.92,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_statement",
+   "figure": "visuals/chart-bill.png",
+   "t": 546.77,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s11_statement",
+   "value": "版權跟著錢走",
+   "t": 576.55,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_statement",
+   "value": "才有立場談",
+   "t": 584.0,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_statement",
+   "value": "買家撐不撐得住",
+   "t": 590.67,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "分到 4 個地方",
+   "t": 597.62,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "查不清、會用完",
+   "t": 611.9,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_outro",
+   "value": "只有手藝和人",
+   "t": 618.62,
+   "source": "〈手藝帶得走，版權帶不走〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "《黑白大廚》全球第一，母集團卻重整"
+  },
+  {
+   "t": 32.26,
+   "name": "綜藝製作人一個接一個離開電視台"
+  },
+  {
+   "t": 91.01,
+   "name": "尹賢俊：專門把沒名氣的人推上舞台"
+  },
+  {
+   "t": 142.84,
+   "name": "黑湯匙不是素人：開拍前見了 500–600 位廚師"
+  },
+  {
+   "t": 184.83,
+   "name": "製作費和參賽酬勞（業界推估）"
+  },
+  {
+   "t": 247.61,
+   "name": "好處分到哪：平台和廚師"
+  },
+  {
+   "t": 292.01,
+   "name": "製作公司留得住的是人"
+  },
+  {
+   "t": 339.77,
+   "name": "中央集團收購：把手藝換成現金"
+  },
+  {
+   "t": 391.76,
+   "name": "母集團聲請重整"
+  },
+  {
+   "t": 438.96,
+   "name": "無名者的 2 個問題：查不清、會用完"
+  },
+  {
+   "t": 495.12,
+   "name": "另外 3 位王牌製作人"
+  },
+  {
+   "t": 545.27,
+   "name": "把戶頭攤開來看"
+  },
+  {
+   "t": 594.58,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}
