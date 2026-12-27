@@ -754,6 +754,10 @@ function _render(d){
   if(vx.length) vl_html += '<h3>實驗</h3>'+rowsOf(vx, function(e){ var late = e.next_review && e.next_review <= today; return '<li><div class="when">'+esc(e.next_review ? e.next_review.slice(5).replace("-","/") : "—")+'</div><div class="body"><div class="t">'+esc(e.name)+'</div>'+(late ? chip("該判讀了","bad") : chip({running:"進行中",planned:"準備中",paused:"暫停"}[e.status] || e.status))+'</div></li>'; });
   // 流程圖：repo 的 docs/video-version-flow.svg，複製一份在專案檔案 factory/ 給這裡開
   vl_html += '<div class="opens">'+openBtn(path("factory/video-version-flow.svg"), "影片版製作流程圖", "看流程圖")+'</div>';
+  // 等你處理的影片和 Short（狀態檔 waitingOn）：看片、設相關影片…；選單「影片」的數字就是這份清單的筆數
+  var vWait = ((view && view.waiting) || []).filter(function(w){ return /^ep\d+-(video|short)$/.test(w.id || ""); });
+  if(vWait.length) vl_html = '<h3>等你（'+vWait.length+'）</h3>'+rowsOf(vWait, function(w){
+    return '<li><div class="when">'+esc(w.id.replace(/^ep(\d+)-.*$/, "EP$1"))+'</div><div class="body"><div class="t">'+(w.link ? link(w.what, w.link) : esc(w.what))+'</div><div class="sub">'+esc([w.where, w.say].filter(Boolean).join("；"))+'</div></div></li>'; })+vl_html;
   html += '<section id="video">'+sectionHead("影片版線",repo,5,via)+vl_html+'</section>';
 
   // ── 5. 其他（收起來）──
@@ -869,7 +873,8 @@ function _render(d){
     det.appendChild(sum); parts.forEach(function(x){ det.appendChild(x); });
     h.parentNode.replaceChild(det, h);
   });
-  buildNav({next: todo.length, research: toReview.length, news: artTodo.filter(function(a){ return a.waitingOn && a.waitingOn.who === "clarence"; }).length, drift: driftN});
+  // 數字＝那一區裡等你動手的筆數（Podcast：等試聽＋等合併）
+  buildNav({next: todo.length, research: toReview.length, podcast: listening.length + merging.length, video: vWait.length, news: artTodo.filter(function(a){ return a.waitingOn && a.waitingOn.who === "clarence"; }).length, drift: driftN});
   document.getElementById("loaded").textContent = fmtSec.format(new Date())+" 載入";
 }
 
