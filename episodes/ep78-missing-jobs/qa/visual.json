@@ -1,0 +1,122 @@
+{
+ "file": "/root/ep78/out.mp4",
+ "duration": 380.1,
+ "model": "gemini-decision-2",
+ "input_tokens": 136446,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "production_trace": 0.418,
+    "simplified": 0.04,
+    "tofu": 0.013,
+    "text_overlap": 0.121,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "production_trace": 0.006,
+    "advice": 0.003,
+    "simplified": 0.028,
+    "tofu": 0.011,
+    "text_overlap": 0.018
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "text_overlap": 0.03,
+    "production_trace": 0.006,
+    "tofu": 0.01,
+    "advice": 0.003,
+    "simplified": 0.02
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "advice": 0.003,
+    "tofu": 0.008,
+    "simplified": 0.02,
+    "production_trace": 0.006,
+    "text_overlap": 0.02
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "advice": 0.003,
+    "simplified": 0.015,
+    "production_trace": 0.005,
+    "tofu": 0.008,
+    "text_overlap": 0.017
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "advice": 0.003,
+    "text_overlap": 0.031,
+    "production_trace": 0.008,
+    "tofu": 0.007,
+    "simplified": 0.036
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 380.1,
+   "p": {
+    "text_overlap": 0.017,
+    "simplified": 0.02,
+    "tofu": 0.007,
+    "advice": 0.003,
+    "production_trace": 0.005
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep78/out.srt",
+   "line": 51,
+   "word": "二",
+   "text": "我們就把第二個翻出來看"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "/root/ep78/out.srt",
+   "line": 83,
+   "word": "二",
+   "text": "第二個"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep78-missing-jobs/video/visuals.json",
+   "line": 1,
+   "word": "六",
+   "text": "〈出口多了快六成，多出來的工作大半不在新聞裡〉"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep78-missing-jobs/video/visuals.json",
+   "line": 17,
+   "word": "二",
+   "text": "今晚把第二個翻出來"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep78-missing-jobs/video/visuals.json",
+   "line": 22,
+   "word": "二",
+   "text": "第二個數字：常住人口"
+  }
+ ]
+}
