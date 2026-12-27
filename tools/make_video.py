@@ -234,7 +234,7 @@ def strip_end(s):
     return s.strip().rstrip("，。；：、").strip()
 
 
-KEEP_TOGETHER = ("九一 APP",)  # names a line break must not cut (EP23: 「九／一 APP」)
+KEEP_TOGETHER = ("九一 APP", "安成宰", "大約", "營收", "收視")  # names a line break must not cut (EP23: 「九／一 APP」)
 DISPLAY_KEEP = []  # visuals.json "display" keys: a spoken number cut by a line break would not get its on-screen form
 
 
@@ -287,7 +287,7 @@ def cues_for(txt, times):
         pieces, rest, off = [], body, 0
         while rest:
             take = len(rest)
-            while text_width(rest[:take]) > LINE_CHARS * 2 or (take < len(rest) and split_line(rest[:take]) is None): take -= 1
+            while text_width(rest[:take]) > LINE_CHARS * 2 or (take > 1 and split_line(rest[:take]) is None): take -= 1
             if take < len(rest):     # prefer breaking after 的/了/，
                 ends = word_ends(rest)
                 for k in range(take, max(take - 6, 1), -1):
