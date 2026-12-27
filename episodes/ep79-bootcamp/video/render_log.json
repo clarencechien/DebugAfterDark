@@ -1,0 +1,552 @@
+{
+ "episode": "ep79-bootcamp",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 41.5,
+   "gap_silence": [
+    3.14,
+    3.61
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 42.1,
+   "end": 51.22,
+   "method": "cross-correlation, peak ratio 10.1",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_drop",
+   "start": 51.82,
+   "fit": 51.82,
+   "end": 95.56,
+   "gap_silence": [
+    50.88,
+    51.83
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_tide",
+   "start": 96.16,
+   "fit": 96.18,
+   "end": 141.85,
+   "gap_silence": [
+    95.29,
+    96.16
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_jobs",
+   "start": 142.45,
+   "fit": 142.48,
+   "end": 189.66,
+   "gap_silence": [
+    141.74,
+    142.45
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_pay",
+   "start": 190.26,
+   "fit": 190.28,
+   "end": 243.59,
+   "gap_silence": [
+    189.31,
+    190.26
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_us",
+   "start": 244.19,
+   "fit": 244.21,
+   "end": 302.98,
+   "gap_silence": [
+    243.6,
+    244.19
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_taiwan",
+   "start": 303.58,
+   "fit": 303.6,
+   "end": 367.73,
+   "gap_silence": [
+    302.89,
+    303.58
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_java",
+   "start": 368.33,
+   "fit": 368.33,
+   "end": 420.56,
+   "gap_silence": [
+    367.12,
+    368.38
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_outro",
+   "start": 421.16,
+   "fit": 421.19,
+   "end": 468.21,
+   "gap_silence": [
+    419.75,
+    421.16
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你26歲／想去上 Java 班",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 464.08,
+     "speech_onset_video_t": 464.1,
+     "error_s": 0.02
+    },
+    {
+     "point": "數字句",
+     "cue": "上完課的人／從一年將近9000人",
+     "video_t": 19.56,
+     "speech_onset_video_t": 20.88,
+     "error_s": 1.32
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先講這是什麼班",
+     "video_t": 48.22,
+     "speech_onset_video_t": 48.23,
+     "error_s": 0.01
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／美國少的",
+     "video_t": 444.08,
+     "speech_onset_video_t": 444.12,
+     "error_s": 0.04
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 135,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 9,
+   "shortest_s": 38.5,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 27,
+   "problems": []
+  },
+  "figures": {
+   "count": 10,
+   "rows": [
+    {
+     "seg": "s01_drop",
+     "figure": "visuals/chart-count.png",
+     "t": 73.02,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s01_drop",
+     "figure": "visuals/chart-split.png",
+     "t": 84.66,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_tide",
+     "figure": "visuals/chart-tide.png",
+     "t": 112.8,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_jobs",
+     "figure": "visuals/chart-jobs.png",
+     "t": 151.65,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_pay",
+     "figure": "visuals/chart-pay.png",
+     "t": 200.7,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_pay",
+     "figure": "visuals/chart-hundred.png",
+     "t": 220.38,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_us",
+     "figure": "visuals/chart-us.png",
+     "t": 260.07,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_taiwan",
+     "figure": "visuals/chart-104.png",
+     "t": 314.82,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_taiwan",
+     "figure": "visuals/chart-youth.png",
+     "t": 348.54,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_java",
+     "figure": "visuals/chart-java.png",
+     "t": 379.17,
+     "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "還要新人嗎？",
+   "t": 6.0,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "少了快 7 成",
+   "t": 20.84,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "AI 害的？",
+   "t": 27.64,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "不太一樣",
+   "t": 34.48,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_drop",
+   "value": "15 到 29 歲",
+   "t": 54.38,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_drop",
+   "value": "最高補 10 萬",
+   "t": 60.3,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_drop",
+   "figure": "visuals/chart-count.png",
+   "t": 73.02,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s01_drop",
+   "figure": "visuals/chart-split.png",
+   "t": 84.66,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_tide",
+   "value": "疫情",
+   "t": 95.64,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_tide",
+   "value": "回去找工作了",
+   "t": 102.36,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_tide",
+   "figure": "visuals/chart-tide.png",
+   "t": 112.8,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_tide",
+   "value": "資料分不出來",
+   "t": 133.6,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_jobs",
+   "value": "比較難找？",
+   "t": 145.87,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_jobs",
+   "figure": "visuals/chart-jobs.png",
+   "t": 151.65,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_jobs",
+   "value": "只算早結束的",
+   "t": 165.89,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_jobs",
+   "value": "人少了",
+   "t": 173.05,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_jobs",
+   "value": "不一定同行",
+   "t": 178.77,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_pay",
+   "value": "出來的薪水",
+   "t": 190.1,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_pay",
+   "figure": "visuals/chart-pay.png",
+   "t": 200.7,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_pay",
+   "figure": "visuals/chart-hundred.png",
+   "t": 220.38,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_pay",
+   "value": "早就這樣了",
+   "t": 230.99,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_us",
+   "value": "證據在美國",
+   "t": 248.19,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_us",
+   "figure": "visuals/chart-us.png",
+   "t": 260.07,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_us",
+   "value": "不是因果",
+   "t": 281.91,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_us",
+   "value": "寫得下來的",
+   "t": 291.88,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_taiwan",
+   "value": "只到 2023",
+   "t": 304.4,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_taiwan",
+   "figure": "visuals/chart-104.png",
+   "t": 314.82,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_taiwan",
+   "value": "停在 2023",
+   "t": 336.85,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_taiwan",
+   "figure": "visuals/chart-youth.png",
+   "t": 348.54,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_taiwan",
+   "value": "目前是空的",
+   "t": 361.34,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_java",
+   "value": "還要學嗎？",
+   "t": 368.13,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_java",
+   "figure": "visuals/chart-java.png",
+   "t": 379.17,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_java",
+   "value": "AI 最會",
+   "t": 400.37,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_java",
+   "value": "移到看得懂",
+   "t": 406.63,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "AI 之前就少",
+   "t": 420.72,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "風險在出口",
+   "t": 433.12,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "某一種新人",
+   "t": 444.08,
+   "source": "〈轉職班少近七成，大半掉在 ChatGPT 之前〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "轉職班少了快 7 成，是 AI 害的嗎？"
+  },
+  {
+   "t": 38.5,
+   "name": "少掉的人，是什麼時候少的"
+  },
+  {
+   "t": 92.56,
+   "name": "疫情那一波漲潮退掉"
+  },
+  {
+   "t": 138.85,
+   "name": "AI 之後上完課的人，找得到工作嗎"
+  },
+  {
+   "t": 186.66,
+   "name": "出口的薪水：AI 之前就有的帳"
+  },
+  {
+   "t": 240.59,
+   "name": "美國少的是哪一種新人"
+  },
+  {
+   "t": 299.98,
+   "name": "台灣的軟體職缺，2024 下半年才變少"
+  },
+  {
+   "t": 364.73,
+   "name": "還要學 Java 嗎"
+  },
+  {
+   "t": 417.56,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "episode": "ep78-missing-jobs",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 30.573,
+   "gap_silence": [
+    2.846,
+    3.282
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 31.119,
+   "end": 39.41,
+   "method": "cross-correlation, peak ratio 10.4",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_two_numbers",
+   "start": 39.956,
+   "fit": 39.956,
+   "end": 76.216,
+   "gap_silence": [
+    39.092,
+    40.074
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_whose",
+   "start": 76.761,
+   "fit": 76.789,
+   "end": 125.357,
+   "gap_silence": [
+    75.798,
+    76.761
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_trend",
+   "start": 125.591,
+   "fit": 125.61,
+   "end": 163.098,
+   "gap_silence": [
+    125.247,
+    125.591
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_migrants",
+   "start": 163.321,
+   "fit": 163.339,
+   "end": 206.181,
+   "gap_silence": [
+    162.962,
+    163.321
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_age",
+   "start": 206.726,
+   "fit": 206.753,
+   "end": 247.432,
+   "gap_silence": [
+    205.69,
+    206.726
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_label",
+   "start": 247.632,
+   "fit": 247.659,
+   "end": 296.342,
+   "gap_silence": [
+    247.236,
+    247.632
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_slowdown",
+   "start": 296.463,
+   "fit": 296.463,
+   "end": 344.681,
+   "gap_silence": [
+    296.178,
+    296.581
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_outro",
+   "start": 344.88,
+   "fit": 344.898,
+   "end": 380.151,
+   "gap_silence": [
+    344.497,
+    344.88
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "今年10月／台灣出口比去年多了快6成",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 437.39,
+     "speech_onset_video_t": 437.42,
+     "error_s": 0.03
+    },
+    {
+     "point": "數字句",
+     "cue": "一年只多了9000人",
+     "video_t": 13.78,
+     "speech_onset_video_t": 13.65,
+     "error_s": 0.13
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先講這2個數字差在哪",
+     "video_t": 43.03,
+     "speech_onset_video_t": 43.16,
+     "error_s": 0.13
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／景氣放慢的時候",
+     "video_t": 420.35,
+     "speech_onset_video_t": 420.34,
+     "error_s": 0.01
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 125,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 9,
+   "shortest_s": 33.3,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 19,
+   "problems": []
+  },
+  "figures": {
+   "count": 11,
+   "rows": [
+    {
+     "seg": "s01_two_numbers",
+     "figure": "visuals/chart-two.png",
+     "t": 44.53,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s01_two_numbers",
+     "figure": "visuals/chart-gap.png",
+     "t": 78.43,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_whose",
+     "figure": "visuals/chart-whose.png",
+     "t": 87.66,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_trend",
+     "figure": "visuals/chart-trend.png",
+     "t": 149.69,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_trend",
+     "figure": "visuals/chart-moved.png",
+     "t": 164.49,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_migrants",
+     "figure": "visuals/chart-factory.png",
+     "t": 195.4,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_migrants",
+     "figure": "visuals/chart-ind.png",
+     "t": 216.56,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_age",
+     "figure": "visuals/chart-age.png",
+     "t": 239.94,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_label",
+     "figure": "visuals/chart-weeks.png",
+     "t": 298.68,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_label",
+     "figure": "visuals/chart-prod.png",
+     "t": 322.32,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_slowdown",
+     "figure": "visuals/chart-order.png",
+     "t": 351.38,
+     "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "多了快 6 成",
+   "t": 1.216,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "只多 9000 人",
+   "t": 11.598,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "少了 2 萬多",
+   "t": 14.653,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "新聞只報 1 個",
+   "t": 23.713,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_two_numbers",
+   "figure": "visuals/chart-two.png",
+   "t": 38.046,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s01_two_numbers",
+   "value": "住滿半年就算",
+   "t": 56.835,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_two_numbers",
+   "figure": "visuals/chart-gap.png",
+   "t": 67.281,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_whose",
+   "figure": "visuals/chart-whose.png",
+   "t": 75.379,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_whose",
+   "value": "可能有 2 種",
+   "t": 86.535,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_whose",
+   "value": "45 歲以下",
+   "t": 96.101,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_whose",
+   "value": "8 成不在新聞裡",
+   "t": 119.339,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_trend",
+   "figure": "visuals/chart-trend.png",
+   "t": 129.315,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_trend",
+   "figure": "visuals/chart-moved.png",
+   "t": 142.182,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_trend",
+   "value": "出口還創新高",
+   "t": 158.061,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_migrants",
+   "figure": "visuals/chart-factory.png",
+   "t": 168.508,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_migrants",
+   "figure": "visuals/chart-ind.png",
+   "t": 187.043,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_age",
+   "figure": "visuals/chart-age.png",
+   "t": 207.518,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_age",
+   "value": "超過 9 成",
+   "t": 222.613,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_age",
+   "value": "是人變少了",
+   "t": 232.212,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_label",
+   "value": "失業率降不下來",
+   "t": 252.336,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_label",
+   "figure": "visuals/chart-weeks.png",
+   "t": 257.93,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_label",
+   "value": "國人不夠用",
+   "t": 264.196,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_label",
+   "figure": "visuals/chart-prod.png",
+   "t": 278.478,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_slowdown",
+   "value": "8 成",
+   "t": 296.986,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_slowdown",
+   "figure": "visuals/chart-order.png",
+   "t": 303.368,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_slowdown",
+   "value": "28 個小時",
+   "t": 319.533,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_slowdown",
+   "value": "看差距縮小沒",
+   "t": 337.988,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "8 成沒算到",
+   "t": 343.9,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "缺的是人",
+   "t": 353.224,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_outro",
+   "value": "失業率最後動",
+   "t": 362.032,
+   "source": "〈出口多了快六成，多出來的工作大半不在新聞裡〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "出口多了快 6 成，工作跑去哪了？"
+  },
+  {
+   "t": 27.846,
+   "name": "同一份新聞稿，2 個就業人數"
+  },
+  {
+   "t": 73.488,
+   "name": "多出來的工作，8 成不在新聞裡"
+  },
+  {
+   "t": 122.318,
+   "name": "製造業的國人，連續 7 年變少"
+  },
+  {
+   "t": 160.048,
+   "name": "把移工放回來，工廠其實多人"
+  },
+  {
+   "t": 203.453,
+   "name": "國人為什麼沒變多：少的是人"
+  },
+  {
+   "t": 244.359,
+   "name": "這算無就業成長嗎？"
+  },
+  {
+   "t": 293.19,
+   "name": "AI 投資放慢時，誰先受到影響"
+  },
+  {
+   "t": 341.607,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "dw.wav",
+  "tempo": 1.1,
+  "tempo_measured": 1.09995,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -35,
+  "cuts": 134,
+  "removed_s": 22.8,
+  "duration_in_s": 445.12,
+  "duration_out_s": 383.37,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
