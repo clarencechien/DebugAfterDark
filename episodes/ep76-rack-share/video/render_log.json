@@ -1,0 +1,564 @@
+{
+ "episode": "ep76-rack-share",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 45.38,
+   "gap_silence": null,
+   "error_s": 0.01
+  },
+  {
+   "id": "ident",
+   "start": 45.98,
+   "end": 55.1,
+   "method": "cross-correlation, peak ratio 9.8",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_rack",
+   "start": 55.7,
+   "fit": 55.7,
+   "end": 104.33,
+   "gap_silence": [
+    54.75,
+    55.66
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_split",
+   "start": 104.93,
+   "fit": 104.97,
+   "end": 154.11,
+   "gap_silence": [
+    104.25,
+    104.93
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_margin",
+   "start": 154.71,
+   "fit": 154.73,
+   "end": 194.81,
+   "gap_silence": [
+    154.04,
+    154.71
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_passthrough",
+   "start": 195.41,
+   "fit": 195.41,
+   "end": 250.76,
+   "gap_silence": [
+    194.52,
+    195.55
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_cash",
+   "start": 251.36,
+   "fit": 251.38,
+   "end": 297.09,
+   "gap_silence": [
+    250.71,
+    251.36
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_growing",
+   "start": 297.69,
+   "fit": 297.72,
+   "end": 354.16,
+   "gap_silence": [
+    296.83,
+    297.69
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_tsmc",
+   "start": 354.76,
+   "fit": 354.79,
+   "end": 410.03,
+   "gap_silence": [
+    354.02,
+    354.76
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_you",
+   "start": 410.63,
+   "fit": 410.66,
+   "end": 477.19,
+   "gap_silence": [
+    410.02,
+    410.63
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_outro",
+   "start": 477.79,
+   "fit": 477.82,
+   "end": 518.54,
+   "gap_silence": [
+    477.07,
+    477.79
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.01,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "鴻海、廣達、緯創",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 514.47,
+     "speech_onset_video_t": 514.5,
+     "error_s": 0.03
+    },
+    {
+     "point": "數字句",
+     "cue": "只有輝達的1/13",
+     "video_t": 12.7,
+     "speech_onset_video_t": 11.28,
+     "error_s": 1.42
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "好／先講今晚的主角",
+     "video_t": 52.1,
+     "speech_onset_video_t": 52.06,
+     "error_s": 0.04
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "8成在台積電一家",
+     "video_t": 499.15,
+     "speech_onset_video_t": 498.81,
+     "error_s": 0.34
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 159,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 10,
+   "shortest_s": 40.7,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 23,
+   "problems": []
+  },
+  "figures": {
+   "count": 12,
+   "rows": [
+    {
+     "seg": "s02_split",
+     "figure": "visuals/chart-split.png",
+     "t": 128.86,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_split",
+     "figure": "visuals/chart-range.png",
+     "t": 135.73,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_margin",
+     "figure": "visuals/chart-margin.png",
+     "t": 162.79,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_margin",
+     "figure": "visuals/chart-revenue.png",
+     "t": 186.75,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_passthrough",
+     "figure": "visuals/chart-proxy.png",
+     "t": 212.57,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_cash",
+     "figure": "visuals/chart-cash.png",
+     "t": 256.6,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_growing",
+     "figure": "visuals/chart-honhai.png",
+     "t": 317.77,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_growing",
+     "figure": "visuals/chart-gm.png",
+     "t": 329.89,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_tsmc",
+     "figure": "visuals/chart-five.png",
+     "t": 363.2,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_you",
+     "figure": "visuals/chart-etf.png",
+     "t": 421.83,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_you",
+     "figure": "visuals/chart-pay.png",
+     "t": 447.03,
+     "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_you",
+     "figure": "visuals/chart-median.png",
+     "t": 456.51,
+     "source": "公開資訊觀測站，節目另查",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "比輝達多 4 成",
+   "t": 6.4,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "輝達的 1/13",
+   "t": 12.7,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "台灣賺幾塊？",
+   "t": 27.88,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "大半在同一家",
+   "t": 34.45,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_rack",
+   "value": "72 顆 GPU",
+   "t": 63.58,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_rack",
+   "value": "約 400 萬美元",
+   "t": 70.46,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_rack",
+   "value": "當成賣 100 塊",
+   "t": 76.66,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_rack",
+   "value": "這是估的",
+   "t": 89.3,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_split",
+   "value": "輝達約 53 塊",
+   "t": 104.29,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_split",
+   "figure": "visuals/chart-split.png",
+   "t": 128.86,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_split",
+   "figure": "visuals/chart-range.png",
+   "t": 135.73,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_margin",
+   "value": "直接看財報",
+   "t": 156.07,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_margin",
+   "figure": "visuals/chart-margin.png",
+   "t": 162.79,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_margin",
+   "figure": "visuals/chart-revenue.png",
+   "t": 186.75,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_passthrough",
+   "value": "幫人代購",
+   "t": 195.17,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_passthrough",
+   "value": "整個算進營收",
+   "t": 209.93,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_passthrough",
+   "figure": "visuals/chart-proxy.png",
+   "t": 212.57,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_passthrough",
+   "value": "客戶自己買 GPU",
+   "t": 241.65,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_cash",
+   "value": "要先出錢",
+   "t": 250.04,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_cash",
+   "figure": "visuals/chart-cash.png",
+   "t": 256.6,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_cash",
+   "value": "少 2 個多禮拜",
+   "t": 277.28,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_cash",
+   "value": "錢只是經過",
+   "t": 285.92,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_growing",
+   "value": "超過 1000 億",
+   "t": 304.82,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_growing",
+   "figure": "visuals/chart-honhai.png",
+   "t": 317.77,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_growing",
+   "figure": "visuals/chart-gm.png",
+   "t": 329.89,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_tsmc",
+   "figure": "visuals/chart-five.png",
+   "t": 363.2,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_tsmc",
+   "value": "4 成 5",
+   "t": 376.82,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_tsmc",
+   "value": "快 8 成",
+   "t": 382.84,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_tsmc",
+   "value": "德州已經量產",
+   "t": 394.08,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_you",
+   "figure": "visuals/chart-etf.png",
+   "t": 421.83,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_you",
+   "figure": "visuals/chart-pay.png",
+   "t": 447.03,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_you",
+   "figure": "visuals/chart-median.png",
+   "t": 456.51,
+   "source": "公開資訊觀測站，節目另查",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_outro",
+   "value": "台灣賺約 9 塊",
+   "t": 477.19,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "看營業利益",
+   "t": 487.95,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_outro",
+   "value": "8 成在台積電",
+   "t": 496.47,
+   "source": "〈一台 AI 機櫃賣 100 元，台灣賺約 9 元〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "營收多 4 成，利潤只有 1/13"
+  },
+  {
+   "t": 42.38,
+   "name": "一台機櫃，拆成 100 塊"
+  },
+  {
+   "t": 101.33,
+   "name": "100 塊裡：輝達約 53 塊，台灣約 9 塊"
+  },
+  {
+   "t": 151.11,
+   "name": "同一季財報：每 100 塊營收留下多少"
+  },
+  {
+   "t": 191.81,
+   "name": "營收上兆：組裝廠像在幫人代購"
+  },
+  {
+   "t": 247.76,
+   "name": "先買再賣，要先墊錢"
+  },
+  {
+   "t": 294.09,
+   "name": "代工只賺辛苦錢嗎：金額變多，比例沒變厚"
+  },
+  {
+   "t": 351.16,
+   "name": "台灣的利潤，8 成在台積電一家"
+  },
+  {
+   "t": 407.03,
+   "name": "落到你身上：0050 和薪水"
+  },
+  {
+   "t": 474.19,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}
