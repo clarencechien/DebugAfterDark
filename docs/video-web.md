@@ -45,6 +45,8 @@
    - 播放器看到檔名 `chart-*` 就不加白框；舊的截圖（`fig*.png`）照舊有白框。
 4. **時間、字幕、檢查**：`make_video.py episodes/<ep> --no-video`，六項檢查都要 PASS（boundaries、subtitle_sync、subtitle_text、
    chapters、number_cards、figures）。
+   - **挑 take 之後縮過停頓的集數**（EP97 起）：`qa/select_log.json` 記的是原始 take 的時間，會整段對錯。先把 `out/master/norm_D1_<ep>/` 的分段重新辨識，
+     寫成 `qa/phrases_final.json`（`{段落 id: [[開始秒數, 文字], …]}`），`make_video.py` 會優先讀它。每次重做母帶後也要重新複製 `gaps.json` 等檔到 `qa/`。
 5. **錄製**：先做影片版的音檔（見下面「影片版的節奏」）：`tools/webvideo/tighten.py episodes/<ep> /tmp/vb`，
    再 `build_timeline.py /tmp/vb/<ep> -o tl.json`（讀縮過的資料夾，不是 `episodes/<ep>`），`render.js tl.json <ep>-A.mp4 --theme opening --variant pulse`（B 版 `--theme opening-b`）。
    先用 `--still <秒>` 看幾張：開場的 trace、每張圖出現的那一刻、最後的 breakpoint。
