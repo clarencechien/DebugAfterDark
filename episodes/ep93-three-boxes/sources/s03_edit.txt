@@ -1,0 +1,14 @@
+頁 03 · 今天的事 2/3 · 寫程式以外的配對 · 例子是今天
+和 AI 輪流剪片：Adobe 6 月就公測，也有創作者公開這樣做，但沒有人數
+第二項今天的事是影片的第 8 項。網路那一項，今天已經發生的是流量；這一項，今天已經發生的是講者自己舉的例子。Keen 的預測是，寫程式的人和 AI 並肩工作的那種關係，2027 年會擴到「多得多的」靠軟體做事的職務（far more software-based roles）。他舉自己常做的剪片當例子，而且先把「AI 自己生影片」排除在外：
+"Now, sure, AI models today can go off and create all sorts of AI video slop with little or no human interaction […] but models are also getting really good at operating the underlying video editing software itself, working in the same project I'm working in."
+（沒錯，今天的 AI 模型可以幾乎不用人管，就自己生出一堆粗製濫造的 AI 影片。但模型也越來越會操作剪輯軟體本身，在我正在做的同一個專案裡工作。）
+他描述的做法是：他先在剪輯軟體裡剪幾刀，AI 從他停下的地方接著做，他隨時可以再接手，兩邊在同一個工具裡搭檔（working as a pair in the same tool）。逐字稿
+所以這一項要對的是「人和 AI 在同一個專案裡輪流動手」。今天對得上的有兩條路。
+第一條是剪輯軟體自己內建助理。Adobe 在 2026 年 6 月 18 日讓 Premiere、Photoshop、Illustrator、InDesign 和 Frame.io 的 AI 助理開放公測。Premiere 裡的助理能把素材分類、批次改名、找出訪談裡的問題、加標記，甚至組出一個可以接著剪的起點（assembling a working starting point）。Adobe 的說法是，專案面板或時間軸上做得到的事，助理都能幫（Adobe 新聞稿，2026-06-18，已對過原文）。影片發布時，這已經公測了 186 天（自己算的）。到 11 月，Adobe 自己的公告仍稱它是 beta，並開始扣方案裡的 Firefly 點數（Adobe 社群公告，2026-11-06，讀過原頁）。
+第二條是創作者直接拿寫程式用的 agent 來剪片，Anthropic 的 Claude Code 和 OpenAI 的 Codex 兩邊都有。找得到六位具名創作者自己寫的說明：用 Claude Code 的是 Dheeraj Sharma、Meredith Marsh 和 Hasan Aboul Hasan，用 Codex 的是 Sandy Lee、日本創作者 tokiha，和搭配開源剪輯軟體 OpenShot 的 Issiah Hill。以 Sandy Lee 為例，她寫一支 35 分鐘的片交給 Codex，五、六分鐘出初剪，她再花 15 到 25 分鐘修（Substack，2026-12-09）。Sharma 寫每一步都要檢查，早期 Claude 回報做完了，音量其實小了約 8 分貝（GenAI Unplugged，2026-10-31）。
+另外有線上剪輯服務 Kapwing 自己做的一次受控測試，和兩個給 agent 用的開源剪片專案，在 GitHub 上各約 4,900 和 3,700 顆星（查詢日的數字）。六位的做法、日期和連結在附錄的第 8 項。
+這六位裡，除了 Hill，都同時在賣課、經營付費社群或接案。他們的文章讀過原頁，但句子沒有逐字核對，所以這裡只轉述、不放引號。多數例子裡，AI 是在命令列上直接剪檔案，人沒有開剪輯軟體，和 Keen 說的「同一個工具裡輪流」不完全一樣；AI 真的進到剪輯軟體專案裡動手的，是 DaVinci Resolve 的 MCP 和 Hill 的 OpenShot 流程這一類。
+常聽到的說法是「很多 YouTuber 已經這樣剪」。這個「很多」沒有數字可以撐：沒有找到任何針對這種做法的人數統計或調查，Adobe 也沒有公布助理的使用數字。
+所以剪片這個例子是今天的事。Keen 真正的預測是這種搭檔方式會擴到更多職務，2027 年要看的是有多少職務、多少人真的這樣做，也就是「有產品」和「改了做法」之間的距離。那正是下篇的主題。
+比較站得住的講法：人和 AI 在同一個專案裡輪流剪片，今天有公測中的產品，也有具名創作者公開這樣做，但沒有人數統計。這一項裡算預測的，是這種搭檔會擴到多少職務。

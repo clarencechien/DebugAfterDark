@@ -1,0 +1,25 @@
+頁 05 · IBM 的型錄 · 編排層在賣，仿人腦晶片只有原型
+型錄上的另一項是編排層，IBM 連續兩年把它列為明年的趨勢；仿人腦晶片只有研究原型
+agent 身分是型錄上對得到的第一項。第二項是影片開場的第 1 項：一群 agent，中央有一個編排層。
+第 1 項　agent 群和編排層：IBM 在賣，別人也在賣
+Baughman 說，把聊天視窗掛在舊軟體外面的做法「今天已經過時」（today I'd say it's obsolete），要改成從頭以基礎模型為核心來設計：
+"around this particular core, we deploy what are called swarms of these agents. […] very critically, we have an orchestration layer […] this farms out jobs and make sure that all the swarms of the agents communicate and they work together."
+（在這個核心周圍，我們部署所謂的 agent 群。很關鍵的是有一個編排層，它把工作分派出去，確保所有的 agent 群互相溝通、一起運作。）逐字稿
+IBM 的產品頁寫 watsonx Orchestrate：
+"coordinates agents, tools, workflows and foundation models across your enterprise from a centralized orchestration layer"
+（從一個中央編排層，協調全公司的 agent、工具、工作流程和基礎模型。IBM 產品頁，已對過原文。）兩段話的結構相同。要公平的是，「編排層」是整個產業都在用的詞，不是 IBM 的專有名稱，片中也沒有提到 watsonx Orchestrate。
+IBM 連續兩年把同一件事列為明年的趨勢。IBM 自己的網站在 2026 年 1 月 1 日刊過一篇 2026 年趨勢，IBM 的 Chris Hay 在裡面說：
+"In 2026, I see agent control planes and multi-agent dashboards becoming real."
+（2026 年，我認為 agent 控制平面和多 agent 儀表板會成真。）同一篇裡 IBM 研究院的 Ismael Faro 談到要跨「agent swarms」統一編排和治理（IBM Think，已對過原文）。一年後，「agent 群加編排層」是 2027 年預測的第一項。去年同系列的影片，據一份第三方摘要，第一項也是多 agent 編排（頁 10）。
+成群有沒有比較好，目前的證據不站在「一定比較好」那邊。一篇 2026 年 12 月 17 日的預印本在額度上限相同的條件下比過（實際用掉多少可以不同），摘要的結論是在最新的兩個模型上，調好的單一 agent 追平或勝過每一種多 agent 的做法。成本最多便宜三倍，那是最大值，中間值約 1.5 倍（自己算的）。在較舊、較弱的模型上，找資料這類題目多 agent 會贏（arXiv 2612.28759，預印本，已對過全文；摘要那句怎麼算出來的，第二部第 1 篇頁 03 有拆）。Gartner 在 2025 年 6 月預測，2027 年底前會有超過四成的 agent 專案被取消，理由是成本升高、商業價值不清楚（Gartner 2025-06-25 新聞稿。Gartner 的網頁打不開，數字依路透同日的報導；第三個理由「風險控管不足」只在新聞稿的搜尋摘要裡看到）。
+一群 agent 是不是比一個 agent 強、什麼工作適合拆給一群去做，系列第二部〈一件難事拆給一群 AI，多半沒有比較好〉專門寫。
+第 3 項　仿人腦架構：能效是真問題，但這個詞沒有可以量的定義
+影片的第 3 項也對得上 IBM 手上的一樣東西，不過那只是研究原型。Baughman 的原話是：
+"today's massive models they rely on brute force compute. It burns through megawatts of power just to do what the human brain does in 20 watts."
+（今天的大型模型靠暴力運算，燒掉百萬瓦等級的電力，只為了做人腦用 20 瓦就做到的事。）逐字稿
+「20 瓦」有出處。《美國國家科學院院刊》2021 年的一篇評論寫大腦的能量預算約 20 瓦（Balasubramanian〈Brain power〉，PNAS 2021-08-10，已對過原文）。「百萬瓦等級」（megawatts）片中沒有給出處。
+IBM 手上最接近的實物是 NorthPole。論文描述的是一套研究原型：288 張推論加速卡裝在 18 台伺服器裡，總耗電 30 千瓦，可以同時跑 3 份 80 億參數的模型，論文說它適合拿來部署企業的 agent 工作流程（arXiv 2511.15950，2025-11-20，公司自己說的）。論文自己寫明這是研究原型，它沒有在賣，所以這一項不算進「型錄」那一堆。
+Baughman 接著說，要在「系統一」（快、低電壓的模式辨識，一次算完）和「系統二」（慢、高電壓的多步推理）之間做成一條連續帶，不是二選一的開關，這樣才會接近人腦的能效。這是借自心理學的比喻，片中沒有給可以量的指標。
+系統一他舉了兩個例子，逐字稿聽寫成「Laya and Jev」。這很可能指 2026 年 9 月發表的兩個決策模型，新創公司 TypeSafe AI 的 Jev 和開源的 Laya。兩個都不生成文字，一次運算就回傳帶機率或信心分數的答案，和 Baughman 說的「一次算完，替選項打分或給機率」對得上（出處在附錄的第 3 項）。片中沒有拼出名字，所以這是依描述比對出來的推論。
+到 2027 年底能檢查的只有兩件具體的事：資料中心的用電量，以及有沒有 GPU 以外的架構進到商用的推論服務。
+比較站得住的講法：編排層是 IBM 在賣、也連續兩年列為趨勢的東西，全產業都在做，但「成群比較好」目前量不到。仿人腦架構對上的只有一套研究原型，這個詞沒有可以量的定義。
