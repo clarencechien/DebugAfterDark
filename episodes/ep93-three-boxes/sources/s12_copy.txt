@@ -1,0 +1,88 @@
+頁 09 · 要等 3/3 · 持續學習 · 講者自己打了折
+持續學習：講者自己說是「有點冒險的一注」，今天的考題最好只過 47.7% 的關卡
+最後一項要等的是影片的第 4 項，持續學習。Keen 自己的幾項裡，長時程他說比較有把握，這一項他第一句話就先打了折：
+"So my trend, I'll be honest, is a bit of a long shot, but it's continual learning AI agents."
+（老實說，我這一項有點冒險，是會持續學習的 AI agent。）他描述的做法是：agent 留下每一步的紀錄，替這份紀錄打分數，表現好的那幾次再拿去做一小輪訓練，更新模型權重。預測的那一句用的是「可能」：
+"So in 2027, I think we might start to see the model itself, learn from what its agents do on the job, kind of in a learning loop."
+（2027 年，我想我們可能會開始看到模型本身從 agent 的工作裡學習，像一個學習迴圈。）他也自己講了風險，叫災難性遺忘（catastrophic forgetting）：學新的有時會蓋掉模型原本很熟的東西，讓模型變差。然後給了一個今天的參照點：有些工具已經每隔幾天就拿使用者的回饋重新訓練模型（some tools already retrain their models from user feedback every few days），大型 AI 實驗室也說這是接下來還缺的幾塊之一。逐字稿
+他說的「有些工具」沒有點名。公開資料裡對得上的一個例子是程式編輯器 Cursor 的自動補全。它拿使用者接受或拒絕建議當訊號來訓練，推出一版模型到收集下一輪資料大約 1.5 到 2 小時，比 Keen 講的「每隔幾天」還快（Cursor，2025-09，公司自己說的，已對過原文）。但那是所有使用者共用一個補全模型，不是 agent 做完一件任務之後去改自己的權重。
+論文這一側，今天的數字是這樣。
+持續學習的考題，最好的系統過不到一半；連續寫入新事實，舊的最多記得 46%
+持續學習的兩組數字
+持續學習考題（CLE），最好的系統
+通過的關卡
+47.7%
+五關全過的任務
+23.3%
+連續寫入 20 個新事實之後，前面的事實還答得對的比例
+每次用重複句訓練
+1%
+每次用 24 種改寫訓練
+46%
+0%
+50%
+100%
+兩組數字出自兩篇不同的預印本，都還沒經過同儕審查。來源：〈Continual Learning Exam〉，arXiv 2610.33956；〈Can a Language Model Learn Facts Continually in Its Weights?〉，arXiv 2607.11020。讀的是摘要。
+圖的數字項目
+數字
+條件
+來源
+CLE：最好的系統通過的關卡
+47.7%
+50 多位領域專家出題，120 個任務各分五關共 600 關，涵蓋 89 種職務；測了 17 種模型與框架的組合
+arXiv 2610.33956，2026-10-25
+CLE：五關全過的任務
+23.3%
+同上
+同上
+CLE：失敗後給回饋、再改一次的效果
+中位數多 5.3 個百分點
+同上
+同上
+連續寫入 20 個事實後，舊事實答對率（重複句）
+1%
+在 Qwen3 模型上，一次把一個虛構事實寫進權重
+arXiv 2607.11020，2026-07-13
+同上（24 種改寫）
+46%
+同上
+同上
+CLE 這份考題是找 50 多位各行業的專家出的，每個任務分五關，後面的關要用到前面累積的經驗。最好的系統過了 47.7% 的關，五關全過的任務只有 23.3%。失敗後告訴它錯在哪、讓它再改一次，中位數只多 5.3 個百分點。
+第二篇直接量遺忘。一次把一個虛構的事實寫進模型權重，連寫 20 個之後回頭問前面的。每次都用重複的句子訓練，前面的只答對 1%，換成 24 種不同的說法訓練是 46%。Keen 自己提的那個風險，今天的量級就在這裡。
+所以這一項，今天的數字和講者自己的保留是一致的。中文轉述寫成模型本身「將開始」學習，「有點冒險」和「可能」都沒有留下來（頁 11）。
+比較站得住的講法：持續學習的遺忘還沒解決，考題最好的系統過不到一半，講者自己也說這一項有點冒險。它和科學發現一樣，2027 年比較可能的樣子是「某些地方很明顯，整體還看不出來」，這是推論。
+
+頁 11 · 流行說法逐句對帳 · 中文轉述對原話
+中文轉述把八項的歸屬和數字都寫對了，漏掉的是講者自己打的折
+今年帶年份的那一句，Keen 自己加了「可能」和「有點冒險」。多數中文讀者讀到的版本裡，這兩個詞都不在。前面幾頁提過幾處轉述和原話的差別，這裡一次對完。先講對的：八項的名稱、順序、各是誰講的，華爾街見聞都寫對了。37% 和 90%、20 瓦、每家企業數萬個 agent 身分，這些數字和原話一致。
+差別集中在語氣和幾個詞。
+轉述寫的
+影片原話
+差在哪
+標題：「獨立幹活時長又將翻倍」
+"the length of a task that an agent can handle on its own has been improving. It's been doubling every few months."
+原話是任務長度，而且是已經發生的趨勢。「時長」和「又將」是標題加的。內文的譯法沒有這個問題
+摘要：智能體集群「將成為主流」
+"we deploy what are called swarms of these agents"
+原話沒有「主流」，也沒有說時間
+持續學習：2027 年模型本身「將開始」從智能體的工作中學習
+"my trend, I'll be honest, is a bit of a long shot"；"I think we might start to see"
+「有點冒險」和「可能」沒有留下來。「有些工具已經每隔幾天重新訓練」那一句也沒有寫
+互聯網「將演化出」專供智能體讀取的 Agent 原生 Web
+"this interface technology, it's not new for 2027"
+講者自己說技術不是新的，預測的是流量會大到不能忽視
+長時程：直接寫 2027 年將是長周期智能體之年
+"I'm a bit more confident about this one."
+講者對兩項的把握不同，轉述寫成一樣的語氣
+「當智能體能夠獨立運行一周時」，Baughman 認為它們將被用於自主科學發現
+Keen 問："what would you do with an agent that can run all by itself for a week?" Baughman 答："that's a really interesting question. And it leads into my next trend"
+原話是一個問句和一句轉場，沒有人說 agent 會跑到一週，也沒有說到那時才用在科學上
+harness 譯成「安全帶」
+"a harness as well, can help an agent by saving checkpoints and compacting old context"
+這裡的 harness 是包在模型外面的執行框架，負責存檢查點、壓縮舊的上下文，不是安全帶
+剪片那一段只寫輪流接手
+"AI models today can go off and create all sorts of AI video slop […] but models are also getting really good at operating the underlying video editing software itself"
+講者特地把「AI 自己生影片」和「AI 操作剪輯軟體」分開，這個對比沒有留下來
+轉貼得最多的是標題和摘要裡的三句。「獨立幹活時長又將翻倍」的數字對，但翻倍的是題目長度，量的機構說那不是 AI 能獨立工作多久（頁 07）。「Agent 原生 Web 興起」的流量對，入口還沒有，能回 Markdown 給 agent 的網站是 3.9%（頁 02）。「智能體集群將成為主流」原話沒有說，「成群比較好」也量不到（頁 05）。三句都比講者的原話多走了一步。
+所以這幾處口徑的問題，責任在轉述的標題和摘要。算在講者頭上的只有兩件：講翻倍時沒有交代出處和成功率，以及用一個問句把任務長度帶到了「自己跑一個星期」。
+比較站得住的講法：中文轉述的事實大致沒錯，錯位在語氣。講者說「有點冒險」「可能」「不是新的」的地方，轉述都寫成了「將」。

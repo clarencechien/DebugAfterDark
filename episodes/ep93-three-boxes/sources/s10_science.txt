@@ -1,0 +1,46 @@
+頁 08 · 要等 2/3 · 科學發現 · 只有找漏洞明顯加速
+科學發現：公開紀錄裡明顯加速的只有找漏洞，數學有一些，演算法最佳化沒有
+Keen 講完長時程，問了一句：能自己跑一個星期的 agent，要拿來做什麼。Baughman 說這正好帶到他的下一項，也就是影片的第 6 項，自主科學發現。他描述的是一個循環：觀察、定義問題、設計實驗、分析，再演進到下一輪假說。關鍵的一句是：
+"agents filter massive candidate spaces, which we call hypotheses, down to the most promising leads, and send only the best results to what we call in vitro."
+（agent 把大量的候選空間，也就是假說，篩到最有希望的幾條，只把最好的結果送去做體外實驗。）逐字稿他整段用的是現在式，沒有說 2027 年會做到什麼程度，也沒有舉數字或案例。
+METR 在 2026 年 8 月發過一篇筆記，直接看公開紀錄裡「發現」的速度有沒有變快。它的三句結論是：
+"Discovery of cyber vulnerabilities has accelerated sharply. Discovery of math results has accelerated somewhat. […] Discovery of optimizations has not shown a dramatic acceleration."
+（找資安漏洞明顯加速。數學成果有一些加速。演算法最佳化沒有明顯加速。METR 2026-08-14，已對過原文。）
+兩個軟體的漏洞通報，2026 年沒過完就超過 2025 全年
+2025 全年2026 年（未滿一年）
+cURL 和 Firefox 的漏洞通報數
+cURL　2025
+9 個
+cURL　到 6/24
+36 個
+Firefox　2025
+210 個
+Firefox　到 8/4
+342 個
+0
+1 倍
+2 倍
+3 倍
+4 倍
+橫軸是相對於 2025 全年的倍數（自己算的），讓兩個量級差很多的軟體能放在一起。同一篇筆記蒐集的七條演算法最佳化紀錄都沒有看到斜率改變，畫不出這樣的圖。來源：METR 2026-08-14。
+圖的數字項目
+2025 全年
+2026 年
+倍數（自己算的）
+METR 的補充
+cURL 的漏洞（CVE）
+9
+36（到 6 月 24 日）
+4.0
+36 個裡有 15 個標了跟 AI 有關
+Firefox 的漏洞（CVE）
+210
+342（到 8 月 4 日）
+1.6
+342 個裡有 37 個標了跟 AI 有關
+七條演算法最佳化紀錄
+CIFAR-10、Hutter 壓縮、Gurobi、MIPLIB、nanoGPT、Stockfish、矩陣乘法指數，都沒有看到斜率改變
+METR 說這「有點讓人不解」
+METR 對最佳化那一塊沒加速的說法是「有點讓人不解」，因為 AI 公司一直宣布用自家工具找到內部的效率改進。它也提醒兩件事：公開紀錄看不到 AI 公司內部的發現；這篇筆記的資料是 agent 蒐集的，可能有錯。
+Baughman 描述的「篩完再送進實驗室」今天有個案。中國上海交通大學等團隊 11 月在 Nature 發表的 AutoDNA，讓系統自己調度 20 多種儀器、跑超過 11,000 個步驟，找到並驗證了一個臨床上見過的突變（Nature，2026-11-04，讀的是摘要）。這是一間實驗室的成果。
+比較站得住的講法：公開紀錄裡，發現的速度明顯變快的只有找漏洞，這是電腦能自己驗證答案的領域。「篩完再送進實驗室」今天找得到的是一間實驗室的個案。

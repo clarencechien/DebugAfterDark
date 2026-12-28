@@ -1,0 +1,69 @@
+頁 04 · 今天的事 3/3，也在型錄上 · agent 身分 · 已經上市
+agent 身分：影片發布時，IBM 的同名產品已經上市 56 天
+第三項今天的事是導言提過的 agent 身分，影片的第 7 項。它同時也在 IBM 的型錄上，是從第一堆跨到第二堆的那一項。
+Baughman 在片中說：
+"Agent identities are scaling into the tens of thousands per enterprise […] Instead of these static API keys [or] borrowed user credentials, every agent it needs a dedicated agent identity here, which is definitely an emerging trend here."
+（每家企業的 agent 身分正在擴到數萬個。每個 agent 都需要一個專屬的身分，不能用固定的 API 金鑰或借用使用者的帳號密碼，這確實是正在冒出來的趨勢。逐字稿把 or 聽寫成 are。）他接著說要確認「誰擁有它、工具能碰什麼、執行時能做的每個動作」（who owns it, what the tools can touch, and every action it can take at runtime），最後加上「技能證書」（skill certification）：agent 在特定任務上證明可靠之後，發給它可以驗證的憑證。逐字稿
+他自己用的詞是「正在冒出來的趨勢」，沒有說這是 2027 年才會出現的事。整支影片也沒有提到任何 IBM 產品的名字。
+IBM 的產品頁是這樣寫的：
+"The identity control plane for agentic AI"
+（agent 式 AI 的身分控制平面。）功能是發現、註冊、驗證、授權和治理 agent，並且整合 IBM Verify、HashiCorp Vault 和 watsonx Orchestrate（IBM Agent Identity 產品頁）。IBM 新聞室列出這個產品在 2026 年 10 月 26 日正式上市，隔天的新聞稿摘要說它幫企業做到：
+"understand who owns each agent, control what it can access, and trace its actions"
+（知道每個 agent 歸誰，控制它能碰什麼，追蹤它做了什麼。IBM 新聞室，這裡讀的是列表上的摘要，單篇新聞稿沒有打開。）這三件事和 Baughman 講的那三件事是同一組。
+2026 年這條線上，標準、法規草稿和產品都排在影片前面
+IBM 自己的日期其他機構
+2026 年 agent 身分的時間軸
+1 月
+3 月
+5 月
+7 月
+9 月
+12 月
+02-05 NIST 概念文件
+09-29 NIST：600 多位評論者
+10-13 金管會諮詢文件
+10-20 Gartner 列入 2027 趨勢
+10-26 IBM Agent Identity 正式上市
+10-29 IETF 簽章草案第 01 版
+12-21 IBM 預測片
+56 天
+天數是自己算的。各事件的來源見下方數字表。
+圖的數字日期
+事件
+距影片發布
+來源
+2026-02-05
+NIST 旗下的國家網路安全卓越中心（NCCoE）發布 agent 身分與授權的概念文件
+319 天前
+NIST
+2026-09-29
+NIST 公布意見摘要，收到 600 多位評論者的回饋
+83 天前
+NIST
+2026-10-13
+台灣金管會發布〈金融業運用代理AI安全諮詢文件〉
+69 天前
+金管會新聞稿（經公共政策網路參與平臺）
+2026-10-20
+Gartner 把「AI Agent Identity」列為 2027 年策略科技趨勢
+62 天前
+Gartner 新聞稿（Gartner 網頁打不開，依 Network World 同日報導）
+2026-10-26
+IBM Agent Identity 正式上市
+56 天前
+IBM 新聞室
+2026-10-29
+IETF Web Bot Auth 工作組的 HTTP 訊息簽章草案出到第 01 版，還不是正式標準
+53 天前
+IETF datatracker
+2026-12-21
+IBM Technology 發布 2027 年預測片
+—
+YouTube
+別的機構也在做，所以方向不是 IBM 自己編的
+美國國家標準暨技術研究院（NIST）2 月就發了概念文件，問的是 agent 怎麼識別、授權、稽核，以及怎麼防提示注入。9 月公布的意見摘要說收到 600 多位評論者的回饋，之後改成隨時收意見。
+顧問公司 Gartner 在 10 月把「AI Agent Identity」列進 2027 年的策略趨勢，並預測到 2028 年，25% 的企業資安外洩可以追溯到 AI agent 被濫用，原因是機器權限沒人管、憑證還沿用舊做法（Gartner 2026-10-20 新聞稿。Gartner 的網頁打不開，內容依 Network World 同日的報導）。
+真正屬於 2027 的只有「技能證書」那半句
+用可以驗證的憑證來證明某個 agent 做某件事夠可靠，這樣的標準或草案，在 NIST、IETF、OpenID 和 W3C 的公開頁面上都沒有找到。目前的推論是，它是講者自己往前延伸的一步，這是推論，不是 IBM 寫的。
+另外要分清楚的是，有身分不等於被管好。分析機構 Futurum 的 Fernando Montenegro 在 10 月 28 日評 IBM 這個產品時寫，憑證這一層是實在的強項，執行當下的授權對整個產品類別來說仍是更難的問題（Futurum，讀過原頁）。他講的是整個類別，不只 IBM。
+比較站得住的講法：「agent 需要自己的身分」在 2026 年已經是產品和標準草案，不必等 2027。這一項裡還沒發生的只有「技能證書」。
