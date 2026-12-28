@@ -32,6 +32,7 @@
    - **開場的 root cause**：trace 開場把 cold open 裡**第一張 `source` 是 `report` 的卡**標成 ERROR（`◀ root cause?`）。
      這張要是這集要追的問題（EP41 是「巷口的店生意慘」，不是「成交金額 2.6 倍」）；不對就把前面的卡標成它真正的出處。
    - 沒有 `youtube` 欄位的舊集（例如 EP30），補 `title` 和兩組 `thumbnail`（照 `hooks.md`），`--thumbnail-only` 出縮圖。
+   - **影片標題先寫「發生什麼事」，再寫「哪裡反常」**（Clarence 12/28），上傳前對照 `hooks.md`「影片版標題」檢查一次。
 2. **抓報告的圖表**：`make_video.py --capture-figures` 會截報告的 figure 和 table。報告有藏起來的元素時會逾時失敗，
    這時直接讀報告 HTML 的 `<figure>`、`<table>` 和「看數字」表，把數字抄出來。
 3. **圖表重新配色**：報告的圖是淺色頁面畫的，放在深色畫面裡很刺眼，**一律用報告的數字重畫**，不直接貼截圖。
