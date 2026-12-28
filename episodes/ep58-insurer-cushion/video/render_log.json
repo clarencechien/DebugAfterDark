@@ -1,0 +1,631 @@
+{
+ "episode": "ep58-insurer-cushion",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 48.23,
+   "gap_silence": [
+    3.12,
+    3.64
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 48.83,
+   "end": 57.95,
+   "method": "cross-correlation, peak ratio 11.3",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_road",
+   "start": 58.55,
+   "fit": 58.55,
+   "end": 109.01,
+   "gap_silence": [
+    57.59,
+    58.6
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_pawn",
+   "start": 109.61,
+   "fit": 109.64,
+   "end": 170.86,
+   "gap_silence": [
+    108.68,
+    109.61
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_news",
+   "start": 171.46,
+   "fit": 171.48,
+   "end": 229.19,
+   "gap_silence": [
+    170.62,
+    171.46
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_cushion",
+   "start": 229.79,
+   "fit": 229.81,
+   "end": 292.34,
+   "gap_silence": [
+    228.9,
+    229.79
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_japan_two",
+   "start": 292.94,
+   "fit": 292.94,
+   "end": 347.45,
+   "gap_silence": [
+    291.91,
+    293.11
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_japan_bill",
+   "start": 348.05,
+   "fit": 348.09,
+   "end": 393.94,
+   "gap_silence": [
+    347.09,
+    348.05
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_pko",
+   "start": 394.54,
+   "fit": 394.55,
+   "end": 455.02,
+   "gap_silence": [
+    393.66,
+    394.54
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_china_rate",
+   "start": 455.62,
+   "fit": 455.65,
+   "end": 504.87,
+   "gap_silence": [
+    454.69,
+    455.62
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_watch",
+   "start": 505.47,
+   "fit": 505.47,
+   "end": 558.15,
+   "gap_silence": [
+    504.43,
+    505.54
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_outro",
+   "start": 558.75,
+   "fit": 558.75,
+   "end": 592.15,
+   "gap_silence": [
+    557.83,
+    558.83
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "今年9月6號／中國財政部宣布",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.28,
+     "error_s": 0.28
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 587.96,
+     "speech_onset_video_t": 587.77,
+     "error_s": 0.19
+    },
+    {
+     "point": "數字句",
+     "cue": "這2件事差很遠",
+     "video_t": 32.44,
+     "speech_onset_video_t": 32.48,
+     "error_s": 0.04
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "不過在開始前／有一件事要先講清楚",
+     "video_t": 54.95,
+     "speech_onset_video_t": 55.01,
+     "error_s": 0.06
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／要擔心就盯慢的數字",
+     "video_t": 573.79,
+     "speech_onset_video_t": 573.81,
+     "error_s": 0.02
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 157,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 11,
+   "shortest_s": 37.0,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 36,
+   "problems": []
+  },
+  "figures": {
+   "count": 9,
+   "rows": [
+    {
+     "seg": "s02_pawn",
+     "figure": "visuals/chart-gap.png",
+     "t": 140.13,
+     "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_news",
+     "figure": "visuals/chart-who.png",
+     "t": 203.2,
+     "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_cushion",
+     "figure": "visuals/chart-cushion.png",
+     "t": 251.99,
+     "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_japan_two",
+     "figure": "visuals/chart-two-lines.png",
+     "t": 304.67,
+     "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_japan_bill",
+     "figure": "visuals/chart-jp-rates.png",
+     "t": 350.53,
+     "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_japan_bill",
+     "figure": "visuals/chart-eight.png",
+     "t": 366.05,
+     "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_pko",
+     "figure": "visuals/chart-pko.png",
+     "t": 407.98,
+     "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_china_rate",
+     "figure": "visuals/chart-cn-rate.png",
+     "t": 456.78,
+     "source": "報告；中國財政部國債收益率曲線 2026-12-25",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_watch",
+     "figure": "visuals/chart-watch.png",
+     "t": 511.83,
+     "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "700 億人民幣",
+   "t": 9.2,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "快爆炸了嗎？",
+   "t": 19.8,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "是加厚墊子",
+   "t": 25.56,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "翻車的是什麼",
+   "t": 37.92,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_road",
+   "value": "不是投資建議",
+   "t": 62.95,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_road",
+   "value": "主角是中國",
+   "t": 67.02,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_road",
+   "value": "怕什麼、誰倒",
+   "t": 92.43,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_pawn",
+   "value": "湊錢分攤風險",
+   "t": 109.05,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_pawn",
+   "value": "保證的利息",
+   "t": 119.49,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_pawn",
+   "figure": "visuals/chart-gap.png",
+   "t": 140.13,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_pawn",
+   "value": "利差損",
+   "t": 161.73,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_news",
+   "value": "3600 億人民幣",
+   "t": 179.22,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_news",
+   "value": "股東加本錢",
+   "t": 184.78,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_news",
+   "figure": "visuals/chart-who.png",
+   "t": 203.2,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_news",
+   "value": "350 億人民幣",
+   "t": 209.62,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_news",
+   "value": "10 月、11 月",
+   "t": 215.26,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cushion",
+   "value": "本錢夠不夠賠",
+   "t": 230.39,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cushion",
+   "figure": "visuals/chart-cushion.png",
+   "t": 251.99,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_cushion",
+   "value": "少了快 6 點",
+   "t": 262.83,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cushion",
+   "value": "多 4 到 6 點",
+   "t": 266.35,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_cushion",
+   "value": "是誰說的？",
+   "t": 286.31,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_japan_two",
+   "figure": "visuals/chart-two-lines.png",
+   "t": 304.67,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_japan_two",
+   "value": "約 13 兆日圓",
+   "t": 320.86,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_japan_two",
+   "value": "2024 年才回去",
+   "t": 338.46,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_japan_bill",
+   "figure": "visuals/chart-jp-rates.png",
+   "t": 350.53,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_japan_bill",
+   "value": "倒了 8 家",
+   "t": 359.97,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_japan_bill",
+   "figure": "visuals/chart-eight.png",
+   "t": 366.05,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_japan_bill",
+   "value": "改成 1–2.75%",
+   "t": 376.97,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_japan_bill",
+   "value": "備而未用",
+   "t": 385.57,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_pko",
+   "value": "跌破 17000",
+   "t": 397.02,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_pko",
+   "figure": "visuals/chart-pko.png",
+   "t": 407.98,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_pko",
+   "value": "多留近 60 億",
+   "t": 439.5,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_pko",
+   "value": "不會推高股票",
+   "t": 448.06,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_china_rate",
+   "figure": "visuals/chart-cn-rate.png",
+   "t": 456.78,
+   "source": "報告；中國財政部國債收益率曲線 2026-12-25",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_china_rate",
+   "value": "國營資金接手",
+   "t": 479.3,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_china_rate",
+   "value": "帳換一本記",
+   "t": 491.1,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_china_rate",
+   "value": "大型壽險停業",
+   "t": 494.38,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_watch",
+   "figure": "visuals/chart-watch.png",
+   "t": 511.83,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_watch",
+   "value": "1.63%",
+   "t": 517.24,
+   "source": "報告（2026-11-16）；中國財政部：2026-12-25 降到 1.55%",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_watch",
+   "value": "失血太快",
+   "t": 529.53,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_watch",
+   "value": "大約 1 成",
+   "t": 534.55,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_watch",
+   "value": "低利率＋拖延",
+   "t": 549.75,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "補錢是加墊子",
+   "t": 558.47,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "救的是銀行",
+   "t": 563.79,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "盯慢的數字",
+   "t": 573.79,
+   "source": "〈中國政府給保險公司補錢，等於要爆炸嗎？ — 保險課 上篇〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "中國拿國債補保險公司 700 億：要爆炸了嗎"
+  },
+  {
+   "t": 45.23,
+   "name": "先講清楚是中國的事，今晚 3 件事"
+  },
+  {
+   "t": 106.01,
+   "name": "保險公司怕的，是答應的利息給不起"
+  },
+  {
+   "t": 167.86,
+   "name": "9 月 6 日那天：錢給了誰"
+  },
+  {
+   "t": 226.19,
+   "name": "墊子有多厚"
+  },
+  {
+   "t": 289.34,
+   "name": "日本當年 2 條線：政府救的是銀行"
+  },
+  {
+   "t": 344.45,
+   "name": "8 家中型壽險倒下，誰買單"
+  },
+  {
+   "t": 390.94,
+   "name": "1992 年叫保險的錢撐股市"
+  },
+  {
+   "t": 452.02,
+   "name": "中國現在最像日本的一條：利息"
+  },
+  {
+   "t": 501.87,
+   "name": "要擔心，該盯哪幾個數字"
+  },
+  {
+   "t": 555.15,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}

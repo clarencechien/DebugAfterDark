@@ -234,7 +234,7 @@ def strip_end(s):
     return s.strip().rstrip("，。；：、").strip()
 
 
-KEEP_TOGETHER = ("九一 APP", "一整櫃", "安成宰", "大約", "營收", "收視")  # names a line break must not cut (EP23: 「九／一 APP」)
+KEEP_TOGETHER = ("九一 APP", "一整櫃", "安成宰", "大約", "營收", "收視", "中國人壽", "人壽集團", "更有資格")  # names a line break must not cut (EP23: 「九／一 APP」)
 DISPLAY_KEEP = []  # visuals.json "display" keys: a spoken number cut by a line break would not get its on-screen form
 
 
