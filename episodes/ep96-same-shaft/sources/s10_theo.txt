@@ -1,0 +1,72 @@
+頁 08 · 一個個案 · 一個人的自述
+改了做法長什麼樣子：一位開發者先重蓋的是驗證、審查和上線
+電力那一段說，好處要等工廠照電力重新設計才出來。換成 AI，「重新設計」現在長什麼樣子，有一個公開的例子可以看，它出自一位重度使用者自己的說法。
+先說來源
+這一節全部出自開發者 Theo 在 2026 年 12 月 19 日發表的影片〈/swarm is amazing (kinda)[https://www.youtube.com/watch?v=XR8DKGE-fMM]〉，引文依影片的英文逐字稿。影片有贊助商 Depot，一家賣建置和測試加速服務的開發工具公司。影片裡用的、推薦的工具 T3 Code 是 Theo 自己的產品，他在片中說「I'm biased here because I'm building T3 code」。所有數字都是他自己說的，沒有外部驗證。
+他說了什麼
+影片談的是「swarm」：把一件事拆成很多小任務，交給一群 AI 同時分頭做。PR（pull request）是要併進程式庫的一筆變更。他說：
+"Of the work that I do in a given day or week, I would say less than a tenth or maybe even closer to a hundredth of the things that I am thinking about and working on make sense for swarms. That said, around a third to half my PRs are probably coming from swarms."
+（我一天或一週做的工作裡，我在想、在做的事情適合用 swarm 的，我會說不到十分之一，甚至更接近百分之一。話雖如此，我的 PR 大概有三分之一到一半來自 swarm。）他接著說，最後落地的工作不成比例地來自這種做法，雖然他坐在那裡做的事多半不是。
+適合這樣做的事不到十分之一，卻占了他三分之一到一半的 PR
+開發者 Theo 的自述：他在想、在做的事情裡適合交給一群 AI 平行做的不到十分之一、甚至接近百分之一；他的 PR 大概有三分之一到一半來自這種做法0%
+20%
+40%
+60%
+他在想、在做的事：適合這樣做的
+不到 1/10，甚至接近 1/100
+他的 PR：來自這種做法的
+約 1/3 到 1/2
+一個人的估計，他自己加了「大概」；沒有任何一根是量出來的
+把一句話畫成圖。兩根都是範圍：第一根從 1% 畫到 10%，第二根從三分之一畫到二分之一。第一根量的是「他在想、在做的事」，第二根量的是 PR 的件數，兩者單位不同。來源：Theo〈/swarm is amazing (kinda)〉2026-12-19[https://www.youtube.com/watch?v=XR8DKGE-fMM]。圖的數字項目他的說法原文
+他在想、在做的事情裡，適合 swarm 的
+不到十分之一，甚至接近百分之一
+less than a tenth or maybe even closer to a hundredth of the things that I am thinking about and working on make sense for swarms
+他的 PR 裡，來自 swarm 的
+大概三分之一到一半
+around a third to half my PRs are probably coming from swarms
+他先改了什麼
+影片大半在講前提。他的說法是「You have to earn the right to swarms」（要先掙到用 swarm 的資格），整理起來有四件事。
+他改的四件事，沒有一件是「寫程式」
+Theo 說一群 AI 平行寫程式之前要先有的四件事：二十多台機器讓 AI 自己驗證、每個 PR 附影片證據、三個模型家族都判低風險才合併、測試頻道加慢慢放量加功能開關一群 AI 平行寫出一堆變更之後，要過這四關才算數（Theo 的做法）
+先驗證
+接 20 多台機器
+在各種系統上自己跑
+留證據
+每個 PR 附上
+改動的操作影片
+再審查
+三個模型家族
+都判低風險才合併
+慢慢上線
+每夜版、分批放量
+功能開關
+四格都不是「寫程式」。這是一個人的自述，沒有外部驗證
+依影片內容整理的示意圖，順序是本文排的。來源：Theo〈/swarm is amazing (kinda)〉2026-12-19[https://www.youtube.com/watch?v=XR8DKGE-fMM]。圖的內容關卡他的做法原文
+驗證
+接了 20 多台機器，讓 AI 能在 Mac、Windows、iOS、Android 等系統上自己確認改動有效
+over 20 different machines connected to my T3 code instance
+證據
+每個 PR 要附 AI 所做改動的影片
+If your PRs don't have video evidence of the change the agent made, get there first.
+審查
+三個模型家族各自獨立審查，全部判成低風險才合併
+getting an independent review from three model families. Merge only unanimous low risk PRs
+上線
+每夜版給一小群願意先試的使用者，加上分批放量和功能開關
+our nightly release pipeline … This can be slow rollouts, this can be feature flags
+驗證排第一。他接了二十多台機器，讓 AI 改完之後能在各種作業系統上自己跑一遍。他說缺的是一般的處理器和記憶體，不是跑模型用的 GPU。如果 AI 還停在「寫完請你檢查」，他的話是：
+"If your PRs don't have video evidence of the change the agent made, get there first."
+（如果你的 PR 還沒有附上 AI 所做改動的影片證據，先做到這一步。）
+接著是審查。他寫了一套流程，讓三個模型家族各自獨立審同一批 PR，三邊都判成低風險的才自動合併，其餘的列出還缺什麼。他說有一串這樣的工作，最後併進了 138 個 PR。
+最後是上線。他說 T3 Code 快到 50 萬月活躍使用者，所以有每夜版（先給一小群願意承擔風險的使用者）、分批放量和功能開關，理由是：
+"when you're swarming, the breaks are going to happen more often"
+（用 swarm 的時候，東西壞掉會更常發生。）
+他自己說的限制
+他在片中講得很直接：
+"This is not most work. This is not even most hard work."
+（這不是大部分的工作，甚至不是大部分困難的工作。）複雜的 bug、從零做一個遊戲、還在想計畫的階段，他都說不適合。
+PR 的件數也不等於價值，這一點是他自己指出來的。AI 幫他做的成果摘要圖把「開資料夾變快」畫得很大，他說那是不常做的動作，常做的小動作變快其實比較重要。「三分之一到一半的 PR」因此只能讀成件數。
+和電力那一段對起來
+這一段是本文的讀法，影片沒有這樣比。把 AI 接在「人寫、人檢查」的流程上，像早期工廠把蒸汽機換成一台大馬達，軸和皮帶照舊。Theo 做的比較像每台機器各配一個馬達之後的重排：寫的那一段交給 AI，人的工夫移去蓋驗證環境、審查規則和上線的安全網。工具和別人一樣，不一樣的是工具外面那一圈。
+它也只是一個例子。一個人、一種工作（軟體）、一個自己做的產品，數字全是自述，還有贊助商。它說明「改了做法」可以長什麼樣子，不能說明有多少人做得到，也不能推到寫程式以外的工作。
+比較站得住的講法：這位開發者換掉的是驗證、審查和上線，寫的那一段他交出去了。適合這樣做的工作，他自己估不到十分之一。

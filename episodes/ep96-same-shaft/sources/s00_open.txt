@@ -1,0 +1,91 @@
+頁 00 · 答案先講
+快十倍的是工具，工作要等流程重排，重排一直比普及慢
+一般人的直覺有兩種。第一種：大家都在用 AI 了，工作應該已經變快。第二種：用了這麼久還沒變快，所以 AI 被吹過頭。把找得到的數字排在一起，兩種都不支持。
+能力約 10 倍／年研究機構 METR 最新量到，AI 做得完的題目長度每 3.61 個月翻一倍，換算一年約 10 倍（自己算的）。放在能力上，十倍大約是現在的速度，METR 說這跟先前題組量到的趨勢（105 天翻一倍）差不多。METR 2026-11-20
+用過52% · 53%台灣 18 歲以上近三個月用過生成式 AI 的比例，和美國員工一年在工作上用過幾次 AI 的比例。TWNIC 2026 · Gallup 2026-08
+改了做法14%美國公司已導入 AI 的員工裡，強烈同意「AI 改變了公司做事方式」的比例。同一群人有 65% 說 AI 對生產力有幫助。Gallup 2026-05
+答案分成四層。
+第一層，「十倍」。Gil 的原文沒有寫單位，他自己在副標說很多大概是錯的。把十倍放在 AI 的能力上，獨立機構量到的速度剛好就在這附近。放在一個人的產出或整個經濟上，沒有任何量測支持（頁 01、頁 02）。
+第二層，「用過」和「改了做法」是兩個差很多的數字。台灣和美國都是一半的人用過，每天用的是兩成上下，再往下問到「做事方式變了沒」，剩個位數百分比（頁 03）。用了但沒改流程，省下來的時間大約是工時的百分之一到五（頁 04）。
+第三層，這個落差以前出現過。美國第一座發電廠 1881 年開張，工廠的動力要到 1920 年代初才剛過一半換成電，生產力也是那時候才明顯往上。卡住的是還能用的舊廠房（頁 05）。AI 到個人手上的速度比電力快得多，所以這把尺只借得到順序，借不到年數（頁 06）。
+第四層，換了做法的人，換的是什麼。Anthropic 自己發表的內部數字裡，研究員花在 AI 上的錢十個月約 100 倍，做完而且被採用的工作每人約 9 倍（頁 07）。一位重度使用的開發者說，他要併進程式庫的變更大概有三分之一到一半是一群 AI 平行做出來的，前提是先接二十多台機器讓 AI 自己驗證，再加上審查和上線的安全網（頁 08）。兩個例子裡，被重新設計的都是驗證、審查和上線，寫的那一段反而最不缺。
+AI 的能力一年快十倍，這件事大致量得到。你的工作沒有跟著快十倍，因為大多數人是把它放進原本的流程裡用，而流程重排每一次都比工具普及慢。
+對讀者來說，這代表「我有沒有在用 AI」已經沒有鑑別力，一半的人都答有。比較分得出差別的問題是：有哪一件事，因為 AI 換了做法、換了分工，或換了交出去的東西。
+這是第 2 篇。AI 公司那個「快 195 倍」量的是 AI 做了多少，第 1 篇〈「快 195 倍」是 AI 做的量、AI 估的工時〉[https://imitator.ai-apps.work/r/anthropic-195x-what-it-measures]拆過。這一篇接著問：AI 做了這麼多，為什麼大多數人的工作沒有跟著變快。
+利益揭露
+本篇由 Claude 撰寫，Claude 是 Anthropic 的模型。頁 07 引用 Anthropic 自己發表的兩份內部報告，頁 04 引用一份 Anthropic 參與的實驗，頁 11 引用一份 Anthropic 的經濟報告，這些數字一律標「公司自己說的」或「Anthropic 參與」，沒有外部驗證。主要論證用的是 Anthropic 以外的來源：TWNIC、Gallup、美國普查局、聯準銀行工作論文和學術期刊。另外，Elad Gil 在自己的網站[https://eladgil.com/]寫明，他早期投資或領投過的公司包括 Anthropic 和 OpenAI。
+
+福特的故事不在報告裡，出自 Henry Ford, My Life and Work (1922), Project Gutenberg #7213：
+
+Along about April 1, 1913, we first tried the experiment of an assembly
+line. We tried it on assembling the flywheel magneto. We try everything
+in a little way first--we will rip out anything once we discover a
+better way, but we have to know absolutely that the new way is going to
+be better than the old before we do anything drastic.
+
+I believe that this was the first moving line ever installed. The idea
+came in a general way from the overhead trolley that the Chicago packers
+use in dressing beef. We had previously assembled the fly-wheel magneto
+in the usual method. With one workman doing a complete job he could turn
+out from thirty-five to forty pieces in a nine-hour day, or about twenty
+minutes to an assembly. What he did alone was then spread into
+twenty-nine operations; that cut down the assembly time to thirteen
+minutes, ten seconds. Then we raised the height of the line eight
+inches--this was in 1914--and cut the time to seven minutes. Further
+experimenting with the speed that the work should move at cut the time
+down to five minutes. In short, the result is this: by the aid of
+scientific study one man is now able to do somewhat more than four did
+only a comparatively few years ago. That line established the efficiency
+of the method and we now use it everywhere. The assembling of the motor,
+formerly done by one man, is now divided into eighty-four
+operations--those men do the work that three times their number formerly
+did. In a short time we tried out the plan on the chassis.
+
+About the best we had done in stationary chassis assembling was an
+average of twelve hours and twenty-eight minutes per chassis. We tried
+the experiment of drawing the chassis with a rope and windlass down a
+line two hundred fifty feet long. Six assemblers traveled with the
+chassis and picked up the parts from piles placed along the line. This
+rough experiment reduced the time to five hours fifty minutes per
+chassis. In the early part of 1914 we elevated the assembly line. We had
+adopted the policy of "man-high" work; we had one line twenty-six and
+three quarter inches and another twenty-four and one half inches from
+the floor--to suit squads of different heights. The waist-high
+arrangement and a further subdivision of work so that each man had fewer
+movements cut down the labour time per chassis to one hour thirty-three
+minutes. Only the chassis was then assembled in the line. The body was
+placed on in "John R. Street"--the famous street that runs through our
+Highland Park factories. Now the line assembles the whole car.
+
+It must not be imagined, however, that all this worked out as quickly as
+it sounds. The speed of the moving work had to be carefully tried out;
+in the fly-wheel magneto we first had a speed of sixty inches per
+minute. That was too fast. Then we tried eighteen inches per minute.
+That was too slow. Finally we settled on forty-four inches per minute.
+The idea is that a man must not be hurried in his work--he must have
+every second necessary but not a single unnecessary second. We have
+worked out speeds for each assembly, for the success of the chassis
+assembly caused us gradually to overhaul our entire method of
+manufacturing and to put all assembling in mechanically driven lines.
+The chassis assembling line, for instance, goes at a pace of six feet
+per minute; the front axle assembly line goes at one hundred eighty-nine
+inches per minute. In the chassis assembling are forty-five separate
+operations or stations. The first men fasten four mud-guard brackets to
+
+[…]
+everything we have fool-proof. This is more difficult where we have
+belts. In all of our new construction, each machine has its individual
+electric motor, but in the older construction we had to use belts. Every
+belt is guarded. Over the automatic conveyors are placed bridges so that
+no man has to cross at a dangerous point. Wherever there is a
+
+[…]
+The large wage had other results. In 1914, when the first plan went into
+effect, we had 14,000 employees and it had been necessary to hire at the
+rate of about 53,000 a year in order to keep a constant force of 14,000.
+In 1915 we had to hire only 6,508 men and the majority of these new men
+were taken on because of the growth of the business. With the old
+turnover of labour and our present force we should have to hire at the
+
+Magneto = 飛輪磁電機。每個工人裝幾個零件就把飛輪推給下一個人：The Henry Ford 館藏 THF96001 說明。日薪 5 美元：DBusiness, Freedom to Assemble。
+
