@@ -1,0 +1,160 @@
+{
+ "file": "/tmp/r97b/ep97-first-principal-B.mp4",
+ "duration": 768.5,
+ "model": "gemini-decision-2",
+ "input_tokens": 274826,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "simplified": 0.018,
+    "advice": 0.007,
+    "production_trace": 0.422,
+    "text_overlap": 0.022,
+    "tofu": 0.039
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "simplified": 0.018,
+    "advice": 0.007,
+    "production_trace": 0.007,
+    "tofu": 0.007,
+    "text_overlap": 0.03
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "advice": 0.004,
+    "tofu": 0.011,
+    "simplified": 0.021,
+    "production_trace": 0.007,
+    "text_overlap": 0.014
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "text_overlap": 0.012,
+    "production_trace": 0.006,
+    "advice": 0.004,
+    "simplified": 0.014,
+    "tofu": 0.007
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "tofu": 0.009,
+    "simplified": 0.02,
+    "text_overlap": 0.021,
+    "production_trace": 0.007,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "text_overlap": 0.01,
+    "simplified": 0.037,
+    "production_trace": 0.006,
+    "advice": 0.003,
+    "tofu": 0.011
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "tofu": 0.009,
+    "production_trace": 0.007,
+    "text_overlap": 0.017,
+    "simplified": 0.023,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "advice": 0.003,
+    "simplified": 0.033,
+    "tofu": 0.006,
+    "production_trace": 0.018,
+    "text_overlap": 0.016
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 540.0,
+   "p": {
+    "advice": 0.004,
+    "tofu": 0.008,
+    "simplified": 0.018,
+    "text_overlap": 0.013,
+    "production_trace": 0.006
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 600.0,
+   "p": {
+    "advice": 0.004,
+    "production_trace": 0.009,
+    "text_overlap": 0.014,
+    "tofu": 0.008,
+    "simplified": 0.113
+   }
+  },
+  {
+   "start": 600.0,
+   "end": 660.0,
+   "p": {
+    "production_trace": 0.009,
+    "tofu": 0.009,
+    "simplified": 0.034,
+    "advice": 0.005,
+    "text_overlap": 0.02
+   }
+  },
+  {
+   "start": 660.0,
+   "end": 720.0,
+   "p": {
+    "advice": 0.004,
+    "production_trace": 0.009,
+    "simplified": 0.013,
+    "tofu": 0.007,
+    "text_overlap": 0.017
+   }
+  },
+  {
+   "start": 720.0,
+   "end": 768.5,
+   "p": {
+    "simplified": 0.054,
+    "text_overlap": 0.012,
+    "advice": 0.003,
+    "production_trace": 0.009,
+    "tofu": 0.008
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "chinese_numerals",
+   "file": "/tmp/r97b/ep97-first-principal-B.srt",
+   "line": 49,
+   "word": "一",
+   "text": "而且那個月是哪一年哪一月"
+  }
+ ]
+}

@@ -106,6 +106,12 @@ def find_ident(a, ident, search_s=150):
 
 
 def phrases_for(ep_dir, ids):
+    # qa/phrases_final.json = {id: [[start_s, text], ...]} measured on the mastered segments. Needed when pauses were
+    # shortened after the takes were transcribed (EP97): select_log.json then has the take's times, not the episode's.
+    pf = ep_dir / "qa/phrases_final.json"
+    if pf.exists():
+        d = json.loads(pf.read_text(encoding="utf-8"))
+        if all(d.get(i) for i in ids): return {i: [(float(p), str(t)) for p, t in d[i]] for i in ids}
     sl = ep_dir / "qa/select_log.json"; out = {}
     if sl.exists():
         for s in json.loads(sl.read_text(encoding="utf-8")).get("segments", []):
@@ -133,8 +139,11 @@ def timeline(ep_dir, mp3, ids, phr):
     ident_at, peak = find_ident(a, load_pcm(ident_p))
     if peak < 3: sys.exit(f"ident not found (peak ratio {peak:.1f})")
     db = envelope_db(a); ons = onsets(db); sil = silences(db)
+    # The pause after the ident is random with --gap-range (qa/gaps.json, first value); 0.6 s before that existed.
+    gj = ep_dir / "qa/gaps.json"
+    gap1 = json.loads(gj.read_text(encoding="utf-8"))[0] if gj.exists() else GAP
     def place(by_silence):
-        S = {ids[0]: TRIM, ids[1]: ident_at + ident_len + GAP}
+        S = {ids[0]: TRIM, ids[1]: ident_at + ident_len + gap1}
         fit = dict(S); prev = ids[1]
         for sid in ids[2:]:
             lo = S[prev] + phr[prev][-1][0] + 0.8
@@ -234,7 +243,7 @@ def strip_end(s):
     return s.strip().rstrip("，。；：、").strip()
 
 
-KEEP_TOGETHER = ("九一 APP", "一整櫃", "安成宰", "大約", "營收", "收視")  # names a line break must not cut (EP23: 「九／一 APP」)
+KEEP_TOGETHER = ("九一 APP", "一整櫃", "安成宰", "升不升息", "大約", "營收", "收視")  # names a line break must not cut (EP23: 「九／一 APP」)
 DISPLAY_KEEP = []  # visuals.json "display" keys: a spoken number cut by a line break would not get its on-screen form
 
 
