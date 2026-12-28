@@ -1,0 +1,768 @@
+{
+ "episode": "ep97-first-principal",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 43.234,
+   "gap_silence": [
+    2.846,
+    3.282
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 43.779,
+   "end": 52.071,
+   "method": "cross-correlation, peak ratio 10.4",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_map",
+   "start": 52.88,
+   "fit": 52.88,
+   "end": 98.229,
+   "gap_silence": [
+    51.756,
+    52.883
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_half",
+   "start": 98.775,
+   "fit": 98.775,
+   "end": 147.243,
+   "gap_silence": [
+    97.915,
+    98.787
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_twonews",
+   "start": 147.427,
+   "fit": 147.427,
+   "end": 188.897,
+   "gap_silence": [
+    147.054,
+    147.44
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_who",
+   "start": 189.084,
+   "fit": 189.084,
+   "end": 238.385,
+   "gap_silence": [
+    188.736,
+    189.097
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_coupon",
+   "start": 238.577,
+   "fit": 238.577,
+   "end": 287.912,
+   "gap_silence": [
+    238.195,
+    238.581
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_jump",
+   "start": 288.097,
+   "fit": 288.097,
+   "end": 331.613,
+   "gap_silence": [
+    287.738,
+    288.109
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_notloss",
+   "start": 332.159,
+   "fit": 332.159,
+   "end": 378.152,
+   "gap_silence": [
+    331.517,
+    332.226
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_neighbor",
+   "start": 378.338,
+   "fit": 378.338,
+   "end": 425.07,
+   "gap_silence": [
+    377.963,
+    378.351
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_2027",
+   "start": 425.376,
+   "fit": 425.376,
+   "end": 482.95,
+   "gap_silence": [
+    425.065,
+    425.389
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_burden",
+   "start": 483.144,
+   "fit": 483.144,
+   "end": 532.561,
+   "gap_silence": [
+    482.764,
+    483.148
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_smoke",
+   "start": 532.747,
+   "fit": 532.747,
+   "end": 583.206,
+   "gap_silence": [
+    532.401,
+    532.76
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_after",
+   "start": 583.751,
+   "fit": 583.751,
+   "end": 632.846,
+   "gap_silence": [
+    582.918,
+    583.764
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_mom",
+   "start": 633.129,
+   "fit": 633.129,
+   "end": 683.028,
+   "gap_silence": [
+    632.841,
+    633.179
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s14_calendar",
+   "start": 683.028,
+   "fit": 683.028,
+   "end": 731.381,
+   "gap_silence": [
+    682.83,
+    683.222
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s15_outro",
+   "start": 731.693,
+   "fit": 731.69,
+   "end": 768.546,
+   "gap_silence": [
+    731.381,
+    731.702
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "上個月17號的下午／中央銀行宣布升息了",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 871.38,
+     "speech_onset_video_t": 871.54,
+     "error_s": 0.16
+    },
+    {
+     "point": "數字句",
+     "cue": "他的房貸會從／1.79萬變成3.45萬",
+     "video_t": 22.56,
+     "speech_onset_video_t": 22.62,
+     "error_s": 0.06
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先說好喔／今晚是把一份報告的帳算給你聽",
+     "video_t": 57.2,
+     "speech_onset_video_t": 57.2,
+     "error_s": 0.0
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／2027年斷頭潮的年份對不上",
+     "video_t": 852.91,
+     "speech_onset_video_t": 852.81,
+     "error_s": 0.1
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 253,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 16,
+   "shortest_s": 46.2,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 35,
+   "problems": []
+  },
+  "figures": {
+   "count": 13,
+   "rows": [
+    {
+     "seg": "s02_half",
+     "figure": "visuals/chart-half.png",
+     "t": 127.73,
+     "source": "自己算：升息後利率",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_twonews",
+     "figure": "visuals/chart-twonews.png",
+     "t": 197.3,
+     "source": "自己算：升息後利率",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_coupon",
+     "figure": "visuals/chart-coupon.png",
+     "t": 313.24,
+     "source": "自己算：升息後利率，假設郵局利率不再動",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_jump",
+     "figure": "visuals/chart-jump.png",
+     "t": 338.36,
+     "source": "自己算：升息後利率，假設郵局利率不再動",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_jump",
+     "figure": "visuals/chart-bill.png",
+     "t": 345.5,
+     "source": "自己算：升息後利率",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_notloss",
+     "figure": "visuals/chart-notloss.png",
+     "t": 383.39,
+     "source": "自己算：升息後利率",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_neighbor",
+     "figure": "visuals/chart-neighbor.png",
+     "t": 449.82,
+     "source": "自己算：升息後利率，假設郵局利率不再動",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_2027",
+     "figure": "visuals/chart-year.png",
+     "t": 524.71,
+     "source": "自動研究推估，不是官方數字",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_burden",
+     "figure": "visuals/chart-burden.png",
+     "t": 562.11,
+     "source": "審計部，媒體轉述；升息前",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_smoke",
+     "figure": "visuals/chart-presale.png",
+     "t": 640.28,
+     "source": "中央銀行",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_after",
+     "figure": "visuals/chart-after.png",
+     "t": 683.21,
+     "source": "〈該怕的不是央行升息，是開始還本金那個月〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s13_mom",
+     "figure": "visuals/chart-mom.png",
+     "t": 755.39,
+     "source": "臺灣銀行牌告；中央銀行預測",
+     "scale": 1.075
+    },
+    {
+     "seg": "s14_calendar",
+     "figure": "visuals/chart-check.png",
+     "t": 791.64,
+     "source": "深夜 Debug",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "央行升息",
+   "t": -0.0,
+   "source": "中央銀行",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "每月多 600 多塊",
+   "t": 9.02,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "1.79 萬 → 3.45 萬",
+   "t": 19.435,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "撥款那天就決定",
+   "t": 34.118,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "不是買賣建議",
+   "t": 54.345,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "2024 年 3 月",
+   "t": 71.995,
+   "source": "假設情境",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "5 年",
+   "t": 77.077,
+   "source": "假設情境",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_half",
+   "value": "半碼是它的一半",
+   "t": 99.517,
+   "source": "中央銀行",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_half",
+   "figure": "visuals/chart-half.png",
+   "t": 112.27,
+   "source": "自己算：升息後利率",
+   "scale": 1.075
+  },
+  {
+   "seg": "s02_half",
+   "value": "3 月 18 號",
+   "t": 140.871,
+   "source": "中央銀行",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_twonews",
+   "value": "600 多，還是 1042？",
+   "t": 155.381,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_twonews",
+   "figure": "visuals/chart-twonews.png",
+   "t": 172.3,
+   "source": "自己算：升息後利率",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_who",
+   "value": "2023 年 8 月開始",
+   "t": 188.578,
+   "source": "財政部國庫署",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_who",
+   "value": "一半以上沒用寬限期",
+   "t": 213.852,
+   "source": "財政部國庫署",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_who",
+   "value": "1.48 萬 → 1.58 萬",
+   "t": 228.889,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_coupon",
+   "value": "2027 年 3 月",
+   "t": 237.316,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_coupon",
+   "value": "4 張折價券",
+   "t": 249.444,
+   "source": "財政部國庫署",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_coupon",
+   "figure": "visuals/chart-coupon.png",
+   "t": 274.157,
+   "source": "自己算：升息後利率，假設郵局利率不再動",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_jump",
+   "value": "2029 年 3 月",
+   "t": 286.191,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_jump",
+   "figure": "visuals/chart-jump.png",
+   "t": 296.052,
+   "source": "自己算：升息後利率，假設郵局利率不再動",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_jump",
+   "figure": "visuals/chart-bill.png",
+   "t": 302.304,
+   "source": "自己算：升息後利率",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_jump",
+   "value": "只剩 35 年",
+   "t": 315.989,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_notloss",
+   "figure": "visuals/chart-notloss.png",
+   "t": 336.123,
+   "source": "自己算：升息後利率",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_notloss",
+   "value": "生出 3.45 萬",
+   "t": 361.785,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_neighbor",
+   "value": "第 1 個月就付本金",
+   "t": 377.487,
+   "source": "假設情境",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_neighbor",
+   "figure": "visuals/chart-neighbor.png",
+   "t": 394.289,
+   "source": "自己算：升息後利率，假設郵局利率不再動",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_neighbor",
+   "value": "每月多付 3000 塊左右",
+   "t": 406.775,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_2027",
+   "value": "2027 斷頭潮？",
+   "t": 425.307,
+   "source": "網路說法",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_2027",
+   "value": "最快 2028 年 8 月",
+   "t": 443.235,
+   "source": "財政部國庫署",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_2027",
+   "figure": "visuals/chart-year.png",
+   "t": 459.94,
+   "source": "自動研究推估，不是官方數字",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_burden",
+   "figure": "visuals/chart-burden.png",
+   "t": 492.968,
+   "source": "審計部，媒體轉述；升息前",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_burden",
+   "value": "月收入 8.6 萬",
+   "t": 514.687,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_burden",
+   "value": "重疊多少？沒資料",
+   "t": 521.454,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_smoke",
+   "value": "8 塊錢",
+   "t": 533.346,
+   "source": "中央銀行",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_smoke",
+   "value": "3 個月沒繳才算",
+   "t": 544.638,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_smoke",
+   "figure": "visuals/chart-presale.png",
+   "t": 562.215,
+   "source": "中央銀行",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_after",
+   "value": "差的還是你欠",
+   "t": 591.96,
+   "source": "〈該怕的不是央行升息，是開始還本金那個月〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_after",
+   "figure": "visuals/chart-after.png",
+   "t": 600.352,
+   "source": "〈該怕的不是央行升息，是開始還本金那個月〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_after",
+   "value": "越前面越多條",
+   "t": 626.122,
+   "source": "〈該怕的不是央行升息，是開始還本金那個月〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_mom",
+   "value": "1.825%",
+   "t": 641.563,
+   "source": "臺灣銀行牌告，媒體轉述",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_mom",
+   "value": "1 年多 1250 塊",
+   "t": 644.491,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_mom",
+   "figure": "visuals/chart-mom.png",
+   "t": 664.711,
+   "source": "臺灣銀行牌告；中央銀行預測",
+   "scale": 1.075
+  },
+  {
+   "seg": "s14_calendar",
+   "value": "小的會上新聞",
+   "t": 683.701,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_calendar",
+   "figure": "visuals/chart-check.png",
+   "t": 695.632,
+   "source": "深夜 Debug",
+   "scale": 1.075
+  },
+  {
+   "seg": "s14_calendar",
+   "value": "那個月要繳多少？",
+   "t": 713.207,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "半碼：600 多塊",
+   "t": 731.274,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "開始付本金：多 1.6 萬多",
+   "t": 737.84,
+   "source": "自己算：升息後利率",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "最早 2028 年 8 月",
+   "t": 748.544,
+   "source": "財政部國庫署",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "升息多 600，合約裡藏著 1.6 萬"
+  },
+  {
+   "t": 40.51,
+   "name": "主角阿凱：1000 萬、40 年、5 年寬限期"
+  },
+  {
+   "t": 95.505,
+   "name": "升息半碼，是 6 個便當"
+  },
+  {
+   "t": 144.158,
+   "name": "為什麼有的新聞寫 644，有的寫 1042"
+  },
+  {
+   "t": 185.815,
+   "name": "新青安是誰在借"
+  },
+  {
+   "t": 235.308,
+   "name": "4 張折價券，1 年收 1 張"
+  },
+  {
+   "t": 284.827,
+   "name": "2029 年 3 月：開始付本金"
+  },
+  {
+   "t": 328.889,
+   "name": "公平一點：付本金不是虧錢"
+  },
+  {
+   "t": 375.069,
+   "name": "沒用寬限期的鄰居小雯"
+  },
+  {
+   "t": 422.107,
+   "name": "2027 斷頭潮，年份對不上"
+  },
+  {
+   "t": 479.875,
+   "name": "房貸會吃掉多少收入"
+  },
+  {
+   "t": 529.478,
+   "name": "反應很慢的煙霧警報器"
+  },
+  {
+   "t": 580.482,
+   "name": "繳不出來之後的路"
+  },
+  {
+   "t": 629.86,
+   "name": "阿凱的媽媽：定存有賺到嗎"
+  },
+  {
+   "t": 679.758,
+   "name": "把那個月寫在月曆上"
+  },
+  {
+   "t": 728.42,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep97-first-principal.mp3",
+  "tempo": 1.1,
+  "tempo_measured": 1.09998,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -34,
+  "cuts": 206,
+  "removed_s": 29.34,
+  "duration_in_s": 879.25,
+  "duration_out_s": 771.79,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}

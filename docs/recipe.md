@@ -77,7 +77,9 @@ ct2-transformers-converter --model MediaTek-Research/Breeze-ASR-25 \
 第一行寫 `# EPNN 標題（製作中）`。工廠儀表板看這個資料夾知道有一集在做（沒 mp3＝製作中，有 mp3＝等試聽）；
 做好後同一個檔案改寫成試聽稿，第一行改成 `# EPNN 標題（試聽稿 v1）`，mp3 也放這裡。
 寫好試聽稿後跑 `python3 tools/review_html.py /mnt/project-files/episodes/epNN/epNN-review.md`，套成同版型的 `epNN-review.html`
-（上面有播放器，稿子裡的時間點了就跳過去播；不花 token）。之後改了 .md 就再跑一次。儀表板的「打開試聽稿」開的是這個 HTML。
+（上面有播放器，稿子裡的時間點了就跳過去播；不花 token）。之後改了 .md 就再跑一次。交之前跑 `node tools/first_pass/check_player.js <epNN-review.html> <成品.mp3>`，三行都 OK 才貼。儀表板的「打開試聽稿」開的是這個 HTML。
+
+**先找主線**（EP93 對照 EP95）：寫稿前先答得出「真的發生過哪件事」和「哪個問題要等到中段才揭曉」。清單型的報告（八個趨勢）要先挑一條主線。一集一次就過的完整步驟和門檻在 [`first-pass.md`](first-pass.md)。
 
 **選題**：public 的報告，不會很快過時，有故事可講。先讀完全文，只挑 **2 到 3 個重點**（降低門檻：聽眾沒看過原文，
 不追求完整），其他明說「細節在原文」或直接略過。
@@ -193,6 +195,8 @@ python3 tools/twtone_check.py episodes/<ep>/script.json      # 報告存到 epis
 | 改口、口頭禪太多 | 十段裡九段有「我是說」「呃不對」 | 全集留 3 到 4 處 |
 | 同音或聽起來像別的詞 | 季度→基督、忙人→盲人、正本→這本、時間戳→時間出；句首的「報告說」→「包括說」（EP06、EP09） | 換說法：每一季的檢討會、一群很忙的人、原文、時間戳記；「這份報告說」「報告裡說」（`script_lint.py` 的 `bare_report`） |
 | 兩個字的簡稱 | EP72：「批退」兩套辨識都聽成「劈腿」、「待證」聽成「呆帳」，「特採」Clarence 聽不懂 | 說完整：整批退回、還沒證實、特別採用；非用不可時先講全稱再帶簡稱（寫稿規則第 21 條，Clarence 12/7） |
+| 單字動詞「量」 | EP93：「可以量的標準」念成「亮」（四聲），應該是二聲 | 寫成「測量」；同類的多音單字也改用兩個字的常用詞（Clarence 12/28） |
+| 播出年份 | EP94 在 2027/1/2 播，稿子寫「今年六月」，要改「去年六月」 | 「今年、去年、明年」逐條對播出日期（`first_pass/gate.py` 會列出來） |
 | 偏大陸的用語 | 更狠的是、盲猜、坑 | 更扯的是、用猜的、要注意的地方 |
 | 書面專業詞、英文術語、改口、段落太長 | EP06 第一版：段落近 400 字，超額報酬、過擬合、樣本外、edge、alpha，加上「呃我是說」；前五分鐘念得不穩、偏大陸腔、咬字聽不出詞 | 換成白話（多賺的部分、太貼合過去、沒看過的新資料），拿掉改口，每段 300 字內、每句平均 18 字內（寫稿規則第 18 條） |
 | 書面詞 | 季度、推估、處方 | 換成聊天的說法 |
@@ -221,6 +225,8 @@ python3 tools/twtone_check.py episodes/<ep>/script.json      # 報告存到 epis
 - **句子接起來寫，每段 `<short pause>` 大約兩個**（EP90 起，Clarence 12/22）：只放在真的換話題的地方，其他停頓交給標點。手寫稿的停頓標記從每千字約 5 個（EP76 以前）漲到 16–19 個（EP86–89），聽起來一句一句斷開。EP89 盲聽三段，同樣用 Flash-Lite，他選少停頓的新稿兩段、平手一段；樣本小，但方向一致。
 - 重寫後跑一次 `script_lint.py`，看 `particles_per_100` 和 `precise_numbers`：每段 0 個語助詞、或 `precise_numbers` 超過 2 個，就是又寫回書面稿了。
 
+
+錄音前跑 `python3 tools/first_pass/gate.py x episodes/<ep>/script.json --script-only`，FAIL 是 0 才錄；還沒有 `episode.json` 時加 `--year <播出年份>`。
 
 ## 4. 生成語音
 
@@ -290,6 +296,8 @@ beam 只影響解碼），但 9 段裡有 3 段選中的不同，單次錯誤率
 **只重做幾段時**，用第 7 步最後的 `--only <段> --add-takes 3` 加 `--reuse`：新生成接在舊的後面，其他段的選擇和轉寫不變
 （`--neighbour` 可能讓鄰段換一次，看一下輸出）。
 
+**挑完再整集重挑一次**（EP96 起）：`python3 tools/first_pass/path_pick_pa.py out/segments/D1_<ep> '' episodes/<ep>/script.json`。上面的規則幾乎不看聲音悶不悶、停頓、跟前後段的快慢，EP93、EP97 第一版就是這樣挑到悶的開場。程式只印建議，照「手動指定」套用；都不合格就補錄。接著處理怪停頓，步驟見 [`first-pass.md`](first-pass.md) 第 3 節。
+
 ## 6. 後製
 
 ```bash
@@ -300,6 +308,8 @@ python3 tools/make_podcast.py master --voice D1 --tag <ep> --script episodes/<ep
 
 1. 每段調到 -20 LUFS（各段音量會差 4 到 6 dB）。
    - `--pitch-align` 音高對齊（Clarence 12/18 起）：每段的平均音高往整集中位數推，最多 6 Hz，用重新取樣做（長度不變）。
+     12/28 起只推差很多的：離中位數 2.5 Hz 以內不推，超過的只推多出來的部分（`--pitch-dead-hz`）。推音高會把共振峰一起推走，
+     EP94、EP98 的對照 Clarence 都選不推的。
      各段是分開生成的，平均音高會差到 8 Hz，換段時聽得出忽高忽低。EP83 盲聽兩輪：rubberband 保留共振峰的版本有「共鳴聲」，
      重新取樣的版本沒有、換段明顯比較順。紀錄在 `pitch_align.json`。固定開場不動。
 2. `--match-eq` 音色匹配：每段頻譜往整集中位數拉 80%，每頻帶最多 ±6 dB，再調回 -20 LUFS。
@@ -323,6 +333,8 @@ python3 tools/measures.py wobble episodes/<ep>/<ep>.mp3 --skip 3.6 --tail 3.6
 python3 tools/sibilance.py episodes/<ep>/<ep>.mp3 --out episodes/<ep>/qa/sibilance.json
 python3 tools/artifact_check.py out/segments/D1_<ep> --out episodes/<ep>/qa/artifacts.json
 python3 tools/gemini_check.py terms --segments out/segments/D1_<ep> --script episodes/<ep>/script.json --terms Ping,pong
+python3 tools/first_pass/gate.py out/segments/D1_<ep> episodes/<ep>/script.json --mp3 episodes/<ep>/<ep>.mp3 \
+  --pitch episodes/<ep>/qa/pitch_align.json    # FAIL 0 才交稿；它不看聲紋，consistency_check 也要過
 ```
 
 - `--from-select`：Breeze 那一半直接沿用第 5 步存下的選中那次的轉寫，不再轉寫一次；只有 Gemini 那一半要跑。

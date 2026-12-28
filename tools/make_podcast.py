@@ -422,7 +422,10 @@ def cmd_master(a):
         seg_files = [x for x in seq if x.parent == norm_dir]
         meds = [segment_f0(x) for x in seg_files]; target = float(np.median([f for f in meds if f > 0])); pa_log = []
         for x, f0 in zip(seg_files, meds):
-            shift = float(np.clip(target - f0, -a.pitch_max_hz, a.pitch_max_hz)) if f0 > 0 else 0.0
+            # Dead band (Clarence 12/28, EP94/EP98 A/B: 不推比較好): resampling drags the formants along, so a 3 Hz move can
+            # sound like another person. Leave segments within pitch_dead_hz alone and only remove the excess beyond it.
+            d_hz = target - f0 if f0 > 0 else 0.0
+            shift = float(np.clip(np.sign(d_hz) * max(0.0, abs(d_hz) - a.pitch_dead_hz), -a.pitch_max_hz, a.pitch_max_hz))
             if abs(shift) >= 0.3:
                 ratio = (f0 + shift) / f0; tmp = x.with_suffix(".pa.wav")
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(x), "-af",
@@ -431,7 +434,7 @@ def cmd_master(a):
                 tmp.replace(x)
             pa_log.append({"id": x.stem, "f0_before_hz": round(f0, 1), "shift_hz": round(shift, 1) if abs(shift) >= 0.3 else 0.0,
                            "f0_after_hz": round(segment_f0(x), 1)})
-        (norm_dir / "pitch_align.json").write_text(json.dumps({"target_hz": round(target, 1), "max_hz": a.pitch_max_hz,
+        (norm_dir / "pitch_align.json").write_text(json.dumps({"target_hz": round(target, 1), "max_hz": a.pitch_max_hz, "dead_hz": a.pitch_dead_hz,
                                                                "segments": pa_log}, ensure_ascii=False, indent=1))
         print(f"pitch align to {target:.1f} Hz:", " ".join(f"{e['f0_before_hz']}->{e['f0_after_hz']}" for e in pa_log))
     if a.match_eq and a.seg_lufs == a.seg_lufs:
@@ -564,5 +567,6 @@ if __name__ == "__main__":
     p.add_argument("--match-strength", type=float, default=0.8); p.add_argument("--match-max-db", type=float, default=6.0)
     p.add_argument("--pitch-align", action="store_true", help="move each segment's median pitch toward the episode median by resampling (needs --seg-lufs); docs/recipe.md step 6")
     p.add_argument("--pitch-max-hz", type=float, default=6.0, help="largest pitch move per segment for --pitch-align, in Hz")
+    p.add_argument("--pitch-dead-hz", type=float, default=2.5, help="--pitch-align leaves segments within this distance of the episode median alone and moves the others only by the excess (0 = align everything)")
     a = ap.parse_args()
     {"design": cmd_design, "voices": cmd_voices, "audition": cmd_audition, "judge": cmd_judge, "episode": cmd_episode, "master": cmd_master}[a.cmd](a)

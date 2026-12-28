@@ -11,7 +11,7 @@
 mp3 找同一個資料夾裡的 .mp3（只有一個時），播放器用相對路徑接上。
 有 mp3 時順便把狀態正本（docs/state.md）寫成「等試聽」，掛一條等 Clarence 的待辦：去這集的 thread 說「EPNN 可以」。
 --thread cmsg_… 帶上這集 thread 的 id，dashboard 會連過去；NO_STATE=1 不寫。
-在工廠儀表板裡打開時，頁面在沒有權限的框裡讀不到 mp3，改由儀表板放播放器：
+在工廠儀表板裡打開時，頁面在沒有權限的框裡讀不到 mp3，這一頁的播放器會收起來，改由儀表板放播放器：
 點時間會送 {type: "review-seek", t: 秒} 給上一層（window.parent）。
 """
 import html
@@ -144,7 +144,7 @@ PAGE = """<!doctype html>
 *{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,-apple-system,"Noto Sans TC","PingFang TC",sans-serif}}
 .bar{{position:sticky;top:0;z-index:2;background:var(--card);border-bottom:1px solid var(--line);padding:8px 16px}}
-.bar audio{{width:100%;display:block}}
+.bar audio{{width:100%;display:block}}.bar audio[hidden]{{display:none}}
 .bar .hint{{font-size:13px;color:var(--ink2)}}
 main{{max-width:760px;margin:0 auto;padding:12px 16px 60px}}
 h1{{font-size:21px;line-height:1.4;margin:12px 0}}h2{{font-size:18px;margin:28px 0 8px;padding-top:8px;border-top:1px solid var(--line)}}h3{{font-size:16px}}
@@ -166,15 +166,26 @@ p.seg{{background:var(--card);border:1px solid var(--line);border-radius:10px;pa
 (function(){{
   var a = document.getElementById("player");
   var embedded = window.parent !== window;
-  // 在儀表板的框裡讀不到 mp3：播放器收起來，交給儀表板
-  var drop = function(){{ var bar = document.getElementById("bar"); if(bar) bar.parentNode.removeChild(bar); a = null; }};
-  if(a) a.addEventListener("error", function(){{ if(embedded) drop(); }});
-  if(embedded && a && a.networkState === 3) drop();
+  var hint = document.querySelector("#bar .hint");
+  var failed = false, want = null;
+  // 真的讀不到才收起播放器。只看 error：networkState 是 3 可能只是還沒開始讀，會把正常的播放器誤刪
+  var fail = function(){{
+    if(failed) return;
+    failed = true; a.hidden = true;
+    if(hint) hint.textContent = embedded ? "這一頁讀不到音檔。外層有播放器就用那個，沒有的話請聽討論串裡附的 mp3" : "讀不到音檔，請聽討論串裡附的 mp3";
+  }};
+  if(a){{
+    a.addEventListener("error", fail);
+    if(a.error) fail();
+    a.addEventListener("loadedmetadata", function(){{ if(want !== null){{ a.currentTime = want; want = null; }} }});
+  }}
   document.addEventListener("click", function(ev){{
     var b = ev.target.closest && ev.target.closest("button.ts"); if(!b) return;
     var t = Number(b.getAttribute("data-t"));
-    if(a && a.readyState > 0){{ a.currentTime = t; a.play(); }}
-    else if(embedded) window.parent.postMessage({{type: "review-seek", t: t}}, "*");
+    if(a && !failed){{
+      if(a.readyState > 0) a.currentTime = t; else want = t;
+      a.play().catch(function(){{}});
+    }} else if(embedded) window.parent.postMessage({{type: "review-seek", t: t}}, "*");
   }});
 }})();
 </script>

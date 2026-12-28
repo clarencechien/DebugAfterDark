@@ -1,0 +1,43 @@
+{
+ "id": "ep98-one-key",
+ "number": 98,
+ "type": "full",
+ "guid": "debug-after-dark:ep98",
+ "title": "EP98 警察說他沒犯罪，Google 為什麼不還他帳號？",
+ "description": "2021 年 12 月，舊金山一位爸爸收到警察局寄來的牛皮紙袋，才知道自己被調查過，而且已經結案，沒有犯罪。警察說找過他，可是電話打不通、電子郵件也寄不到，因為他的電話跟信箱用的是同一個 Google 帳號，十個月前就被停了。警察都說他沒事，帳號有還他嗎？去年 11 月另一位工程師也被停，一天就拿回來，差在哪？這集用 imitator 自動研究〈帳號被鎖，停的是全部〉，跟著這兩個人走一遍，最後打一把備用鑰匙。\n\n00:00 警察說他沒事，電話卻打不通\n00:57 電話跟信箱，都是同一個帳號\n01:43 兒子生病，拍了幾張照片\n02:39 一把什麼門都能開的鑰匙\n03:28 申訴沒過，他不知道的事還在跑\n04:18 拿警察的報告去申訴，結果呢？\n05:11 為什麼一定要有人看門\n06:02 快五年後，另一個人一天就拿回來\n06:55 銀行停一張卡，Google 停整把鑰匙\n07:49 兩個人到底差在哪裡\n08:47 拿回帳號的路，最多兩次\n09:38 這種事多常發生？\n10:27 今晚就能做：打一把備用鑰匙\n11:21 那些照片後來呢\n12:16 今晚的 breakpoint\n\n出處與但書：\n・原文是 imitator 自動研究 Q68 v1.1（查詢日 2026-12-07），由 Claude 撰寫。Claude 是 Anthropic 的模型，跟 Google 是競爭對手；本節目的語音用 Google 的 Gemini 合成。\n・爸爸那件（只公開名字 Mark）：紐約時報 2022-08-21，Kashmir Hill 報導。紐約時報原文我們沒有讀到，節目裡的細節來自 Slashdot 的摘錄、Gizmodo 和電子前哨基金會（EFF）的轉述，比原文報告多寫了一些。Google 對媒體說維持決定。到 2026-12-28 沒有找到帳號恢復或照片拿回的後續報導。\n・工程師那件：Windows Latest 2026-11-30、自由時報 2026-11-30。Google 說是誤判（a mistake on our part），跟使用 AI 無關；帳號很久沒用、啟用贈送的試用，是當事人自己的解釋。刪除考量日 2027-10-24，距離停用 330 天。\n・兩個人的差別是節目整理的比較，Google 沒有說明為什麼一個還、一個不還。\n・「最多審兩次」只適用於某些違規類型，出自 Google 帳戶說明頁（2026-12-28 重讀）。簡訊自助解鎖適用哪些停權，Google 沒有公布。\n・歐盟數字：Google 的 DSA 透明度報告，2025 年 1 到 6 月，整個帳號被停 1,459,718 個，約 98% 理由是垃圾訊息；跨服務類申訴有結果的 566,611 件，推翻 40,727 件，約 7.2%，混了廣告相關的申訴。這不是誤判率，前一期是約 17%。\n・台灣沒有找到類似歐盟的平台外申訴管道、政府服務不受影響，這兩點是報告的推論。\n・鑰匙、信用卡、滅火器是節目加的比喻。便利商店付款拖停 YouTube 收益、樂高官司、AI 工具條款，本集略過，細節在原文。\n\n原文：〈帳號被鎖，停的是全部：先留一條後路〉https://imitator.ai-apps.work/r/account-locked-everything\n主要來源：\nGoogle 帳戶說明 https://support.google.com/accounts/answer/40695\nEFF https://www.eff.org/deeplinks/2022/08/googles-scans-private-photos-led-false-accusations-child-abuse\nWindows Latest https://www.windowslatest.com/2026/11/30/google-admits-its-viral-account-ban-was-a-mistake-and-promises-an-sms-fix-but-losing-your-google-account-is-scarier-than-any-microsoft-365-outage/\n\n今晚的 breakpoint：\n1. Google 帳號是一把開很多門的鑰匙，它一停，信箱、照片、別家網站會一起打不開。\n2. 沒做錯事也可能被停。有人一天拿回來，有人有警察的報告還是拿不回來，不要只靠申訴。\n3. 趁現在還進得去，打一把備用鑰匙：登入多準備一種，重要的信分開收，照片自己家裡放一份。\n\n有收到的話，回 Ping 一個 pong：在你收聽的平台留言或評分。\n本節目的聲音由 AI 語音合成，內容改寫自上面的文章，經真人審稿與試聽。",
+ "report_slug": "account-locked-everything",
+ "source_url": "https://imitator.ai-apps.work/r/account-locked-everything",
+ "status": "final",
+ "voice": {
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "D1",
+  "voice_id": "voice_b3c8x0jsntqc",
+  "style": "v5",
+  "model_served": "gemini-3.8-flash-tts"
+ },
+ "report_version": "自動研究 Q68 v1.1（查詢日 2026-12-07）",
+ "audio": {
+  "file": "ep98-one-key.mp3",
+  "bytes": 12606375,
+  "sha256": "933f5c30929d58b1272723d43c665977ac3c785eda5b367eb204e78e226c2be9",
+  "duration_s": 787.9,
+  "duration": "13:07",
+  "lufs": -17.4
+ },
+ "youtube": {
+  "title": "Google 帳號被停，連電話都不通：警察說他沒犯罪，為什麼還是拿不回來？",
+  "thumbnail": [
+   [
+    "警察說他沒犯罪",
+    "Google 不還帳號"
+   ],
+   [
+    "帳號被停",
+    "停的是全部"
+   ]
+  ],
+  "synthetic_content": true
+ },
+ "published": "2027-01-06T20:00:00+08:00"
+}
