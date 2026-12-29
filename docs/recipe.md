@@ -33,7 +33,7 @@ python3 tools/state.py set epNN --stage 等合併 --clear-wait --why "Clarence �
 
 合併進 main 之後的「已排程」、上架後的「已上線」由 `tools/state_sync.py` 自己推（合併時和每小時）。
 
-整條流程的圖：[`docs/podcast-pipeline.svg`](podcast-pipeline.svg)（12/19 照 EP84–86 的實際做法更新）。
+整條流程的圖：[`docs/podcast-pipeline.svg`](podcast-pipeline.svg)（2026/12/28 照 EP93–98 的實際做法更新）。
 
 YouTube 影片版（第 9 步）見 [`docs/video.md`](video.md)；11/28 起的做法（網頁錄製、圖表重新配色）照 [`docs/video-web.md`](video-web.md)「每集的配方」。
 
