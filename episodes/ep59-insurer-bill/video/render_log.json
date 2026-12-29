@@ -1,0 +1,680 @@
+{
+ "episode": "ep59-insurer-bill",
+ "trim_start_s": 3.6,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.6,
+   "fit": 3.6,
+   "end": 49.72,
+   "gap_silence": [
+    3.12,
+    3.61
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 50.32,
+   "end": 59.44,
+   "method": "cross-correlation, peak ratio 11.7",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_recap",
+   "start": 60.04,
+   "fit": 60.04,
+   "end": 105.11,
+   "gap_silence": [
+    59.08,
+    60.05
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_pockets",
+   "start": 105.71,
+   "fit": 105.71,
+   "end": 169.22,
+   "gap_silence": [
+    104.82,
+    105.71
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_japan",
+   "start": 169.82,
+   "fit": 169.82,
+   "end": 225.77,
+   "gap_silence": [
+    168.85,
+    169.94
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_japan_cut",
+   "start": 226.37,
+   "fit": 226.4,
+   "end": 280.43,
+   "gap_silence": [
+    225.51,
+    226.37
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_korea",
+   "start": 281.03,
+   "fit": 281.07,
+   "end": 332.9,
+   "gap_silence": [
+    280.2,
+    281.03
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_taiwan",
+   "start": 333.5,
+   "fit": 333.54,
+   "end": 388.95,
+   "gap_silence": [
+    332.7,
+    333.5
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_taiwan_money",
+   "start": 389.55,
+   "fit": 389.57,
+   "end": 448.19,
+   "gap_silence": [
+    388.67,
+    389.55
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_china",
+   "start": 448.79,
+   "fit": 448.82,
+   "end": 498.65,
+   "gap_silence": [
+    447.81,
+    448.79
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_top",
+   "start": 499.25,
+   "fit": 499.27,
+   "end": 559.18,
+   "gap_silence": [
+    498.24,
+    499.25
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_outro",
+   "start": 559.78,
+   "fit": 559.8,
+   "end": 609.99,
+   "gap_silence": [
+    558.57,
+    559.78
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你手上的保險繳了這麼多年",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 605.5,
+     "speech_onset_video_t": 605.53,
+     "error_s": 0.03
+    },
+    {
+     "point": "數字句",
+     "cue": "日本金融廳做過試算／1988年買的終身險",
+     "video_t": 15.12,
+     "speech_onset_video_t": 15.17,
+     "error_s": 0.05
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "上一集我們聊到／中國政府給保險公司補錢",
+     "video_t": 56.44,
+     "speech_onset_video_t": 56.45,
+     "error_s": 0.01
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "被削最多的／是高利率、長年期的儲蓄型保單",
+     "video_t": 585.7,
+     "speech_onset_video_t": 586.31,
+     "error_s": 0.61
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 163,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 11,
+   "shortest_s": 46.7,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 41,
+   "problems": []
+  },
+  "figures": {
+   "count": 10,
+   "rows": [
+    {
+     "seg": "s02_pockets",
+     "figure": "visuals/chart-pockets.png",
+     "t": 146.97,
+     "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_japan",
+     "figure": "visuals/chart-jp-hole.png",
+     "t": 175.62,
+     "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_japan",
+     "figure": "visuals/chart-jp-order.png",
+     "t": 193.02,
+     "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_japan_cut",
+     "figure": "visuals/chart-jp-cut.png",
+     "t": 247.95,
+     "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_korea",
+     "figure": "visuals/chart-kr.png",
+     "t": 314.27,
+     "source": "首爾經濟 2026-03；Dealsite 2026-11-19",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_taiwan",
+     "figure": "visuals/chart-tw-limit.png",
+     "t": 345.14,
+     "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_taiwan_money",
+     "figure": "visuals/chart-tw-883.png",
+     "t": 389.47,
+     "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_taiwan_money",
+     "figure": "visuals/chart-tw-delay.png",
+     "t": 426.91,
+     "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_china",
+     "figure": "visuals/chart-four.png",
+     "t": 482.19,
+     "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_top",
+     "figure": "visuals/chart-top.png",
+     "t": 520.33,
+     "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "公司倒了呢？",
+   "t": 3.28,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "可能只剩 42 萬",
+   "t": 15.12,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "韓國、台灣照舊",
+   "t": 26.6,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "帳單寄給誰？",
+   "t": 37.24,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "該看哪一格？",
+   "t": 44.48,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "補錢不等於爆炸",
+   "t": 60.92,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "不是投資建議",
+   "t": 79.0,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "各算各的帳",
+   "t": 86.24,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_recap",
+   "value": "洞往哪裡塞",
+   "t": 90.76,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_pockets",
+   "value": "大家湊錢",
+   "t": 107.87,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_pockets",
+   "value": "各自的，一起的",
+   "t": 123.87,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_pockets",
+   "value": "中間破個洞",
+   "t": 142.85,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_pockets",
+   "figure": "visuals/chart-pockets.png",
+   "t": 146.97,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_japan",
+   "value": "倒了 8 家壽險",
+   "t": 172.66,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_japan",
+   "figure": "visuals/chart-jp-hole.png",
+   "t": 175.62,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_japan",
+   "figure": "visuals/chart-jp-order.png",
+   "t": 193.02,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_japan",
+   "value": "3200 億日圓",
+   "t": 203.78,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_japan",
+   "value": "利率先改低",
+   "t": 219.22,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_japan_cut",
+   "value": "削到 9 成上下",
+   "t": 227.47,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_japan_cut",
+   "value": "改到 1–2.75%",
+   "t": 236.25,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_japan_cut",
+   "figure": "visuals/chart-jp-cut.png",
+   "t": 247.95,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_japan_cut",
+   "value": "不能解約",
+   "t": 270.41,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_japan_cut",
+   "value": "改過數字的保單",
+   "t": 274.37,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_korea",
+   "value": "保障拉到最滿",
+   "t": 285.59,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_korea",
+   "value": "3 兆 5500 億韓元",
+   "t": 304.51,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_korea",
+   "figure": "visuals/chart-kr.png",
+   "t": 314.27,
+   "source": "首爾經濟 2026-03；Dealsite 2026-11-19",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_korea",
+   "value": "帳記在政府名下",
+   "t": 327.15,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_taiwan",
+   "value": "保險安定基金",
+   "t": 336.02,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_taiwan",
+   "figure": "visuals/chart-tw-limit.png",
+   "t": 345.14,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_taiwan",
+   "value": "還沒有用過",
+   "t": 362.9,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_taiwan",
+   "value": "整包接走",
+   "t": 369.9,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_taiwan",
+   "value": "880 多億元",
+   "t": 380.62,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_taiwan_money",
+   "figure": "visuals/chart-tw-883.png",
+   "t": 389.47,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_taiwan_money",
+   "value": "主要靠營業稅",
+   "t": 409.35,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_taiwan_money",
+   "value": "講的是同一筆稅",
+   "t": 413.31,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_taiwan_money",
+   "figure": "visuals/chart-tw-delay.png",
+   "t": 426.91,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_taiwan_money",
+   "value": "多 1 億元",
+   "t": 433.99,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_taiwan_money",
+   "value": "補不足就接管",
+   "t": 439.35,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_china",
+   "value": "到目前全額賠",
+   "t": 450.83,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_china",
+   "value": "個人保單救 9 成",
+   "t": 460.51,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_china",
+   "value": "限額寫進法律",
+   "t": 466.11,
+   "source": "報告；草案 2026-09-04，還在徵求意見",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_china",
+   "value": "草案還不是法律",
+   "t": 479.23,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_china",
+   "figure": "visuals/chart-four.png",
+   "t": 482.19,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_top",
+   "value": "那政府找誰？",
+   "t": 508.73,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_top",
+   "value": "改掉答應的數字",
+   "t": 515.93,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_top",
+   "figure": "visuals/chart-top.png",
+   "t": 520.33,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_top",
+   "value": "沒有保險",
+   "t": 550.65,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "多半還在",
+   "t": 563.98,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "限額是最低保證",
+   "t": 569.46,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "解約金只墊 2 成",
+   "t": 579.74,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_outro",
+   "value": "拖越久，洞越大",
+   "t": 591.54,
+   "source": "〈保險公司倒了，帳單寄給誰？ — 保險課 下篇〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0.0,
+   "name": "保險公司倒了，你的保單誰來賠？"
+  },
+  {
+   "t": 46.72,
+   "name": "上一集：補錢不等於爆炸；今晚 3 件事"
+  },
+  {
+   "t": 102.11,
+   "name": "洞往哪裡塞：4 個口袋"
+  },
+  {
+   "t": 166.22,
+   "name": "日本：同業補 3 成，接手公司也付錢"
+  },
+  {
+   "t": 222.77,
+   "name": "日本保戶被動 2 刀：終身險剩 42 萬"
+  },
+  {
+   "t": 277.43,
+   "name": "韓國：保戶全拿，帳記在政府名下"
+  },
+  {
+   "t": 329.9,
+   "name": "台灣：安定基金的限額表，和整包接走"
+  },
+  {
+   "t": 385.95,
+   "name": "國華那張帳單從哪裡來；拖的代價"
+  },
+  {
+   "t": 445.19,
+   "name": "中國：到目前全拿，草案要寫上限"
+  },
+  {
+   "t": 495.65,
+   "name": "國家誰來保：保單還在，錢變薄"
+  },
+  {
+   "t": 556.18,
+   "name": "今晚的 breakpoint"
+  }
+ ]
+}
