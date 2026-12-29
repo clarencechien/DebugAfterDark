@@ -3898,17 +3898,31 @@
    "title": "【台灣人財商 1／存】聽說台灣存太多，你家存了幾成",
    "stage": "已上線",
    "series": "台灣人財商",
-   "updatedAt": "2026-12-28T17:37:50+08:00",
+   "updatedAt": "2026-12-29T09:41:48+08:00",
    "updatedBy": "台灣人財商系列 thread",
    "files": {
     "draft": "research/gpt-drafts/Q126-draft.md",
-    "report": "research/runs/2026-W52/api/Q126-report.html"
+    "report": "research/runs/2026-W52/api/Q126-report-v1.1.html"
    },
    "route": "gpt",
    "trust": "A",
    "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt35kHmj59AGGs5EctBgMSrAa",
-   "version": "v1",
-   "url": "https://imitator.ai-apps.work/r/taiwan-saves-too-much-your-share"
+   "version": "v1.1",
+   "url": "https://imitator.ai-apps.work/r/taiwan-saves-too-much-your-share",
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-29",
+     "why": "v1.1 順稿上線（Clarence 12/29 全推上，imitator PR 252）"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W52/api/Q126-report.html",
+     "at": "2026-12-29",
+     "why": "v1.1 順稿上線（Clarence 12/29 全推上，imitator PR 252）"
+    }
+   ]
   },
   "Q127": {
    "kind": "report",
