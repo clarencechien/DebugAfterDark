@@ -1,0 +1,758 @@
+{
+ "episode": "ep101-might-be",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 47.599,
+   "gap_silence": [
+    2.855,
+    3.291
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 48.144,
+   "end": 56.435,
+   "method": "cross-correlation, peak ratio 9.7",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_legend",
+   "start": 56.963,
+   "fit": 56.963,
+   "end": 97.888,
+   "gap_silence": [
+    56.117,
+    56.972
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_movies",
+   "start": 98.074,
+   "fit": 98.074,
+   "end": 144.705,
+   "gap_silence": [
+    97.707,
+    98.083
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_forum",
+   "start": 145.25,
+   "fit": 145.25,
+   "end": 190.214,
+   "gap_silence": [
+    144.214,
+    145.26
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_chase",
+   "start": 190.404,
+   "fit": 190.404,
+   "end": 240.1,
+   "gap_silence": [
+    190.043,
+    190.413
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_might",
+   "start": 240.42,
+   "fit": 240.42,
+   "end": 286.87,
+   "gap_silence": [
+    240.1,
+    240.429
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_names",
+   "start": 287.415,
+   "fit": 287.415,
+   "end": 336.307,
+   "gap_silence": [
+    286.215,
+    287.424
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_height",
+   "start": 336.493,
+   "fit": 336.493,
+   "end": 381.953,
+   "gap_silence": [
+    336.117,
+    336.502
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_rule",
+   "start": 382.384,
+   "fit": 382.375,
+   "end": 432.099,
+   "gap_silence": null,
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_cartoon",
+   "start": 432.287,
+   "fit": 432.287,
+   "end": 479.332,
+   "gap_silence": [
+    431.911,
+    432.287
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_copycat",
+   "start": 479.517,
+   "fit": 479.517,
+   "end": 528.656,
+   "gap_silence": [
+    479.142,
+    479.526
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_patriot",
+   "start": 529.201,
+   "fit": 529.201,
+   "end": 582.109,
+   "gap_silence": [
+    528.319,
+    529.21
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_howlong",
+   "start": 582.393,
+   "fit": 582.393,
+   "end": 628.116,
+   "gap_silence": [
+    582.064,
+    582.411
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_index",
+   "start": 628.299,
+   "fit": 628.299,
+   "end": 676.471,
+   "gap_silence": [
+    627.819,
+    628.308
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s14_you",
+   "start": 676.662,
+   "fit": 676.662,
+   "end": 727.881,
+   "gap_silence": [
+    676.283,
+    676.671
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s15_outro",
+   "start": 727.986,
+   "fit": 727.986,
+   "end": 767.974,
+   "gap_silence": [
+    727.79,
+    728.185
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "1977年／美國的一本雜誌",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.02,
+     "error_s": 0.02
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 887.99,
+     "speech_onset_video_t": 888.22,
+     "error_s": 0.23
+    },
+    {
+     "point": "數字句",
+     "cue": "整整3年／每個業務員的佣金",
+     "video_t": 26.7,
+     "speech_onset_video_t": 26.7,
+     "error_s": 0.0
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "銀行那個版本／大概是這樣講的",
+     "video_t": 60.86,
+     "speech_onset_video_t": 60.88,
+     "error_s": 0.02
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／零頭真的出過大事",
+     "video_t": 868.38,
+     "speech_onset_video_t": 868.37,
+     "error_s": 0.01
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 269,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 16,
+   "shortest_s": 50.0,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 38,
+   "problems": []
+  },
+  "figures": {
+   "count": 11,
+   "rows": [
+    {
+     "seg": "s03_forum",
+     "figure": "visuals/chart-places.png",
+     "t": 194.49,
+     "source": "alt.folklore.urban，1993 年",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_chase",
+     "figure": "visuals/chart-chase.png",
+     "t": 256.38,
+     "source": "Shostack；《紐約客》",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_names",
+     "figure": "visuals/chart-three.png",
+     "t": 331.31,
+     "source": "《紐約客》1977 年 8 月 22 日號",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_height",
+     "figure": "visuals/chart-interest.png",
+     "t": 414.99,
+     "source": "alt.folklore.urban，1993 年",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_rule",
+     "figure": "visuals/chart-balancer.png",
+     "t": 485.3,
+     "source": "The Block、OpenZeppelin、Check Point",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_cartoon",
+     "figure": "visuals/chart-largent.png",
+     "t": 547.8,
+     "source": "美國司法部新聞稿",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_copycat",
+     "figure": "visuals/chart-found.png",
+     "t": 595.89,
+     "source": "司法部；KIRO 7；臺灣高等法院",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_howlong",
+     "figure": "visuals/chart-patriot.png",
+     "t": 677.24,
+     "source": "美國審計總署 GAO（1992）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_howlong",
+     "figure": "visuals/chart-warning.png",
+     "t": 686.41,
+     "source": "美國審計總署 GAO（1992）",
+     "scale": 1.075
+    },
+    {
+     "seg": "s13_index",
+     "figure": "visuals/chart-index.png",
+     "t": 747.62,
+     "source": "Wikipedia 引述 1983 年報導",
+     "scale": 1.075
+    },
+    {
+     "seg": "s14_you",
+     "figure": "visuals/chart-bank.png",
+     "t": 797.36,
+     "source": "彰化銀行約定條款（第三方存檔）",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "1977 年",
+   "t": -0.0,
+   "source": "《紐約客》1977 年 8 月 22 日號",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "Zwana",
+   "t": 12.098,
+   "source": "《紐約客》1977 年 8 月 22 日號",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "收了 3 年零頭",
+   "t": 23.53,
+   "source": "《紐約客》1977 年 8 月 22 日號",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "真有其人嗎？",
+   "t": 37.25,
+   "source": "〈小數點神偷：1977 年就見報，判決查不到一件〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_legend",
+   "value": "不到 1 分錢",
+   "t": 57.443,
+   "source": "都市傳說",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_legend",
+   "value": "少了半分錢",
+   "t": 72.163,
+   "source": "都市傳說",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_legend",
+   "value": "案子？名字？",
+   "t": 80.381,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_movies",
+   "value": "薪水的半分錢",
+   "t": 96.096,
+   "source": "電影劇情",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_movies",
+   "value": "這次提到利息",
+   "t": 108.311,
+   "source": "電影劇情",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_movies",
+   "value": "多了 30 萬美元",
+   "t": 121.768,
+   "source": "電影劇情",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_forum",
+   "value": "每月 4 萬美元",
+   "t": 144.987,
+   "source": "alt.folklore.urban，1993 年",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_forum",
+   "figure": "visuals/chart-places.png",
+   "t": 167.91,
+   "source": "alt.folklore.urban，1993 年",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_forum",
+   "value": "朋友的同學的表哥",
+   "t": 178.635,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_chase",
+   "value": "「經典故事」",
+   "t": 196.513,
+   "source": "Kabay，2002 年",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_chase",
+   "value": "第 1 件是哪一件？",
+   "t": 206.754,
+   "source": "Shostack，2007 年",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_chase",
+   "figure": "visuals/chart-chase.png",
+   "t": 221.319,
+   "source": "Shostack；《紐約客》",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_might",
+   "value": "「可能會用」",
+   "t": 239.675,
+   "source": "《紐約客》1977 年 8 月 22 日號",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_might",
+   "value": "也沒寫誰被抓",
+   "t": 248.357,
+   "source": "《紐約客》1977 年 8 月 22 日號",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_might",
+   "value": "0 件",
+   "t": 269.902,
+   "source": "司法院裁判書系統",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_names",
+   "figure": "visuals/chart-three.png",
+   "t": 285.97,
+   "source": "《紐約客》1977 年 8 月 22 日號",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_names",
+   "value": "幾段混在一起",
+   "t": 310.051,
+   "source": "推論，沒有直接證據",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_names",
+   "value": "Zwana",
+   "t": 321.206,
+   "source": "《紐約客》1977 年 8 月 22 日號",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_height",
+   "value": "172.3 → 172",
+   "t": 339.877,
+   "source": "舉例",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_height",
+   "value": "沒有人拿走",
+   "t": 346.494,
+   "source": "舉例",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_height",
+   "figure": "visuals/chart-interest.png",
+   "t": 359.389,
+   "source": "alt.folklore.urban，1993 年",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_rule",
+   "value": "靠 2 件事",
+   "t": 391.201,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_rule",
+   "value": "一律往下去掉",
+   "t": 412.012,
+   "source": "OpenZeppelin",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_rule",
+   "figure": "visuals/chart-balancer.png",
+   "t": 419.259,
+   "source": "The Block、OpenZeppelin、Check Point",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_cartoon",
+   "value": "5.8 萬多個",
+   "t": 450.28,
+   "source": "美國司法部新聞稿",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_cartoon",
+   "value": "15 個月",
+   "t": 463.533,
+   "source": "美國司法部新聞稿",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_cartoon",
+   "figure": "visuals/chart-largent.png",
+   "t": 473.043,
+   "source": "美國司法部新聞稿",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_copycat",
+   "value": "Office Space",
+   "t": 488.001,
+   "source": "KIRO 7",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_copycat",
+   "value": "200 多萬",
+   "t": 499.161,
+   "source": "臺灣高等法院判決",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_copycat",
+   "figure": "visuals/chart-found.png",
+   "t": 514.14,
+   "source": "司法部；KIRO 7；臺灣高等法院",
+   "scale": 1.075
+  },
+  {
+   "seg": "s11_patriot",
+   "value": "28 人死亡",
+   "t": 546.259,
+   "source": "美國審計總署 GAO（1992）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_patriot",
+   "value": "每次少一點點",
+   "t": 553.801,
+   "source": "美國審計總署 GAO（1992）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_patriot",
+   "value": "慢了 1/3 秒",
+   "t": 567.789,
+   "source": "美國審計總署 GAO（1992）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_howlong",
+   "figure": "visuals/chart-patriot.png",
+   "t": 584.837,
+   "source": "美國審計總署 GAO（1992）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_howlong",
+   "figure": "visuals/chart-warning.png",
+   "t": 592.424,
+   "source": "美國審計總署 GAO（1992）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_howlong",
+   "value": "很久是多久？",
+   "t": 607.746,
+   "source": "美國審計總署 GAO（1992）",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_index",
+   "value": "1 天砍 3000 次",
+   "t": 643.252,
+   "source": "Wikipedia 引述 1983 年報導",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_index",
+   "figure": "visuals/chart-index.png",
+   "t": 645.669,
+   "source": "Wikipedia 引述 1983 年報導",
+   "scale": 1.075
+  },
+  {
+   "seg": "s13_index",
+   "value": "每次往同一邊",
+   "t": 663.448,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "寫在條款裡",
+   "t": 677.438,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "figure": "visuals/chart-bank.png",
+   "t": 687.671,
+   "source": "彰化銀行約定條款（第三方存檔）",
+   "scale": 1.075
+  },
+  {
+   "seg": "s14_you",
+   "value": "利息是 0",
+   "t": 711.748,
+   "source": "照這份條款推算",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "找不到 1 件判決",
+   "t": 728.467,
+   "source": "《紐約客》1977 年 8 月 22 日號",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "沒有大桶子",
+   "t": 738.376,
+   "source": "alt.folklore.urban，1993 年",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "出錯的是規則",
+   "t": 747.121,
+   "source": "美國審計總署 GAO（1992）",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "最後 1 名業務員，查無此人"
+  },
+  {
+   "t": 44.871,
+   "name": "銀行版的傳說"
+  },
+  {
+   "t": 94.801,
+   "name": "2 部電影的小偷"
+  },
+  {
+   "t": 141.977,
+   "name": "夏威夷、丹佛、IBM"
+  },
+  {
+   "t": 187.131,
+   "name": "一路追到 1977 年"
+  },
+  {
+   "t": 237.147,
+   "name": "答案就 2 個字"
+  },
+  {
+   "t": 284.142,
+   "name": "唯一留下名字的人"
+  },
+  {
+   "t": 333.22,
+   "name": "身高的 0.3 公分"
+  },
+  {
+   "t": 379.111,
+   "name": "規則寫錯 1 條，1 億美元不見"
+  },
+  {
+   "t": 429.014,
+   "name": "用卡通人物開了 5.8 萬個帳戶"
+  },
+  {
+   "t": 476.244,
+   "name": "真的有人想學電影"
+  },
+  {
+   "t": 525.928,
+   "name": "愛國者飛彈的時鐘"
+  },
+  {
+   "t": 579.12,
+   "name": "很久，到底是多久？"
+  },
+  {
+   "t": 625.026,
+   "name": "被砍尾巴砍到腰斬的指數"
+  },
+  {
+   "t": 673.389,
+   "name": "你的零頭去了哪裡"
+  },
+  {
+   "t": 724.713,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep101-might-be.mp3",
+  "tempo": 1.1,
+  "tempo_measured": 1.09999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -34,
+  "cuts": 283,
+  "removed_s": 46.23,
+  "duration_in_s": 895.91,
+  "duration_out_s": 771.21,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
