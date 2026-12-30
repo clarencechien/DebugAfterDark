@@ -1,0 +1,33 @@
+頁 09 · 工廠的老規矩 · 只當對照
+ 工廠的順序是先用手做到會，再寫成標準；燈亮了要會停
+ 上一頁留下兩個毛病：語氣那一站還寫不出標準，燈亮了不停。網路上有一種說法，agent 不是新員工，是一條新產線，還在一對一帶的是師傅制，是開倒車。產線的發明者對這兩個毛病剛好都有說法。這一頁只當對照：工廠管的是人和機器，agent 兩者都不是。
+ 科學管理的代表人物 Taylor 在 1911 年的 《科學管理原理》 寫了一句常被引用的話：
+ "In the past the man has been first; in the future the system must be first. This in no sense, however, implies that great men are not needed. On the contrary, the first object of any good system must be that of developing first-class men" 
+ （過去人優先，以後系統必須優先。但這絕不表示不需要能人。相反地，任何好系統的首要目標，都必須是培養一流的人。）被引用的通常只有第一句。
+ 豐田生產方式的兩根支柱之一叫「自働化」：機器發現異常就自己停下來，工人也能把整條線停掉。 豐田官網 對順序講得很明白：
+ "rather than starting with a machine from the beginning, you must first try doing it thoroughly by hand, implement kaizen" 
+ （不是一開始就上機器，要先用手徹底做過、做改善。）同一頁還有一句：
+ "Only humans can implement kaizen for the sake of evolution." 
+ （只有人能為了進步去做改善。） 公司自己說的 同一頁也寫了警示燈該怎麼用：設備停下來的時候燈才亮，人只在異常的時候過去處理。我們那盞每集都亮的燈，照這個標準不算警示燈。
+ 照豐田的說法，順序跟「師傅制是開倒車」講的相反：先有人做得出好東西，才寫得出標準；有了標準，才交給機器；機器異常要會停。這裡只有豐田官網一個來源。我們的第四站還停在第一步。
+ 借不過來的也要講，以下是推論。agent 幾個月就變強一次，每一步綁得越死，越快過時。沖床每次出來的東西一樣，agent 每次不一樣，所以抽檢要更密。agent 還會自己長出公文，工廠的機器不會。至於「照產線管就會比較好」，連工廠自己的證據都有爭議：最常被引用的兩座車廠比較，學者 Berggren 反駁 說兩座廠的車款、零件品質和產能利用率都不同。福特裝配線和各國車廠工時的數字放在附錄。
+ 比較站得住的講法：產線的老規矩是手藝在前、標準在後、異常要停，這三條借得過來。「照產線管就會比較好」借不過來。
+
+頁 10 · 台灣 · 沒有直接量測
+ 台灣有一個掛「AI 軟體工廠」的案例，公開的只有省多少人，沒有關卡擋下多少
+ 和潤：20 個專責 agent，6 道關卡
+ 做汽車金融的和潤企業在 2026 年 10 月得了一個數位轉型獎， 時報新聞 的報導寫，它部署 20 個專責的 AI 代理，自稱「AI 軟體工廠」。舉的例子是一套內部任務管理系統：過去同等規模的專案約投入 500 人天以上，這次開發人力減少約九成。報導也寫，流程中設了 6 道自動檢查關卡、400 多項檢核，所有開發和測試都在公司內部的封閉環境裡跑。 媒體報導 這是公司自己的說法，只找到這一則報導，只講一套內部系統，沒有第三方驗證。
+ 拿這一篇的三個詞去看：「20 個專責 agent」講的是職責，「6 道關卡、400 多項檢核」講的是檢查。公開的數字只有省了多少人力。這 6 道關卡擋下過多少東西、擋錯過多少，報導沒有寫。照頁 08 我們自己的經驗，這才是判斷檢查有沒有用的數字。
+ 調查：有採用率，沒有「一個人管幾個」
+ iThome 的 2026 年 CIO&CISO 大調查 寫，受訪單位採用「代理式 AI」的比例從前一年的 17% 升到 32%；另外有 32% 要用 AI 增強軟體工程。受訪的是台灣大型企業、政府機關和大學的資訊主管，2026 年 1 月調查， 有效問卷 396 份 。這是採用率，沒有分是用一個 agent 還是一群，也沒有問怎麼管。
+ 另有 遠見 的報導提到，和碩每天約 1,800 名員工使用 AI 工具，AI 代理進到製造現場。 公司自己說的 全文要付費，只看到公開的段落，數字不拿來推論。
+ 台灣團隊一個人同時管幾個 agent、用到頁 06 的哪一階，沒有找到調查，找過 iThome、遠見和 TWNIC。能當參考的只有頁 05 那份 24 人的實驗，它不是在台灣做的。只能推論：企業這邊大多還在第二、三階。依據只有「代理式 AI 採用率三成」這一個數字，很弱。
+ 工具本身用得到：Antigravity 的 /swarm 文件寫所有方案都能用，網站介面有繁體中文；Claude Projects 的改版一開始只給部分 Pro 和 Max 用戶。台灣的帳號實際上看不看得到，這次沒有登入測試。
+ 比較站得住的講法：台灣有企業公開說自己設了關卡，但沒有人公開關卡擋下了什麼；「一個人管幾個 agent」沒有任何調查。
+
+查證紀錄（2026-12-30 重讀 arXiv 2503.13657v3 全文，報告沒寫的細節）
+- ChatDev 西洋棋：「a ChatDev-generated chess program passes superficial checks (e.g., code compilation) but contains runtime bugs because it fails to validate against actual game rules, rendering the output unusable despite review phases.」
+- 題目之一：「Write me a two-player chess game playable in the terminal」。
+- 產品長：「we observed cases where the CPO prematurely ended discussions with the CEO without fully addressing constraints. To prevent this, we ensured that only superior agents can finalize conversations. Additionally, we enhanced verifier role specifications to focus on task-specific edge cases.」
+- 32 題：原本 25.0%、改角色說明 34.4%、改流程 40.6%。
+- 「馬怎麼走、將軍」是節目舉的規則例子，論文沒有寫是哪一條規則出錯。開會、分工、寫程式、檢查是 ChatDev 的固定流程。

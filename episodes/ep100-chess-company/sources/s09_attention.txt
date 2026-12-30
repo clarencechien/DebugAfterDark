@@ -1,0 +1,17 @@
+頁 05 · 一個人顧得來幾個 · 一份小實驗加兩家公司的說法
+ 一個人自認顧得好的是三到五個，再多就不能靠一個一個盯
+ 上一頁的檢查不能全部留給人，因為人顧不來。OpenAI 做 Symphony 的起因就是這個。 文章 說，多數人順手管三到五個工作階段，再多就會忘記哪個在做什麼：
+ "we had a system bottleneck: human attention. We had effectively built a team of extremely capable junior engineers, then assigned our human engineers to micromanaging them." 
+ （我們的系統瓶頸是人的注意力。我們等於組了一隊很能幹的初級工程師，再派人類工程師去事事盯著他們。） 廠商自報 
+ 微軟在 2026 年 12 月的一份 預印本 做了實驗。24 位開發者各試同時開 1、3、4、5、10 個工作階段，每輪 12 分鐘。問他們不掉品質能顧幾個，19 位給了數字，中位數是 3 個；開始覺得超載的中位數是 4 個（16 位回答）。可是照得分算，總分最高的多半是 5 個或 10 個那一輪。作者提醒這有一部分是設計造成的：開得越多，能拿的總分上限越高。所以這個實驗站得住的只有一半：人自己覺得顧得好的上限很低。開更多是不是真的做得比較差，它分不出來。
+ 做 Claude Code 的 Boris Cherny 在同一集 Lex Fridman 的節目 裡，形容一個人同時開到六個工作階段的感覺：
+ "And I think we accidentally designed this product experience where it feels like TikTok or something. Your attention is fragmented." 
+ （我覺得我們不小心把產品做成了像 TikTok 那樣的體驗。你的注意力是碎的。）他說自己寫程式大約九成改在 Claude Projects 裡做，由一個 Claude 去派工給其他 Claude。 公司自己說的 
+ 比較站得住的講法：一個人覺得顧得好的是三到五個，一家公司的觀察和一份 24 人的實驗方向一致。要管更多，靠一個一個盯很難；這是推論，沒有人量過上限。
+
+查證紀錄（2026-12-30 重讀 arXiv 2503.13657v3 全文，報告沒寫的細節）
+- ChatDev 西洋棋：「a ChatDev-generated chess program passes superficial checks (e.g., code compilation) but contains runtime bugs because it fails to validate against actual game rules, rendering the output unusable despite review phases.」
+- 題目之一：「Write me a two-player chess game playable in the terminal」。
+- 產品長：「we observed cases where the CPO prematurely ended discussions with the CEO without fully addressing constraints. To prevent this, we ensured that only superior agents can finalize conversations. Additionally, we enhanced verifier role specifications to focus on task-specific edge cases.」
+- 32 題：原本 25.0%、改角色說明 34.4%、改流程 40.6%。
+- 「馬怎麼走、將軍」是節目舉的規則例子，論文沒有寫是哪一條規則出錯。開會、分工、寫程式、檢查是 ChatDev 的固定流程。
