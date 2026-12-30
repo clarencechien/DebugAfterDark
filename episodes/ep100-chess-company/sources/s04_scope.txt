@@ -1,0 +1,69 @@
+頁 02 · 職責 · 有實驗，題數少
+ 職責要寫清楚：一群 agent 做壞的時候，多半壞在交代不清和沒對齊
+ 頭銜省掉以後，要寫的是職責。先看 agent 做壞的時候壞在哪裡。加州大學柏克萊分校等單位的研究者收集了 7 個開源多 agent 框架的 1,642 份執行紀錄，把失敗歸成 14 種。這套分類叫 MAST， 論文 在 2025 年發表。研究者先讀約 150 份紀錄建立分類，再用語言模型標完全部；跟人工比對，準確率 94%。這 7 個框架的失敗率從 41% 到 86.7%，各框架跑的測驗不同，論文自己註明不能直接互相比。用的是 2024 到 2025 年的模型。
+ 14 種失敗裡最多的四項，都是「做到哪裡算完」沒講清楚或沒對一下
+ 交代與設計 44.2% agent 之間沒對齊 32.35% 驗收 23.5% 
+ 多 agent 系統 14 種失敗各占多少：重複同一步 15.7%、說的跟做的不一樣 13.2%、不知道何時算做完 12.4%、違反任務要求 11.8% 最多；不守自己的角色只有 1.5%，這一項量的是越權。 違反任務要求
+ 11.8%
+ 不守自己的角色
+ 1.5%　越權，沒守住指派的職責
+ 重複同一步
+ 15.7%
+ 忘了前面的對話
+ 2.8%
+ 不知道何時算做完
+ 12.4%
+ 對話無故重來
+ 2.2%
+ 該問清楚卻沒問
+ 6.8%
+ 做到一半偏題
+ 7.4%
+ 資訊沒講給別人
+ 0.85%
+ 不理別人的意見
+ 1.9%
+ 說的跟做的不一樣
+ 13.2%
+ 太早收工
+ 6.2%
+ 沒驗或沒驗完
+ 8.2%
+ 驗錯了
+ 9.1%
+ 單位：占所有標出來的失敗的百分比。三大類的合計是把 14 項加起來，自己算的；因為四捨五入，三類加起來是 100.05%。中文名稱是這一篇的翻譯。來源： Cemri 等，MAST，arXiv 2503.13657 。 
+ 圖的數字 大類 失敗種類 原文名稱 占比 
+ 交代與設計 違反任務要求 Disobey task specification 11.8% 
+ 交代與設計 不守自己的角色 Disobey role specification 1.5% 
+ 交代與設計 重複同一步 Step repetition 15.7% 
+ 交代與設計 忘了前面的對話 Loss of conversation history 2.80% 
+ 交代與設計 不知道何時算做完 Unaware of termination conditions 12.4% 
+ 沒對齊 對話無故重來 Conversation reset 2.20% 
+ 沒對齊 該問清楚卻沒問 Fail to ask for clarification 6.80% 
+ 沒對齊 做到一半偏題 Task derailment 7.40% 
+ 沒對齊 資訊沒講給別人 Information withholding 0.85% 
+ 沒對齊 不理別人的意見 Ignored other agent's input 1.90% 
+ 沒對齊 說的跟做的不一樣 Reasoning-action mismatch 13.2% 
+ 驗收 太早收工 Premature termination 6.20% 
+ 驗收 沒驗或沒驗完 No or incomplete verification 8.20% 
+ 驗收 驗錯了 Incorrect verification 9.10% 
+ 最多的四項是：重複同一步、說的跟做的不一樣、不知道何時算做完、違反任務要求，合起來 53.1%（自己算的）。它們是「做到哪裡算完」沒講清楚，或是做完沒有對一下。
+ 圖上的「不守自己的角色」只占 1.5%。這一項量的是越權，論文的定義是：
+ "Failure to adhere to the defined responsibilities and constraints of an assigned role, potentially leading to an agent behaving like another." 
+ （沒有守住指派角色的職責和限制，可能讓一個 agent 做起另一個的事。）舉的例子是模擬軟體公司裡的產品長沒有得到執行長同意，就把對話結束。所以 1.5% 說的是越權的失敗很少，它沒有量頭銜有沒有用。
+ 只改各角色的說明，32 題裡從 8 題到 11 題
+ 同一批研究者拿 ChatDev 做了實驗。ChatDev 是一套模擬軟體公司的系統，agent 本來就有執行長、技術長、工程師、審查員這些頭銜。研究者只改各角色的說明：誰才能結束對話，審查員要查什麼。論文寫：
+ "improving agent role specifications alone yields a +9.4% success rate increase for ChatDev with the same user prompt and LLM (GPT-4o)." 
+ （光是把 agent 的角色說明改好，同樣的題目和模型，ChatDev 的成功率就多 9.4 個百分點。）換回題數是 32 題裡從 8 題到 11 題（自己算的），題數很少。頭銜前後都在，變的是職責。這次改動也加強了審查員該查什麼，所以職責和檢查在這個實驗裡分不開。
+ 2026 年 11 月一份被 EMNLP 2026 接受的 論文 把職責再往前推一步。十個 agent、同樣的角色說明、同樣的預算：只把職責寫在提示裡是 61.3 分；加上固定的流程是 68.1 分；再加一層，逐則檢查「這句話有沒有越權」，是 74.6 分。限制有三個：這是作者替自己的方法做的測試，沒有報誤差，查的是有沒有越線而不是成果對不對。表裡的單一 agent 只有 54.8 分，但它沒有另外調過，不能拿來說一群贏了一個。
+ 產品文件也是這樣寫的。Google 的 Antigravity 有一個 /swarm 指令，讓一個協調的 agent 把工作拆給一群工人。它的 文件 描述每個工人拿到的交代：
+ "Its brief, which says what it owns, what it must not touch, and what "done" looks like" 
+ （它的交代單寫明它負責什麼、不能碰什麼、「做完」長什麼樣子。）文件裡的工人叫 @parser、@api-tests、@docs，另外有 @verifier 和 @monitor，都照負責的那一塊取名。這是產品的設計，不是效果的證明。
+ 比較站得住的講法：誰負責什麼、誰能喊停、做到哪裡算完，寫清楚有直接的實驗支持，但題數少，而且每一次都連檢查一起改。越權的失敗只占 1.5%，這個數字不能拿來說頭銜沒用。
+
+查證紀錄（2026-12-30 重讀 arXiv 2503.13657v3 全文，報告沒寫的細節）
+- ChatDev 西洋棋：「a ChatDev-generated chess program passes superficial checks (e.g., code compilation) but contains runtime bugs because it fails to validate against actual game rules, rendering the output unusable despite review phases.」
+- 題目之一：「Write me a two-player chess game playable in the terminal」。
+- 產品長：「we observed cases where the CPO prematurely ended discussions with the CEO without fully addressing constraints. To prevent this, we ensured that only superior agents can finalize conversations. Additionally, we enhanced verifier role specifications to focus on task-specific edge cases.」
+- 32 題：原本 25.0%、改角色說明 34.4%、改流程 40.6%。
+- 「馬怎麼走、將軍」是節目舉的規則例子，論文沒有寫是哪一條規則出錯。開會、分工、寫程式、檢查是 ChatDev 的固定流程。

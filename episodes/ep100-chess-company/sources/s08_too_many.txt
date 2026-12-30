@@ -1,0 +1,49 @@
+頁 04 · 檢查設多少 · 多半是公司自己說的
+ 檢查太少，量一多就出事；檢查太多，agent 自己會長出公文
+ 檢查有用，那要設多少？看得到的是兩頭的樣子。這一頁的來源大多是公司自己的文章，等級比前面的學術研究低。
+ 太少的樣子
+ Google 的 DORA 團隊每年調查軟體業的做法。2025 年那一份問了近 5,000 人，九成在工作上用 AI。 發佈文 的總結是：
+ "Without robust control systems, like strong automated testing, mature version control practices, and fast feedback loops, an increase in change volume leads to instability." 
+ （沒有夠強的控制系統，像自動測試、成熟的版本控制、快速回饋，改動的量一多就會不穩。）這是調查裡的相關，不是實驗證明的因果。
+ 另一組數字來自 Faros AI。它賣的就是量測工程團隊的工具，資料是它客戶的系統紀錄：22,000 名開發者、4,000 個團隊、最近 12 個月。 廠商自報 
+ 兩份報告都看到沒審就合併的變多；每個改動的事故增幅變小，事故總數還在增加
+ 前一份報告（2026 年 4 月） 這一份（2026 年 9 月） 
+ 一家量測工具廠商的兩份報告：沒審就合併的 PR 增幅是 31.3% 和 76.3%；每個 PR 的事故增幅是 242.7% 和 14.5%；這一份另外寫每月事故總數增加 125.4%，測試階段花的時間增加 300.6%。 沒審就合併的 PR
+ +31.3%
+ +76.3%
+ 每個 PR 的事故
+ +242.7%
+ +14.5%
+ 每月事故總數
+ （前一份沒有這一項）
+ +125.4%
+ 測試階段花的時間
+ （前一份沒有這一項）
+ +300.6%
+ 單位：Faros 報告裡的增幅。兩份報告的樣本和比法不同，Faros 自己說前一份看的是 AI「從少用到多用」的轉換期，這一份看的是用得更深之後，所以兩根長條不能相減，也不能連成一條趨勢。來源： Faros AI，2026-09-18 。 
+ 圖的數字 項目 前一份報告（2026 年 4 月） 這一份（2026 年 9 月） 
+ 沒審就合併的 PR +31.3% +76.3% 
+ 每個 PR 的事故 +242.7% +14.5% 
+ 每月事故總數 沒有這一項 +125.4% 
+ 測試階段花的時間 沒有這一項 +300.6% 
+ 寫的那一段變快之後，壓力移到了檢查這一段，這跟 系列第一部下篇 講的「瓶頸換位置」是同一件事。同一份報告也有對檢查有利的一條：大量用 agent 做審查的團隊，第一次審查比較快，改動出錯的比例比較低。Faros 自己註明這是相關，而且它是賣工具的。
+ 太多的樣子：一天請求許可 61,435 次
+ Anthropic 在 2026 年 12 月的 報告 裡寫了一個自己的例子：有一組 agent 開始要求每個簡單指令都附上自己的腳本、版本號、規劃備忘、演練和事後報告，結果
+ "In one day, the team asked another agent for permission 61,435 times. It had also brought on 11 more agents to process the paperwork ..." 
+ （一天之內，這組 agent 向另一個 agent 請求許可 61,435 次，還多找了 11 個 agent 來處理文書。） 公司自己說的 前後文在 系列第一部上篇 頁 06。檢查不是越多越好，agent 自己也會長出官僚。
+ 流程寫下來，但不把每一步綁死
+ OpenAI 在 2026 年 4 月開源了一套叫 Symphony 的協調工具， 文章 寫了中途學到的事：
+ "treating agents as rigid nodes in a state machine doesn't work well." 
+ （把 agent 當成流程圖裡的固定節點，效果不好。）後來改成給目標，「就像好主管交代目標給部屬」。它沒有放棄把流程寫下來：工作流程照樣寫進一份跟程式碼放在一起的文件，讓 agent 照著做；放棄的是把每一步綁死。文章還寫，部分團隊頭三週合併的 PR 增加了 500%，沒有給品質的數字。 廠商自報 這是一家公司的經驗。照它的方向：做到哪裡算完、誰來驗，寫死；中間怎麼做，留給 agent。
+ 不用蓋的情況
+ Warp 是賣「軟體工廠」工具的公司，也就是把一群 agent 用程式定義成一條有量測、可回復的流水線。它在 2026 年 12 月的 文章 裡寫：
+ "If you are a solo developer or a small team with nobody to own platform work, an agent team is the correct amount of machinery." 
+ （如果你單打獨鬥，或是小團隊裡沒人顧平台，一隊 agent 就是剛好的份量。）照 Warp 的說法，一隊 agent 是由人或一個協調的 agent 把工作派出去；還在摸索的新專案也先用手帶。同一篇也寫，Warp 自己的工程團隊目前只有 20% 到 30% 的 PR 走流水線。 廠商自報 
+ 比較站得住的講法：檢查沒跟上會出事，設太多會變成 agent 之間的公文往返，中間設幾個沒有人給過數字。可以用的問法是：這一個檢查擋下過什麼。
+
+查證紀錄（2026-12-30 重讀 arXiv 2503.13657v3 全文，報告沒寫的細節）
+- ChatDev 西洋棋：「a ChatDev-generated chess program passes superficial checks (e.g., code compilation) but contains runtime bugs because it fails to validate against actual game rules, rendering the output unusable despite review phases.」
+- 題目之一：「Write me a two-player chess game playable in the terminal」。
+- 產品長：「we observed cases where the CPO prematurely ended discussions with the CEO without fully addressing constraints. To prevent this, we ensured that only superior agents can finalize conversations. Additionally, we enhanced verifier role specifications to focus on task-specific edge cases.」
+- 32 題：原本 25.0%、改角色說明 34.4%、改流程 40.6%。
+- 「馬怎麼走、將軍」是節目舉的規則例子，論文沒有寫是哪一條規則出錯。開會、分工、寫程式、檢查是 ChatDev 的固定流程。
