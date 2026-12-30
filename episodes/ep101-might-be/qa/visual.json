@@ -1,0 +1,160 @@
+{
+ "file": "/tmp/ep101-might-be-A2.mp4",
+ "duration": 767.9,
+ "model": "gemini-decision-2",
+ "input_tokens": 274826,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "production_trace": 0.165,
+    "simplified": 0.039,
+    "text_overlap": 0.044,
+    "tofu": 0.069,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "production_trace": 0.006,
+    "advice": 0.004,
+    "simplified": 0.088,
+    "tofu": 0.008,
+    "text_overlap": 0.011
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "text_overlap": 0.012,
+    "advice": 0.004,
+    "simplified": 0.021,
+    "tofu": 0.008,
+    "production_trace": 0.005
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "production_trace": 0.006,
+    "advice": 0.003,
+    "text_overlap": 0.03,
+    "simplified": 0.052,
+    "tofu": 0.008
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "tofu": 0.008,
+    "text_overlap": 0.015,
+    "advice": 0.004,
+    "simplified": 0.034,
+    "production_trace": 0.005
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "advice": 0.003,
+    "text_overlap": 0.014,
+    "production_trace": 0.005,
+    "simplified": 0.018,
+    "tofu": 0.007
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "production_trace": 0.006,
+    "advice": 0.003,
+    "simplified": 0.013,
+    "text_overlap": 0.012,
+    "tofu": 0.007
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "simplified": 0.025,
+    "production_trace": 0.005,
+    "tofu": 0.007,
+    "text_overlap": 0.012,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 540.0,
+   "p": {
+    "tofu": 0.009,
+    "advice": 0.004,
+    "simplified": 0.092,
+    "production_trace": 0.006,
+    "text_overlap": 0.033
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 600.0,
+   "p": {
+    "text_overlap": 0.043,
+    "simplified": 0.038,
+    "production_trace": 0.006,
+    "tofu": 0.012,
+    "advice": 0.003
+   }
+  },
+  {
+   "start": 600.0,
+   "end": 660.0,
+   "p": {
+    "advice": 0.004,
+    "text_overlap": 0.014,
+    "tofu": 0.007,
+    "production_trace": 0.006,
+    "simplified": 0.027
+   }
+  },
+  {
+   "start": 660.0,
+   "end": 720.0,
+   "p": {
+    "text_overlap": 0.017,
+    "advice": 0.004,
+    "tofu": 0.008,
+    "simplified": 0.027,
+    "production_trace": 0.006
+   }
+  },
+  {
+   "start": 720.0,
+   "end": 767.9,
+   "p": {
+    "advice": 0.003,
+    "tofu": 0.007,
+    "production_trace": 0.007,
+    "text_overlap": 0.016,
+    "simplified": 0.025
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep101-might-be/video/visuals.json",
+   "line": 169,
+   "word": "百萬",
+   "text": "跑了幾百萬次，沒有人回頭看"
+  }
+ ]
+}
