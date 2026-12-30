@@ -7522,19 +7522,19 @@
    "title": "程式有數學證明，只代表它照寫下來的規則做",
    "stage": "等你看",
    "priority": 52,
-   "updatedAt": "2026-12-30T17:09:33+08:00",
+   "updatedAt": "2026-12-30T17:28:24+08:00",
    "updatedBy": "auto-research thread",
    "files": {
     "draft": "research/runs/2026-W52/api/Q216-draft.md",
-    "report": "research/runs/2026-W52/api/Q216-report.html"
+    "report": "research/runs/2026-W52/api/Q216-report-v1.1.html"
    },
    "version": "v1.1",
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q216 報告 v1",
-    "where": "自動研究 thread",
-    "say": "Q216 可以上（或說要改哪裡）",
-    "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
+    "what": "看第 2 篇 v1.1",
+    "where": "「AI 寫的程式，憑什麼放心？」系列 thread",
+    "say": "推",
+    "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3UER1rb3XKijLYqDgFESPLU"
    },
    "replaced": [
     {
@@ -7542,8 +7542,16 @@
      "old": "v1",
      "at": "2026-12-30",
      "why": "系列「AI 寫的程式，憑什麼放心？」，加導覽和交接"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W52/api/Q216-report.html",
+     "at": "2026-12-30",
+     "why": "改由系列 thread 負責（Clarence 12/30）"
     }
-   ]
+   ],
+   "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3UER1rb3XKijLYqDgFESPLU",
+   "series": "AI 寫的程式，憑什麼放心？"
   },
   "Q217": {
    "kind": "report",
