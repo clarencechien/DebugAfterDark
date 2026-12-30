@@ -79,7 +79,7 @@ ct2-transformers-converter --model MediaTek-Research/Breeze-ASR-25 \
 寫好試聽稿後跑 `python3 tools/review_html.py /mnt/project-files/episodes/epNN/epNN-review.md`，套成同版型的 `epNN-review.html`
 （上面有播放器，稿子裡的時間點了就跳過去播；不花 token）。之後改了 .md 就再跑一次。交之前跑 `node tools/first_pass/check_player.js <epNN-review.html> <成品.mp3>`，三行都 OK 才貼。儀表板的「打開試聽稿」開的是這個 HTML。
 
-**先找主線**（EP93 對照 EP95）：寫稿前先答得出「真的發生過哪件事」和「哪個問題要等到中段才揭曉」。清單型的報告（八個趨勢）要先挑一條主線。一集一次就過的完整步驟和門檻在 [`first-pass.md`](first-pass.md)。
+**先找主線**（EP93 對照 EP95）：寫稿前先答得出「真的發生過哪件事」和「哪個問題要等到中段才揭曉」。清單型的報告（八個趨勢）要先挑一條主線。主線要從報告本身找，節目要講到報告的主要論點，內容約 80% 報告、20% 發揮（EP100 v1 因此重寫）。一集一次就過的完整步驟和門檻在 [`first-pass.md`](first-pass.md)。
 
 **選題**：public 的報告，不會很快過時，有故事可講。先讀完全文，只挑 **2 到 3 個重點**（降低門檻：聽眾沒看過原文，
 不追求完整），其他明說「細節在原文」或直接略過。
