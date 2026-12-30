@@ -32,6 +32,20 @@ def year_flags(segs,year):
             out.append(('年份',s['id'][:3],f'{m.group()}{y}，對嗎：…{t[max(0,m.start()-8):m.end()+12]}…'))
     return out
 
+HAN=re.compile('^[\u4e00-\u9fff]{2,}$'); DIGIT=set('零一二三四五六七八九十百千萬億兩點')
+def misheard(segs):
+    """只要有一套辨識把一個詞聽成不同音的另一個詞，就列出來。EP100 的「助理」只有一套聽成「記憶力」，Clarence 聽出是念錯。
+    segs：qa/stt_check.json 的 segments。同音、數字、長度差兩個字以上（多半是漏字或口氣詞）不列。"""
+    from pypinyin import lazy_pinyin
+    out=[]
+    for s in segs:
+        for f in s.get('flagged') or []:
+            a=f.get('script') or ''
+            H=[h for h in dict.fromkeys((f.get('whisper_heard'),f.get('gemini_heard'))) if h and HAN.match(h) and HAN.match(a)
+               and abs(len(a)-len(h))<2 and not set(a+h)&DIGIT and lazy_pinyin(a)!=lazy_pinyin(h)]
+            if H: out.append(('WARN',s['id'][:3],f"{f.get('episode_time') or ''} 「{a}」被聽成「{'」「'.join(H)}」（{'兩套' if f.get('by')=='both' else '只有一套'}），聽一次，真的念錯就換 take：…{f.get('context','')}…"))
+    return out
+
 def script_flags(segs):
     out=[]
     for s in segs:
@@ -53,6 +67,9 @@ def main():
         m=re.match(r'\d{4}',str(json.load(open(ep)).get('published') or '')); year=int(m.group()) if m else None
     out+=year_flags(segs,year)
     if not a.script_only:
+        stt=os.path.join(os.path.dirname(os.path.abspath(a.script)),'qa','stt_check.json')
+        if os.path.exists(stt): out+=misheard(json.load(open(stt))['segments'])
+        else: out.append(('WARN','聽寫','沒有 qa/stt_check.json，沒查念錯的詞；先跑 tools/stt_check.py'))
         import soundfile as sf
         log=json.load(open(a.segdir+'/select_log.json'))['segments']
         T=[next(t for t in s['takes'] if t['file']==s['chosen']) for s in log]; ids=[s['id'] for s in log]
