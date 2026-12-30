@@ -1,0 +1,167 @@
+{
+ "file": "/tmp/r102/ep102-class-reunion-A.mp4",
+ "duration": 756.0,
+ "model": "gemini-decision-2",
+ "input_tokens": 270698,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "simplified": 0.034,
+    "tofu": 0.027,
+    "advice": 0.006,
+    "text_overlap": 0.047,
+    "production_trace": 0.465
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "advice": 0.011,
+    "text_overlap": 0.016,
+    "production_trace": 0.016,
+    "tofu": 0.009,
+    "simplified": 0.039
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "advice": 0.007,
+    "tofu": 0.01,
+    "text_overlap": 0.033,
+    "production_trace": 0.006,
+    "simplified": 0.037
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "tofu": 0.007,
+    "advice": 0.005,
+    "simplified": 0.016,
+    "text_overlap": 0.012,
+    "production_trace": 0.008
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "advice": 0.005,
+    "tofu": 0.013,
+    "text_overlap": 0.027,
+    "production_trace": 0.01,
+    "simplified": 0.023
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "simplified": 0.046,
+    "advice": 0.004,
+    "tofu": 0.008,
+    "production_trace": 0.006,
+    "text_overlap": 0.049
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 420.0,
+   "p": {
+    "tofu": 0.007,
+    "advice": 0.004,
+    "simplified": 0.02,
+    "production_trace": 0.006,
+    "text_overlap": 0.016
+   }
+  },
+  {
+   "start": 420.0,
+   "end": 480.0,
+   "p": {
+    "tofu": 0.008,
+    "production_trace": 0.006,
+    "simplified": 0.019,
+    "text_overlap": 0.02,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 480.0,
+   "end": 540.0,
+   "p": {
+    "tofu": 0.008,
+    "production_trace": 0.006,
+    "advice": 0.004,
+    "simplified": 0.014,
+    "text_overlap": 0.015
+   }
+  },
+  {
+   "start": 540.0,
+   "end": 600.0,
+   "p": {
+    "production_trace": 0.006,
+    "tofu": 0.008,
+    "simplified": 0.023,
+    "text_overlap": 0.012,
+    "advice": 0.007
+   }
+  },
+  {
+   "start": 600.0,
+   "end": 660.0,
+   "p": {
+    "production_trace": 0.007,
+    "text_overlap": 0.016,
+    "advice": 0.066,
+    "tofu": 0.008,
+    "simplified": 0.015
+   }
+  },
+  {
+   "start": 660.0,
+   "end": 720.0,
+   "p": {
+    "simplified": 0.022,
+    "advice": 0.052,
+    "tofu": 0.009,
+    "text_overlap": 0.02,
+    "production_trace": 0.007
+   }
+  },
+  {
+   "start": 720.0,
+   "end": 756.0,
+   "p": {
+    "production_trace": 0.009,
+    "text_overlap": 0.044,
+    "advice": 0.003,
+    "simplified": 0.027,
+    "tofu": 0.006
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "chinese_numerals",
+   "file": "/tmp/r102/ep102-class-reunion-A.srt",
+   "line": 985,
+   "word": "十萬",
+   "text": "而那時候一張台積電要好幾十萬"
+  },
+  {
+   "check": "chinese_numerals",
+   "file": "episodes/ep102-class-reunion/video/visuals.json",
+   "line": 201,
+   "word": "十萬",
+   "text": "1 張要好幾十萬"
+  }
+ ]
+}

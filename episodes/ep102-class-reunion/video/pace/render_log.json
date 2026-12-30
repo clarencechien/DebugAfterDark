@@ -1,0 +1,870 @@
+{
+ "episode": "ep102-class-reunion",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 48.481,
+   "gap_silence": [
+    2.855,
+    3.282
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 49.027,
+   "end": 57.318,
+   "method": "cross-correlation, peak ratio 10.6",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_map",
+   "start": 58.181,
+   "fit": 58.181,
+   "end": 103.995,
+   "gap_silence": [
+    57.001,
+    58.191
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_uncle",
+   "start": 104.541,
+   "fit": 104.541,
+   "end": 147.972,
+   "gap_silence": [
+    103.66,
+    104.551
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_when",
+   "start": 148.161,
+   "fit": 148.161,
+   "end": 192.568,
+   "gap_silence": [
+    147.695,
+    148.171
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_roll",
+   "start": 192.861,
+   "fit": 192.861,
+   "end": 234.456,
+   "gap_silence": [
+    192.542,
+    192.871
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_absent",
+   "start": 234.871,
+   "fit": 234.861,
+   "end": 286.089,
+   "gap_silence": [
+    234.565,
+    234.871
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_present",
+   "start": 286.518,
+   "fit": 286.518,
+   "end": 332.973,
+   "gap_silence": null,
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_tsmc",
+   "start": 333.153,
+   "fit": 333.153,
+   "end": 384.629,
+   "gap_silence": [
+    332.782,
+    333.172
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_total",
+   "start": 384.821,
+   "fit": 384.821,
+   "end": 435.752,
+   "gap_silence": [
+    384.428,
+    384.83
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_four",
+   "start": 436.298,
+   "fit": 436.298,
+   "end": 490.463,
+   "gap_silence": [
+    435.325,
+    436.307
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_monthly",
+   "start": 490.675,
+   "fit": 490.675,
+   "end": 533.465,
+   "gap_silence": [
+    490.372,
+    490.729
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_board",
+   "start": 533.657,
+   "fit": 533.657,
+   "end": 577.143,
+   "gap_silence": [
+    533.273,
+    533.666
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_2020",
+   "start": 577.334,
+   "fit": 577.334,
+   "end": 625.026,
+   "gap_silence": [
+    576.947,
+    577.343
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_risk",
+   "start": 625.207,
+   "fit": 625.207,
+   "end": 675.153,
+   "gap_silence": [
+    624.844,
+    625.216
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s14_you",
+   "start": 675.344,
+   "fit": 675.344,
+   "end": 714.351,
+   "gap_silence": [
+    674.964,
+    675.353
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s15_outro",
+   "start": 714.896,
+   "fit": 714.896,
+   "end": 756.16,
+   "gap_silence": [
+    714.069,
+    714.905
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "2011年／台灣20幾歲的股民",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 872.11,
+     "speech_onset_video_t": 872.11,
+     "error_s": 0.0
+    },
+    {
+     "point": "數字句",
+     "cue": "就這樣抱了16年／到去年年底",
+     "video_t": 18.03,
+     "speech_onset_video_t": 18.03,
+     "error_s": 0.0
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先說這張點名簿／是哪裡來的喔",
+     "video_t": 64.72,
+     "speech_onset_video_t": 64.73,
+     "error_s": 0.01
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "第三／0050靠的也是台積電",
+     "video_t": 854.34,
+     "speech_onset_video_t": 854.36,
+     "error_s": 0.02
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 261,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 16,
+   "shortest_s": 47.6,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 52,
+   "problems": []
+  },
+  "figures": {
+   "count": 12,
+   "rows": [
+    {
+     "seg": "s02_uncle",
+     "figure": "visuals/chart-uncle.png",
+     "t": 146.86,
+     "source": "公開回測程式，算到 2026/12/29",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_when",
+     "figure": "visuals/chart-when.png",
+     "t": 177.27,
+     "source": "公開回測程式，算到 2026/12/29",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_absent",
+     "figure": "visuals/chart-absent.png",
+     "t": 299.51,
+     "source": "公開資訊；算法見說明欄",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_present",
+     "figure": "visuals/chart-still.png",
+     "t": 340.98,
+     "source": "公開回測程式，算到 2026/12/29",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_present",
+     "figure": "visuals/chart-board.png",
+     "t": 370.66,
+     "source": "公開回測程式，算到 2026/12/29",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_tsmc",
+     "figure": "visuals/chart-seat.png",
+     "t": 405.62,
+     "source": "集保結算所，2011 年名單",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_total",
+     "figure": "visuals/chart-total.png",
+     "t": 453.72,
+     "source": "公開回測程式，算到 2026/12/29",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_four",
+     "figure": "visuals/chart-four.png",
+     "t": 525.87,
+     "source": "公開回測程式，算到 2026/12/29",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_monthly",
+     "figure": "visuals/chart-monthly.png",
+     "t": 573.54,
+     "source": "公開回測程式，算到 2026/12/29",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_board",
+     "figure": "visuals/chart-diff.png",
+     "t": 647.59,
+     "source": "報告的整理",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_2020",
+     "figure": "visuals/chart-y2020.png",
+     "t": 682.49,
+     "source": "集保結算所，媒體報導",
+     "scale": 1.075
+    },
+    {
+     "seg": "s14_you",
+     "figure": "visuals/chart-drop.png",
+     "t": 813.81,
+     "source": "公開回測程式，算到 2026/12/29",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "每 100 人有 17 人",
+   "t": -0.0,
+   "source": "集保結算所，2011 年名單",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "剩 4.7 萬",
+   "t": 15.402,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "變成 210 幾萬",
+   "t": 25.985,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "贏過 0050 嗎？",
+   "t": 42.932,
+   "source": "〈傳說裡會贏的，是名單上的台積電〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "點名簿哪裡來？",
+   "t": 56.273,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "集保結算所",
+   "t": 57.974,
+   "source": "集保結算所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "最常持有的 20 檔",
+   "t": 66.094,
+   "source": "集保結算所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "股息再買回去",
+   "t": 80.206,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_map",
+   "value": "不是買賣建議",
+   "t": 96.151,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_uncle",
+   "value": "先請舅舅出場",
+   "t": 102.632,
+   "source": "虛構人物",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_uncle",
+   "value": "就存中華電和統一",
+   "t": 109.415,
+   "source": "虛構人物",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_uncle",
+   "value": "各放 100 萬",
+   "t": 120.152,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_uncle",
+   "figure": "visuals/chart-uncle.png",
+   "t": 127.596,
+   "source": "公開回測程式，算到 2026/12/29",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_when",
+   "value": "很早以前",
+   "t": 146.475,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_when",
+   "figure": "visuals/chart-when.png",
+   "t": 152.876,
+   "source": "公開回測程式，算到 2026/12/29",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_when",
+   "value": "統一都是輸的",
+   "t": 178.214,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_when",
+   "value": "那一段已經過去了",
+   "t": 184.98,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_roll",
+   "value": "還有 1 個麻煩",
+   "t": 190.953,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_roll",
+   "value": "名字是現在挑的",
+   "t": 194.144,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_roll",
+   "value": "我當年就知道？",
+   "t": 204.78,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_roll",
+   "value": "拿當年的點名簿",
+   "t": 218.585,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_absent",
+   "value": "前 5 名，2 家面板",
+   "t": 232.961,
+   "source": "集保結算所，2011 年名單",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_absent",
+   "value": "1 個人 5 萬",
+   "t": 249.353,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_absent",
+   "figure": "visuals/chart-absent.png",
+   "t": 257.413,
+   "source": "公開資訊；算法見說明欄",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_present",
+   "value": "有來的 17 個",
+   "t": 284.609,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_present",
+   "figure": "visuals/chart-still.png",
+   "t": 294.04,
+   "source": "公開回測程式，算到 2026/12/29",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_present",
+   "value": "5 萬變 19 萬",
+   "t": 301.215,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_present",
+   "figure": "visuals/chart-board.png",
+   "t": 319.73,
+   "source": "公開回測程式，算到 2026/12/29",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_tsmc",
+   "value": "5 萬變 218 萬",
+   "t": 331.562,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_tsmc",
+   "figure": "visuals/chart-seat.png",
+   "t": 349.437,
+   "source": "集保結算所，2011 年名單",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_tsmc",
+   "value": "全部年紀排第 8",
+   "t": 377.81,
+   "source": "集保結算所，媒體報導",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_total",
+   "value": "算總帳",
+   "t": 382.861,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_total",
+   "figure": "visuals/chart-total.png",
+   "t": 390.19,
+   "source": "公開回測程式，算到 2026/12/29",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_total",
+   "value": "3 個都算過，都輸",
+   "t": 400.329,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_total",
+   "value": "4 成多是台積電",
+   "t": 415.848,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_total",
+   "value": "不到 300 萬",
+   "t": 423.094,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_four",
+   "value": "這一班真的贏了",
+   "t": 434.388,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_four",
+   "value": "雙中雙台",
+   "t": 443.419,
+   "source": "財報狗部落格，2011 年 2 月",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_four",
+   "figure": "visuals/chart-four.png",
+   "t": 454.775,
+   "source": "公開回測程式，算到 2026/12/29",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_four",
+   "value": "最適合的是中華電",
+   "t": 471.714,
+   "source": "財報狗部落格，2011 年 2 月",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_monthly",
+   "value": "每個月照著存？",
+   "t": 489.165,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_monthly",
+   "figure": "visuals/chart-monthly.png",
+   "t": 496.867,
+   "source": "公開回測程式，算到 2026/12/29",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_monthly",
+   "value": "為什麼就輸了？",
+   "t": 505.003,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_monthly",
+   "value": "還是只分到 1/4",
+   "t": 514.993,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_board",
+   "value": "一直重貼的榜",
+   "t": 531.748,
+   "source": "0050 的編製方式",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_board",
+   "value": "50 個位子",
+   "t": 535.099,
+   "source": "0050 的編製方式",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_board",
+   "value": "不用先猜到是誰",
+   "t": 549.128,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_board",
+   "figure": "visuals/chart-diff.png",
+   "t": 560.844,
+   "source": "報告的整理",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_2020",
+   "value": "總會看出來吧？",
+   "t": 576.98,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_2020",
+   "value": "2020 年的名單",
+   "t": 579.838,
+   "source": "集保結算所，媒體報導",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_2020",
+   "figure": "visuals/chart-y2020.png",
+   "t": 591.052,
+   "source": "集保結算所，媒體報導",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_2020",
+   "value": "1 張要好幾十萬",
+   "t": 605.681,
+   "source": "節目的推測",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_risk",
+   "value": "0050 也有問題",
+   "t": 623.837,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_risk",
+   "value": "6 成左右是台積電",
+   "t": 627.475,
+   "source": "2026 年 12 月中的成分比重",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_risk",
+   "value": "少了 2 成多",
+   "t": 638.272,
+   "source": "臺灣證券交易所",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_risk",
+   "value": "漂亮 50",
+   "t": 654.176,
+   "source": "Jeremy Siegel 的研究",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "心裡問 3 題",
+   "t": 673.435,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "名單哪一年寫的？",
+   "t": 680.517,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "從哪一年開始算？",
+   "t": 687.098,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "拿掉最好的那個",
+   "t": 695.804,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "figure": "visuals/chart-drop.png",
+   "t": 702.382,
+   "source": "公開回測程式，算到 2026/12/29",
+   "scale": 1.075
+  },
+  {
+   "seg": "s15_outro",
+   "value": "統一真的贏過",
+   "t": 713.812,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "20 個只贏 2 個",
+   "t": 725.358,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "0050 也靠台積電",
+   "t": 736.955,
+   "source": "公開回測程式，算到 2026/12/29",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "5 萬塊的中鋼，16 年後剩多少？"
+  },
+  {
+   "t": 45.755,
+   "name": "點名簿哪裡來"
+  },
+  {
+   "t": 101.269,
+   "name": "舅舅說：存中華電和統一就會贏"
+  },
+  {
+   "t": 144.889,
+   "name": "統一是什麼時候贏的？"
+  },
+  {
+   "t": 189.589,
+   "name": "要拿當年的名單來對"
+  },
+  {
+   "t": 231.598,
+   "name": "3 個同學沒有來"
+  },
+  {
+   "t": 283.245,
+   "name": "贏過 0050 的只有 2 個"
+  },
+  {
+   "t": 329.88,
+   "name": "第 15 號的台積電"
+  },
+  {
+   "t": 381.548,
+   "name": "全班加起來，算總帳"
+  },
+  {
+   "t": 433.025,
+   "name": "雙中雙台：這一班真的贏了"
+  },
+  {
+   "t": 487.402,
+   "name": "每個月存，就變成輸了"
+  },
+  {
+   "t": 530.384,
+   "name": "0050 的錢怎麼分"
+  },
+  {
+   "t": 574.061,
+   "name": "2020 年的名單，還是沒有台積電"
+  },
+  {
+   "t": 621.934,
+   "name": "0050 也有同一個問題"
+  },
+  {
+   "t": 672.071,
+   "name": "聽到「存這檔會贏」，先問 3 題"
+  },
+  {
+   "t": 711.623,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep102-class-reunion.mp3",
+  "tempo": 1.1,
+  "tempo_measured": 1.09998,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -35,
+  "cuts": 256,
+  "removed_s": 43.32,
+  "duration_in_s": 879.79,
+  "duration_out_s": 759.33,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
