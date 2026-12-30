@@ -1,0 +1,97 @@
+頁 04 · 其他六件事故 · 分四種錯
+火箭是數字太大，指數是每次都砍尾數：七件事故，四種錯
+「小數點誤差會讓火箭爆炸」是工程課和網路文章的常見說法，例子通常是愛國者、亞利安 5 號、溫哥華指數和 Pentium。把常被舉的七件照「規則錯在哪」分開，只有三件是小數點的誤差一路累積。
+七件常被舉的例子，只有三件是「小數點累積」的錯
+七件事故分成四種錯：精度不夠、同方向捨入、溢位、顯示或晶片精度不夠，
+愈跑愈偏
+愛國者飛彈 1991
+追丟目標，28 人死亡
+小數點的錯：是
+每次都往
+同一邊捨
+溫哥華指數 1982–83
+22 個月少記 574 點
+Balancer 2025
+損失約 1.2 億美元
+小數點的錯：是
+數字太大，
+裝不下
+亞利安 5 號 1996
+升空約 40 秒後解體
+不是小數點，是溢位
+算的沒錯，
+顯示或晶片錯
+德國邦選舉 1992
+4.97% 印成 5.0%
+Excel 2007
+65,535 顯示成 10 萬
+Pentium 1994
+認列 4.75 億美元
+有關，錯在別處
+分類是這篇自己整理的。各事故的來源見附錄。
+圖的數字事故 | 年份 | 錯在哪 | 後果 | 和小數點的關係 | 
+愛國者飛彈 | 1991 | 時間換算精度不夠，誤差隨開機時數累積 | 偏 687 公尺，28 人死亡 | 是 | 
+溫哥華證交所指數 | 1982–83 | 每次更新都把尾數直接砍掉 | 22 個月少記 574.081 點 | 是 | 
+Balancer V2 | 2025 | 不管兌換方向都往下捨入 | 損失約 0.95 億到 1.29 億美元 | 是 | 
+亞利安 5 號 | 1996 | 64 位元浮點數轉成 16 位元整數，數字太大裝不下 | 升空約 40 秒後解體 | 不是，是溢位 | 
+德國邦議會選舉 | 1992 | 列印程式只留一位小數並進位 | 4.97% 印成 5.0%，席次重分 | 有關，錯在顯示 | 
+Excel 2007 | 2007 | 格式化顯示的程式在幾個值出錯 | 65,535 顯示成 100,000 | 有關，錯在顯示 | 
+Pentium 處理器 | 1994 | 除法查表少了幾格 | Intel 認列 4.75 億美元 | 有關，錯在晶片 | 
+亞利安 5 號：不是小數點
+1996 年 6 月 4 日，歐洲的亞利安 5 號火箭首飛， [https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report] 歐洲太空總署的新聞稿寫它在飛行程序開始後約 40 秒、高度約 3,700 公尺處偏離航道、解體爆炸。調查委員會的結論是：主引擎點火程序開始後 37 秒（離地後 30 秒），火箭完全失去導引和姿態資訊。調查報告寫的原因是：
+"…data conversion from 64-bit floating point to 16-bit signed integer value. The floating point number which was converted had a value greater than what could be represented by a 16-bit signed integer."
+（把 64 位元浮點數轉成 16 位元有號整數。被轉換的數值，大過 16 位元有號整數能表示的範圍。）16 位元有號整數最大只到 32,767。這是「溢位」：數字太大，容器裝不下。同一段程式裡其他類似的轉換有加保護，這幾個沒有。報告原文是掃描檔，這段引文取自 [https://thisdayinaviation.com/?p=68964] 轉載頁的摘錄。
+溫哥華指數：每次都砍掉尾數
+溫哥華證交所的指數 1982 年 1 月從 1000 起算。每次有交易就更新一次，結果直接砍到小數第三位，不四捨五入，再拿砍過的數去算下一次。一天大約更新 3,000 次。
+每次砍掉一點尾數，22 個月後指數只剩應有的一半不到
+溫哥華證交所指數：起算 1000，修正前 524.811，重算後 1098.8920
+400
+800
+1200
+1,000
+1982 年 1 月
+起算
+524.811
+1983-11-25
+修正前收盤
+1,098.892
+1983-11-28
+重算之後
+指數點數。524.811 除以 1098.892 約 0.48（自己算的）。來源： [https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange] Wikipedia〈Vancouver Stock Exchange〉 引述的 1983 年報導，原始報紙沒開到，屬二手資料。
+圖的數字時間 | 指數 | 說明 | 
+1982 年 1 月 | 1,000 | 起算值 | 
+1983-11-25（週五） | 524.811 | 修正前收盤 | 
+1983-11-28（週一） | 1,098.892 | 重算後 | 
+差額 | 574.081 | 自己算的 | 
+22 個月少了 574.081 點，平均每個月約 26 點（自己算的），和資料寫的「每月約 25 點」相符。再驗算一次：砍掉的尾數平均是 0.0005 點，一天 3,000 次就是 1.5 點，一個月約 30 點（自己算的），量級對得上。這段期間看這個指數的人，看到的是腰斬的市場，實際上它漲了一成。這組數字出自 [https://en.wikipedia.org/wiki/Vancouver_Stock_Exchange] Wikipedia 引述的 1983 年報導，原始報紙沒有讀到。
+Balancer：規則公開，方向寫錯
+2025 年 11 月 3 日，區塊鏈上的交易協定 Balancer V2 被外部的人掏走資金。 [https://www.openzeppelin.com/news/understanding-the-balancer-v2-exploit] OpenZeppelin 的分析指出問題在一組換算函式：
+"These functions always round-down (mulDown) independently from the direction of the swap."
+（這些函式不管兌換方向，一律往下捨入。）金額極小的時候，被捨掉的部分就不能忽略。這是最接近傳說的一件：零頭真的累積成了大錢。但拿走錢的是外部的人，地點是區塊鏈協定，靠的是公開規則裡的一個方向錯誤。
+同一件事三個損失數字，差在算不算分叉專案、扣不扣追回
+Balancer 2025 年事件損失的三個版本，單位美元Balancer 事後報告（未核實）
+約 0.948 億
+OpenZeppelin（含分叉專案）
+1.2 億以上
+Check Point（六條鏈）
+1.2864 億
+單位美元。第一列只在二手摘要看到，官方頁面打不開，未核實。來源： [https://www.openzeppelin.com/news/understanding-the-balancer-v2-exploit] OpenZeppelin、 [https://research.checkpoint.com/2025/how-an-attacker-drained-128m-from-balancer-through-rounding-error-exploitation/] Check Point、 [https://www.theblock.co/post/377863/balancer-identifies-rounding-error-as-root-cause-of-multi-chain-defi-exploit] The Block 2025-11-06。
+圖的數字版本 | 金額（美元） | 口徑 | 
+Balancer 事後報告（2025-11-18） | 約 9,480 萬 | 未核實；官方頁面打不開 | 
+OpenZeppelin | 1.2 億以上 | Balancer 和分叉專案累計 | 
+Check Point | 1.2864 億 | 六條鏈合計 | 
+另外三件：算的沒錯，錯在顯示或晶片
+1992 年德國什勒斯維希－霍爾斯坦邦議會選舉，綠黨得票 4.97%，沒過 5% 門檻。列印結果的程式只留一位小數並且進位，印成 5.0%。半夜有人發現，席次重新分配（ [http://catless.ncl.ac.uk/Risks/13/37/] RISKS Digest 13.37，當地學者的投稿）。
+2007 年的 Excel 把 77.1 × 850 顯示成 100,000，正確答案是 65,535。內部算出來的值沒有錯，錯的是把數字轉成畫面文字的那段程式（ [https://www.joelonsoftware.com/2007/09/26/explaining-the-excel-bug/] Joel Spolsky 的解說）。
+1994 年 Intel 的 Pentium 處理器在某些除法會算錯，原因是晶片裡的除法查表少了幾格。Intel 當年說少 5 格，Ken Shirriff 在 [https://www.righto.com/2024/12/this-die-photo-of-pentium-shows.html] 2024 年檢視晶片後說是 16 格，其中 5 格會觸發錯誤。Intel 在 [https://www.sec.gov/Archives/edgar/data/50863/0000050863-95-000004.txt] 1994 年的年報認列 4.75 億美元稅前費用。
+比較站得住的講法：會累積成災的不是「小數點太細」，是同一條捨入規則被執行了幾百萬次，而且每次都往同一邊。
+
+補查（2026-12-30）：
+- Largent 用的假名包含已知的卡通和漫畫人物（聯邦檢察官起訴／認罪新聞稿；Computerworld、Finextra 報導）。https://www.justice.gov/archive/criminal/cybercrime/press-releases/2008/largentChar.pdf 、https://www.fbi.gov/sacramento/press-releases/2009/sc052109.htm
+- Zulily 前工程師：西雅圖警方報告寫他的公司筆電裡有一份叫「OfficeSpace project」的文件（Rolling Stone、GeekWire、The Register 等）。12/30 再查一次，仍然只有起訴（2022-12）的報導，沒有認罪或判決。當事人的說法是在測試大額訂單、忘了取消。https://www.theregister.com/2023/01/13/office_space_zulily_theft/
+- 《紐約客》原文今天打不開，1977 年的三段照報告 v1.1（12/12 讀過全文）。
+- 播出日 2027-01-09：1977 年 8 月的文章到今年（2027）8 月滿 50 年；前年＝2025（Balancer 2025-11-03）。
+- 飛毛腿速度：GAO 寫約 5 馬赫，約每秒 1.7 公里，節目說「一公里多」。時鐘 0.3433 秒＝大概三分之一秒；偏 687 公尺。
+- 溫哥華指數 524.811→1098.892（Wikipedia 引 1983 年報導，二手）。1098.892 比起算的 1000 多 9.9%。
+- Largent 起訴金額超過 5 萬美元，判賠 200,073.44 美元；判賠含受害公司的損失。
+- 身高填整數、大桶子、表哥是節目加的比喻。
