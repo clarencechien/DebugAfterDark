@@ -10593,12 +10593,20 @@
    "parent": "ep101",
    "stage": "已排程",
    "youtube": {
-    "id": "KcLmDL5uXZU",
+    "id": "Sq6DipeWzC4",
     "privacy": "private"
    },
    "publishAt": "2027-01-09T20:00+08:00",
-   "updatedAt": "2026-12-30T15:58:50+08:00",
-   "updatedBy": "yt_upload.py"
+   "updatedAt": "2026-12-30T16:01:50+08:00",
+   "updatedBy": "yt_upload.py",
+   "replaced": [
+    {
+     "field": "youtube.id",
+     "old": "KcLmDL5uXZU",
+     "at": "2026-12-30",
+     "why": "yt_upload 上傳成功（重傳）"
+    }
+   ]
   }
  }
 }
