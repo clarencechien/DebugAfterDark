@@ -1,0 +1,575 @@
+{
+ "episode": "ep80-quartz",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 41.442,
+   "gap_silence": null,
+   "error_s": 0.14
+  },
+  {
+   "id": "ident",
+   "start": 41.987,
+   "end": 50.278,
+   "method": "cross-correlation, peak ratio 11.1",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_crash",
+   "start": 51.005,
+   "fit": 51.005,
+   "end": 100.998,
+   "gap_silence": [
+    49.96,
+    51.015
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_roads",
+   "start": 101.543,
+   "fit": 101.589,
+   "end": 146.992,
+   "gap_silence": [
+    100.68,
+    101.543
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_top",
+   "start": 147.201,
+   "fit": 147.201,
+   "end": 191.758,
+   "gap_silence": [
+    146.828,
+    147.201
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_people",
+   "start": 192.17,
+   "fit": 192.207,
+   "end": 242.832,
+   "gap_silence": [
+    191.876,
+    192.17
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_ai",
+   "start": 243.377,
+   "fit": 243.404,
+   "end": 296.613,
+   "gap_silence": [
+    242.313,
+    243.377
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_direction",
+   "start": 296.862,
+   "fit": 296.88,
+   "end": 345.608,
+   "gap_silence": [
+    296.513,
+    296.862
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_outro",
+   "start": 345.814,
+   "fit": 345.832,
+   "end": 383.682,
+   "gap_silence": [
+    345.417,
+    345.814
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.14,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": false,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "你做翻譯、寫文案／或是寫程式",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.14,
+     "error_s": 0.14
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 437.07,
+     "speech_onset_video_t": 437.11,
+     "error_s": 0.04
+    },
+    {
+     "point": "數字句",
+     "cue": "去年出口的錶／數量只有2000年的一半",
+     "video_t": 26.24,
+     "speech_onset_video_t": 25.81,
+     "error_s": 0.43
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先看當年被打得多慘",
+     "video_t": 54.49,
+     "speech_onset_video_t": 54.5,
+     "error_s": 0.01
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "AI 目前的跡象／是老手多收的那段錢先被壓",
+     "video_t": 421.55,
+     "speech_onset_video_t": 421.58,
+     "error_s": 0.03
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 128,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 8,
+   "shortest_s": 44.6,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 31,
+   "problems": []
+  },
+  "figures": {
+   "count": 10,
+   "rows": [
+    {
+     "seg": "s01_crash",
+     "figure": "visuals/chart-people.png",
+     "t": 66.09,
+     "source": "Commoncog；瑞士鐘錶業雇主協會普查 2025、2026",
+     "scale": 1.075
+    },
+    {
+     "seg": "s01_crash",
+     "figure": "visuals/chart-fx.png",
+     "t": 90.57,
+     "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s02_roads",
+     "figure": "visuals/chart-roads.png",
+     "t": 153.77,
+     "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_top",
+     "figure": "visuals/chart-price.png",
+     "t": 174.29,
+     "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_top",
+     "figure": "visuals/chart-count.png",
+     "t": 188.81,
+     "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_top",
+     "figure": "visuals/chart-world.png",
+     "t": 201.97,
+     "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_people",
+     "figure": "visuals/chart-tariff.png",
+     "t": 242.61,
+     "source": "FH；瑞士鐘錶業雇主協會普查 2025-12、2026-12",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_ai",
+     "figure": "visuals/chart-upwork.png",
+     "t": 293.88,
+     "source": "Hui、Reshef、Zhou 2024；〈別拿瑞士錶活回來這件事安慰自己〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_direction",
+     "figure": "visuals/chart-direction.png",
+     "t": 341.13,
+     "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+     "scale": 1.075
+    },
+    {
+     "seg": "s07_outro",
+     "figure": "visuals/chart-scale.png",
+     "t": 396.23,
+     "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "石英錶與瑞士錶",
+   "t": 5.236,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "人做的變精品",
+   "t": 15.949,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "量剩一半",
+   "t": 22.507,
+   "source": "FH 瑞士鐘錶工業聯合會，2025 年；〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "只有當年 7 成",
+   "t": 28.646,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "哪裡對，哪裡不對",
+   "t": 36.187,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_crash",
+   "value": "產量少一半多",
+   "t": 50.11,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_crash",
+   "figure": "visuals/chart-people.png",
+   "t": 58.074,
+   "source": "Commoncog；瑞士鐘錶業雇主協會普查 2025、2026",
+   "scale": 1.075
+  },
+  {
+   "seg": "s01_crash",
+   "value": "也做出石英錶",
+   "t": 69.56,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_crash",
+   "figure": "visuals/chart-fx.png",
+   "t": 79.276,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s01_crash",
+   "value": "轉不了身",
+   "t": 89.761,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_crash",
+   "value": "讓下滑變快",
+   "t": 94.779,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_roads",
+   "value": "不只靠手工",
+   "t": 100.94,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_roads",
+   "value": "買到時間",
+   "t": 109.43,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_roads",
+   "value": "Swatch",
+   "t": 118.12,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_roads",
+   "value": "賣工藝和身分",
+   "t": 131.767,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_roads",
+   "figure": "visuals/chart-roads.png",
+   "t": 135.168,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_top",
+   "figure": "visuals/chart-price.png",
+   "t": 153.036,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_top",
+   "figure": "visuals/chart-count.png",
+   "t": 165.58,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_top",
+   "value": "拿走 8 成的錢",
+   "t": 172.209,
+   "source": "FH 瑞士鐘錶工業聯合會，2025 年；〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_top",
+   "figure": "visuals/chart-world.png",
+   "t": 176.844,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_top",
+   "value": "不是為了看時間",
+   "t": 186.885,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_people",
+   "value": "1970 年的 7 成",
+   "t": 190.216,
+   "source": "瑞士鐘錶業雇主協會普查，2026-12-17；〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_people",
+   "value": "美國課高關稅",
+   "t": 202.019,
+   "source": "2025 年；〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_people",
+   "figure": "visuals/chart-tariff.png",
+   "t": 212.768,
+   "source": "FH；瑞士鐘錶業雇主協會普查 2025-12、2026-12",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_people",
+   "value": "是作者的推論",
+   "t": 223.03,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_people",
+   "value": "2000 年 60 歲了",
+   "t": 224.776,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_people",
+   "value": "可能不是同一批",
+   "t": 237.795,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_ai",
+   "value": "產量砍半",
+   "t": 243.631,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_ai",
+   "figure": "visuals/chart-upwork.png",
+   "t": 257.456,
+   "source": "Hui、Reshef、Zhou 2024；〈別拿瑞士錶活回來這件事安慰自己〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_ai",
+   "value": "掉得反而更多",
+   "t": 276.363,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_ai",
+   "value": "新手進步最多",
+   "t": 285.882,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_ai",
+   "value": "還看不出影響",
+   "t": 291.476,
+   "source": "耶魯預算實驗室 2026-05-07；〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_direction",
+   "value": "方向",
+   "t": 295.207,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_direction",
+   "figure": "visuals/chart-direction.png",
+   "t": 296.892,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_direction",
+   "value": "是個人",
+   "t": 319.024,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_direction",
+   "value": "是公司",
+   "t": 327.465,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_direction",
+   "value": "到底在付什麼？",
+   "t": 339.205,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_outro",
+   "figure": "visuals/chart-scale.png",
+   "t": 344.436,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "scale": 1.075
+  },
+  {
+   "seg": "s07_outro",
+   "value": "人沒有跟著回來",
+   "t": 349.872,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_outro",
+   "value": "活路很窄",
+   "t": 356.083,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_outro",
+   "value": "老手的錢先被壓",
+   "t": 363.297,
+   "source": "〈別拿瑞士錶活回來這件事安慰自己〉",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "瑞士錶活回來了，人呢？"
+  },
+  {
+   "t": 38.714,
+   "name": "當年垮掉，不只是石英"
+  },
+  {
+   "t": 98.27,
+   "name": "活回來的 3 條路"
+  },
+  {
+   "t": 143.928,
+   "name": "只有最貴的那一段在長"
+  },
+  {
+   "t": 188.897,
+   "name": "人沒有跟著回來"
+  },
+  {
+   "t": 240.104,
+   "name": "AI 現在壓到哪裡"
+  },
+  {
+   "t": 293.589,
+   "name": "方向相反：老手的錢先被壓"
+  },
+  {
+   "t": 342.541,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "dw.wav",
+  "tempo": 1.1,
+  "tempo_measured": 1.09999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -36,
+  "cuts": 116,
+  "removed_s": 18.63,
+  "duration_in_s": 444.77,
+  "duration_out_s": 386.93,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
