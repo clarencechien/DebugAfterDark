@@ -1,0 +1,93 @@
+{
+ "file": "ep80-quartz-B.mp4",
+ "duration": 383.6,
+ "model": "gemini-decision-2",
+ "input_tokens": 137822,
+ "chunks": [
+  {
+   "start": 0.0,
+   "end": 60.0,
+   "p": {
+    "production_trace": 0.841,
+    "tofu": 0.014,
+    "simplified": 0.027,
+    "text_overlap": 0.296,
+    "advice": 0.004
+   }
+  },
+  {
+   "start": 60.0,
+   "end": 120.0,
+   "p": {
+    "text_overlap": 0.033,
+    "advice": 0.005,
+    "simplified": 0.035,
+    "production_trace": 0.018,
+    "tofu": 0.016
+   }
+  },
+  {
+   "start": 120.0,
+   "end": 180.0,
+   "p": {
+    "simplified": 0.03,
+    "tofu": 0.01,
+    "text_overlap": 0.016,
+    "production_trace": 0.007,
+    "advice": 0.005
+   }
+  },
+  {
+   "start": 180.0,
+   "end": 240.0,
+   "p": {
+    "tofu": 0.011,
+    "simplified": 0.028,
+    "production_trace": 0.009,
+    "advice": 0.005,
+    "text_overlap": 0.018
+   }
+  },
+  {
+   "start": 240.0,
+   "end": 300.0,
+   "p": {
+    "tofu": 0.008,
+    "advice": 0.003,
+    "production_trace": 0.02,
+    "text_overlap": 0.025,
+    "simplified": 0.033
+   }
+  },
+  {
+   "start": 300.0,
+   "end": 360.0,
+   "p": {
+    "production_trace": 0.015,
+    "advice": 0.003,
+    "simplified": 0.087,
+    "tofu": 0.011,
+    "text_overlap": 0.061
+   }
+  },
+  {
+   "start": 360.0,
+   "end": 383.6,
+   "p": {
+    "tofu": 0.007,
+    "advice": 0.004,
+    "text_overlap": 0.013,
+    "simplified": 0.046,
+    "production_trace": 0.007
+   }
+  }
+ ],
+ "flags": [
+  {
+   "check": "production_trace",
+   "start": 0.0,
+   "end": 60.0,
+   "p": 0.841
+  }
+ ]
+}
