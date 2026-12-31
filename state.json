@@ -9131,8 +9131,8 @@
    "kind": "episode",
    "title": "EP92 一千萬全買 VT，四十歲能退休嗎？",
    "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3EXD141jG7FwnMS8bDh1Xwb",
-   "stage": "已排程",
-   "updatedAt": "2026-12-24T16:22:42+08:00",
+   "stage": "已上線",
+   "updatedAt": "2026-12-31T20:18:13+08:00",
    "updatedBy": "state_sync.py",
    "publishAt": "2026-12-31T20:00+08:00",
    "files": {
@@ -9226,14 +9226,21 @@
   "ep92-short": {
    "kind": "short",
    "parent": "ep92",
-   "stage": "已排程",
+   "stage": "已上線",
    "youtube": {
     "id": "g_K5rqiTC7c",
-    "privacy": "private"
+    "privacy": "public"
    },
    "publishAt": "2026-12-31T20:00+08:00",
-   "updatedAt": "2026-12-24T16:17:57+08:00",
-   "updatedBy": "yt_upload.py"
+   "updatedAt": "2026-12-31T20:18:13+08:00",
+   "updatedBy": "state_sync.py",
+   "waitingOn": {
+    "who": "clarence",
+    "what": "在 YouTube Studio 把 EP92 Short 的相關影片設成 EP92 影片版（-lDQAGF5LTg）",
+    "where": "YouTube Studio",
+    "say": "設好會自動清掉，不用回報",
+    "link": "https://studio.youtube.com/video/g_K5rqiTC7c/edit"
+   }
   },
   "Q287": {
    "kind": "report",
