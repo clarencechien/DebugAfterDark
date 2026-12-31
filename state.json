@@ -10666,21 +10666,35 @@
    "kind": "report",
    "title": "你的選擇，有多少是出生那年決定的？",
    "stage": "等你看",
-   "updatedAt": "2026-12-31T17:09:25+08:00",
+   "updatedAt": "2026-12-31T17:24:31+08:00",
    "updatedBy": "api_draft.py",
    "thread": "cmsg_01Mad2JYPwQvk2b5JKLStpt3DXYhPB7T8NQqN5J68xKShQ",
    "series": "2000 萬分之一",
-   "version": "v1",
+   "version": "v1.1",
    "files": {
-    "report": "research/runs/2026-W53/api/Q333-report.html"
+    "report": "research/runs/2026-W53/api/Q333-report-v1.1.html"
    },
    "waitingOn": {
     "who": "clarence",
-    "what": "看 Q333 報告 v1",
+    "what": "看 Q333 報告 v1.1",
     "where": "自動研究 thread",
     "say": "Q333 可以上（或說要改哪裡）",
     "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
-   }
+   },
+   "replaced": [
+    {
+     "field": "version",
+     "old": "v1",
+     "at": "2026-12-31",
+     "why": "report-finish 完成，規格 9/10，製作痕跡 0"
+    },
+    {
+     "field": "files.report",
+     "old": "research/runs/2026-W53/api/Q333-report.html",
+     "at": "2026-12-31",
+     "why": "report-finish 完成，規格 9/10，製作痕跡 0"
+    }
+   ]
   },
   "Q334": {
    "kind": "report",
