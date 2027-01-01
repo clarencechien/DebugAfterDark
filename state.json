@@ -10450,10 +10450,21 @@
   "Q309": {
    "kind": "report",
    "title": "Claude 桌面版會偷掃你的電腦嗎？",
-   "stage": "研究中",
+   "stage": "等你看",
    "priority": 105,
-   "updatedAt": "2027-01-02T02:32:32+08:00",
-   "updatedBy": "api_draft.py"
+   "updatedAt": "2027-01-02T03:37:21+08:00",
+   "updatedBy": "api_draft.py",
+   "version": "v1",
+   "files": {
+    "report": "research/runs/2026-W53/api/Q309-report.html"
+   },
+   "waitingOn": {
+    "who": "clarence",
+    "what": "看 Q309 報告 v1",
+    "where": "自動研究 thread",
+    "say": "Q309 可以上（或說要改哪裡）",
+    "link": "https://claude.ai/code/project/chan_01Mad2JYPwQvk2b5JKLStpt3?thread=cmsg_01Mad2JYPwQvk2b5JKLStpt3FNQ1y7z4zHQFCTRBbHzuCJ"
+   }
   },
   "ep97-short": {
    "kind": "short",
