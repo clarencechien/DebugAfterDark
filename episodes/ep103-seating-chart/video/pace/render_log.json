@@ -1,0 +1,936 @@
+{
+ "episode": "ep103-seating-chart",
+ "trim_start_s": 3.273,
+ "trim_note": "sting 3.2 s + lead 0.4 s removed with atrim; rest of the audio untouched",
+ "boundaries": [
+  {
+   "id": "s00_open",
+   "start": 3.273,
+   "fit": 3.273,
+   "end": 46.639,
+   "gap_silence": [
+    2.845,
+    3.282
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "ident",
+   "start": 47.185,
+   "end": 55.476,
+   "method": "cross-correlation, peak ratio 10.3",
+   "error_s": 0.0
+  },
+  {
+   "id": "s01_agent",
+   "start": 56.357,
+   "fit": 56.357,
+   "end": 100.685,
+   "gap_silence": [
+    55.157,
+    56.367
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s02_button",
+   "start": 101.007,
+   "fit": 101.007,
+   "end": 146.683,
+   "gap_silence": [
+    100.695,
+    101.007
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s03_retell",
+   "start": 146.696,
+   "fit": 146.696,
+   "end": 186.574,
+   "gap_silence": [
+    146.493,
+    146.878
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s04_seats",
+   "start": 187.011,
+   "fit": 186.866,
+   "end": 231.074,
+   "gap_silence": [
+    186.574,
+    187.093
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s05_fair",
+   "start": 231.222,
+   "fit": 231.222,
+   "end": 279.326,
+   "gap_silence": [
+    230.875,
+    231.267
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s06_outside",
+   "start": 279.872,
+   "fit": 279.872,
+   "end": 328.539,
+   "gap_silence": [
+    278.654,
+    279.881
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s07_friend",
+   "start": 328.777,
+   "fit": 328.777,
+   "end": 377.635,
+   "gap_silence": [
+    328.403,
+    328.786
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s08_ten",
+   "start": 377.817,
+   "fit": 377.817,
+   "end": 424.279,
+   "gap_silence": [
+    377.452,
+    377.826
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s09_bill",
+   "start": 424.467,
+   "fit": 424.467,
+   "end": 474.213,
+   "gap_silence": [
+    424.102,
+    424.477
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s10_agencies",
+   "start": 474.398,
+   "fit": 474.398,
+   "end": 526.755,
+   "gap_silence": [
+    474.022,
+    474.407
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s11_young",
+   "start": 527.3,
+   "fit": 527.3,
+   "end": 583.354,
+   "gap_silence": [
+    526.509,
+    527.4
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s12_taiwan",
+   "start": 583.545,
+   "fit": 583.545,
+   "end": 627.554,
+   "gap_silence": [
+    583.166,
+    583.554
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s13_last",
+   "start": 627.926,
+   "fit": 627.917,
+   "end": 677.856,
+   "gap_silence": [
+    627.617,
+    627.926
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s14_you",
+   "start": 678.045,
+   "fit": 678.045,
+   "end": 724.271,
+   "gap_silence": [
+    677.667,
+    678.054
+   ],
+   "error_s": 0.0
+  },
+  {
+   "id": "s15_outro",
+   "start": 724.606,
+   "fit": 724.597,
+   "end": 766.99,
+   "gap_silence": [
+    724.28,
+    724.606
+   ],
+   "error_s": 0.0
+  }
+ ],
+ "checks": {
+  "boundaries": {
+   "pass": true,
+   "max_error_s": 0.0,
+   "rule": "each segment start sits at the end of a >= 0.6 s silence (gap) within 0.15 s; ident by cross-correlation"
+  },
+  "subtitle_sync": {
+   "pass": true,
+   "points": [
+    {
+     "point": "開頭",
+     "cue": "去年12月／美國有一篇報導",
+     "video_t": 0.0,
+     "speech_onset_video_t": 0.01,
+     "error_s": 0.01
+    },
+    {
+     "point": "結尾",
+     "cue": "下次見",
+     "video_t": 896.26,
+     "speech_onset_video_t": 896.25,
+     "error_s": 0.01
+    },
+    {
+     "point": "數字句",
+     "cue": "抵得過一個10個人的團隊",
+     "video_t": 13.56,
+     "speech_onset_video_t": 13.56,
+     "error_s": 0.0
+    },
+    {
+     "point": "固定開場後第一句",
+     "cue": "先講一下什麼是 agent",
+     "video_t": 59.79,
+     "speech_onset_video_t": 59.8,
+     "error_s": 0.01
+    },
+    {
+     "point": "最後一段中間",
+     "cue": "還有還沒進門的人",
+     "video_t": 876.84,
+     "speech_onset_video_t": 876.82,
+     "error_s": 0.02
+    }
+   ]
+  },
+  "subtitle_text": {
+   "pass": true,
+   "identical_to_script": true,
+   "cues": 273,
+   "too_long": []
+  },
+  "chapters": {
+   "pass": true,
+   "count": 16,
+   "shortest_s": 46.7,
+   "ident": "merged into chapter 2 (starts at the ident)"
+  },
+  "number_cards": {
+   "pass": true,
+   "count": 59,
+   "problems": []
+  },
+  "figures": {
+   "count": 13,
+   "rows": [
+    {
+     "seg": "s02_button",
+     "figure": "visuals/chart-hundred.png",
+     "t": 153.23,
+     "source": "Business Insider，2026-12-07",
+     "scale": 1.075
+    },
+    {
+     "seg": "s03_retell",
+     "figure": "visuals/chart-retell.png",
+     "t": 170.81,
+     "source": "Business Insider 與社群轉貼",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_seats",
+     "figure": "visuals/chart-third.png",
+     "t": 227.3,
+     "source": "Business Insider；比例是報告自己算的",
+     "scale": 1.075
+    },
+    {
+     "seg": "s04_seats",
+     "figure": "visuals/chart-seats.png",
+     "t": 248.49,
+     "source": "Business Insider，2026-12-07",
+     "scale": 1.075
+    },
+    {
+     "seg": "s05_fair",
+     "figure": "visuals/chart-reasons.png",
+     "t": 271.56,
+     "source": "Business Insider，2026-12-07",
+     "scale": 1.075
+    },
+    {
+     "seg": "s06_outside",
+     "figure": "visuals/chart-outside.png",
+     "t": 343.26,
+     "source": "Business Insider，2026-12-07",
+     "scale": 1.075
+    },
+    {
+     "seg": "s08_ten",
+     "figure": "visuals/chart-hours.png",
+     "t": 454.99,
+     "source": "Business Insider，2026-12-07",
+     "scale": 1.075
+    },
+    {
+     "seg": "s09_bill",
+     "figure": "visuals/chart-swap.png",
+     "t": 507.58,
+     "source": "Business Insider，2026-12-07",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_agencies",
+     "figure": "visuals/chart-klarna.png",
+     "t": 563.77,
+     "source": "Klarna 2024 年第一季新聞稿，Marketing Dive",
+     "scale": 1.075
+    },
+    {
+     "seg": "s10_agencies",
+     "figure": "visuals/chart-agency.png",
+     "t": 576.59,
+     "source": "美國勞工統計局，2026 年 10 月是初值",
+     "scale": 1.075
+    },
+    {
+     "seg": "s11_young",
+     "figure": "visuals/chart-young.png",
+     "t": 639.99,
+     "source": "Stanford Digital Economy Lab，2026-08-12",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_taiwan",
+     "figure": "visuals/chart-taiwan.png",
+     "t": 693.07,
+     "source": "主計總處薪情平臺",
+     "scale": 1.075
+    },
+    {
+     "seg": "s12_taiwan",
+     "figure": "visuals/chart-jobs.png",
+     "t": 722.94,
+     "source": "104 人力銀行，2026-01-28",
+     "scale": 1.075
+    }
+   ],
+   "note": ""
+  }
+ },
+ "cards": [
+  {
+   "seg": "s00_open",
+   "value": "23 歲做行銷",
+   "t": 3.0,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "抵 10 個人",
+   "t": 12.183,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "只剩她跟主管",
+   "t": 20.013,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "座位表慢慢對",
+   "t": 32.394,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s00_open",
+   "value": "人去哪了？",
+   "t": 38.077,
+   "source": "〈一人抵十人，省掉的是還沒進門的人〉",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_agent",
+   "value": "agent",
+   "t": 54.448,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_agent",
+   "value": "她不是工程師",
+   "t": 69.374,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_agent",
+   "value": "半個小時",
+   "t": 77.352,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_agent",
+   "value": "他們就是賣 agent 的",
+   "t": 83.982,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s01_agent",
+   "value": "報告也用了 Claude",
+   "t": 92.869,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_button",
+   "value": "自己去抓廣告",
+   "t": 104.254,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_button",
+   "value": "2 分鐘",
+   "t": 113.288,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_button",
+   "value": "這個人不存在",
+   "t": 127.315,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s02_button",
+   "figure": "visuals/chart-hundred.png",
+   "t": 133.129,
+   "source": "Business Insider，2026-12-07",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_retell",
+   "figure": "visuals/chart-retell.png",
+   "t": 148.074,
+   "source": "Business Insider 與社群轉貼",
+   "scale": 1.075
+  },
+  {
+   "seg": "s03_retell",
+   "value": "一週 72 小時",
+   "t": 169.451,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s03_retell",
+   "value": "攤開座位表",
+   "t": 181.965,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_seats",
+   "value": "9 張椅子",
+   "t": 185.102,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s04_seats",
+   "figure": "visuals/chart-third.png",
+   "t": 196.796,
+   "source": "Business Insider；比例是報告自己算的",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_seats",
+   "figure": "visuals/chart-seats.png",
+   "t": 214.735,
+   "source": "Business Insider，2026-12-07",
+   "scale": 1.075
+  },
+  {
+   "seg": "s04_seats",
+   "value": "才學 1、2 個月",
+   "t": 226.575,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_fair",
+   "value": "也不行",
+   "t": 231.463,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_fair",
+   "figure": "visuals/chart-reasons.png",
+   "t": 234.391,
+   "source": "Business Insider，2026-12-07",
+   "scale": 1.075
+  },
+  {
+   "seg": "s05_fair",
+   "value": "最菜的留下來",
+   "t": 253.157,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s05_fair",
+   "value": "沒有證據",
+   "t": 268.862,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_outside",
+   "value": "要不要補人？",
+   "t": 279.226,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_outside",
+   "value": "都沒有找",
+   "t": 288.093,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_outside",
+   "figure": "visuals/chart-outside.png",
+   "t": 295.658,
+   "source": "Business Insider，2026-12-07",
+   "scale": 1.075
+  },
+  {
+   "seg": "s06_outside",
+   "value": "實習沒開出來",
+   "t": 306.935,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s06_outside",
+   "value": "還沒進門的人",
+   "t": 320.916,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_friend",
+   "value": "靠朋友介紹",
+   "t": 331.582,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_friend",
+   "value": "也被裁掉了",
+   "t": 338.366,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_friend",
+   "value": "不缺了",
+   "t": 357.64,
+   "source": "節目的假設",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s07_friend",
+   "value": "還在找工程師",
+   "t": 370.101,
+   "source": "公司徵才頁，2026-12-22",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_ten",
+   "value": "沒有算式",
+   "t": 377.815,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_ten",
+   "figure": "visuals/chart-hours.png",
+   "t": 389.522,
+   "source": "Business Insider，2026-12-07",
+   "scale": 1.075
+  },
+  {
+   "seg": "s08_ten",
+   "value": "剩 5 個多",
+   "t": 396.813,
+   "source": "報告自己算的",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_ten",
+   "value": "拿品質換速度",
+   "t": 403.098,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s08_ten",
+   "value": "比較像稱讚",
+   "t": 417.84,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_bill",
+   "value": "金額沒有公開",
+   "t": 422.558,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_bill",
+   "figure": "visuals/chart-swap.png",
+   "t": 432.857,
+   "source": "Business Insider，2026-12-07",
+   "scale": 1.075
+  },
+  {
+   "seg": "s09_bill",
+   "value": "一個月 200 美元",
+   "t": 445.29,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_bill",
+   "value": "比薪水還多",
+   "t": 451.209,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s09_bill",
+   "value": "換了一個人收",
+   "t": 469.586,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_agencies",
+   "figure": "visuals/chart-klarna.png",
+   "t": 480.523,
+   "source": "Klarna 2024 年第一季新聞稿，Marketing Dive",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_agencies",
+   "figure": "visuals/chart-agency.png",
+   "t": 491.858,
+   "source": "美國勞工統計局，2026 年 10 月是初值",
+   "scale": 1.075
+  },
+  {
+   "seg": "s10_agencies",
+   "value": "7 成更早就走了",
+   "t": 503.113,
+   "source": "美國勞工統計局；比例是報告算的",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s10_agencies",
+   "value": "分不出來",
+   "t": 522.064,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_young",
+   "value": "分成 2 堆",
+   "t": 531.551,
+   "source": "Stanford Digital Economy Lab",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_young",
+   "figure": "visuals/chart-young.png",
+   "t": 547.51,
+   "source": "Stanford Digital Economy Lab，2026-08-12",
+   "scale": 1.075
+  },
+  {
+   "seg": "s11_young",
+   "value": "比較少請新人",
+   "t": 556.508,
+   "source": "Stanford Digital Economy Lab",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s11_young",
+   "value": "省不到 3 小時",
+   "t": 572.233,
+   "source": "Humlum 與 Vestergaard；時數是節目換算",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_taiwan",
+   "value": "還找不到",
+   "t": 581.971,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_taiwan",
+   "figure": "visuals/chart-taiwan.png",
+   "t": 594.52,
+   "source": "主計總處薪情平臺",
+   "scale": 1.075
+  },
+  {
+   "seg": "s12_taiwan",
+   "value": "進來的人比較少",
+   "t": 603.901,
+   "source": "主計總處薪情平臺",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_taiwan",
+   "value": "2021 年就開始",
+   "t": 610.331,
+   "source": "主計總處薪情平臺",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s12_taiwan",
+   "figure": "visuals/chart-jobs.png",
+   "t": 620.489,
+   "source": "104 人力銀行，2026-01-28",
+   "scale": 1.075
+  },
+  {
+   "seg": "s13_last",
+   "value": "她自己的椅子",
+   "t": 626.741,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_last",
+   "value": "快沒事可做了",
+   "t": 636.659,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_last",
+   "value": "只待 14 個月",
+   "t": 645.271,
+   "source": "報告自己算的",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_last",
+   "value": "不補了",
+   "t": 649.602,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_last",
+   "value": "壞了誰來修？",
+   "t": 657.921,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s13_last",
+   "value": "最懂的人走了",
+   "t": 671.759,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "先問 3 件事",
+   "t": 678.999,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "10 怎麼算的？",
+   "t": 681.119,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "人什麼時候走？",
+   "t": 689.8,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "誰接得下去？",
+   "t": 697.187,
+   "source": "深夜 Debug",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "更早感覺到",
+   "t": 707.245,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s14_you",
+   "value": "沒有人通知你",
+   "t": 719.352,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "9 個人變 2 個",
+   "t": 724.622,
+   "source": "Business Insider，2026-12-07",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "省下門外的人",
+   "t": 739.067,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  },
+  {
+   "seg": "s15_outro",
+   "value": "1 句稱讚",
+   "t": 748.837,
+   "source": "報告的整理",
+   "numbers_not_in_script": []
+  }
+ ],
+ "chapters": [
+  {
+   "t": -0.0,
+   "name": "一個人抵 10 個人，另外的人去哪了？"
+  },
+  {
+   "t": 43.912,
+   "name": "什麼是 agent"
+  },
+  {
+   "t": 97.734,
+   "name": "按 1 個按鈕，做成我們的版本"
+  },
+  {
+   "t": 143.423,
+   "name": "故事越傳越大"
+  },
+  {
+   "t": 183.738,
+   "name": "攤開座位表：9 張椅子剩 2 張"
+  },
+  {
+   "t": 227.949,
+   "name": "裁員的理由裡，有沒有 agent？"
+  },
+  {
+   "t": 276.599,
+   "name": "agent 坐的是哪幾張椅子"
+  },
+  {
+   "t": 325.504,
+   "name": "她自己也差一點進不了門"
+  },
+  {
+   "t": 374.544,
+   "name": "10 個人份，怎麼算的？"
+  },
+  {
+   "t": 421.194,
+   "name": "省下來的錢去哪了"
+  },
+  {
+   "t": 471.125,
+   "name": "放大看：廣告代理商 4 年少 1 成多"
+  },
+  {
+   "t": 524.027,
+   "name": "20 幾歲的人，少在哪一堆工作"
+  },
+  {
+   "t": 580.272,
+   "name": "台灣：門口先變安靜"
+  },
+  {
+   "t": 624.653,
+   "name": "最後一張椅子"
+  },
+  {
+   "t": 674.772,
+   "name": "聽到「1 人抵 10 人」，問 3 件事"
+  },
+  {
+   "t": 721.333,
+   "name": "今晚的 breakpoint"
+  }
+ ],
+ "tighten": {
+  "tool": "tools/webvideo/tighten.py",
+  "src": "ep103-seating-chart.mp3",
+  "tempo": 1.1,
+  "tempo_measured": 1.09999,
+  "pause_rule": ">0.3s -> 0.3+(d-0.3)*0.25, max 0.45s",
+  "silence_db": -35,
+  "cuts": 284,
+  "removed_s": 55.37,
+  "duration_in_s": 903.97,
+  "duration_out_s": 770.22,
+  "note": "times in this file are mapped from the original render_log through the cut list"
+ }
+}
